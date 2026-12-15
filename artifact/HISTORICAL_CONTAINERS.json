@@ -1,0 +1,72 @@
+[
+  {
+    "original_container": "dense_pytorch_analysis.zip",
+    "sha256": "f62b06e4e89d0d26ed036a0820944d602cc574e69aeb2672d62da1bd314a293c",
+    "original_file_members": 4560,
+    "declared_uncompressed_bytes": 77991530,
+    "packaging": "retained as original source archive in author workspace; see per-file provenance for released evidence"
+  },
+  {
+    "original_container": "representation_aware_synthesis_checkpoint.zip",
+    "sha256": "3c42400c79b59c2c360b9865c8c6b77ced25ed484c81e192254303a34d8533ee",
+    "original_file_members": 32,
+    "declared_uncompressed_bytes": 110624,
+    "packaging": "retained as original source archive in author workspace; see per-file provenance for released evidence"
+  },
+  {
+    "original_container": "representation_aware_synthesis_codex_pilots_checkpoint.zip",
+    "sha256": "bd4fec1c3c0f7d4994ac9eb995060d0c40c3c5b2a8d04d6395050cb03485421e",
+    "original_file_members": 165,
+    "declared_uncompressed_bytes": 698578,
+    "packaging": "retained as original source archive in author workspace; see per-file provenance for released evidence"
+  },
+  {
+    "original_container": "representation_aware_synthesis_compiled_batched.zip",
+    "sha256": "49002835247b486467d160150d7708f1c9862cbf9ac20d53b795a251f959e562",
+    "original_file_members": 291,
+    "declared_uncompressed_bytes": 15447117,
+    "packaging": "retained as original source archive in author workspace; see per-file provenance for released evidence"
+  },
+  {
+    "original_container": "representation_aware_synthesis_final_evaluation.zip",
+    "sha256": "0a0aa2040c02bac32382a654a8d665f52591e345ad102f38bfbdadfa2af256a4",
+    "original_file_members": 24111,
+    "declared_uncompressed_bytes": 503927000,
+    "packaging": "retained as original source archive in author workspace; see per-file provenance for released evidence"
+  },
+  {
+    "original_container": "representation_aware_synthesis_final_evaluation_checkpoint.zip",
+    "sha256": "0adc898e35d2efa48f91db903b7887aa5a9068e6281e5d56376e472eb50c58fb",
+    "original_file_members": 21330,
+    "declared_uncompressed_bytes": 435082119,
+    "packaging": "retained as original source archive in author workspace; see per-file provenance for released evidence"
+  },
+  {
+    "original_container": "representation_aware_synthesis_gpu_evaluation.zip",
+    "sha256": "02380a74d321c0cb3ed6bcb038a8602d913eb06249a442c51d799f44ddc58843",
+    "original_file_members": 21599,
+    "declared_uncompressed_bytes": 463473875,
+    "packaging": "screened member extraction in historical-gpu"
+  },
+  {
+    "original_container": "representation_aware_synthesis_pilot_evaluation_checkpoint.zip",
+    "sha256": "5e4468706205875742f1f7adb3bcce95c155882c630963c52db854c8c1e647f5",
+    "original_file_members": 196,
+    "declared_uncompressed_bytes": 1708207,
+    "packaging": "retained as original source archive in author workspace; see per-file provenance for released evidence"
+  },
+  {
+    "original_container": "s3opt-final.zip",
+    "sha256": "3470d0439817a8dd32fe81b2067c935703f010cff579cd406028e158cca778c8",
+    "original_file_members": 3447,
+    "declared_uncompressed_bytes": 292271609,
+    "packaging": "retained as original source archive in author workspace; see per-file provenance for released evidence"
+  },
+  {
+    "original_container": "trace_driven_scalability_analysis.zip",
+    "sha256": "a7843ddad2667097684f3485c84aed7d8ca9a85a5c776ea89ecc1204d4517a52",
+    "original_file_members": 10897,
+    "declared_uncompressed_bytes": 88048659,
+    "packaging": "retained as original source archive in author workspace; see per-file provenance for released evidence"
+  }
+]

@@ -1,0 +1,157 @@
+{
+  "weights": {
+    "conflict": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "deficit": [
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "missing": [
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "gate_cost": [
+      1.0,
+      -7.0
+    ],
+    "idle": [
+      -1.0,
+      1.0
+    ],
+    "gate_idle": [
+      1.0,
+      -16.0
+    ],
+    "legal": [
+      1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "rank": [
+      449.0,
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "pick": [
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    "write": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "subtract": [
+      1.0,
+      16.0,
+      -16.0
+    ],
+    "retain": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "halt": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "complete": [
+      1.0,
+      1.0
+    ],
+    "absorb": [
+      -1.0
+    ]
+  },
+  "parent": 1,
+  "modified": 1,
+  "submitted": {
+    "rules": {
+      "conflict": [
+        "and"
+      ],
+      "deficit": [
+        "at_least"
+      ],
+      "missing": [
+        "at_least"
+      ],
+      "gate_cost": [
+        "masked",
+        7
+      ],
+      "gate_idle": [
+        "masked",
+        16
+      ],
+      "write": [
+        "and"
+      ],
+      "subtract": [
+        "subtract_if",
+        16
+      ]
+    },
+    "patch": {
+      "idle": [
+        -1,
+        1
+      ],
+      "legal": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "rank": [
+        449,
+        1,
+        -1,
+        1
+      ],
+      "pick": [
+        1,
+        -1,
+        -1
+      ],
+      "retain": [
+        1,
+        1,
+        -1
+      ],
+      "halt": [
+        0,
+        1,
+        -1
+      ],
+      "complete": [
+        1,
+        1
+      ],
+      "absorb": [
+        -1
+      ]
+    }
+  },
+  "feedback": {
+    "exact_assignments": 35,
+    "scenarios": 35,
+    "correct_transitions": 121,
+    "ticks": 121,
+    "absorbing_rate": 1.0,
+    "exact_finals": 35
+  },
+  "counterexamples": [],
+  "elapsed_s": 470.8271951675415
+}

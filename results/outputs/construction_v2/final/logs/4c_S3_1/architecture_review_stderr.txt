@@ -1,0 +1,3 @@
+2026-12-01T07:30:31.723094Z  WARN codex_core_plugins::remote::remote_installed_plugin_sync: failed to download remote installed plugin bundle remote_plugin_id=plugin_connector_1p_4a72ddeef4c481918f92d8e8df18fb2c plugin=pages marketplace=openai-curated-remote error=remote plugin bundle download from sdmntprsouthcentralus.oaiusercontent.com failed with status 503 Service Unavailable: ﻿<?xml version="1.0" encoding="utf-8"?><Error><Code>ServerBusy</Code><Message>Operations per second is over the account limit.
+RequestId:d37bcb66-301e-0007-2c65-811822000000
+Time:2026-12-01T07:30:31.6078053Z</Message></Error>

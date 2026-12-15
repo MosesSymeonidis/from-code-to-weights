@@ -1,0 +1,19 @@
+digraph calls {
+  "__init__" -> "Attention";
+  "__init__" -> "Circuits";
+  "__init__" -> "linear";
+  "forward" -> "affine";
+  "forward" -> "blocker";
+  "forward" -> "clock";
+  "forward" -> "column_stack";
+  "forward" -> "commit";
+  "forward" -> "copy";
+  "forward" -> "debit";
+  "forward" -> "maximum";
+  "forward" -> "peer";
+  "forward" -> "replace";
+  "forward" -> "select";
+  "select" -> "choice";
+  "select" -> "column_stack";
+  "select" -> "eligibility";
+}

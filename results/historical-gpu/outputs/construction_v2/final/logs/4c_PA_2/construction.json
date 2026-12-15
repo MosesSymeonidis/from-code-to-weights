@@ -1,0 +1,101 @@
+{
+  "trial": "4c_PA_2",
+  "policy": "4c",
+  "method": "PA",
+  "replicate": 2,
+  "randomized_order": 51,
+  "rounds": [
+    {
+      "stage": "architecture_review",
+      "elapsed_s": 44.266,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 17848,
+        "cached_input_tokens": 15232,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1935,
+        "reasoning_output_tokens": 508
+      },
+      "thread_id": "01a23080-d571-7a00-b39d-2a525ea18391",
+      "start_epoch": 1796110079.0056252,
+      "contract_submission": false,
+      "verification_s": null,
+      "lint_s": 0.00217,
+      "artifact_hash": "a672176d88d16b29b4df414afc7ceca4f031e4d605bd9f81361565b0ef4c82a2",
+      "graph_hash": "3ba28070608db46f8833cbd63a6962b6a082d4af03f7fb8617b0f8de512bc827",
+      "revision": null,
+      "valid_graph": false,
+      "stored_coefficients": null,
+      "phase": "joint",
+      "error": "matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 8 is different from 1)"
+    },
+    {
+      "stage": "candidate_1",
+      "elapsed_s": 47.571,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 19184,
+        "cached_input_tokens": 15232,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2143,
+        "reasoning_output_tokens": 267
+      },
+      "thread_id": "01a23081-824b-7961-a685-dd1f4e14b36b",
+      "start_epoch": 1796110123.316927,
+      "contract_submission": true,
+      "verification_s": 3.23988,
+      "lint_s": 0.10124,
+      "artifact_hash": "1cb7161141319ad581532a0ca335da02e648d9f45b10063eb5dc8aca98ddc6f7",
+      "graph_hash": "8641294120e6391eed833cd545e74f9e6430a0b2bc0dcddf698e25d98be3c57a",
+      "revision": "graph_and_or_bank",
+      "valid_graph": true,
+      "stored_coefficients": 4,
+      "phase": "joint",
+      "development": {
+        "cases": 32,
+        "stored_coefficients": 4,
+        "ticks": 608,
+        "terminal_checks": 102,
+        "exact_ticks": 608,
+        "terminal_preserved": 102,
+        "exact_cases": 32,
+        "first_discrepancy": null
+      }
+    },
+    {
+      "stage": "candidate_2",
+      "elapsed_s": 5.102,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 19265,
+        "cached_input_tokens": 13184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 43,
+        "reasoning_output_tokens": 0
+      },
+      "thread_id": "01a23082-4921-7ea1-b41c-781fc09823ea",
+      "start_epoch": 1796110174.2711675,
+      "contract_submission": true,
+      "verification_s": 2.03269,
+      "lint_s": 0.04653,
+      "artifact_hash": "1cb7161141319ad581532a0ca335da02e648d9f45b10063eb5dc8aca98ddc6f7",
+      "graph_hash": "8641294120e6391eed833cd545e74f9e6430a0b2bc0dcddf698e25d98be3c57a",
+      "revision": "none",
+      "valid_graph": true,
+      "stored_coefficients": 4,
+      "phase": "joint",
+      "development": {
+        "cases": 32,
+        "stored_coefficients": 4,
+        "ticks": 608,
+        "terminal_checks": 102,
+        "exact_ticks": 608,
+        "terminal_preserved": 102,
+        "exact_cases": 32,
+        "first_discrepancy": null
+      }
+    }
+  ],
+  "selected": "candidate_1",
+  "construction_wall_s": 102.8694
+}

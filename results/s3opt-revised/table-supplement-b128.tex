@@ -1,0 +1,10 @@
+\begin{table*}\centering
+\caption{Matched trace-driven performance at $64\times64$ with batch size 128 for Algorithm B. Each entry is the median of five scenario-group medians, with five rounds per group. Speedup is method latency divided by S3-Opt latency in the same round. Intervals use nested group and round resampling.}\label{tab:revised-b128}
+\begin{tabular}{llrrrr}\toprule
+Algorithm & Method & E2E (ms) & Resident (ms) & MiB & E2E speedup [95\% CI] \\ \midrule
+B & Python & 96.11 & 43.63 & --- & 1.74$\times$ [1.65, 1.92] \\
+B & Optimized C & 82.20 & 1.30 & --- & 1.57$\times$ [1.43, 1.59] \\
+B & Direct & 83.83 & 9.50 & 1.01 & 1.60$\times$ [1.52, 1.66] \\
+B & S3 & 106.69 & 16.61 & 22.35 & 2.02$\times$ [1.95, 2.05] \\
+B & S3-Opt & 52.28 & 10.23 & 2.51 & --- \\
+\bottomrule\end{tabular}\end{table*}

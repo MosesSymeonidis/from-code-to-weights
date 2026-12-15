@@ -1,0 +1,71 @@
+% Insert this subsection in Experimental Methodology, before Numerical Synthesis Evaluation Protocol.
+\subsection{Construction Evaluation Protocol}
+\label{sec:construction_protocol}
+
+We evaluate the complete circuit construction process within a common execution and verification framework. We conduct 75 independent trials, with five trials for each combination of placement algorithm (A--C) and construction methodology (PA, PM, and S1--S3). All trials use the same LLM (GPT-6.2 Sol with low reasoning effort), reference implementations, development scenarios, and computational budgets. The agent receives methodology-specific guidance: PA and PM jointly construct the architecture and coefficients, S1 and S2 construct graphs under the same pairwise-selection requirements, and S3 employs prefix-based selection for Algorithms A and B and legality-masked ranking for Algorithm C. S2 additionally receives reusable mathematical templates, which may be expressed directly through primitive operations.
+
+Each trial comprises an architecture-review round followed by two complete-circuit submission opportunities. Each round is limited to 125 seconds, 48,000 input tokens, and 6,000 output tokens. The harness checks graph structure, tensor dimensions, and methodology-specific requirements before evaluating a candidate. S1 and S2 freeze the first valid complete architecture and subsequently refine its coefficients, whereas PA, PM, and S3 may revise both the architecture and coefficients. Each valid complete candidate is evaluated on 32 development scenarios. The first valid complete submission, if made in the first candidate round, provides diagnostic feedback for the second submission. We select the circuit with the highest number of exact development cases, breaking ties by the number of exact state transitions and then submission order.
+
+For each algorithm, we use a sealed holdout set of 160 scenarios, comprising 40 scenarios at each of four workload--host configurations ($8\times8$, $16\times16$, $32\times32$, and $16\times4$). All trials for the same algorithm use identical development and holdout inputs. We also evaluate 12 targeted stress scenarios per algorithm separately. A trial is successful if its selected circuit reproduces all 160 holdout reference trajectories, including termination behavior, in both NumPy float64 and float32. The holdout and stress cases are not available during construction. Trial order is randomized, with up to eight concurrent construction workers. Pilot trials are excluded from the final comparison.
+
+We report construction success, construction wall time, agent execution time, and LLM token consumption, including unsuccessful trials. The common framework provides input encoding, state initialization, fixed routing geometry, primitive execution, and verification, but no preconstructed trial-specific circuit or placement decision. Measured construction costs therefore exclude the one-time development of the framework and reusable guidance. Agent execution time includes service delays; provider compute time and billed costs are unavailable. These experiments evaluate the construction methodologies within a shared declarative interface and are separate from the construction and runtime evaluation of the original circuit implementations.
+
+% Insert this subsection at the beginning of Experimental Evaluation, before Numerical Synthesis Effectiveness.
+\subsection{Construction Effectiveness}
+\label{sec:construction_effectiveness}
+
+Table~\ref{tab:construction_effectiveness} summarizes the outcomes of the 75 independent construction trials. All trials produce runnable circuits, of which 71 exactly reproduce their respective reference algorithms across all holdout scenarios in both numerical precisions. Weight-space synthesis succeeds in all 45 trials, compared with 26 of the 30 trials using Explicit Mathematical Programming. No final trial is interrupted or exhausts its construction budget. Across all selected circuits, 11,585 of 12,000 holdout evaluations and 879 of 900 stress evaluations agree exactly with the reference per precision. Float32 and float64 exhibit identical case-level correctness outcomes. These results suggest that separating architecture and coefficient construction can facilitate reliable circuit construction under the evaluated conditions.
+
+\begin{table}[t]
+    \centering
+    \caption{Successful construction trials and median agent execution time and output tokens across 15 trials per methodology. All trials are included.}
+    \label{tab:construction_effectiveness}
+    \small
+    \setlength{\tabcolsep}{3pt}
+    \begin{tabular}{lrrrrrr}
+        \hline
+        Method & A & B & C & Total & Time (s) & Tokens \\
+        \hline
+        PA & 5/5 & 4/5 & 5/5 & 14/15 & 85.24 & 3,478 \\
+        PM & 4/5 & 4/5 & 4/5 & 12/15 & 89.82 & 3,849 \\
+        S1 & 5/5 & 5/5 & 5/5 & 15/15 & 51.12 & 1,859 \\
+        S2 & 5/5 & 5/5 & 5/5 & 15/15 & 47.82 & 1,615 \\
+        S3 & 5/5 & 5/5 & 5/5 & 15/15 & 56.51 & 2,127 \\
+        \hline
+    \end{tabular}
+\end{table}
+
+The unsuccessful circuits reveal two construction challenges. Three PM circuits, one per algorithm, correctly declare completion but advance the workload cursor into an inactive slot of the padded state representation. Although these circuits preserve their resulting terminal states on subsequent steps, the cursor differs from the reference at termination. A PA circuit for Algorithm B incorrectly incorporates the eligibility and interference-availability constraints of Algorithm C, leading to incorrect placement decisions and resource updates. Its initial complete submission is invalid, leaving only one opportunity to produce a runnable circuit. These failures highlight the importance of verifying intermediate states and termination semantics, rather than only final assignments.
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=\textwidth]{figures/construction_agent_time.pdf}
+    \caption{Agent execution time across five independent construction trials per algorithm and methodology. Points represent individual trials; horizontal lines denote cell medians. Unsuccessful trials are included.}
+    \label{fig:construction_agent_time}
+\end{figure*}
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=\textwidth]{figures/construction_output_tokens.pdf}
+    \caption{LLM output tokens across the same construction trials. Points represent individual trials; horizontal lines denote cell medians.}
+    \label{fig:construction_output_tokens}
+\end{figure*}
+
+Figures~\ref{fig:construction_agent_time} and~\ref{fig:construction_output_tokens} examine construction effort. Across all algorithms, S1--S3 require median agent execution times of 47.82--56.51~s, compared with 85.24~s for PA and 89.82~s for PM. S2 exhibits the lowest median agent time and output token count, requiring 46.8\% less agent time and 58.0\% fewer output tokens than PM. Construction wall time follows a similar trend, with medians of 55.15--59.78~s for S1--S3 and 96.69--97.64~s for PA and PM. The differences are particularly pronounced for Algorithm C, where S1--S3 require median agent times of 49.98--60.16~s, compared with 90.47 and 107.25~s for PA and PM, respectively. In contrast, median input token counts remain similar across the five methodologies (approximately 54.5--56.2 thousand tokens), and uncached input counts do not consistently favor weight-space synthesis.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\columnwidth]{figures/construction_phase_time.pdf}
+    \caption{Mean agent execution time by construction phase. Mixed architecture and coefficient rounds are classified as joint; values exclude local verification.}
+    \label{fig:construction_phase_time}
+\end{figure}
+
+Figure~\ref{fig:construction_phase_time} separates agent time into architecture construction, numerical synthesis, and joint rounds. For S1--S3, architecture-tagged rounds account for the largest share of mean agent time, while PA and PM perform architecture and coefficient construction jointly. Across all methodologies, 147 of 150 complete-candidate opportunities yield valid development evaluations, and 72 trials receive development feedback before their second submission. Only 18 second submissions modify the graph or numerical coefficients. Moreover, 12 of the 15 selected S2 circuits express their computations entirely through primitive operations, rather than invoking named template operators. This is consistent with the role of templates as mathematical guidance rather than mandatory runtime components, but does not establish how the agent used that guidance.
+
+Overall, weight-space synthesis exhibits higher observed reliability and lower measured construction effort within the common framework. However, the limited number of trials, shared infrastructure, methodology-specific guidance, and model-service variability restrict the generality of these findings. The experiment neither isolates architecture separation as the sole cause of the differences nor accounts for the one-time cost of constructing reusable infrastructure. The circuits constructed in this experiment are distinct from those employed in the runtime evaluation; thus, the construction times should not be attributed directly to the latter implementations.
+
+% Optional replacement sentence for the opening of Numerical Synthesis Effectiveness:
+% While the previous experiment examines complete circuit construction, we next isolate numerical synthesis within supplied architectures for S1--S3.
+%
+% Optional abstract sentence:
+% In 75 independent construction trials within a common framework, weight-space synthesis succeeds in 45/45 trials, compared with 26/30 for explicit mathematical programming, while requiring less median agent execution time.

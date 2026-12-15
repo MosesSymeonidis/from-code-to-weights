@@ -1,0 +1,24 @@
+{
+  "stage": "architecture_review",
+  "elapsed_s": 17.676,
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 17855,
+    "cached_input_tokens": 6528,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 455,
+    "reasoning_output_tokens": 395
+  },
+  "thread_id": "01a22c74-c48a-70e3-95b8-a40554e14205",
+  "start_epoch": 1796042179.3236578,
+  "contract_submission": false,
+  "verification_s": null,
+  "lint_s": 0.00034,
+  "artifact_hash": "e312fa8cc885a3b403fdffb85a3ccd0ac236ce8104b75e99bc413d6b6ad8ee63",
+  "graph_hash": "eb0c68163f63314987cd9e925243c104d5057dedac556b1ce73f9830f6223ae2",
+  "revision": null,
+  "valid_graph": false,
+  "stored_coefficients": null,
+  "phase": "joint",
+  "error": "invalid output contract or graph size"
+}

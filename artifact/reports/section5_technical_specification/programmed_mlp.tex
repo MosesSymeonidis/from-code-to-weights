@@ -1,0 +1,137 @@
+% LaTeX fragment. Requires amsmath and amssymb.
+\subsection{Programmed MLP}
+\label{sec:placement-pm}
+
+The Programmed MLP (PM) executes a recurrent, structured affine--ReLU
+graph. Its block uses static reshaping, fan-out, reductions and residual
+writes. It contains no attention, dynamically indexed workload reads or
+host-selection primitive. The implementation shares eight stored arrays
+across all three policies, with the policy chosen before the first
+forward pass. The Phase~7 accounting assigns nine sequential ReLU
+depths to the longest path, counting affine gates with ReLU and
+excluding routing and affine-only reductions.
+
+\paragraph{Encoding and registers.}
+Let \(P=32\) and use zero-based indices. The encoder permutes both
+workload axes of the conflict matrix and the workload axes of demands,
+eligibility and interference by the supplied placement order. It leaves
+hosts in input index order. Let \(G,E,A\in\mathbb{R}^{P\times P}\)
+denote padded conflict, eligibility and partial assignment,
+\(D,B\in\mathbb{R}^{P\times 2}\) demand and current resource balance,
+and \(\lambda\) the activation price. The initial assignment is zero
+and the initial balance is the padded capacity. The last-workload
+indicator \(\ell\in\{0,1\}^{P}\) has its one at rank \(N-1\).
+The pointer \(p\in\{0,1\}^{P+1}\) starts at rank zero and includes
+a sentinel slot. On successful completion it points to rank \(N\),
+which is the sentinel slot itself when \(N=P\). Status
+\(s=(s_{\rm run},s_{\rm done},s_{\rm dead})\) starts at \((1,0,0)\).
+The diagnostic array is \(P\times 5\) and starts at zero.
+Padded rows and host columns have zero eligibility.
+
+For policy C, the static cost bank has shape \(P\times P\times P\times4\).
+Its axes index current rank \(i\), resident rank \(j\), host \(h\), and
+\((C_{ijh0},C_{ijh1},K_{ijh0},K_{ijh1})\). An observed directional
+cost from aggressor \(j\) to victim \(i\) sets its value and known bit
+at \((i,j,h,0)\) and at \((j,i,h,1)\). Thus each position exposes both
+directions. Unobserved entries initialize to zero with known bit zero.
+A and B use a length-zero cost array. The encoder requires
+\(1\le N,M\le32\), a permutation of the workload indices, and two
+integer resource channels in \([0,16]\). For C the observed costs
+are integers in \([0,7]\) and \(\lambda\) is an integer in \([0,16]\).
+A and B require universal real-host eligibility and no interference
+dictionary. Latency and host-specific energy data are outside all
+three PM contracts. The gate interpretation assumes binary conflict
+and eligibility inputs.
+
+\paragraph{Gates and read.}
+Define \(\rho(x)=\max(0,x)\),
+\(J(x)=\rho(x)-\rho(x-1)\), and
+\(F_K(x,b)=\rho(x+Kb-K)\). The second gate is binary for integer
+arguments. The third equals \(xb\) for \(0\le x\le K\) and binary
+\(b\). All sums here operate over the complete padded axis through a
+stored vector of ones. For each rank \(i\), resident rank \(j\), and
+host \(h\),
+\begin{align}
+u_i &= F_1(p_i,s_{\rm run}), &
+g_j &= \sum_i F_1(G_{ij},u_i), &
+e_h &= \sum_i F_1(E_{ih},u_i), \\
+b_h &= J\!\left(\sum_j F_1(A_{jh},g_j)\right).
+\end{align}
+Here \(u,g\) are length-\(P\) workload vectors and \(e,b\) are
+length-\(P\) host vectors. For B and C compute
+\begin{align}
+d_r &= \sum_i F_{16}(D_{ir},u_i), &
+v_{hr} &= J(d_r-B_{hr}), &
+q_h &= b_h+v_{h0}+v_{h1}.
+\end{align}
+The demand read has two components and the shortage array has shape
+\(P\times2\). Set \(q_h=b_h\) in A, which skips demand read,
+shortage tests and resource debits.
+
+\paragraph{Interference branch.}
+Only C creates the \(P^3\) membership tensor and its two-direction
+cost and missingness tensors of shape \(P\times P\times P\times2\).
+For \(t\in\{0,1\}\), compute
+\begin{align}
+m_{ijh} &= \rho(u_i+A_{jh}-1), \\
+Z_{ht} &= \sum_j\sum_i F_7\!\left(C_{ijht},
+                         \rho(m_{ijh}+K_{ijht}-1)\right), \\
+U_{ht} &= \sum_j\sum_i \rho(m_{ijh}-K_{ijht}), &
+U_h &= U_{h0}+U_{h1}, \\
+S_h &= Z_{h0}+Z_{h1}+
+      F_{16}\!\left(\lambda,\rho\!\left(1-\sum_jA_{jh}\right)\right).
+\end{align}
+The source reduces current rank first and resident rank second.
+Policies A and B set \(Z_{h0}=Z_{h1}=U_h=S_h=0\) with the same
+zero-valued host vector. The two directional contributions and
+absence counts remain separate until their reduced host-level sums.
+Missing observations veto the host independently of numerical score,
+including observations with absent values that encode as zero.
+
+\paragraph{Legality and selection.}
+Let \(T_{hk}=\mathbf{1}[k<h]\). For each candidate \(h\) and rival
+\(k\), compute
+\begin{align}
+r_h &= J(q_h+U_h+1-e_h), & L_h &= 1-r_h, \\
+H_{hk} &= J(S_h-S_k+T_{hk}), &
+I_{hk} &= F_1(H_{hk},L_k), \\
+Y_h &= F_1\!\left(\rho\!\left(1-\sum_k I_{hk}\right),L_h\right).
+\end{align}
+\(H,I\) are dense \(P\times P\) arrays. On the discrete domain
+\(H_{hk}\) indicates that rival \(k\) has a lower score, or is earlier
+at equal score. \(I_{hk}\) filters illegal rivals and \(Y\) selects the
+unique legal minimum or is all zero. Since A and B use zero scores,
+the winner is their earliest legal host. This interpretation follows
+from the integer gates and the ordered host indices.
+
+\paragraph{Commit and control.}
+With \(a=\sum_hY_h\), define
+\(f=F_1(\sum_i F_1(\ell_i,u_i),a)\).
+The static shift is \(\sigma(p)=(0,p_0,\ldots,p_{P-1})\).
+The block writes
+\begin{align}
+A'_{ih} &= A_{ih}+F_1(u_i,Y_h), \\
+B'_{hr} &=
+\begin{cases}
+ B_{hr}, & \text{A},\\
+ B_{hr}-F_{16}(d_r,Y_h), & \text{B or C},
+\end{cases} \\
+p' &= p+F_1(\sigma(p),a)-F_1(p,a), \\
+s' &= s+(-s_{\rm run},f,s_{\rm run}-a)+(a-f,0,0), \\
+\mathrm{diagnostics}'_{h,:} &= (Z_{h0},Z_{h1},U_h,S_h,r_h).
+\end{align}
+All other arrays persist by reference in the NumPy implementation.
+A running step with no winner records a dead end without advancing.
+A successful step on the last workload records completion. In either
+terminal state \(s_{\rm run}=0\) zeros the current vector and suppresses
+subsequent writes to the decision registers. Diagnostics are recomputed
+and can change on an extra terminal pass.
+
+The driver invokes the graph repeatedly, with a bound of \(N\) decisions.
+It supplies no workload address to \texttt{forward}. A status-aware
+driver can stop early, and a fixed-clock driver may continue to invoke
+the absorbing decision state. The decoder validates the assignment,
+pointer, status and bounded integral balances, maps ranks back through
+the permutation, emits zero-based host indices for assigned workloads
+and \(-1\) for the remainder, and returns the real-host balances. The
+decoder makes no candidate-selection decision.

@@ -1,0 +1,134 @@
+run,event,n,m,batch,policy,mode,model,variant,tile,sha256,message
+baseline,error,16,16,1,4a,prepared,pruned-A,original,0,c356bb99c1adffa73feb176abaa97c7e57cb0ece45fbe5c53ca821d4a31c3e9a,"call_function UserDefinedClassVariable(<class 'types.SimpleNamespace'>) [] {'arch': ConstantVariable(), 'weights': ConstDictVariable()}
+
+from user code:
+   File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/apis.py"", line 203, in wrapped
+    return vmap_impl(
+  File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/vmap.py"", line 331, in vmap_impl
+    return _flat_vmap(
+  File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/vmap.py"", line 479, in _flat_vmap
+    batched_outputs = func(*batched_inputs, **kwargs)
+  File ""/home/users/msymeo03/benchpilot-loopedwsp-phase12a/run_controlled.py"", line 40, in advance
+    model = SimpleNamespace(arch=arch,weights=weights)
+
+Set TORCH_LOGS=""+dynamo"" and TORCHDYNAMO_VERBOSE=1 for more information
+
+
+You can suppress this exception and fall back to eager by setting:
+    import torch._dynamo
+    torch._dynamo.config.suppress_errors = True
+"
+baseline,error,16,16,1,4a,end_to_end,pruned-A,original,0,c356bb99c1adffa73feb176abaa97c7e57cb0ece45fbe5c53ca821d4a31c3e9a,"call_function UserDefinedClassVariable(<class 'types.SimpleNamespace'>) [] {'arch': ConstantVariable(), 'weights': ConstDictVariable()}
+
+from user code:
+   File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/apis.py"", line 203, in wrapped
+    return vmap_impl(
+  File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/vmap.py"", line 331, in vmap_impl
+    return _flat_vmap(
+  File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/vmap.py"", line 479, in _flat_vmap
+    batched_outputs = func(*batched_inputs, **kwargs)
+  File ""/home/users/msymeo03/benchpilot-loopedwsp-phase12a/run_controlled.py"", line 40, in advance
+    model = SimpleNamespace(arch=arch,weights=weights)
+
+Set TORCH_LOGS=""+dynamo"" and TORCHDYNAMO_VERBOSE=1 for more information
+
+
+You can suppress this exception and fall back to eager by setting:
+    import torch._dynamo
+    torch._dynamo.config.suppress_errors = True
+"
+baseline,error,16,16,1,4a,trace,pruned-A,original,0,c356bb99c1adffa73feb176abaa97c7e57cb0ece45fbe5c53ca821d4a31c3e9a,"call_function UserDefinedClassVariable(<class 'types.SimpleNamespace'>) [] {'arch': ConstantVariable(), 'weights': ConstDictVariable()}
+
+from user code:
+   File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/apis.py"", line 203, in wrapped
+    return vmap_impl(
+  File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/vmap.py"", line 331, in vmap_impl
+    return _flat_vmap(
+  File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/vmap.py"", line 479, in _flat_vmap
+    batched_outputs = func(*batched_inputs, **kwargs)
+  File ""/home/users/msymeo03/benchpilot-loopedwsp-phase12a/run_controlled.py"", line 40, in advance
+    model = SimpleNamespace(arch=arch,weights=weights)
+
+Set TORCH_LOGS=""+dynamo"" and TORCHDYNAMO_VERBOSE=1 for more information
+
+
+You can suppress this exception and fall back to eager by setting:
+    import torch._dynamo
+    torch._dynamo.config.suppress_errors = True
+"
+baseline,error,16,16,8,4a,prepared,pruned-A,original,0,c356bb99c1adffa73feb176abaa97c7e57cb0ece45fbe5c53ca821d4a31c3e9a,"call_function UserDefinedClassVariable(<class 'types.SimpleNamespace'>) [] {'arch': ConstantVariable(), 'weights': ConstDictVariable()}
+
+from user code:
+   File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/apis.py"", line 203, in wrapped
+    return vmap_impl(
+  File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/vmap.py"", line 331, in vmap_impl
+    return _flat_vmap(
+  File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/vmap.py"", line 479, in _flat_vmap
+    batched_outputs = func(*batched_inputs, **kwargs)
+  File ""/home/users/msymeo03/benchpilot-loopedwsp-phase12a/run_controlled.py"", line 40, in advance
+    model = SimpleNamespace(arch=arch,weights=weights)
+
+Set TORCH_LOGS=""+dynamo"" and TORCHDYNAMO_VERBOSE=1 for more information
+
+
+You can suppress this exception and fall back to eager by setting:
+    import torch._dynamo
+    torch._dynamo.config.suppress_errors = True
+"
+baseline,error,16,16,8,4a,end_to_end,pruned-A,original,0,c356bb99c1adffa73feb176abaa97c7e57cb0ece45fbe5c53ca821d4a31c3e9a,"call_function UserDefinedClassVariable(<class 'types.SimpleNamespace'>) [] {'arch': ConstantVariable(), 'weights': ConstDictVariable()}
+
+from user code:
+   File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/apis.py"", line 203, in wrapped
+    return vmap_impl(
+  File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/vmap.py"", line 331, in vmap_impl
+    return _flat_vmap(
+  File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/vmap.py"", line 479, in _flat_vmap
+    batched_outputs = func(*batched_inputs, **kwargs)
+  File ""/home/users/msymeo03/benchpilot-loopedwsp-phase12a/run_controlled.py"", line 40, in advance
+    model = SimpleNamespace(arch=arch,weights=weights)
+
+Set TORCH_LOGS=""+dynamo"" and TORCHDYNAMO_VERBOSE=1 for more information
+
+
+You can suppress this exception and fall back to eager by setting:
+    import torch._dynamo
+    torch._dynamo.config.suppress_errors = True
+"
+baseline,error,16,16,8,4a,trace,pruned-A,original,0,c356bb99c1adffa73feb176abaa97c7e57cb0ece45fbe5c53ca821d4a31c3e9a,"call_function UserDefinedClassVariable(<class 'types.SimpleNamespace'>) [] {'arch': ConstantVariable(), 'weights': ConstDictVariable()}
+
+from user code:
+   File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/apis.py"", line 203, in wrapped
+    return vmap_impl(
+  File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/vmap.py"", line 331, in vmap_impl
+    return _flat_vmap(
+  File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/vmap.py"", line 479, in _flat_vmap
+    batched_outputs = func(*batched_inputs, **kwargs)
+  File ""/home/users/msymeo03/benchpilot-loopedwsp-phase12a/run_controlled.py"", line 40, in advance
+    model = SimpleNamespace(arch=arch,weights=weights)
+
+Set TORCH_LOGS=""+dynamo"" and TORCHDYNAMO_VERBOSE=1 for more information
+
+
+You can suppress this exception and fall back to eager by setting:
+    import torch._dynamo
+    torch._dynamo.config.suppress_errors = True
+"
+baseline,error,16,16,1,4b,prepared,B-S2-1,original,0,07e4993c2f5d53b15330883850e26c649cb3a0215930e7872e14364f68e9d734,"call_function UserDefinedClassVariable(<class 'types.SimpleNamespace'>) [] {'arch': ConstantVariable(), 'weights': ConstDictVariable()}
+
+from user code:
+   File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/apis.py"", line 203, in wrapped
+    return vmap_impl(
+  File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/vmap.py"", line 331, in vmap_impl
+    return _flat_vmap(
+  File ""/usr/local/lib/python3.10/dist-packages/torch/_functorch/vmap.py"", line 479, in _flat_vmap
+    batched_outputs = func(*batched_inputs, **kwargs)
+  File ""/home/users/msymeo03/benchpilot-loopedwsp-phase12a/run_controlled.py"", line 40, in advance
+    model = SimpleNamespace(arch=arch,weights=weights)
+
+Set TORCH_LOGS=""+dynamo"" and TORCHDYNAMO_VERBOSE=1 for more information
+
+
+You can suppress this exception and fall back to eager by setting:
+    import torch._dynamo
+    torch._dynamo.config.suppress_errors = True
+"

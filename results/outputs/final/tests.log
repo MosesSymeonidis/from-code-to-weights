@@ -1,0 +1,40 @@
+test_config_hash (test_audit.AuditTests) ... ok
+test_discovery (test_audit.AuditTests) ... ok
+test_match_boundaries (test_audit.AuditTests) ... ok
+test_offline_cli_and_immutable_sources (test_audit.AuditTests) ... ok
+test_storm_window (test_audit.AuditTests) ... ok
+test_capacity_dead_end_with_feasible_alternative (test_capacity.CapacityTests) ... ok
+test_joint_block_gate (test_capacity.CapacityTests) ... ok
+test_scalar_all_comparisons (test_capacity.CapacityTests) ... ok
+test_scalar_all_debits (test_capacity.CapacityTests) ... ok
+test_exact_consistency (test_evaluation.EvaluationTests) ... ok
+test_grouping_and_paired_statistic (test_evaluation.EvaluationTests) ... ok
+test_registered_manifest_integrity (test_evaluation.EvaluationTests) ... ok
+test_witness_and_reproducibility (test_evaluation.EvaluationTests) ... ok
+test_asymmetric_sum_across_two_residents (test_interference.InterferenceTests) ... ok
+test_float16_priority_counterexample (test_interference.InterferenceTests) ... ok
+test_maximum_accumulation (test_interference.InterferenceTests) ... ok
+test_selection_adjacent_ties_and_rejection (test_interference.InterferenceTests) ... ok
+test_zero_and_one_missing_direction (test_interference.InterferenceTests) ... ok
+test_dummy_hosts_do_not_hide_greedy_dead_end (test_layout.LayoutTests) ... ok
+test_same_decisions_with_padding (test_layout.LayoutTests) ... ok
+test_unweighted_host_rejection_channels (test_layout.LayoutTests) ... ok
+test_highest_host_id_nearly_tied_recurrent_trace (test_mlp.MLPTests) ... ok
+test_integer_comparison_and_gates (test_mlp.MLPTests) ... ok
+test_maximum_cost_and_missing_direction (test_mlp.MLPTests) ... ok
+test_priority_rounding_counterexample (test_mlp.MLPTests) ... ok
+test_staged_reference_transitions (test_mlp.MLPTests) ... ok
+test_constraints_and_masks (test_placement.PlacementTests) ... ok
+test_directional_unknown_latency_and_energy (test_placement.PlacementTests) ... ok
+test_empirical_adapter (test_placement.PlacementTests) ... ok
+test_enumeration_and_reproducibility (test_placement.PlacementTests) ... ok
+test_infeasible (test_placement.PlacementTests) ... ok
+test_tie_and_terminal_state (test_placement.PlacementTests) ... ok
+test_greedy_dead_end_with_feasible_path_coloring (test_wsp.WspTests) ... ok
+test_invalid_state (test_wsp.WspTests) ... ok
+test_partial_state_and_weight_reuse (test_wsp.WspTests) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 4.029s
+
+OK

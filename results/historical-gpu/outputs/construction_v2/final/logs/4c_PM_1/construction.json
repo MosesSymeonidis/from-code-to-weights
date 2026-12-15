@@ -1,0 +1,213 @@
+{
+  "trial": "4c_PM_1",
+  "policy": "4c",
+  "method": "PM",
+  "replicate": 1,
+  "randomized_order": 32,
+  "rounds": [
+    {
+      "stage": "architecture_review",
+      "elapsed_s": 38.302,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 17847,
+        "cached_input_tokens": 15232,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1724,
+        "reasoning_output_tokens": 206
+      },
+      "thread_id": "01a2307e-8bfb-7930-9c97-36a8e88b43bc",
+      "start_epoch": 1796109929.1661901,
+      "contract_submission": false,
+      "verification_s": null,
+      "lint_s": 0.00049,
+      "artifact_hash": "c943626b2d420a1cc25c7622fa9b476f9d80aa1473e0cb472bd75a984d42143a",
+      "graph_hash": "bb64b36907386ef9c895e9509579049d66bfaa56feaffb55558c4558fb98a85f",
+      "revision": null,
+      "valid_graph": false,
+      "stored_coefficients": null,
+      "phase": "joint",
+      "error": "unknown graph dependency"
+    },
+    {
+      "stage": "candidate_1",
+      "elapsed_s": 34.744,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 19192,
+        "cached_input_tokens": 13184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1529,
+        "reasoning_output_tokens": 47
+      },
+      "thread_id": "01a2307f-219e-7673-b964-6c30ee7df45e",
+      "start_epoch": 1796109967.4985557,
+      "contract_submission": true,
+      "verification_s": 2.50294,
+      "lint_s": 0.04668,
+      "artifact_hash": "427b94e5725decbc17f160cbd963949208f24fe2fdf27483926b08320c6cde70",
+      "graph_hash": "7d9d1913528523238820f63fb7bd4e4dff88c5cbd79b6b0d5162d61e4dd8bedb",
+      "revision": "graph_and_or_bank",
+      "valid_graph": true,
+      "stored_coefficients": 4,
+      "phase": "joint",
+      "development": {
+        "cases": 32,
+        "stored_coefficients": 4,
+        "ticks": 608,
+        "terminal_checks": 102,
+        "exact_ticks": 576,
+        "terminal_preserved": 102,
+        "exact_cases": 16,
+        "first_discrepancy": {
+          "case": "340b06a6004e56f409e5a7ac651362a35def625d20e0274b88a5967a83df0042",
+          "tick": 8,
+          "wrong": [
+            "Q"
+          ],
+          "expected": {
+            "placement": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              3,
+              2,
+              5
+            ],
+            "remaining": [
+              [
+                1.0,
+                1.0
+              ],
+              [
+                4.0,
+                3.0
+              ],
+              [
+                5.0,
+                1.0
+              ],
+              [
+                2.0,
+                4.0
+              ],
+              [
+                2.0,
+                12.0
+              ],
+              [
+                5.0,
+                12.0
+              ],
+              [
+                11.0,
+                13.0
+              ],
+              [
+                11.0,
+                11.0
+              ]
+            ],
+            "cursor": [],
+            "flags": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          "observed": {
+            "placement": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              3,
+              2,
+              5
+            ],
+            "remaining": [
+              [
+                1.0,
+                1.0
+              ],
+              [
+                4.0,
+                3.0
+              ],
+              [
+                5.0,
+                1.0
+              ],
+              [
+                2.0,
+                4.0
+              ],
+              [
+                2.0,
+                12.0
+              ],
+              [
+                5.0,
+                12.0
+              ],
+              [
+                11.0,
+                13.0
+              ],
+              [
+                11.0,
+                11.0
+              ]
+            ],
+            "cursor": [
+              8
+            ],
+            "flags": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "stage": "candidate_2",
+      "elapsed_s": 34.204,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 19887,
+        "cached_input_tokens": 3968,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1495,
+        "reasoning_output_tokens": 0
+      },
+      "thread_id": "01a2307f-b343-7b40-9c9b-fe3bcabc6b71",
+      "start_epoch": 1796110004.8243861,
+      "contract_submission": true,
+      "verification_s": 3.14052,
+      "lint_s": 0.12381,
+      "artifact_hash": "63224d943edabefa7031e1d545ae5aa7fd3d0b4e62ace3a521b8c0c865f111c3",
+      "graph_hash": "13f57557dd1c9c2a231e0edae55a0835c1636bee363b5133b6ae94d4da5e2bf6",
+      "revision": "graph_and_or_bank",
+      "valid_graph": true,
+      "stored_coefficients": 4,
+      "phase": "joint",
+      "development": {
+        "cases": 32,
+        "stored_coefficients": 4,
+        "ticks": 608,
+        "terminal_checks": 102,
+        "exact_ticks": 608,
+        "terminal_preserved": 102,
+        "exact_cases": 32,
+        "first_discrepancy": null
+      }
+    }
+  ],
+  "selected": "candidate_2",
+  "construction_wall_s": 113.5274
+}

@@ -1,0 +1,1 @@
+{"engine": "torch-dense", "planned_input_bytes": 38144, "budget_estimate_bytes": 103680, "budget_limit_bytes": 8589934592, "host_staging_needed_bytes": 0, "host_staging_limit_bytes": 0, "compile_first_tick_ns": 4164781745, "actual_input_bytes": 33797, "compiler_backend_ns": 3924780010, "status": "pass", "mismatch": null}

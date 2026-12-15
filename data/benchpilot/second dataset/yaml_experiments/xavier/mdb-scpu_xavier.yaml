@@ -1,0 +1,21 @@
+idle_between_experiments: "2m"
+experiments:
+  - experiment:
+      record_name: "mdb-scpu_xavier"  # keep < 20 chars if that rule applies
+      repetition: 1
+      duration: "default"
+      workloads:
+        - name: "database"
+          duration: "20m"
+          cluster: ["xavier"]
+          parameters:
+            db: "mongodb"
+            threads: 4
+
+        - name: "simple"
+          duration: "20m"
+          cluster: ["xavier"]
+          parameters:
+            service: "stress"
+            options:
+              - "--cpu": "6"

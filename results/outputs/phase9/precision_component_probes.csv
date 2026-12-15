@@ -1,0 +1,10 @@
+probe,dtype,exact_scores,computed_scores,actual_argmax,expected_argmax,passes,error
+packed_priority,float16,"[-2113, -2111]","[-2112.0, -2112.0]",0,1,False,
+host_hit_half_unit,float16,"[1024, 1024.5]","[1024.0, 1024.0]",0,1,False,
+packed_priority,float32,"[-2113, -2111]","[-2113.0, -2111.0]",1,1,True,
+host_hit_half_unit,float32,"[1024, 1024.5]","[1024.0, 1024.5]",1,1,True,
+rank_lookup_4096,float32,"[16777215, 16777216]","[16777216.0, 16777216.0]",0,1,False,
+packed_priority,float64,"[-2113, -2111]","[-2113.0, -2111.0]",1,1,True,
+host_hit_half_unit,float64,"[1024, 1024.5]","[1024.0, 1024.5]",1,1,True,
+rank_lookup_4096,float64,"[16777215, 16777216]","[16777215.0, 16777216.0]",1,1,True,
+4c_constructor,float16,,,,,False,use float32 or float64

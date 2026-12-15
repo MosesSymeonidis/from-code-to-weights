@@ -1,0 +1,26 @@
+Verified model coefficients, all expected run cells, paired scenario IDs, and raw repeats.
+t4-compile-f32-batch gate 40
+t4-compile-f32-batch timing 800
+t4-compile-f32-single gate 40
+t4-compile-f32-single timing 800
+t4-compile-f64-batch gate 20
+t4-compile-f64-batch timing 200
+t4-compile-f64-single gate 20
+t4-compile-f64-single timing 200
+t4-eager-f16-check gate 40
+t4-eager-f32-batch gate 240
+t4-eager-f32-batch timing 4800
+t4-eager-f32-check gate 134
+t4-eager-f32-single gate 134
+t4-eager-f32-single timing 2680
+t4-eager-f32-single-final-attention gate 18
+t4-eager-f32-single-final-attention timing 360
+t4-eager-f32-single-final-mlp gate 18
+t4-eager-f32-single-final-mlp timing 360
+t4-eager-f64-batch gate 20
+t4-eager-f64-batch timing 400
+t4-eager-f64-check gate 134
+t4-eager-f64-single gate 20
+t4-eager-f64-single timing 400
+xeon-baselines timing 2280
+xeon-baselines-prepared timing 2280

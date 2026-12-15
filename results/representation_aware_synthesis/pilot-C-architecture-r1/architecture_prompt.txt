@@ -1,0 +1,391 @@
+Design an exploratory representation-aware recurrent neural circuit for Algorithm C.
+This is the architecture stage only. Supply a typed JSON graph specification with shape and dtype of each
+persistent state and node, parameter names/shapes without numerical values, initial state, a recurrence,
+readout, and supported domains, followed by any exactness invariants. Use symbolic parameter slots in
+affine/ReLU arithmetic. List fixed representation operations, mask/routing primitives and any fallback
+separately. No gradient training or substitute conventional scheduler. Match reference scheduling state,
+status, resource balances, deterministic host choices and absorbing ticks for arbitrary workload order.
+Minimize input/intermediate storage and redundant work. Explore host-local histograms over the eight residue classes of tx and rx. Retain the exact directional mod-8 costs and activation. Give an exact path for arbitrary incomplete pair observations, and explicit eligibility, feasibility and tie logic.
+
+Reference code:
+verification
+def reference_step(graph, hosts, order, state):
+    if state.status!='running':
+        return state
+    i=order[state.pointer]
+    forbidden={h for j,h in enumerate(state.placement) if h>=0 and graph[i][j]}
+    for h in range(hosts):
+        if h not in forbidden:
+            placement=state.placement[:i]+(h,)+state.placement[i+1:]
+            pointer=state.pointer+1
+            return State(placement,pointer,'done' if pointer==len(order) else 'running')
+    return State(state.placement,state.pointer,'dead_end')
+
+capacity_verification
+def reference_step(problem,order,state):
+    placement,remaining=state
+    if placement.status!='running':
+        return state
+    i=order[placement.pointer]
+    demand=problem.demands[i]
+    for h,capacity in enumerate(remaining):
+        if any(x<y for x,y in zip(capacity,demand)):
+            continue
+        if any(h==peer and problem.conflicts[i][j] for j,peer in enumerate(placement.placement)):
+            continue
+        updated=placement.placement[:i]+(h,)+placement.placement[i+1:]
+        pointer=placement.pointer+1
+        residual=tuple(a-b for a,b in zip(capacity,demand))
+        return (State(updated,pointer,'done' if pointer==len(order) else 'running'),
+                remaining[:h]+(residual,)+remaining[h+1:])
+    return State(placement.placement,placement.pointer,'dead_end'),remaining
+
+interference_verification
+def reference_step(problem,order,penalty,state):
+    current,remaining=state
+    i=order[current.pointer]
+    groups=[[] for _ in remaining]
+    for j,h in enumerate(current.placement):
+        if h>=0:
+            groups[h].append(j)
+    candidates=[]
+    diagnostic=[]
+    for h,residents in enumerate(groups):
+        fits=all(x<=y for x,y in zip(problem.demands[i],remaining[h]))
+        compatible=not any(problem.conflicts[i][j] for j in residents)
+        directions=[[(i,j,h) for j in residents],[(j,i,h) for j in residents]]
+        sums=[sum(problem.interference[key].value for key in keys if key in problem.interference)
+              for keys in directions]
+        missing=sum(key not in problem.interference for keys in directions for key in keys)
+        legal=fits and compatible and problem.eligible[i][h] and missing==0
+        score=sum(sums)+(0 if residents else penalty)
+        diagnostic.append((*sums,missing,score,int(not legal)))
+        if legal:
+            candidates.append((score,h))
+    if not candidates:
+        return (replace(current,status='dead_end'),remaining),tuple(diagnostic)
+    _,h=min(candidates)
+    assignment=current.placement[:i]+(h,)+current.placement[i+1:]
+    balance=tuple(x-y for x,y in zip(remaining[h],problem.demands[i]))
+    pointer=current.pointer+1
+    updated=replace(current,placement=assignment,pointer=pointer,status='done' if pointer==len(order) else 'running')
+    return (updated,remaining[:h]+(balance,)+remaining[h+1:]),tuple(diagnostic)
+
+Original architecture:
+"""Standalone affine/ReLU recurrent network. The driver supplies the workload order."""
+from dataclasses import dataclass
+
+import numpy as np
+
+
+def relu(x):
+    return np.maximum(x, 0)
+
+
+@dataclass(frozen=True)
+class Inputs:
+    graph: np.ndarray
+    demand: np.ndarray
+    eligible: np.ndarray
+    cost: np.ndarray
+    known: np.ndarray
+    activation: float
+    prior: np.ndarray
+
+
+@dataclass(frozen=True)
+class State:
+    assignment: np.ndarray
+    balance: np.ndarray
+    dead: np.ndarray
+
+
+def encode(case):
+    p, policy = case.problem, case.policy
+    n, m = len(p.demands), len(p.capacities)
+    cost = np.zeros((m, n, n, 2))
+    known = np.zeros_like(cost) if policy == '4c' else np.ones_like(cost)
+    for (i, j, h), entry in (p.interference or {}).items():
+        cost[h, i, j, 0] = cost[h, j, i, 1] = entry.value
+        known[h, i, j, 0] = known[h, j, i, 1] = 1
+    inputs = Inputs(np.array(p.conflicts, dtype=float),
+                    np.array(p.demands, dtype=float) * (policy != '4a'),
+                    np.array(p.eligible, dtype=float), cost, known,
+                    float(case.penalty), np.tril(np.ones((m, m)), -1))
+    return inputs, State(np.zeros((n, m)), np.array(p.capacities, dtype=float), np.zeros(1))
+
+
+def decode(state):
+    a, b, d = state.assignment, state.balance, state.dead
+    counts = a.sum(axis=1)
+    if (not np.isin(a, [0, 1]).all() or np.any(counts > 1)
+            or not np.isfinite(b).all() or np.any(b < 0)
+            or not (b == np.floor(b)).all() or not np.isin(d, [0, 1]).all()):
+        raise ValueError('noncanonical recurrent state')
+    placement = tuple(int(h) for h in a @ np.arange(1, a.shape[1]+1) - 1)
+    pointer = int(counts.sum())
+    status = 'dead_end' if d[0] else 'done' if pointer == len(a) else 'running'
+    return placement, pointer, status, tuple(tuple(int(v) for v in h) for h in b)
+
+
+SHAPES = dict(conflict=3, deficit=3, missing=3, gate_cost=2, idle=2, gate_idle=2,
+              legal=5, rank=4, pick=3, write=3, subtract=3, retain=3, halt=3, complete=2, absorb=1)
+
+
+def updated(network, patch):
+    weights = dict(network.weights)
+    for layer, values in patch.items():
+        array = np.array(values, dtype=float)
+        if layer not in SHAPES or array.shape != (SHAPES[layer],) or not np.isfinite(array).all():
+            raise ValueError(f'invalid coefficient vector {layer}')
+        weights[layer] = array
+    return Network(network.arch, weights)
+
+
+class Network:
+    def __init__(self, arch, weights=None):
+        if arch not in ('pair', 'prefix', 'pair-v2', 'prefix-v2', 'masked-rank-v2'):
+            raise ValueError(arch)
+        self.arch = arch
+        self.weights = {key: np.zeros(width) for key, width in SHAPES.items()
+                        if (arch.startswith(('pair','masked')) or key != 'rank')
+                        and (arch.endswith('-v2') or key not in ('complete','absorb'))}
+        if weights is not None:
+            if set(weights) != set(self.weights):
+                raise ValueError('checkpoint layer set differs from architecture')
+            for name, values in weights.items():
+                a = np.array(values, dtype=float)
+                if a.shape != self.weights[name].shape or not np.isfinite(a).all():
+                    raise ValueError(name)
+                self.weights[name] = a
+        for array in self.weights.values():
+            array.flags.writeable = False
+
+    def step(self, x, state, i):
+        w = self.weights
+        a, balance, dead = state.assignment, state.balance, state.dead
+        resident = a.T
+        c = w['conflict']
+        conflict = relu(c[0]*resident + c[1]*x.graph[i] + c[2]).sum(1)
+        c = w['deficit']
+        deficit = relu(c[0]*x.demand[i] + c[1]*balance + c[2])
+        c = w['missing']
+        missing = relu(c[0]*resident[..., None] + c[1]*x.known[:, i] + c[2]).sum((1, 2))
+        c = w['gate_cost']
+        directional = relu(c[0]*x.cost[:, i] + c[1]*(1-resident[..., None])).sum(1)
+        c = w['idle']
+        idle = relu(c[0]*resident.sum(1) + c[1])
+        c = w['gate_idle']
+        cost = directional.sum(1) + relu(c[0]*x.activation + c[1]*(1-idle))
+        c = w['legal']
+        legal = relu(c[0] + c[1]*conflict + c[2]*deficit.sum(1) +
+                     c[3]*missing + c[4]*(1-x.eligible[i]))
+        if self.arch.startswith('masked'):
+            c = w['rank']
+            margin = c[1]*cost[:, None] + c[2]*cost + c[3]*x.prior
+            # Binary saturation on integer separations, followed by a legal-rival mask.
+            better = relu(margin) - relu(margin-c[0])
+            rivals = relu(better + legal[None,:] - 1).sum(1)
+        elif self.arch.startswith('pair'):
+            c = w['rank']
+            energy = cost + c[0]*(1-legal)
+            rivals = relu(c[1]*energy[:, None] + c[2]*energy + c[3]*x.prior).sum(1)
+        else:
+            rivals = x.prior @ legal
+        c = w['pick']
+        complete = (relu(w['complete'][0]*(a.sum()-len(a)) + w['complete'][1])
+                    if self.arch.endswith('-v2') else 0.)
+        chosen = relu(c[0]*legal + c[1]*rivals + c[2]*(dead + complete))
+        c = w['write']
+        # The recurrent clock supplies a workload address, independent of the policy.
+        address = np.eye(len(a))[i, :, None]
+        write = relu(c[0]*chosen + c[1]*address + c[2])
+        c = w['subtract']
+        delta = relu(c[0]*x.demand[i] + c[1]*chosen[:, None] + c[2])
+        c = w['retain']
+        c_halt = w['halt']
+        next_state = State(c[0]*a + write, c[1]*balance + c[2]*delta,
+                           relu(c_halt[0]*dead + c_halt[1] + c_halt[2]*chosen.sum()
+                                + w.get('absorb', [0.])[0]*complete))
+        return next_state, dict(conflict=conflict, deficit=deficit, missing=missing,
+                                directional=directional, cost=cost, legal=legal,
+                                rivals=rivals, chosen=chosen, write=write, delta=delta, complete=np.asarray(complete))
+
+    def run(self, case):
+        inputs, state = encode(case)
+        trace = []
+        for workload in case.order:
+            state, _ = self.step(inputs, state, workload)
+            trace.append(decode(state))
+        return trace
+
+
+Original coefficient checkpoint:
+{
+  "weights": {
+    "conflict": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "deficit": [
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "missing": [
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "gate_cost": [
+      1.0,
+      -7.0
+    ],
+    "idle": [
+      -1.0,
+      1.0
+    ],
+    "gate_idle": [
+      1.0,
+      -16.0
+    ],
+    "legal": [
+      1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "rank": [
+      1.0,
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "pick": [
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    "write": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "subtract": [
+      1.0,
+      16.0,
+      -16.0
+    ],
+    "retain": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "halt": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "complete": [
+      1.0,
+      1.0
+    ],
+    "absorb": [
+      -1.0
+    ]
+  },
+  "parent": 0,
+  "modified": 27,
+  "submitted": {
+    "conflict": [
+      1,
+      1,
+      -1
+    ],
+    "deficit": [
+      1,
+      -1,
+      0
+    ],
+    "missing": [
+      1,
+      -1,
+      0
+    ],
+    "gate_cost": [
+      1,
+      -7
+    ],
+    "idle": [
+      -1,
+      1
+    ],
+    "gate_idle": [
+      1,
+      -16
+    ],
+    "legal": [
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "rank": [
+      1,
+      1,
+      -1,
+      1
+    ],
+    "pick": [
+      1,
+      -1,
+      -1
+    ],
+    "write": [
+      1,
+      1,
+      -1
+    ],
+    "subtract": [
+      1,
+      16,
+      -16
+    ],
+    "retain": [
+      1,
+      1,
+      -1
+    ],
+    "halt": [
+      0,
+      1,
+      -1
+    ],
+    "complete": [
+      1,
+      1
+    ],
+    "absorb": [
+      -1
+    ]
+  },
+  "feedback": {
+    "exact_assignments": 35,
+    "scenarios": 35,
+    "correct_transitions": 121,
+    "ticks": 121,
+    "absorbing_rate": 1.0,
+    "exact_finals": 35
+  },
+  "counterexamples": [],
+  "elapsed_s": 52.7987904548645
+}
+
+Profiling evidence (NumPy FP64, preparation measured separately from fixed-clock loop, readout excluded):
+[{"algorithm": "C", "checkpoint": {"path": "outputs/phase10b/replication/C3-1/candidate-1.json", "sha256": "28974729dacf781d9827e06dd6ec53369b27ec2dd77f6bdd5c29b778dff059ab", "name": "C3-1", "architecture": "masked-rank-v2"}, "scenario": "58c88767dce2ff271d9c27fc5e10a4d6570148767a79f741880770766619e810", "n": 8, "m": 8, "ticks": 9, "exact_ticks": 9, "absorbed": true, "status": "qualified", "input_arrays": {"graph": {"shape": [8, 8], "bytes": 512}, "demand": {"shape": [8, 2], "bytes": 128}, "eligible": {"shape": [8, 8], "bytes": 512}, "cost": {"shape": [8, 8, 8, 2], "bytes": 8192}, "known": {"shape": [8, 8, 8, 2], "bytes": 8192}, "prior": {"shape": [8, 8], "bytes": 512}}, "initial_state_bytes": 648, "timings": [{"encode_ns": 321998, "resident_loop_ns": 1192338}, {"encode_ns": 329933, "resident_loop_ns": 1047363}, {"encode_ns": 336299, "resident_loop_ns": 1075990}, {"encode_ns": 346007, "resident_loop_ns": 1027323}, {"encode_ns": 338112, "resident_loop_ns": 1164363}, {"encode_ns": 339833, "resident_loop_ns": 1068018}, {"encode_ns": 361367, "resident_loop_ns": 1120818}, {"encode_ns": 346547, "resident_loop_ns": 1067675}, {"encode_ns": 305964, "resident_loop_ns": 1091011}, {"encode_ns": 283112, "resident_loop_ns": 989979}], "prepared_loop_traced_peak_bytes": 14050}, {"algorithm": "C", "checkpoint": {"path": "outputs/phase10b/replication/C3-1/candidate-1.json", "sha256": "28974729dacf781d9827e06dd6ec53369b27ec2dd77f6bdd5c29b778dff059ab", "name": "C3-1", "architecture": "masked-rank-v2"}, "scenario": "16c2a49fb460b4f1b267da0668477aecb487997da91dd5228a8a76b8e30c7b86", "n": 16, "m": 16, "ticks": 17, "exact_ticks": 17, "absorbed": true, "status": "qualified", "input_arrays": {"graph": {"shape": [16, 16], "bytes": 2048}, "demand": {"shape": [16, 2], "bytes": 256}, "eligible": {"shape": [16, 16], "bytes": 2048}, "cost": {"shape": [16, 16, 16, 2], "bytes": 65536}, "known": {"shape": [16, 16, 16, 2], "bytes": 65536}, "prior": {"shape": [16, 16], "bytes": 2048}}, "initial_state_bytes": 2312, "timings": [{"encode_ns": 2692411, "resident_loop_ns": 3207332}, {"encode_ns": 3066166, "resident_loop_ns": 2759803}, {"encode_ns": 2493028, "resident_loop_ns": 2528888}, {"encode_ns": 2639178, "resident_loop_ns": 3650324}, {"encode_ns": 3486154, "resident_loop_ns": 3027007}, {"encode_ns": 2956236, "resident_loop_ns": 3531017}, {"encode_ns": 4350400, "resident_loop_ns": 5485208}, {"encode_ns": 3642057, "resident_loop_ns": 2815620}, {"encode_ns": 3699879, "resident_loop_ns": 3179312}, {"encode_ns": 2586956, "resident_loop_ns": 2671692}], "prepared_loop_traced_peak_bytes": 25408}, {"algorithm": "C", "checkpoint": {"path": "outputs/phase10b/replication/C3-1/candidate-1.json", "sha256": "28974729dacf781d9827e06dd6ec53369b27ec2dd77f6bdd5c29b778dff059ab", "name": "C3-1", "architecture": "masked-rank-v2"}, "scenario": "0ddeff147bc528fdc0b615e123055eae70e1053c1a356d4f02907c7d2b991390", "n": 32, "m": 32, "ticks": 33, "exact_ticks": 33, "absorbed": true, "status": "qualified", "input_arrays": {"graph": {"shape": [32, 32], "bytes": 8192}, "demand": {"shape": [32, 2], "bytes": 512}, "eligible": {"shape": [32, 32], "bytes": 8192}, "cost": {"shape": [32, 32, 32, 2], "bytes": 524288}, "known": {"shape": [32, 32, 32, 2], "bytes": 524288}, "prior": {"shape": [32, 32], "bytes": 8192}}, "initial_state_bytes": 8712, "timings": [{"encode_ns": 17610929, "resident_loop_ns": 5741293}, {"encode_ns": 17178892, "resident_loop_ns": 5619838}, {"encode_ns": 16968150, "resident_loop_ns": 5747732}, {"encode_ns": 16744350, "resident_loop_ns": 5670340}, {"encode_ns": 16824049, "resident_loop_ns": 5647413}, {"encode_ns": 16748585, "resident_loop_ns": 5687441}, {"encode_ns": 16664691, "resident_loop_ns": 5649178}, {"encode_ns": 16792785, "resident_loop_ns": 5627449}, {"encode_ns": 16885695, "resident_loop_ns": 5801003}, {"encode_ns": 16742646, "resident_loop_ns": 5697094}], "prepared_loop_traced_peak_bytes": 82904}]
+
+Historical Azure uses cost(i,j,h) = (tx[i,h] + rx[j,h]) mod 8 and cost(j,i,h) with i and j swapped.
+Both terms are integer sums over prior residents. Preserve the threshold and fallback contracts.

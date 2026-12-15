@@ -1,0 +1,62 @@
+inputs/AzurePackingTraceV1.sqlite: OK
+inputs/trace_driven_scalability-t4.tar.gz: OK
+{
+  "numpy": "1.26.4",
+  "matplotlib": "3.8.4",
+  "torch": "2.9.1+cu128",
+  "schema": {
+    "vm": [
+      "vmId",
+      "tenantId",
+      "vmTypeId",
+      "priority",
+      "starttime",
+      "endtime"
+    ],
+    "vmType": [
+      "id",
+      "vmTypeId",
+      "machineId",
+      "core",
+      "memory",
+      "hdd",
+      "ssd",
+      "nic"
+    ]
+  },
+  "host_available_bytes": 80214474752,
+  "disk_available_bytes": 4754690048,
+  "checkpoints_verified": 6,
+  "hardware": {
+    "python": "3.10.12",
+    "torch": "2.9.1+cu128",
+    "host": "nc16",
+    "machine": "x86_64",
+    "platform": "Linux-5.15.0-202-generic-x86_64-with-glibc2.35",
+    "cpu": "Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz",
+    "cuda": "12.8",
+    "gpu": "Tesla T4",
+    "gpu_bytes": 15636037632,
+    "cc": "cc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+    "gpu_driver": "580.178.04"
+  },
+  "device_capability": [
+    7,
+    5
+  ],
+  "device_free_bytes": 12566921216,
+  "device_total_bytes": 15636037632,
+  "memory_guard": [
+    "256x128 batch 128",
+    "256x256 batch 128"
+  ],
+  "host_staging_guard": [],
+  "inductor_smoke": "pass",
+  "nvidia_smi": "Tesla T4, 580.178.04, 15360, 11967",
+  "errors": []
+}
+Visited 8 cohort configurations in results/t4-fixture
+
+real	1m27.461s
+user	1m19.307s
+sys	0m16.143s

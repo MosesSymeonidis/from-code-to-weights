@@ -1,0 +1,3204 @@
+{
+  "trials": {
+    "pilot/4c_PM_1": {
+      "trial": "4c_PM_1",
+      "policy": "4c",
+      "method": "PM",
+      "replicate": 1,
+      "randomized_order": 1,
+      "id": "pilot/4c_PM_1",
+      "cohort": "pilot",
+      "algorithm": "C",
+      "methodology": "PM",
+      "trial_number": 1,
+      "random_seed": 2026113062,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-11-30T12:36:18.844515+00:00",
+      "completed_at": "2026-12-01T07:20:07.238768+00:00",
+      "attempts": 2,
+      "round_attempts": 4,
+      "tokens": {
+        "input_tokens": 57055,
+        "cached_input_tokens": 28416,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4727,
+        "reasoning_output_tokens": 148
+      },
+      "agent_execution_s": 111.779,
+      "reason": null,
+      "logs": "pilot/logs/4c_PM_1",
+      "checkpoints": {
+        "architecture_review": "pilot/logs/4c_PM_1/architecture_review_record.json",
+        "candidate_1": "pilot/logs/4c_PM_1/candidate_1_record.json",
+        "candidate_2": "pilot/logs/4c_PM_1/candidate_2_record.json"
+      },
+      "results": [
+        "pilot/logs/4c_PM_1/construction.json",
+        "pilot/logs/4c_PM_1/frozen.json",
+        "pilot/logs/4c_PM_1/private_verification.json"
+      ]
+    },
+    "pilot/4b_S2_1": {
+      "trial": "4b_S2_1",
+      "policy": "4b",
+      "method": "S2",
+      "replicate": 1,
+      "randomized_order": 2,
+      "id": "pilot/4b_S2_1",
+      "cohort": "pilot",
+      "algorithm": "B",
+      "methodology": "S2",
+      "trial_number": 1,
+      "random_seed": 2026113062,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-11-30T12:36:17.520462+00:00",
+      "completed_at": "2026-11-30T12:38:02.947715+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54496,
+        "cached_input_tokens": 41600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1701,
+        "reasoning_output_tokens": 73
+      },
+      "agent_execution_s": 47.985,
+      "reason": null,
+      "logs": "pilot/logs/4b_S2_1",
+      "checkpoints": {
+        "architecture_review": "pilot/logs/4b_S2_1/architecture_review_record.json",
+        "candidate_1": "pilot/logs/4b_S2_1/candidate_1_record.json",
+        "candidate_2": "pilot/logs/4b_S2_1/candidate_2_record.json"
+      },
+      "results": [
+        "pilot/logs/4b_S2_1/construction.json",
+        "pilot/logs/4b_S2_1/frozen.json",
+        "pilot/logs/4b_S2_1/private_verification.json"
+      ]
+    },
+    "pilot/4c_S1_1": {
+      "trial": "4c_S1_1",
+      "policy": "4c",
+      "method": "S1",
+      "replicate": 1,
+      "randomized_order": 3,
+      "id": "pilot/4c_S1_1",
+      "cohort": "pilot",
+      "algorithm": "C",
+      "methodology": "S1",
+      "trial_number": 1,
+      "random_seed": 2026113062,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-11-30T12:36:18.884947+00:00",
+      "completed_at": "2026-12-01T07:19:17.389793+00:00",
+      "attempts": 2,
+      "round_attempts": 4,
+      "tokens": {
+        "input_tokens": 55356,
+        "cached_input_tokens": 41600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2698,
+        "reasoning_output_tokens": 385
+      },
+      "agent_execution_s": 72.899,
+      "reason": null,
+      "logs": "pilot/logs/4c_S1_1",
+      "checkpoints": {
+        "architecture_review": "pilot/logs/4c_S1_1/architecture_review_record.json",
+        "candidate_1": "pilot/logs/4c_S1_1/candidate_1_record.json",
+        "candidate_2": "pilot/logs/4c_S1_1/candidate_2_record.json"
+      },
+      "results": [
+        "pilot/logs/4c_S1_1/construction.json",
+        "pilot/logs/4c_S1_1/frozen.json",
+        "pilot/logs/4c_S1_1/private_verification.json"
+      ]
+    },
+    "pilot/4c_PA_1": {
+      "trial": "4c_PA_1",
+      "policy": "4c",
+      "method": "PA",
+      "replicate": 1,
+      "randomized_order": 4,
+      "id": "pilot/4c_PA_1",
+      "cohort": "pilot",
+      "algorithm": "C",
+      "methodology": "PA",
+      "trial_number": 1,
+      "random_seed": 2026113062,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-11-30T12:36:19.323658+00:00",
+      "completed_at": "2026-12-01T07:19:49.041773+00:00",
+      "attempts": 2,
+      "round_attempts": 4,
+      "tokens": {
+        "input_tokens": 54903,
+        "cached_input_tokens": 34944,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3778,
+        "reasoning_output_tokens": 1071
+      },
+      "agent_execution_s": 97.062,
+      "reason": null,
+      "logs": "pilot/logs/4c_PA_1",
+      "checkpoints": {
+        "architecture_review": "pilot/logs/4c_PA_1/architecture_review_record.json",
+        "candidate_1": "pilot/logs/4c_PA_1/candidate_1_record.json",
+        "candidate_2": "pilot/logs/4c_PA_1/candidate_2_record.json"
+      },
+      "results": [
+        "pilot/logs/4c_PA_1/construction.json",
+        "pilot/logs/4c_PA_1/frozen.json",
+        "pilot/logs/4c_PA_1/private_verification.json"
+      ]
+    },
+    "pilot/4c_S3_1": {
+      "trial": "4c_S3_1",
+      "policy": "4c",
+      "method": "S3",
+      "replicate": 1,
+      "randomized_order": 5,
+      "id": "pilot/4c_S3_1",
+      "cohort": "pilot",
+      "algorithm": "C",
+      "methodology": "S3",
+      "trial_number": 1,
+      "random_seed": 2026113062,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-11-30T12:36:19.323245+00:00",
+      "completed_at": "2026-12-01T07:19:15.283795+00:00",
+      "attempts": 3,
+      "round_attempts": 5,
+      "tokens": {
+        "input_tokens": 56708,
+        "cached_input_tokens": 41600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2208,
+        "reasoning_output_tokens": 237
+      },
+      "agent_execution_s": 65.02,
+      "reason": null,
+      "logs": "pilot/logs/4c_S3_1",
+      "checkpoints": {
+        "architecture_review": "pilot/logs/4c_S3_1/architecture_review_record.json",
+        "candidate_1": "pilot/logs/4c_S3_1/candidate_1_record.json",
+        "candidate_2": "pilot/logs/4c_S3_1/candidate_2_record.json"
+      },
+      "results": [
+        "pilot/logs/4c_S3_1/construction.json",
+        "pilot/logs/4c_S3_1/frozen.json",
+        "pilot/logs/4c_S3_1/private_verification.json"
+      ]
+    },
+    "pilot/4a_S2_1": {
+      "trial": "4a_S2_1",
+      "policy": "4a",
+      "method": "S2",
+      "replicate": 1,
+      "randomized_order": 6,
+      "id": "pilot/4a_S2_1",
+      "cohort": "pilot",
+      "algorithm": "A",
+      "methodology": "S2",
+      "trial_number": 1,
+      "random_seed": 2026113062,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-11-30T12:36:17.546917+00:00",
+      "completed_at": "2026-11-30T12:37:49.575703+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54582,
+        "cached_input_tokens": 19200,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1633,
+        "reasoning_output_tokens": 89
+      },
+      "agent_execution_s": 46.787,
+      "reason": null,
+      "logs": "pilot/logs/4a_S2_1",
+      "checkpoints": {
+        "architecture_review": "pilot/logs/4a_S2_1/architecture_review_record.json",
+        "candidate_1": "pilot/logs/4a_S2_1/candidate_1_record.json",
+        "candidate_2": "pilot/logs/4a_S2_1/candidate_2_record.json"
+      },
+      "results": [
+        "pilot/logs/4a_S2_1/construction.json",
+        "pilot/logs/4a_S2_1/frozen.json",
+        "pilot/logs/4a_S2_1/private_verification.json"
+      ]
+    },
+    "pilot/4c_S2_1": {
+      "trial": "4c_S2_1",
+      "policy": "4c",
+      "method": "S2",
+      "replicate": 1,
+      "randomized_order": 7,
+      "id": "pilot/4c_S2_1",
+      "cohort": "pilot",
+      "algorithm": "C",
+      "methodology": "S2",
+      "trial_number": 1,
+      "random_seed": 2026113062,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-11-30T12:36:19.254813+00:00",
+      "completed_at": "2026-11-30T12:38:33.874741+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56024,
+        "cached_input_tokens": 41600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1418,
+        "reasoning_output_tokens": 206
+      },
+      "agent_execution_s": 42.417,
+      "reason": null,
+      "logs": "pilot/logs/4c_S2_1",
+      "checkpoints": {
+        "architecture_review": "pilot/logs/4c_S2_1/architecture_review_record.json",
+        "candidate_1": "pilot/logs/4c_S2_1/candidate_1_record.json",
+        "candidate_2": "pilot/logs/4c_S2_1/candidate_2_record.json"
+      },
+      "results": [
+        "pilot/logs/4c_S2_1/construction.json",
+        "pilot/logs/4c_S2_1/frozen.json",
+        "pilot/logs/4c_S2_1/private_verification.json"
+      ]
+    },
+    "final/4b_S3_1": {
+      "trial": "4b_S3_1",
+      "policy": "4b",
+      "method": "S3",
+      "replicate": 1,
+      "randomized_order": 1,
+      "id": "final/4b_S3_1",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "S3",
+      "trial_number": 1,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:21:23.864675+00:00",
+      "completed_at": "2026-12-01T07:33:44.909534+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54775,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1215,
+        "reasoning_output_tokens": 267
+      },
+      "agent_execution_s": 39.968,
+      "reason": null,
+      "logs": "final/logs/4b_S3_1",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_S3_1/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_S3_1/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_S3_1/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_S3_1/construction.json",
+        "final/logs/4b_S3_1/frozen.json",
+        "final/logs/4b_S3_1/private_verification.json"
+      ]
+    },
+    "final/4c_PM_3": {
+      "trial": "4c_PM_3",
+      "policy": "4c",
+      "method": "PM",
+      "replicate": 3,
+      "randomized_order": 2,
+      "id": "final/4c_PM_3",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "PM",
+      "trial_number": 3,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:21:23.919294+00:00",
+      "completed_at": "2026-12-01T07:37:00.568911+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56368,
+        "cached_input_tokens": 39552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2103,
+        "reasoning_output_tokens": 488
+      },
+      "agent_execution_s": 60.274,
+      "reason": null,
+      "logs": "final/logs/4c_PM_3",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_PM_3/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_PM_3/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_PM_3/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_PM_3/construction.json",
+        "final/logs/4c_PM_3/frozen.json",
+        "final/logs/4c_PM_3/private_verification.json"
+      ]
+    },
+    "final/4b_S1_1": {
+      "trial": "4b_S1_1",
+      "policy": "4b",
+      "method": "S1",
+      "replicate": 1,
+      "randomized_order": 3,
+      "id": "final/4b_S1_1",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "S1",
+      "trial_number": 1,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:21:23.894741+00:00",
+      "completed_at": "2026-12-01T07:34:28.685667+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54531,
+        "cached_input_tokens": 39552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2150,
+        "reasoning_output_tokens": 203
+      },
+      "agent_execution_s": 55.694,
+      "reason": null,
+      "logs": "final/logs/4b_S1_1",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_S1_1/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_S1_1/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_S1_1/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_S1_1/construction.json",
+        "final/logs/4b_S1_1/frozen.json",
+        "final/logs/4b_S1_1/private_verification.json"
+      ]
+    },
+    "final/4c_S1_5": {
+      "trial": "4c_S1_5",
+      "policy": "4c",
+      "method": "S1",
+      "replicate": 5,
+      "randomized_order": 4,
+      "id": "final/4c_S1_5",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "S1",
+      "trial_number": 5,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:21:23.872740+00:00",
+      "completed_at": "2026-12-01T07:35:37.852877+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56552,
+        "cached_input_tokens": 41600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1859,
+        "reasoning_output_tokens": 216
+      },
+      "agent_execution_s": 51.419,
+      "reason": null,
+      "logs": "final/logs/4c_S1_5",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_S1_5/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_S1_5/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_S1_5/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_S1_5/construction.json",
+        "final/logs/4c_S1_5/frozen.json",
+        "final/logs/4c_S1_5/private_verification.json"
+      ]
+    },
+    "final/4c_S2_5": {
+      "trial": "4c_S2_5",
+      "policy": "4c",
+      "method": "S2",
+      "replicate": 5,
+      "randomized_order": 5,
+      "id": "final/4c_S2_5",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "S2",
+      "trial_number": 5,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:21:23.948984+00:00",
+      "completed_at": "2026-12-01T07:35:10.185793+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56698,
+        "cached_input_tokens": 39552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1806,
+        "reasoning_output_tokens": 251
+      },
+      "agent_execution_s": 49.983,
+      "reason": null,
+      "logs": "final/logs/4c_S2_5",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_S2_5/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_S2_5/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_S2_5/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_S2_5/construction.json",
+        "final/logs/4c_S2_5/frozen.json",
+        "final/logs/4c_S2_5/private_verification.json"
+      ]
+    },
+    "final/4b_S2_1": {
+      "trial": "4b_S2_1",
+      "policy": "4b",
+      "method": "S2",
+      "replicate": 1,
+      "randomized_order": 6,
+      "id": "final/4b_S2_1",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "S2",
+      "trial_number": 1,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:21:23.996897+00:00",
+      "completed_at": "2026-12-01T07:34:04.948595+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54609,
+        "cached_input_tokens": 39552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1912,
+        "reasoning_output_tokens": 169
+      },
+      "agent_execution_s": 51.558,
+      "reason": null,
+      "logs": "final/logs/4b_S2_1",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_S2_1/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_S2_1/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_S2_1/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_S2_1/construction.json",
+        "final/logs/4b_S2_1/frozen.json",
+        "final/logs/4b_S2_1/private_verification.json"
+      ]
+    },
+    "final/4b_S2_5": {
+      "trial": "4b_S2_5",
+      "policy": "4b",
+      "method": "S2",
+      "replicate": 5,
+      "randomized_order": 7,
+      "id": "final/4b_S2_5",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "S2",
+      "trial_number": 5,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:21:24.013953+00:00",
+      "completed_at": "2026-12-01T07:33:43.889531+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54854,
+        "cached_input_tokens": 41600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1237,
+        "reasoning_output_tokens": 198
+      },
+      "agent_execution_s": 44.039,
+      "reason": null,
+      "logs": "final/logs/4b_S2_5",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_S2_5/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_S2_5/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_S2_5/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_S2_5/construction.json",
+        "final/logs/4b_S2_5/frozen.json",
+        "final/logs/4b_S2_5/private_verification.json"
+      ]
+    },
+    "final/4a_S3_5": {
+      "trial": "4a_S3_5",
+      "policy": "4a",
+      "method": "S3",
+      "replicate": 5,
+      "randomized_order": 8,
+      "id": "final/4a_S3_5",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "S3",
+      "trial_number": 5,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:21:24.088759+00:00",
+      "completed_at": "2026-12-01T07:34:03.465590+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54752,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1420,
+        "reasoning_output_tokens": 308
+      },
+      "agent_execution_s": 45.131,
+      "reason": null,
+      "logs": "final/logs/4a_S3_5",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_S3_5/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_S3_5/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_S3_5/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_S3_5/construction.json",
+        "final/logs/4a_S3_5/frozen.json",
+        "final/logs/4a_S3_5/private_verification.json"
+      ]
+    },
+    "final/4a_S1_2": {
+      "trial": "4a_S1_2",
+      "policy": "4a",
+      "method": "S1",
+      "replicate": 2,
+      "randomized_order": 9,
+      "id": "final/4a_S1_2",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "S1",
+      "trial_number": 2,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:22:06.412471+00:00",
+      "completed_at": "2026-12-01T07:35:24.736837+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54064,
+        "cached_input_tokens": 32768,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 800,
+        "reasoning_output_tokens": 173
+      },
+      "agent_execution_s": 28.678,
+      "reason": null,
+      "logs": "final/logs/4a_S1_2",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_S1_2/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_S1_2/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_S1_2/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_S1_2/construction.json",
+        "final/logs/4a_S1_2/frozen.json",
+        "final/logs/4a_S1_2/private_verification.json"
+      ]
+    },
+    "final/4c_PA_5": {
+      "trial": "4c_PA_5",
+      "policy": "4c",
+      "method": "PA",
+      "replicate": 5,
+      "randomized_order": 10,
+      "id": "final/4c_PA_5",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "PA",
+      "trial_number": 5,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:22:10.358691+00:00",
+      "completed_at": "2026-12-01T07:37:46.505937+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56241,
+        "cached_input_tokens": 41600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3842,
+        "reasoning_output_tokens": 522
+      },
+      "agent_execution_s": 92.685,
+      "reason": null,
+      "logs": "final/logs/4c_PA_5",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_PA_5/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_PA_5/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_PA_5/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_PA_5/construction.json",
+        "final/logs/4c_PA_5/frozen.json",
+        "final/logs/4c_PA_5/private_verification.json"
+      ]
+    },
+    "final/4c_S2_1": {
+      "trial": "4c_S2_1",
+      "policy": "4c",
+      "method": "S2",
+      "replicate": 1,
+      "randomized_order": 11,
+      "id": "final/4c_S2_1",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "S2",
+      "trial_number": 1,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:22:14.556243+00:00",
+      "completed_at": "2026-12-01T07:38:10.389954+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 55386,
+        "cached_input_tokens": 28416,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3812,
+        "reasoning_output_tokens": 572
+      },
+      "agent_execution_s": 93.547,
+      "reason": null,
+      "logs": "final/logs/4c_S2_1",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_S2_1/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_S2_1/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_S2_1/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_S2_1/construction.json",
+        "final/logs/4c_S2_1/frozen.json",
+        "final/logs/4c_S2_1/private_verification.json"
+      ]
+    },
+    "final/4b_S2_3": {
+      "trial": "4b_S2_3",
+      "policy": "4b",
+      "method": "S2",
+      "replicate": 3,
+      "randomized_order": 12,
+      "id": "final/4b_S2_3",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "S2",
+      "trial_number": 3,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:22:21.106335+00:00",
+      "completed_at": "2026-12-01T07:36:07.130893+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 55022,
+        "cached_input_tokens": 39552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2200,
+        "reasoning_output_tokens": 108
+      },
+      "agent_execution_s": 58.209,
+      "reason": null,
+      "logs": "final/logs/4b_S2_3",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_S2_3/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_S2_3/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_S2_3/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_S2_3/construction.json",
+        "final/logs/4b_S2_3/frozen.json",
+        "final/logs/4b_S2_3/private_verification.json"
+      ]
+    },
+    "final/4a_S1_5": {
+      "trial": "4a_S1_5",
+      "policy": "4a",
+      "method": "S1",
+      "replicate": 5,
+      "randomized_order": 13,
+      "id": "final/4a_S1_5",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "S1",
+      "trial_number": 5,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:22:24.660110+00:00",
+      "completed_at": "2026-12-01T07:35:49.361891+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54017,
+        "cached_input_tokens": 34944,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1629,
+        "reasoning_output_tokens": 154
+      },
+      "agent_execution_s": 45.325,
+      "reason": null,
+      "logs": "final/logs/4a_S1_5",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_S1_5/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_S1_5/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_S1_5/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_S1_5/construction.json",
+        "final/logs/4a_S1_5/frozen.json",
+        "final/logs/4a_S1_5/private_verification.json"
+      ]
+    },
+    "final/4c_S2_4": {
+      "trial": "4c_S2_4",
+      "policy": "4c",
+      "method": "S2",
+      "replicate": 4,
+      "randomized_order": 14,
+      "id": "final/4c_S2_4",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "S2",
+      "trial_number": 4,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:22:29.893929+00:00",
+      "completed_at": "2026-12-01T07:36:45.581905+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 55862,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1550,
+        "reasoning_output_tokens": 179
+      },
+      "agent_execution_s": 48.926,
+      "reason": null,
+      "logs": "final/logs/4c_S2_4",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_S2_4/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_S2_4/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_S2_4/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_S2_4/construction.json",
+        "final/logs/4c_S2_4/frozen.json",
+        "final/logs/4c_S2_4/private_verification.json"
+      ]
+    },
+    "final/4b_PM_4": {
+      "trial": "4b_PM_4",
+      "policy": "4b",
+      "method": "PM",
+      "replicate": 4,
+      "randomized_order": 15,
+      "id": "final/4b_PM_4",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "PM",
+      "trial_number": 4,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:22:35.027682+00:00",
+      "completed_at": "2026-12-01T07:38:54.928991+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56450,
+        "cached_input_tokens": 30464,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4980,
+        "reasoning_output_tokens": 531
+      },
+      "agent_execution_s": 111.827,
+      "reason": null,
+      "logs": "final/logs/4b_PM_4",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_PM_4/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_PM_4/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_PM_4/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_PM_4/construction.json",
+        "final/logs/4b_PM_4/frozen.json",
+        "final/logs/4b_PM_4/private_verification.json"
+      ]
+    },
+    "final/4b_PA_3": {
+      "trial": "4b_PA_3",
+      "policy": "4b",
+      "method": "PA",
+      "replicate": 3,
+      "randomized_order": 16,
+      "id": "final/4b_PA_3",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "PA",
+      "trial_number": 3,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:22:37.650260+00:00",
+      "completed_at": "2026-12-01T07:39:05.128001+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56337,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3834,
+        "reasoning_output_tokens": 495
+      },
+      "agent_execution_s": 103.314,
+      "reason": null,
+      "logs": "final/logs/4b_PA_3",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_PA_3/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_PA_3/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_PA_3/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_PA_3/construction.json",
+        "final/logs/4b_PA_3/frozen.json",
+        "final/logs/4b_PA_3/private_verification.json"
+      ]
+    },
+    "final/4c_PM_2": {
+      "trial": "4c_PM_2",
+      "policy": "4c",
+      "method": "PM",
+      "replicate": 2,
+      "randomized_order": 17,
+      "id": "final/4c_PM_2",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "PM",
+      "trial_number": 2,
+      "random_seed": 2026113063,
+      "status": "failed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:22:42.361619+00:00",
+      "completed_at": "2026-12-01T07:40:27.784092+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 57221,
+        "cached_input_tokens": 41600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5186,
+        "reasoning_output_tokens": 487
+      },
+      "agent_execution_s": 116.143,
+      "reason": "holdout mismatch",
+      "logs": "final/logs/4c_PM_2",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_PM_2/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_PM_2/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_PM_2/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_PM_2/construction.json",
+        "final/logs/4c_PM_2/frozen.json",
+        "final/logs/4c_PM_2/private_verification.json"
+      ]
+    },
+    "final/4a_PA_5": {
+      "trial": "4a_PA_5",
+      "policy": "4a",
+      "method": "PA",
+      "replicate": 5,
+      "randomized_order": 18,
+      "id": "final/4a_PA_5",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "PA",
+      "trial_number": 5,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:23:11.701642+00:00",
+      "completed_at": "2026-12-01T07:40:35.386101+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 55427,
+        "cached_input_tokens": 39552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5495,
+        "reasoning_output_tokens": 1267
+      },
+      "agent_execution_s": 126.713,
+      "reason": null,
+      "logs": "final/logs/4a_PA_5",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_PA_5/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_PA_5/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_PA_5/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_PA_5/construction.json",
+        "final/logs/4a_PA_5/frozen.json",
+        "final/logs/4a_PA_5/private_verification.json"
+      ]
+    },
+    "final/4a_PM_5": {
+      "trial": "4a_PM_5",
+      "policy": "4a",
+      "method": "PM",
+      "replicate": 5,
+      "randomized_order": 19,
+      "id": "final/4a_PM_5",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "PM",
+      "trial_number": 5,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:23:21.772907+00:00",
+      "completed_at": "2026-12-01T07:38:28.516968+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54392,
+        "cached_input_tokens": 41600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2478,
+        "reasoning_output_tokens": 404
+      },
+      "agent_execution_s": 61.964,
+      "reason": null,
+      "logs": "final/logs/4a_PM_5",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_PM_5/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_PM_5/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_PM_5/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_PM_5/construction.json",
+        "final/logs/4a_PM_5/frozen.json",
+        "final/logs/4a_PM_5/private_verification.json"
+      ]
+    },
+    "final/4b_S1_2": {
+      "trial": "4b_S1_2",
+      "policy": "4b",
+      "method": "S1",
+      "replicate": 2,
+      "randomized_order": 20,
+      "id": "final/4b_S1_2",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "S1",
+      "trial_number": 2,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:23:23.128498+00:00",
+      "completed_at": "2026-12-01T07:38:06.536951+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54410,
+        "cached_input_tokens": 34944,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1164,
+        "reasoning_output_tokens": 175
+      },
+      "agent_execution_s": 34.498,
+      "reason": null,
+      "logs": "final/logs/4b_S1_2",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_S1_2/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_S1_2/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_S1_2/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_S1_2/construction.json",
+        "final/logs/4b_S1_2/frozen.json",
+        "final/logs/4b_S1_2/private_verification.json"
+      ]
+    },
+    "final/4a_PA_1": {
+      "trial": "4a_PA_1",
+      "policy": "4a",
+      "method": "PA",
+      "replicate": 1,
+      "randomized_order": 21,
+      "id": "final/4a_PA_1",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "PA",
+      "trial_number": 1,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:23:47.756488+00:00",
+      "completed_at": "2026-12-01T07:40:46.802116+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56000,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4258,
+        "reasoning_output_tokens": 752
+      },
+      "agent_execution_s": 99.812,
+      "reason": null,
+      "logs": "final/logs/4a_PA_1",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_PA_1/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_PA_1/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_PA_1/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_PA_1/construction.json",
+        "final/logs/4a_PA_1/frozen.json",
+        "final/logs/4a_PA_1/private_verification.json"
+      ]
+    },
+    "final/4b_PM_1": {
+      "trial": "4b_PM_1",
+      "policy": "4b",
+      "method": "PM",
+      "replicate": 1,
+      "randomized_order": 22,
+      "id": "final/4b_PM_1",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "PM",
+      "trial_number": 1,
+      "random_seed": 2026113063,
+      "status": "failed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:23:51.143977+00:00",
+      "completed_at": "2026-12-01T07:41:43.864195+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56168,
+        "cached_input_tokens": 41600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3849,
+        "reasoning_output_tokens": 675
+      },
+      "agent_execution_s": 89.817,
+      "reason": "holdout mismatch",
+      "logs": "final/logs/4b_PM_1",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_PM_1/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_PM_1/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_PM_1/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_PM_1/construction.json",
+        "final/logs/4b_PM_1/frozen.json",
+        "final/logs/4b_PM_1/private_verification.json"
+      ]
+    },
+    "final/4a_PM_1": {
+      "trial": "4a_PM_1",
+      "policy": "4a",
+      "method": "PM",
+      "replicate": 1,
+      "randomized_order": 23,
+      "id": "final/4a_PM_1",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "PM",
+      "trial_number": 1,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:23:59.680560+00:00",
+      "completed_at": "2026-12-01T07:39:27.809024+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54196,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1868,
+        "reasoning_output_tokens": 342
+      },
+      "agent_execution_s": 51.13,
+      "reason": null,
+      "logs": "final/logs/4a_PM_1",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_PM_1/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_PM_1/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_PM_1/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_PM_1/construction.json",
+        "final/logs/4a_PM_1/frozen.json",
+        "final/logs/4a_PM_1/private_verification.json"
+      ]
+    },
+    "final/4b_S3_2": {
+      "trial": "4b_S3_2",
+      "policy": "4b",
+      "method": "S3",
+      "replicate": 2,
+      "randomized_order": 24,
+      "id": "final/4b_S3_2",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "S3",
+      "trial_number": 2,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:24:25.154932+00:00",
+      "completed_at": "2026-12-01T07:40:05.036065+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54781,
+        "cached_input_tokens": 41600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1455,
+        "reasoning_output_tokens": 329
+      },
+      "agent_execution_s": 45.848,
+      "reason": null,
+      "logs": "final/logs/4b_S3_2",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_S3_2/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_S3_2/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_S3_2/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_S3_2/construction.json",
+        "final/logs/4b_S3_2/frozen.json",
+        "final/logs/4b_S3_2/private_verification.json"
+      ]
+    },
+    "final/4a_S1_1": {
+      "trial": "4a_S1_1",
+      "policy": "4a",
+      "method": "S1",
+      "replicate": 1,
+      "randomized_order": 25,
+      "id": "final/4a_S1_1",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "S1",
+      "trial_number": 1,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:24:25.830162+00:00",
+      "completed_at": "2026-12-01T07:39:47.169044+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54336,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1101,
+        "reasoning_output_tokens": 160
+      },
+      "agent_execution_s": 35.511,
+      "reason": null,
+      "logs": "final/logs/4a_S1_1",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_S1_1/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_S1_1/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_S1_1/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_S1_1/construction.json",
+        "final/logs/4a_S1_1/frozen.json",
+        "final/logs/4a_S1_1/private_verification.json"
+      ]
+    },
+    "final/4c_PM_5": {
+      "trial": "4c_PM_5",
+      "policy": "4c",
+      "method": "PM",
+      "replicate": 5,
+      "randomized_order": 26,
+      "id": "final/4c_PM_5",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "PM",
+      "trial_number": 5,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:24:31.575752+00:00",
+      "completed_at": "2026-12-01T07:42:00.209219+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56199,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2210,
+        "reasoning_output_tokens": 429
+      },
+      "agent_execution_s": 57.786,
+      "reason": null,
+      "logs": "final/logs/4c_PM_5",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_PM_5/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_PM_5/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_PM_5/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_PM_5/construction.json",
+        "final/logs/4c_PM_5/frozen.json",
+        "final/logs/4c_PM_5/private_verification.json"
+      ]
+    },
+    "final/4b_PM_3": {
+      "trial": "4b_PM_3",
+      "policy": "4b",
+      "method": "PM",
+      "replicate": 3,
+      "randomized_order": 27,
+      "id": "final/4b_PM_3",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "PM",
+      "trial_number": 3,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:24:43.941902+00:00",
+      "completed_at": "2026-12-01T07:43:04.451320+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 55874,
+        "cached_input_tokens": 41600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4116,
+        "reasoning_output_tokens": 357
+      },
+      "agent_execution_s": 98.12,
+      "reason": null,
+      "logs": "final/logs/4b_PM_3",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_PM_3/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_PM_3/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_PM_3/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_PM_3/construction.json",
+        "final/logs/4b_PM_3/frozen.json",
+        "final/logs/4b_PM_3/private_verification.json"
+      ]
+    },
+    "final/4c_S3_4": {
+      "trial": "4c_S3_4",
+      "policy": "4c",
+      "method": "S3",
+      "replicate": 4,
+      "randomized_order": 28,
+      "id": "final/4c_S3_4",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "S3",
+      "trial_number": 4,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:24:52.457504+00:00",
+      "completed_at": "2026-12-01T07:42:31.864268+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56924,
+        "cached_input_tokens": 48256,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1923,
+        "reasoning_output_tokens": 153
+      },
+      "agent_execution_s": 50.614,
+      "reason": null,
+      "logs": "final/logs/4c_S3_4",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_S3_4/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_S3_4/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_S3_4/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_S3_4/construction.json",
+        "final/logs/4c_S3_4/frozen.json",
+        "final/logs/4c_S3_4/private_verification.json"
+      ]
+    },
+    "final/4a_S2_2": {
+      "trial": "4a_S2_2",
+      "policy": "4a",
+      "method": "S2",
+      "replicate": 2,
+      "randomized_order": 29,
+      "id": "final/4a_S2_2",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "S2",
+      "trial_number": 2,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:25:03.294747+00:00",
+      "completed_at": "2026-12-01T07:40:56.325129+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54303,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 858,
+        "reasoning_output_tokens": 177
+      },
+      "agent_execution_s": 32.867,
+      "reason": null,
+      "logs": "final/logs/4a_S2_2",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_S2_2/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_S2_2/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_S2_2/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_S2_2/construction.json",
+        "final/logs/4a_S2_2/frozen.json",
+        "final/logs/4a_S2_2/private_verification.json"
+      ]
+    },
+    "final/4c_S1_4": {
+      "trial": "4c_S1_4",
+      "policy": "4c",
+      "method": "S1",
+      "replicate": 4,
+      "randomized_order": 30,
+      "id": "final/4c_S1_4",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "S1",
+      "trial_number": 4,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:25:13.230826+00:00",
+      "completed_at": "2026-12-01T07:43:36.624374+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56299,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1917,
+        "reasoning_output_tokens": 357
+      },
+      "agent_execution_s": 51.123,
+      "reason": null,
+      "logs": "final/logs/4c_S1_4",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_S1_4/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_S1_4/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_S1_4/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_S1_4/construction.json",
+        "final/logs/4c_S1_4/frozen.json",
+        "final/logs/4c_S1_4/private_verification.json"
+      ]
+    },
+    "final/4c_PM_4": {
+      "trial": "4c_PM_4",
+      "policy": "4c",
+      "method": "PM",
+      "replicate": 4,
+      "randomized_order": 31,
+      "id": "final/4c_PM_4",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "PM",
+      "trial_number": 4,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:25:20.572726+00:00",
+      "completed_at": "2026-12-01T07:44:54.098514+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56933,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4759,
+        "reasoning_output_tokens": 335
+      },
+      "agent_execution_s": 110.311,
+      "reason": null,
+      "logs": "final/logs/4c_PM_4",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_PM_4/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_PM_4/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_PM_4/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_PM_4/construction.json",
+        "final/logs/4c_PM_4/frozen.json",
+        "final/logs/4c_PM_4/private_verification.json"
+      ]
+    },
+    "final/4c_PM_1": {
+      "trial": "4c_PM_1",
+      "policy": "4c",
+      "method": "PM",
+      "replicate": 1,
+      "randomized_order": 32,
+      "id": "final/4c_PM_1",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "PM",
+      "trial_number": 1,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:25:28.801609+00:00",
+      "completed_at": "2026-12-01T07:45:31.466585+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56926,
+        "cached_input_tokens": 32384,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4748,
+        "reasoning_output_tokens": 253
+      },
+      "agent_execution_s": 107.25,
+      "reason": null,
+      "logs": "final/logs/4c_PM_1",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_PM_1/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_PM_1/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_PM_1/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_PM_1/construction.json",
+        "final/logs/4c_PM_1/frozen.json",
+        "final/logs/4c_PM_1/private_verification.json"
+      ]
+    },
+    "final/4b_PA_5": {
+      "trial": "4b_PA_5",
+      "policy": "4b",
+      "method": "PA",
+      "replicate": 5,
+      "randomized_order": 33,
+      "id": "final/4b_PA_5",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "PA",
+      "trial_number": 5,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:25:31.248694+00:00",
+      "completed_at": "2026-12-01T07:42:46.290291+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54443,
+        "cached_input_tokens": 34432,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1500,
+        "reasoning_output_tokens": 458
+      },
+      "agent_execution_s": 41.543,
+      "reason": null,
+      "logs": "final/logs/4b_PA_5",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_PA_5/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_PA_5/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_PA_5/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_PA_5/construction.json",
+        "final/logs/4b_PA_5/frozen.json",
+        "final/logs/4b_PA_5/private_verification.json"
+      ]
+    },
+    "final/4a_S2_4": {
+      "trial": "4a_S2_4",
+      "policy": "4a",
+      "method": "S2",
+      "replicate": 4,
+      "randomized_order": 34,
+      "id": "final/4a_S2_4",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "S2",
+      "trial_number": 4,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:25:37.719597+00:00",
+      "completed_at": "2026-12-01T07:42:16.039243+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54501,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 934,
+        "reasoning_output_tokens": 128
+      },
+      "agent_execution_s": 31.748,
+      "reason": null,
+      "logs": "final/logs/4a_S2_4",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_S2_4/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_S2_4/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_S2_4/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_S2_4/construction.json",
+        "final/logs/4a_S2_4/frozen.json",
+        "final/logs/4a_S2_4/private_verification.json"
+      ]
+    },
+    "final/4b_PA_4": {
+      "trial": "4b_PA_4",
+      "policy": "4b",
+      "method": "PA",
+      "replicate": 4,
+      "randomized_order": 35,
+      "id": "final/4b_PA_4",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "PA",
+      "trial_number": 4,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:25:37.958856+00:00",
+      "completed_at": "2026-12-01T07:43:16.694340+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54401,
+        "cached_input_tokens": 41600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2177,
+        "reasoning_output_tokens": 347
+      },
+      "agent_execution_s": 55.613,
+      "reason": null,
+      "logs": "final/logs/4b_PA_4",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_PA_4/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_PA_4/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_PA_4/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_PA_4/construction.json",
+        "final/logs/4b_PA_4/frozen.json",
+        "final/logs/4b_PA_4/private_verification.json"
+      ]
+    },
+    "final/4b_S3_5": {
+      "trial": "4b_S3_5",
+      "policy": "4b",
+      "method": "S3",
+      "replicate": 5,
+      "randomized_order": 36,
+      "id": "final/4b_S3_5",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "S3",
+      "trial_number": 5,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:25:47.677815+00:00",
+      "completed_at": "2026-12-01T07:43:29.736363+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54711,
+        "cached_input_tokens": 32384,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2305,
+        "reasoning_output_tokens": 198
+      },
+      "agent_execution_s": 57.568,
+      "reason": null,
+      "logs": "final/logs/4b_S3_5",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_S3_5/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_S3_5/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_S3_5/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_S3_5/construction.json",
+        "final/logs/4b_S3_5/frozen.json",
+        "final/logs/4b_S3_5/private_verification.json"
+      ]
+    },
+    "final/4a_PA_3": {
+      "trial": "4a_PA_3",
+      "policy": "4a",
+      "method": "PA",
+      "replicate": 3,
+      "randomized_order": 37,
+      "id": "final/4a_PA_3",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "PA",
+      "trial_number": 3,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:26:11.546343+00:00",
+      "completed_at": "2026-12-01T07:43:41.900383+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 53708,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1772,
+        "reasoning_output_tokens": 332
+      },
+      "agent_execution_s": 49.239,
+      "reason": null,
+      "logs": "final/logs/4a_PA_3",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_PA_3/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_PA_3/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_PA_3/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_PA_3/construction.json",
+        "final/logs/4a_PA_3/frozen.json",
+        "final/logs/4a_PA_3/private_verification.json"
+      ]
+    },
+    "final/4b_S3_4": {
+      "trial": "4b_S3_4",
+      "policy": "4b",
+      "method": "S3",
+      "replicate": 4,
+      "randomized_order": 38,
+      "id": "final/4b_S3_4",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "S3",
+      "trial_number": 4,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:26:11.958499+00:00",
+      "completed_at": "2026-12-01T07:44:01.200418+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54754,
+        "cached_input_tokens": 48000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2313,
+        "reasoning_output_tokens": 181
+      },
+      "agent_execution_s": 59.366,
+      "reason": null,
+      "logs": "final/logs/4b_S3_4",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_S3_4/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_S3_4/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_S3_4/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_S3_4/construction.json",
+        "final/logs/4b_S3_4/frozen.json",
+        "final/logs/4b_S3_4/private_verification.json"
+      ]
+    },
+    "final/4a_S3_4": {
+      "trial": "4a_S3_4",
+      "policy": "4a",
+      "method": "S3",
+      "replicate": 4,
+      "randomized_order": 39,
+      "id": "final/4a_S3_4",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "S3",
+      "trial_number": 4,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:26:15.309474+00:00",
+      "completed_at": "2026-12-01T07:44:13.985440+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54802,
+        "cached_input_tokens": 32384,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2480,
+        "reasoning_output_tokens": 245
+      },
+      "agent_execution_s": 64.053,
+      "reason": null,
+      "logs": "final/logs/4a_S3_4",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_S3_4/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_S3_4/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_S3_4/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_S3_4/construction.json",
+        "final/logs/4a_S3_4/frozen.json",
+        "final/logs/4a_S3_4/private_verification.json"
+      ]
+    },
+    "final/4c_S3_2": {
+      "trial": "4c_S3_2",
+      "policy": "4c",
+      "method": "S3",
+      "replicate": 2,
+      "randomized_order": 40,
+      "id": "final/4c_S3_2",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "S3",
+      "trial_number": 2,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:26:26.611150+00:00",
+      "completed_at": "2026-12-01T07:46:04.228650+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56653,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3457,
+        "reasoning_output_tokens": 272
+      },
+      "agent_execution_s": 81.84,
+      "reason": null,
+      "logs": "final/logs/4c_S3_2",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_S3_2/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_S3_2/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_S3_2/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_S3_2/construction.json",
+        "final/logs/4c_S3_2/frozen.json",
+        "final/logs/4c_S3_2/private_verification.json"
+      ]
+    },
+    "final/4a_S1_4": {
+      "trial": "4a_S1_4",
+      "policy": "4a",
+      "method": "S1",
+      "replicate": 4,
+      "randomized_order": 41,
+      "id": "final/4a_S1_4",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "S1",
+      "trial_number": 4,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:26:35.644274+00:00",
+      "completed_at": "2026-12-01T07:43:57.753411+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54296,
+        "cached_input_tokens": 48000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 984,
+        "reasoning_output_tokens": 72
+      },
+      "agent_execution_s": 33.087,
+      "reason": null,
+      "logs": "final/logs/4a_S1_4",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_S1_4/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_S1_4/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_S1_4/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_S1_4/construction.json",
+        "final/logs/4a_S1_4/frozen.json",
+        "final/logs/4a_S1_4/private_verification.json"
+      ]
+    },
+    "final/4b_PM_5": {
+      "trial": "4b_PM_5",
+      "policy": "4b",
+      "method": "PM",
+      "replicate": 5,
+      "randomized_order": 42,
+      "id": "final/4b_PM_5",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "PM",
+      "trial_number": 5,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:26:47.474639+00:00",
+      "completed_at": "2026-12-01T07:47:18.772802+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56199,
+        "cached_input_tokens": 41600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3530,
+        "reasoning_output_tokens": 319
+      },
+      "agent_execution_s": 83.504,
+      "reason": null,
+      "logs": "final/logs/4b_PM_5",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_PM_5/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_PM_5/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_PM_5/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_PM_5/construction.json",
+        "final/logs/4b_PM_5/frozen.json",
+        "final/logs/4b_PM_5/private_verification.json"
+      ]
+    },
+    "final/4a_PM_2": {
+      "trial": "4a_PM_2",
+      "policy": "4a",
+      "method": "PM",
+      "replicate": 2,
+      "randomized_order": 43,
+      "id": "final/4a_PM_2",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "PM",
+      "trial_number": 2,
+      "random_seed": 2026113063,
+      "status": "failed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:27:02.020722+00:00",
+      "completed_at": "2026-12-01T07:47:50.522870+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56275,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4385,
+        "reasoning_output_tokens": 410
+      },
+      "agent_execution_s": 101.518,
+      "reason": "holdout mismatch",
+      "logs": "final/logs/4a_PM_2",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_PM_2/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_PM_2/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_PM_2/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_PM_2/construction.json",
+        "final/logs/4a_PM_2/frozen.json",
+        "final/logs/4a_PM_2/private_verification.json"
+      ]
+    },
+    "final/4c_S2_2": {
+      "trial": "4c_S2_2",
+      "policy": "4c",
+      "method": "S2",
+      "replicate": 2,
+      "randomized_order": 44,
+      "id": "final/4c_S2_2",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "S2",
+      "trial_number": 2,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:27:10.614966+00:00",
+      "completed_at": "2026-12-01T07:46:17.017675+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56417,
+        "cached_input_tokens": 41600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1615,
+        "reasoning_output_tokens": 240
+      },
+      "agent_execution_s": 47.577,
+      "reason": null,
+      "logs": "final/logs/4c_S2_2",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_S2_2/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_S2_2/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_S2_2/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_S2_2/construction.json",
+        "final/logs/4c_S2_2/frozen.json",
+        "final/logs/4c_S2_2/private_verification.json"
+      ]
+    },
+    "final/4b_S2_2": {
+      "trial": "4b_S2_2",
+      "policy": "4b",
+      "method": "S2",
+      "replicate": 2,
+      "randomized_order": 45,
+      "id": "final/4b_S2_2",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "S2",
+      "trial_number": 2,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:27:13.357667+00:00",
+      "completed_at": "2026-12-01T07:45:09.238543+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54933,
+        "cached_input_tokens": 34432,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1243,
+        "reasoning_output_tokens": 156
+      },
+      "agent_execution_s": 37.232,
+      "reason": null,
+      "logs": "final/logs/4b_S2_2",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_S2_2/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_S2_2/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_S2_2/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_S2_2/construction.json",
+        "final/logs/4b_S2_2/frozen.json",
+        "final/logs/4b_S2_2/private_verification.json"
+      ]
+    },
+    "final/4c_S1_2": {
+      "trial": "4c_S1_2",
+      "policy": "4c",
+      "method": "S1",
+      "replicate": 2,
+      "randomized_order": 46,
+      "id": "final/4c_S1_2",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "S1",
+      "trial_number": 2,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:27:17.312707+00:00",
+      "completed_at": "2026-12-01T07:46:45.680734+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56706,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1900,
+        "reasoning_output_tokens": 141
+      },
+      "agent_execution_s": 53.714,
+      "reason": null,
+      "logs": "final/logs/4c_S1_2",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_S1_2/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_S1_2/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_S1_2/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_S1_2/construction.json",
+        "final/logs/4c_S1_2/frozen.json",
+        "final/logs/4c_S1_2/private_verification.json"
+      ]
+    },
+    "final/4a_S2_3": {
+      "trial": "4a_S2_3",
+      "policy": "4a",
+      "method": "S2",
+      "replicate": 3,
+      "randomized_order": 47,
+      "id": "final/4a_S2_3",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "S2",
+      "trial_number": 3,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:27:22.039004+00:00",
+      "completed_at": "2026-12-01T07:45:24.440572+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54647,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 839,
+        "reasoning_output_tokens": 98
+      },
+      "agent_execution_s": 31.24,
+      "reason": null,
+      "logs": "final/logs/4a_S2_3",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_S2_3/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_S2_3/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_S2_3/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_S2_3/construction.json",
+        "final/logs/4a_S2_3/frozen.json",
+        "final/logs/4a_S2_3/private_verification.json"
+      ]
+    },
+    "final/4b_S1_4": {
+      "trial": "4b_S1_4",
+      "policy": "4b",
+      "method": "S1",
+      "replicate": 4,
+      "randomized_order": 48,
+      "id": "final/4b_S1_4",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "S1",
+      "trial_number": 4,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:27:22.363196+00:00",
+      "completed_at": "2026-12-01T07:47:45.361859+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56108,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2560,
+        "reasoning_output_tokens": 371
+      },
+      "agent_execution_s": 68.005,
+      "reason": null,
+      "logs": "final/logs/4b_S1_4",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_S1_4/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_S1_4/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_S1_4/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_S1_4/construction.json",
+        "final/logs/4b_S1_4/frozen.json",
+        "final/logs/4b_S1_4/private_verification.json"
+      ]
+    },
+    "final/4a_S2_1": {
+      "trial": "4a_S2_1",
+      "policy": "4a",
+      "method": "S2",
+      "replicate": 1,
+      "randomized_order": 49,
+      "id": "final/4a_S2_1",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "S2",
+      "trial_number": 1,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:27:54.602273+00:00",
+      "completed_at": "2026-12-01T07:46:57.651758+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54633,
+        "cached_input_tokens": 48000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1050,
+        "reasoning_output_tokens": 153
+      },
+      "agent_execution_s": 34.776,
+      "reason": null,
+      "logs": "final/logs/4a_S2_1",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_S2_1/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_S2_1/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_S2_1/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_S2_1/construction.json",
+        "final/logs/4a_S2_1/frozen.json",
+        "final/logs/4a_S2_1/private_verification.json"
+      ]
+    },
+    "final/4b_S1_3": {
+      "trial": "4b_S1_3",
+      "policy": "4b",
+      "method": "S1",
+      "replicate": 3,
+      "randomized_order": 50,
+      "id": "final/4b_S1_3",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "S1",
+      "trial_number": 3,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:27:56.628541+00:00",
+      "completed_at": "2026-12-01T07:47:32.157831+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54515,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1284,
+        "reasoning_output_tokens": 208
+      },
+      "agent_execution_s": 40.354,
+      "reason": null,
+      "logs": "final/logs/4b_S1_3",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_S1_3/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_S1_3/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_S1_3/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_S1_3/construction.json",
+        "final/logs/4b_S1_3/frozen.json",
+        "final/logs/4b_S1_3/private_verification.json"
+      ]
+    },
+    "final/4c_PA_2": {
+      "trial": "4c_PA_2",
+      "policy": "4c",
+      "method": "PA",
+      "replicate": 2,
+      "randomized_order": 51,
+      "id": "final/4c_PA_2",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "PA",
+      "trial_number": 2,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:27:58.617814+00:00",
+      "completed_at": "2026-12-01T07:49:12.660050+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56297,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4121,
+        "reasoning_output_tokens": 775
+      },
+      "agent_execution_s": 96.939,
+      "reason": null,
+      "logs": "final/logs/4c_PA_2",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_PA_2/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_PA_2/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_PA_2/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_PA_2/construction.json",
+        "final/logs/4c_PA_2/frozen.json",
+        "final/logs/4c_PA_2/private_verification.json"
+      ]
+    },
+    "final/4a_PM_3": {
+      "trial": "4a_PM_3",
+      "policy": "4a",
+      "method": "PM",
+      "replicate": 3,
+      "randomized_order": 52,
+      "id": "final/4a_PM_3",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "PM",
+      "trial_number": 3,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:28:05.787290+00:00",
+      "completed_at": "2026-12-01T07:48:42.197983+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54537,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2910,
+        "reasoning_output_tokens": 567
+      },
+      "agent_execution_s": 78.826,
+      "reason": null,
+      "logs": "final/logs/4a_PM_3",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_PM_3/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_PM_3/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_PM_3/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_PM_3/construction.json",
+        "final/logs/4a_PM_3/frozen.json",
+        "final/logs/4a_PM_3/private_verification.json"
+      ]
+    },
+    "final/4c_S3_3": {
+      "trial": "4c_S3_3",
+      "policy": "4c",
+      "method": "S3",
+      "replicate": 3,
+      "randomized_order": 53,
+      "id": "final/4c_S3_3",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "S3",
+      "trial_number": 3,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:28:22.845161+00:00",
+      "completed_at": "2026-12-01T07:50:23.427212+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 57472,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5157,
+        "reasoning_output_tokens": 356
+      },
+      "agent_execution_s": 117.401,
+      "reason": null,
+      "logs": "final/logs/4c_S3_3",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_S3_3/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_S3_3/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_S3_3/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_S3_3/construction.json",
+        "final/logs/4c_S3_3/frozen.json",
+        "final/logs/4c_S3_3/private_verification.json"
+      ]
+    },
+    "final/4b_S3_3": {
+      "trial": "4b_S3_3",
+      "policy": "4b",
+      "method": "S3",
+      "replicate": 3,
+      "randomized_order": 54,
+      "id": "final/4b_S3_3",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "S3",
+      "trial_number": 3,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:28:25.075979+00:00",
+      "completed_at": "2026-12-01T07:48:20.478935+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54636,
+        "cached_input_tokens": 48000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2145,
+        "reasoning_output_tokens": 335
+      },
+      "agent_execution_s": 59.432,
+      "reason": null,
+      "logs": "final/logs/4b_S3_3",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_S3_3/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_S3_3/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_S3_3/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_S3_3/construction.json",
+        "final/logs/4b_S3_3/frozen.json",
+        "final/logs/4b_S3_3/private_verification.json"
+      ]
+    },
+    "final/4a_S2_5": {
+      "trial": "4a_S2_5",
+      "policy": "4a",
+      "method": "S2",
+      "replicate": 5,
+      "randomized_order": 55,
+      "id": "final/4a_S2_5",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "S2",
+      "trial_number": 5,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:28:34.588634+00:00",
+      "completed_at": "2026-12-01T07:48:28.620953+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54643,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1765,
+        "reasoning_output_tokens": 133
+      },
+      "agent_execution_s": 47.821,
+      "reason": null,
+      "logs": "final/logs/4a_S2_5",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_S2_5/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_S2_5/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_S2_5/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_S2_5/construction.json",
+        "final/logs/4a_S2_5/frozen.json",
+        "final/logs/4a_S2_5/private_verification.json"
+      ]
+    },
+    "final/4a_S1_3": {
+      "trial": "4a_S1_3",
+      "policy": "4a",
+      "method": "S1",
+      "replicate": 3,
+      "randomized_order": 56,
+      "id": "final/4a_S1_3",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "S1",
+      "trial_number": 3,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:28:39.319663+00:00",
+      "completed_at": "2026-12-01T07:48:02.438896+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54008,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1524,
+        "reasoning_output_tokens": 102
+      },
+      "agent_execution_s": 43.053,
+      "reason": null,
+      "logs": "final/logs/4a_S1_3",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_S1_3/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_S1_3/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_S1_3/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_S1_3/construction.json",
+        "final/logs/4a_S1_3/frozen.json",
+        "final/logs/4a_S1_3/private_verification.json"
+      ]
+    },
+    "final/4a_S3_3": {
+      "trial": "4a_S3_3",
+      "policy": "4a",
+      "method": "S3",
+      "replicate": 3,
+      "randomized_order": 57,
+      "id": "final/4a_S3_3",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "S3",
+      "trial_number": 3,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:28:40.859756+00:00",
+      "completed_at": "2026-12-01T07:48:10.062912+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54778,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1362,
+        "reasoning_output_tokens": 439
+      },
+      "agent_execution_s": 41.77,
+      "reason": null,
+      "logs": "final/logs/4a_S3_3",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_S3_3/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_S3_3/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_S3_3/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_S3_3/construction.json",
+        "final/logs/4a_S3_3/frozen.json",
+        "final/logs/4a_S3_3/private_verification.json"
+      ]
+    },
+    "final/4c_S2_3": {
+      "trial": "4c_S2_3",
+      "policy": "4c",
+      "method": "S2",
+      "replicate": 3,
+      "randomized_order": 58,
+      "id": "final/4c_S2_3",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "S2",
+      "trial_number": 3,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:28:54.021702+00:00",
+      "completed_at": "2026-12-01T07:49:49.791134+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 57045,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1923,
+        "reasoning_output_tokens": 164
+      },
+      "agent_execution_s": 51.959,
+      "reason": null,
+      "logs": "final/logs/4c_S2_3",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_S2_3/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_S2_3/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_S2_3/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_S2_3/construction.json",
+        "final/logs/4c_S2_3/frozen.json",
+        "final/logs/4c_S2_3/private_verification.json"
+      ]
+    },
+    "final/4a_PA_4": {
+      "trial": "4a_PA_4",
+      "policy": "4a",
+      "method": "PA",
+      "replicate": 4,
+      "randomized_order": 59,
+      "id": "final/4a_PA_4",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "PA",
+      "trial_number": 4,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:29:29.527888+00:00",
+      "completed_at": "2026-12-01T07:49:22.468072+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 53821,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1816,
+        "reasoning_output_tokens": 180
+      },
+      "agent_execution_s": 53.902,
+      "reason": null,
+      "logs": "final/logs/4a_PA_4",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_PA_4/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_PA_4/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_PA_4/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_PA_4/construction.json",
+        "final/logs/4a_PA_4/frozen.json",
+        "final/logs/4a_PA_4/private_verification.json"
+      ]
+    },
+    "final/4c_PA_3": {
+      "trial": "4c_PA_3",
+      "policy": "4c",
+      "method": "PA",
+      "replicate": 3,
+      "randomized_order": 60,
+      "id": "final/4c_PA_3",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "PA",
+      "trial_number": 3,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:29:29.638355+00:00",
+      "completed_at": "2026-12-01T07:51:49.458414+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56008,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3890,
+        "reasoning_output_tokens": 542
+      },
+      "agent_execution_s": 90.474,
+      "reason": null,
+      "logs": "final/logs/4c_PA_3",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_PA_3/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_PA_3/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_PA_3/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_PA_3/construction.json",
+        "final/logs/4c_PA_3/frozen.json",
+        "final/logs/4c_PA_3/private_verification.json"
+      ]
+    },
+    "final/4c_PA_1": {
+      "trial": "4c_PA_1",
+      "policy": "4c",
+      "method": "PA",
+      "replicate": 1,
+      "randomized_order": 61,
+      "id": "final/4c_PA_1",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "PA",
+      "trial_number": 1,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:29:30.611399+00:00",
+      "completed_at": "2026-12-01T07:51:10.637322+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56207,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1980,
+        "reasoning_output_tokens": 493
+      },
+      "agent_execution_s": 65.385,
+      "reason": null,
+      "logs": "final/logs/4c_PA_1",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_PA_1/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_PA_1/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_PA_1/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_PA_1/construction.json",
+        "final/logs/4c_PA_1/frozen.json",
+        "final/logs/4c_PA_1/private_verification.json"
+      ]
+    },
+    "final/4b_S1_5": {
+      "trial": "4b_S1_5",
+      "policy": "4b",
+      "method": "S1",
+      "replicate": 5,
+      "randomized_order": 62,
+      "id": "final/4b_S1_5",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "S1",
+      "trial_number": 5,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:29:30.647111+00:00",
+      "completed_at": "2026-12-01T07:49:35.246101+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54413,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2115,
+        "reasoning_output_tokens": 147
+      },
+      "agent_execution_s": 54.289,
+      "reason": null,
+      "logs": "final/logs/4b_S1_5",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_S1_5/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_S1_5/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_S1_5/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_S1_5/construction.json",
+        "final/logs/4b_S1_5/frozen.json",
+        "final/logs/4b_S1_5/private_verification.json"
+      ]
+    },
+    "final/4b_PA_1": {
+      "trial": "4b_PA_1",
+      "policy": "4b",
+      "method": "PA",
+      "replicate": 1,
+      "randomized_order": 63,
+      "id": "final/4b_PA_1",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "PA",
+      "trial_number": 1,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:29:32.719354+00:00",
+      "completed_at": "2026-12-01T07:50:43.843259+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56063,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2157,
+        "reasoning_output_tokens": 509
+      },
+      "agent_execution_s": 55.934,
+      "reason": null,
+      "logs": "final/logs/4b_PA_1",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_PA_1/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_PA_1/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_PA_1/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_PA_1/construction.json",
+        "final/logs/4b_PA_1/frozen.json",
+        "final/logs/4b_PA_1/private_verification.json"
+      ]
+    },
+    "final/4c_S1_3": {
+      "trial": "4c_S1_3",
+      "policy": "4c",
+      "method": "S1",
+      "replicate": 3,
+      "randomized_order": 64,
+      "id": "final/4c_S1_3",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "S1",
+      "trial_number": 3,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:29:41.507669+00:00",
+      "completed_at": "2026-12-01T07:52:03.988449+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56502,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3795,
+        "reasoning_output_tokens": 225
+      },
+      "agent_execution_s": 89.338,
+      "reason": null,
+      "logs": "final/logs/4c_S1_3",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_S1_3/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_S1_3/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_S1_3/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_S1_3/construction.json",
+        "final/logs/4c_S1_3/frozen.json",
+        "final/logs/4c_S1_3/private_verification.json"
+      ]
+    },
+    "final/4c_PA_4": {
+      "trial": "4c_PA_4",
+      "policy": "4c",
+      "method": "PA",
+      "replicate": 4,
+      "randomized_order": 65,
+      "id": "final/4c_PA_4",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "PA",
+      "trial_number": 4,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:29:52.595011+00:00",
+      "completed_at": "2026-12-01T07:52:43.517545+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56156,
+        "cached_input_tokens": 48256,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3478,
+        "reasoning_output_tokens": 647
+      },
+      "agent_execution_s": 85.239,
+      "reason": null,
+      "logs": "final/logs/4c_PA_4",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_PA_4/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_PA_4/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_PA_4/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_PA_4/construction.json",
+        "final/logs/4c_PA_4/frozen.json",
+        "final/logs/4c_PA_4/private_verification.json"
+      ]
+    },
+    "final/4c_S3_5": {
+      "trial": "4c_S3_5",
+      "policy": "4c",
+      "method": "S3",
+      "replicate": 5,
+      "randomized_order": 66,
+      "id": "final/4c_S3_5",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "S3",
+      "trial_number": 5,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:30:25.610438+00:00",
+      "completed_at": "2026-12-01T07:53:47.239701+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56467,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2127,
+        "reasoning_output_tokens": 318
+      },
+      "agent_execution_s": 60.161,
+      "reason": null,
+      "logs": "final/logs/4c_S3_5",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_S3_5/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_S3_5/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_S3_5/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_S3_5/construction.json",
+        "final/logs/4c_S3_5/frozen.json",
+        "final/logs/4c_S3_5/private_verification.json"
+      ]
+    },
+    "final/4c_S3_1": {
+      "trial": "4c_S3_1",
+      "policy": "4c",
+      "method": "S3",
+      "replicate": 1,
+      "randomized_order": 67,
+      "id": "final/4c_S3_1",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "S3",
+      "trial_number": 1,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:30:28.322563+00:00",
+      "completed_at": "2026-12-01T07:52:54.603572+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56289,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1810,
+        "reasoning_output_tokens": 323
+      },
+      "agent_execution_s": 52.57,
+      "reason": null,
+      "logs": "final/logs/4c_S3_1",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_S3_1/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_S3_1/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_S3_1/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_S3_1/construction.json",
+        "final/logs/4c_S3_1/frozen.json",
+        "final/logs/4c_S3_1/private_verification.json"
+      ]
+    },
+    "final/4b_PA_2": {
+      "trial": "4b_PA_2",
+      "policy": "4b",
+      "method": "PA",
+      "replicate": 2,
+      "randomized_order": 68,
+      "id": "final/4b_PA_2",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "PA",
+      "trial_number": 2,
+      "random_seed": 2026113063,
+      "status": "failed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:30:30.954996+00:00",
+      "completed_at": "2026-12-01T07:54:56.061873+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 55563,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6516,
+        "reasoning_output_tokens": 866
+      },
+      "agent_execution_s": 142.687,
+      "reason": "holdout mismatch",
+      "logs": "final/logs/4b_PA_2",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_PA_2/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_PA_2/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_PA_2/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_PA_2/construction.json",
+        "final/logs/4b_PA_2/frozen.json",
+        "final/logs/4b_PA_2/private_verification.json"
+      ]
+    },
+    "final/4b_PM_2": {
+      "trial": "4b_PM_2",
+      "policy": "4b",
+      "method": "PM",
+      "replicate": 2,
+      "randomized_order": 69,
+      "id": "final/4b_PM_2",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "PM",
+      "trial_number": 2,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:30:33.078407+00:00",
+      "completed_at": "2026-12-01T07:53:17.901629+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54644,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2516,
+        "reasoning_output_tokens": 261
+      },
+      "agent_execution_s": 71.772,
+      "reason": null,
+      "logs": "final/logs/4b_PM_2",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_PM_2/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_PM_2/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_PM_2/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_PM_2/construction.json",
+        "final/logs/4b_PM_2/frozen.json",
+        "final/logs/4b_PM_2/private_verification.json"
+      ]
+    },
+    "final/4a_PA_2": {
+      "trial": "4a_PA_2",
+      "policy": "4a",
+      "method": "PA",
+      "replicate": 2,
+      "randomized_order": 70,
+      "id": "final/4a_PA_2",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "PA",
+      "trial_number": 2,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:30:42.074678+00:00",
+      "completed_at": "2026-12-01T07:53:02.069590+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 53954,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1640,
+        "reasoning_output_tokens": 249
+      },
+      "agent_execution_s": 50.708,
+      "reason": null,
+      "logs": "final/logs/4a_PA_2",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_PA_2/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_PA_2/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_PA_2/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_PA_2/construction.json",
+        "final/logs/4a_PA_2/frozen.json",
+        "final/logs/4a_PA_2/private_verification.json"
+      ]
+    },
+    "final/4c_S1_1": {
+      "trial": "4c_S1_1",
+      "policy": "4c",
+      "method": "S1",
+      "replicate": 1,
+      "randomized_order": 71,
+      "id": "final/4c_S1_1",
+      "cohort": "final",
+      "algorithm": "C",
+      "methodology": "S1",
+      "trial_number": 1,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:31:06.320214+00:00",
+      "completed_at": "2026-12-01T07:54:10.789760+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 56468,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2118,
+        "reasoning_output_tokens": 428
+      },
+      "agent_execution_s": 62.965,
+      "reason": null,
+      "logs": "final/logs/4c_S1_1",
+      "checkpoints": {
+        "architecture_review": "final/logs/4c_S1_1/architecture_review_record.json",
+        "candidate_1": "final/logs/4c_S1_1/candidate_1_record.json",
+        "candidate_2": "final/logs/4c_S1_1/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4c_S1_1/construction.json",
+        "final/logs/4c_S1_1/frozen.json",
+        "final/logs/4c_S1_1/private_verification.json"
+      ]
+    },
+    "final/4a_S3_2": {
+      "trial": "4a_S3_2",
+      "policy": "4a",
+      "method": "S3",
+      "replicate": 2,
+      "randomized_order": 72,
+      "id": "final/4a_S3_2",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "S3",
+      "trial_number": 2,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:31:19.984358+00:00",
+      "completed_at": "2026-12-01T07:54:00.092733+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54754,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2081,
+        "reasoning_output_tokens": 268
+      },
+      "agent_execution_s": 55.798,
+      "reason": null,
+      "logs": "final/logs/4a_S3_2",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_S3_2/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_S3_2/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_S3_2/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_S3_2/construction.json",
+        "final/logs/4a_S3_2/frozen.json",
+        "final/logs/4a_S3_2/private_verification.json"
+      ]
+    },
+    "final/4a_S3_1": {
+      "trial": "4a_S3_1",
+      "policy": "4a",
+      "method": "S3",
+      "replicate": 1,
+      "randomized_order": 73,
+      "id": "final/4a_S3_1",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "S3",
+      "trial_number": 1,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:31:36.940688+00:00",
+      "completed_at": "2026-12-01T07:54:15.815772+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54574,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2143,
+        "reasoning_output_tokens": 228
+      },
+      "agent_execution_s": 56.505,
+      "reason": null,
+      "logs": "final/logs/4a_S3_1",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_S3_1/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_S3_1/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_S3_1/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_S3_1/construction.json",
+        "final/logs/4a_S3_1/frozen.json",
+        "final/logs/4a_S3_1/private_verification.json"
+      ]
+    },
+    "final/4a_PM_4": {
+      "trial": "4a_PM_4",
+      "policy": "4a",
+      "method": "PM",
+      "replicate": 4,
+      "randomized_order": 74,
+      "id": "final/4a_PM_4",
+      "cohort": "final",
+      "algorithm": "A",
+      "methodology": "PM",
+      "trial_number": 4,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:31:37.717710+00:00",
+      "completed_at": "2026-12-01T07:55:02.203889+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 55596,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3942,
+        "reasoning_output_tokens": 310
+      },
+      "agent_execution_s": 92.972,
+      "reason": null,
+      "logs": "final/logs/4a_PM_4",
+      "checkpoints": {
+        "architecture_review": "final/logs/4a_PM_4/architecture_review_record.json",
+        "candidate_1": "final/logs/4a_PM_4/candidate_1_record.json",
+        "candidate_2": "final/logs/4a_PM_4/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4a_PM_4/construction.json",
+        "final/logs/4a_PM_4/frozen.json",
+        "final/logs/4a_PM_4/private_verification.json"
+      ]
+    },
+    "final/4b_S2_4": {
+      "trial": "4b_S2_4",
+      "policy": "4b",
+      "method": "S2",
+      "replicate": 4,
+      "randomized_order": 75,
+      "id": "final/4b_S2_4",
+      "cohort": "final",
+      "algorithm": "B",
+      "methodology": "S2",
+      "trial_number": 4,
+      "random_seed": 2026113063,
+      "status": "completed",
+      "current_stage": "finished",
+      "started_at": "2026-12-01T07:31:38.248451+00:00",
+      "completed_at": "2026-12-01T07:54:26.546799+00:00",
+      "attempts": 1,
+      "round_attempts": 3,
+      "tokens": {
+        "input_tokens": 54976,
+        "cached_input_tokens": 45696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2306,
+        "reasoning_output_tokens": 119
+      },
+      "agent_execution_s": 59.226,
+      "reason": null,
+      "logs": "final/logs/4b_S2_4",
+      "checkpoints": {
+        "architecture_review": "final/logs/4b_S2_4/architecture_review_record.json",
+        "candidate_1": "final/logs/4b_S2_4/candidate_1_record.json",
+        "candidate_2": "final/logs/4b_S2_4/candidate_2_record.json"
+      },
+      "results": [
+        "final/logs/4b_S2_4/construction.json",
+        "final/logs/4b_S2_4/frozen.json",
+        "final/logs/4b_S2_4/private_verification.json"
+      ]
+    }
+  },
+  "phase": "finished",
+  "updated_at": "2026-12-01T07:55:02.208724+00:00"
+}

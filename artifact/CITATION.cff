@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the accompanying manuscript."
+type: software
+title: "From Code to Weights reproducibility artifact"
+authors:
+  - family-names: Symeonides
+    given-names: Moysis
+    affiliation: "University of Cyprus"
+version: 0.1.0
+preferred-citation:
+  type: manuscript
+  title: "From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Resource Management"
+  authors:
+    - family-names: Symeonides
+      given-names: Moysis

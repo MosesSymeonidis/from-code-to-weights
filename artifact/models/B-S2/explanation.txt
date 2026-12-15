@@ -1,0 +1,43 @@
+I couldn't run the model (no PyTorch in my sandbox, and verification.json, fixture_inputs.npz and expected_state_tensors.npz weren't uploaded). Instead I unzipped transition.pt2 and read its exported graph and weights directly. All of the below comes from that static analysis, and the real-world meaning of each tensor is my interpretation.
+
+What it is
+
+This is not a trained neural net. It's a hand-constructed ReLU circuit, a small 152-op graph that encodes a discrete algorithm. Every weight in it is 0, ±1, or 16, and there are no learned matrices. Each tick is one step of a recurrent state machine, and the exported graph is the transition function.
+
+model.py is only a harness. It loads the graph with torch.export.load(...).module() and replays a fixture. Each tick it feeds the inputs, then overwrites the feedback inputs with the previous tick's outputs. It checks every output with torch.equal, so it's a bit-exact regression test.
+
+Interface
+Input	Shape	Role
+arg11	[1]	index of the current item (the tick's "task")
+arg0	8×8	per-task conflict mask
+arg1	8×2	per-task demand vector
+arg7	8×8	per-task tag membership
+arg6	8×8	static tie-break/priority matrix
+arg8	8×8	state: tag × node placement counts
+arg9	8×2	state: per-node remaining capacity (2 resources)
+arg10	[1]	state: a latched stop flag
+arg2, arg3, arg4, arg5	various	dormant (see below)
+
+The three outputs are the new arg8, arg9 and arg10. Their shapes match, so I infer those are the feedback inputs. I couldn't confirm this without verification.json.
+
+The computation, step by step
+
+Let q = arg1[idx], r = arg0[idx], g = arg7[idx], A = arg8, S = arg9, P = arg6.
+
+Conflict check: blocked[i] = Σⱼ relu(A[j,i] + r[j] − 1). This is a boolean AND via ReLU, counting conflicting tags already on node i.
+Capacity check: short[i] = Σₖ relu(q[k] − S[i,k]). This is nonzero if node i can't cover the demand in some dimension.
+Eligibility: ok = relu(1 − blocked − short). This is a NOR gate, so a node is eligible only if both counts are zero.
+Arbitration: with d = 1 − ok, compute beaten[i] = Σⱼ relu(d[i] − d[j] + P[i,j]). For an eligible node this counts the eligible nodes that outrank it, so only the top-priority eligible node survives (first-fit).
+Global gate: full = relu(ΣA − 7), which is nonzero once A holds 8 or more entries.
+Pick: pick = relu(ok − beaten − (flag + full)). This is a 0/1 vector, ideally with at most one 1.
+State updates:
+A' = A + outer(g, pick), which records the tags on the chosen node.
+S' = S − pick·q. It's implemented as relu(q + 16·pick − 16), a big-M gate that passes q only for the picked row (it assumes values below 16).
+flag' = relu(1 − Σpick − full), which becomes 1 when nothing was placed. The next tick's pick is then blocked, so the flag stays latched.
+Interpretation
+
+This looks like a resource-aware placement scheduler compiled into ReLU gates. Nodes have 2-dimensional capacity, and each task has a demand vector. Tasks carry tags and anti-affinity constraints against tags already on a node. Placement uses deterministic first-fit priority. Failure latches, so after the first unplaceable task, later ones are rejected. That's my reading from the structure, not something the files state.
+
+Dormant paths
+
+The weights for arg2, arg3, arg4 and arg5 are all 0 (constants 2–5, plus one coefficient in constant 6). Those branches are computed but multiply out to zero, so those inputs don't affect the result. The variant field in model.py suggests this is one ablation of a larger family where those terms might be enabled. I can't confirm that without the metadata.

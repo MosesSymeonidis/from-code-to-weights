@@ -1,0 +1,77 @@
+{
+  "trial": "4c_PA_1",
+  "policy": "4c",
+  "method": "PA",
+  "replicate": 1,
+  "randomized_order": 4,
+  "rounds": [
+    {
+      "stage": "architecture_review",
+      "elapsed_s": 17.676,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 17855,
+        "cached_input_tokens": 6528,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 455,
+        "reasoning_output_tokens": 395
+      },
+      "thread_id": "01a22c74-c48a-70e3-95b8-a40554e14205",
+      "start_epoch": 1796042179.3236578,
+      "contract_submission": false,
+      "verification_s": null,
+      "lint_s": 0.00034,
+      "artifact_hash": "e312fa8cc885a3b403fdffb85a3ccd0ac236ce8104b75e99bc413d6b6ad8ee63",
+      "graph_hash": "eb0c68163f63314987cd9e925243c104d5057dedac556b1ce73f9830f6223ae2",
+      "revision": null,
+      "valid_graph": false,
+      "stored_coefficients": null,
+      "phase": "joint",
+      "error": "invalid output contract or graph size"
+    },
+    {
+      "stage": "candidate_1",
+      "elapsed_s": 43.733,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 17900,
+        "cached_input_tokens": 15232,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1923,
+        "reasoning_output_tokens": 516
+      },
+      "thread_id": "01a22c75-0926-7241-8426-e4357abe3591",
+      "start_epoch": 1796042197.0012176,
+      "contract_submission": true,
+      "verification_s": null,
+      "lint_s": 0.00815,
+      "artifact_hash": "1123944040e0c82d7afa45f079b08416a88175e14e4f0da22da1e3f971af3d76",
+      "graph_hash": "41d36e26cac05f8a53c4f6b825f06c8199c95a81956cccdd8162cff316c1c8e0",
+      "revision": "graph_and_or_bank",
+      "valid_graph": false,
+      "stored_coefficients": null,
+      "phase": "joint",
+      "error": "matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 8 is different from 1)"
+    },
+    {
+      "stage": "candidate_2",
+      "elapsed_s": 3.047,
+      "exit_code": 1,
+      "usage": {},
+      "thread_id": "01a22c75-b3c4-7433-94be-534b82ec922d",
+      "start_epoch": 1796042240.7481806,
+      "contract_submission": true,
+      "verification_s": null,
+      "lint_s": null,
+      "artifact_hash": null,
+      "graph_hash": null,
+      "revision": null,
+      "valid_graph": false,
+      "stored_coefficients": null,
+      "phase": "joint",
+      "error": "agent runtime failure"
+    }
+  ],
+  "selected": null,
+  "construction_wall_s": 66.3278
+}

@@ -1,0 +1,11 @@
+Verified 594 optimized neural matrix cells, 5828 raw timing rows, 576 in-domain gates and 54 adversarial witnesses.
+Preserved compiler pilot errors: 7
+ablation 128
+audit-paired 180
+baseline 120
+baseline-final 1020
+paired 1860
+scale 1800
+wide 720
+Verified 1392 confirmation records and 48 cells with 30 pairs each.
+Confirmation figure pages: 1

@@ -1,0 +1,21 @@
+{
+  "A-S3-Pruned": {
+    "algorithm": "A",
+    "method": "S3-Pruned",
+    "checkpoint": "pruned-A",
+    "original_source": "outputs/phase10b/pruned_A_checkpoint.json",
+    "historical_digest": "c356bb99c1adffa73feb176abaa97c7e57cb0ece45fbe5c53ca821d4a31c3e9a",
+    "digest_kind": "file SHA-256",
+    "architecture": "pruned",
+    "implementation": "outputs/phase10b/optimize.py",
+    "implementation_sha256": "3c5f157c38dfc8be2b1c3de6a45ab7ab05ea5527bc36c20c5f110ab573623ceb",
+    "record_file": "outputs/phase13/models.json",
+    "record_sha256": "8a4daa0d3d6304b981de15410094b00f03e33dbbb0829795c49e56f861276e9f",
+    "record_index": 7,
+    "coefficient_pointer": "/7/weights",
+    "example": "circuits/example-A.json",
+    "domain_document": "CIRCUITS.md",
+    "architecture_export": "circuits/architecture/outputs_phase10b_optimize.json",
+    "static_call_graph": "circuits/architecture/outputs_phase10b_optimize.dot"
+  }
+}

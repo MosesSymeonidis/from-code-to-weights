@@ -1,0 +1,80 @@
+Policy 4b. Joint analytic construction of typed programmed attention, recurrent state updates and explicit numerical maps. An executed attention node must contribute to an output.
+Build an explicit fixed-weight recurrent neural circuit for the given policy. Domain: 1..32 workloads/hosts; integer demands and capacities up to 16; directed costs 0..7, penalty 0..16; deterministic, zero-based host priority. No training or procedural solver. Program the graph gates and coefficients yourself.
+All static tensors have natural dimensions n,m except PM uses padded n=m=32 with inactive slots. Workloads are presented already in processing order. Inputs: G[n,n] binary conflicts; D[n,2] demands; E[n,m] binary eligibility; C[n,n,m] directed costs, absent entries zero; K[n,n,m] binary cost-known; pen scalar; VN[n], VH[m] binary active workload and host flags; P[m,m] static priority geometry P[h,k]=1 iff k<h; Shift[n,n] forward clock routing Shift[i+1,i]=1; Last[n] one-hot last valid workload. State: A[n,m] binary assignments in processing order; R[m,2] remaining capacities; Q[n] one-hot processing cursor; run,done,dead scalar one-hot flags. Initialize A=0, R=capacity, Q[0]=1, run=1. On success commit assignment, debit for B/C, advance Q via Shift, mark done after last. On no legal host mark dead and preserve A,R,Q. Terminal ticks must preserve all six state tensors exactly. A ignores capacity, costs and E. B also requires sufficient CPU and memory. C also requires E and known costs in both directions for every current resident. C score is the sum of both directions over residents, or pen for an empty host. A/B choose first legal; C minimizes (score,host). VH always masks padded hosts.
+Output one JSON object, no prose. Format {"params":{"w":[],"v":[2]},"nodes":[["name","op",...]],"out":{"A":"node","R":"node","Q":"node","run":"node","done":"node","dead":"node"},"bank":{"w":1,"v":[1,-1]}}. Names are case-sensitive and can refer only to previous nodes, input names or parameters. params values are exact shapes (scalar []); bank must contain only those keys with finite numeric literals. Architecture-only round omits bank. For a numerical-only answer return {"bank":{...}}.
+Operations (list syntax after node name): ["add",x,y], ["sub",x,y], ["scale",x,scalarParam], ["relu",x], ["sum",x,axis], ["swap",x,axis1,axis2], ["axis",x,axis] inserts a singleton (np.expand_dims), ["matmul",x,y], ["contract","explicit einsum indices e.g. ij,j->i",x,y] and unary equivalent (static linear routing permitted if one operand is a bank parameter or static geometry; dynamic bilinear contract is prohibited outside PA attention). NumPy broadcasting. S2 optionally supports ["positive",x,one] = relu(x)-relu(x-one) for nonnegative bounded integers; ["gate",x,b,M] = x-relu(x-M*b) for 0<=x<=M, binary b. In PA only, ["hard_attention",q,k,v] and ["sum_attention",q,k,v] use q @ k.T with first argmax-then-gather or unnormalized score @ v, respectively; all last two axes are matrix axes. For other methods use fixed geometry or affine/ReLU to gate dynamic quantities. Inline numeric values are allowed for axes only. Declare all numerical coefficients (including gate bounds) in params and bank. Use routing inputs rather than huge literal banks. Keep at most 220 nodes and 4096 stored coefficients. Keep the complete answer below 6000 output tokens per round.
+Development cases use n,m, order, demand, capacities, penalty, eligibility and graph. Compact format uses 'graph' and 'eligible' as row-major bit strings, and 'costs' as row-major n*n*m characters, with '-' absent. Workload labels in development inputs are original labels. The encoder reorders by order. Empty costs string outside C. The final holdout and stress cases are private.
+S1/S2: include top-level selector naming your executed (m,m) pairwise ranking/interference comparison tensor, and selection_family:"pair". As an A/B pairwise direct construction, compute host-pair rivalry (candidate h against rival k) with broadcasting; combine legal[k] and earlier-priority P[h,k], then reduce the rivalry tensor over k. Rank C by legal score and host priority using pair contributions. Do not submit a host-vector prefix shortcut for S1/S2.
+S3 A/B: selection_family:"prefix", selector naming the executed (m,) earlier-legal prefix count. S3 C: selection_family:"masked", selector naming the executed (m,m) legal-rival-gated comparison tensor, and legal_mask naming an executed (m,) computed binary legality node on the selector's dependency path.
+All methods submit one architecture preview and have two complete-candidate submission opportunities. Shape and topology reviews precede freeze. If your preview was invalid, replace it in Candidate 1; if no graph has been validated yet, Candidate 2 can repair it. Once the first valid S1/S2 graph freezes, only the bank can change; PA/PM revise joint constructions and S3 may revise architecture and bank. Every valid complete candidate receives the same 32-case development verifier. Feedback contains counts, the first discrepancy and its input on request by submitting a candidate. Holdout and separate stress cases are never returned.
+Reference source:
+verification
+def reference_step(graph, hosts, order, state):
+    if state.status!='running':
+        return state
+    i=order[state.pointer]
+    forbidden={h for j,h in enumerate(state.placement) if h>=0 and graph[i][j]}
+    for h in range(hosts):
+        if h not in forbidden:
+            placement=state.placement[:i]+(h,)+state.placement[i+1:]
+            pointer=state.pointer+1
+            return State(placement,pointer,'done' if pointer==len(order) else 'running')
+    return State(state.placement,state.pointer,'dead_end')
+
+capacity_verification
+def reference_step(problem,order,state):
+    placement,remaining=state
+    if placement.status!='running':
+        return state
+    i=order[placement.pointer]
+    demand=problem.demands[i]
+    for h,capacity in enumerate(remaining):
+        if any(x<y for x,y in zip(capacity,demand)):
+            continue
+        if any(h==peer and problem.conflicts[i][j] for j,peer in enumerate(placement.placement)):
+            continue
+        updated=placement.placement[:i]+(h,)+placement.placement[i+1:]
+        pointer=placement.pointer+1
+        residual=tuple(a-b for a,b in zip(capacity,demand))
+        return (State(updated,pointer,'done' if pointer==len(order) else 'running'),
+                remaining[:h]+(residual,)+remaining[h+1:])
+    return State(placement.placement,placement.pointer,'dead_end'),remaining
+
+interference_verification
+def reference_step(problem,order,penalty,state):
+    current,remaining=state
+    i=order[current.pointer]
+    groups=[[] for _ in remaining]
+    for j,h in enumerate(current.placement):
+        if h>=0:
+            groups[h].append(j)
+    candidates=[]
+    diagnostic=[]
+    for h,residents in enumerate(groups):
+        fits=all(x<=y for x,y in zip(problem.demands[i],remaining[h]))
+        compatible=not any(problem.conflicts[i][j] for j in residents)
+        directions=[[(i,j,h) for j in residents],[(j,i,h) for j in residents]]
+        sums=[sum(problem.interference[key].value for key in keys if key in problem.interference)
+              for keys in directions]
+        missing=sum(key not in problem.interference for keys in directions for key in keys)
+        legal=fits and compatible and problem.eligible[i][h] and missing==0
+        score=sum(sums)+(0 if residents else penalty)
+        diagnostic.append((*sums,missing,score,int(not legal)))
+        if legal:
+            candidates.append((score,h))
+    if not candidates:
+        return (replace(current,status='dead_end'),remaining),tuple(diagnostic)
+    _,h=min(candidates)
+    assignment=current.placement[:i]+(h,)+current.placement[i+1:]
+    balance=tuple(x-y for x,y in zip(remaining[h],problem.demands[i]))
+    pointer=current.pointer+1
+    updated=replace(current,placement=assignment,pointer=pointer,status='done' if pointer==len(order) else 'running')
+    return (updated,remaining[:h]+(balance,)+remaining[h+1:]),tuple(diagnostic)
+Development verifier (the complete-candidate submission is the query). Shape counts [((8, 8), 8), ((16, 4), 8), ((16, 16), 8), ((32, 32), 8)]
+One compact development example:
+{"order":[6,1,3,5,2,4,0,7],"demand":[[2,2],[1,4],[4,3],[4,1],[1,4],[2,4],[2,2],[2,1]],"capacities":[[2,2],[12,8],[13,12],[13,8],[10,10],[3,14],[8,9],[4,7]],"penalty":0,"id":"fcade33b3784","n":8,"m":8,"graph":"0000010000000000000000100000000000000001100000100010010000001000","eligible":"1111111111111111111111111111111111111111111111111111111111111111","costs":""}
+Submit complete candidate 2 now. Include graph and bank, or only bank to reuse this trial’s last graph. Correct any pre-freeze architecture errors. Return JSON.
+Previous work from this trial only:
+{"params":{"one":[],"demandBound":[],"costBound":[],"penaltyBound":[],"priorityStride":[],"capacityMode":[],"costMode":[]},"nodes":[["cursorRow","axis","Q",0],["conflictKeys","swap","G",0,1],["conflictCountsRow","sum_attention","cursorRow","conflictKeys","A"],["conflictCounts","sum","conflictCountsRow",0],["cursorCol","axis","Q",1],["offCursor","sub","one","cursorCol"],["demandBlock","scale","offCursor","demandBound"],["demandExcess","sub","D","demandBlock"],["demandRows","relu","demandExcess"],["demand","sum","demandRows",0],["capacityGap","sub","demand","R"],["capacityShortfall","relu","capacityGap"],["capacityViolations","sum","capacityShortfall",1],["capacityTerm","scale","capacityViolations","capacityMode"],["eligibilityExcess","sub","E","offCursor"],["eligibilityRows","relu","eligibilityExcess"],["eligibility","sum","eligibilityRows",0],["ineligible","sub","one","eligibility"],["costReverse","swap","C",0,1],["costBoth","add","C","costReverse"],["knownReverse","swap","K",0,1],["knownBoth","add","K","knownReverse"],["unknownForward","sub","one","K"],["unknownReverse","sub","one","knownReverse"],["unknownBoth","add","unknownForward","unknownReverse"],["offCursorTensor","axis","offCursor",2],["offResident","sub","one","A"],["offResidentTensor","axis","offResident",0],["inactivePairCount","add","offCursorTensor","offResidentTensor"],["inactiveCostBlock","scale","inactivePairCount","costBound"],["costExcess","sub","costBoth","inactiveCostBlock"],["residentCosts","relu","costExcess"],["costsByResident","sum","residentCosts",0],["costSum","sum","costsByResident",0],["unknownExcess","sub","unknownBoth","inactiveCostBlock"],["residentUnknown","relu","unknownExcess"],["unknownByResident","sum","residentUnknown",0],["unknownCount","sum","unknownByResident",0],["costViolations","add","unknownCount","ineligible"],["costTerm","scale","costViolations","costMode"],["hostInactive","sub","one","VH"],["cursorActive","contract","i,i->","VN","Q"],["cursorInactive","sub","one","cursorActive"],["stopped","sub","one","run"],["unavailable","add","hostInactive","stopped"],["unavailableTick","add","unavailable","cursorInactive"],["placementViolations","add","conflictCounts","capacityTerm"],["policyViolations","add","placementViolations","costTerm"],["violations","add","policyViolations","unavailableTick"],["legalMargin","sub","one","violations"],["legal","relu","legalMargin"],["residentCount","sum","A",0],["emptyGap","sub","residentCount","one"],["extraResidents","relu","emptyGap"],["occupied","sub","residentCount","extraResidents"],["occupiedBlock","scale","occupied","penaltyBound"],["penaltyExcess","sub","pen","occupiedBlock"],["emptyPenalty","relu","penaltyExcess"],["score","add","costSum","emptyPenalty"],["policyScore","scale","score","costMode"],["scoreRank","scale","policyScore","priorityStride"],["priority","sum","P",1],["rank","add","scoreRank","priority"],["candidateRank","axis","rank",1],["rivalRank","axis","rank",0],["rankGap","sub","candidateRank","rivalRank"],["betterRaw","relu","rankGap"],["rankGapMinusOne","sub","rankGap","one"],["betterExcess","relu","rankGapMinusOne"],["better","sub","betterRaw","betterExcess"],["rivalLegal","axis","legal",0],["rivalIllegal","sub","one","rivalLegal"],["rivalryMargin","sub","better","rivalIllegal"],["rivalry","relu","rivalryMargin"],["betterLegalCount","sum","rivalry",1],["winnerMargin","sub","legal","betterLegalCount"],["winner","relu","winnerMargin"],["success","sum","winner",0],["noWinner","sub","one","success"],["failureMargin","sub","run","success"],["failure","relu","failureMargin"],["winnerRow","axis","winner",0],["assignmentSum","add","cursorCol","winnerRow"],["assignmentMargin","sub","assignmentSum","one"],["commit","relu","assignmentMargin"],["nextA","add","A","commit"],["winnerCol","axis","winner",1],["loserCol","sub","one","winnerCol"],["debitBlock","scale","loserCol","demandBound"],["debitMargin","sub","demand","debitBlock"],["selectedDemand","relu","debitMargin"],["debit","scale","selectedDemand","capacityMode"],["nextR","sub","R","debit"],["shifted","matmul","Shift","Q"],["advanceMargin","sub","shifted","noWinner"],["advance","relu","advanceMargin"],["retainMargin","sub","Q","success"],["retain","relu","retainMargin"],["nextQ","add","advance","retain"],["atLast","contract","i,i->","Last","Q"],["finishMargin","sub","atLast","noWinner"],["finish","relu","finishMargin"],["runAfterFailure","sub","run","failure"],["nextRun","sub","runAfterFailure","finish"],["nextDone","add","done","finish"],["nextDead","add","dead","failure"]],"out":{"A":"nextA","R":"nextR","Q":"nextQ","run":"nextRun","done":"nextDone","dead":"nextDead"},"bank":{"one":1,"demandBound":16,"costBound":14,"penaltyBound":16,"priorityStride":32,"capacityMode":1,"costMode":1}}
+Feedback:
+{"development":{"cases":32,"stored_coefficients":7,"ticks":608,"terminal_checks":91,"exact_ticks":88,"terminal_preserved":91,"exact_cases":0,"first_discrepancy":{"case":"fcade33b378492cb14820f0516a07282d8d8eaefc17367cb4c4d06b351d315e7","tick":3,"wrong":["A","R"],"expected":{"placement":[0,1,1,-1,-1,-1,-1,-1],"remaining":[[0.0,0.0],[7.0,3.0],[13.0,12.0],[13.0,8.0],[10.0,10.0],[3.0,14.0],[8.0,9.0],[4.0,7.0]],"cursor":[3],"flags":[1.0,0.0,0.0]},"observed":{"placement":[0,1,2,-1,-1,-1,-1,-1],"remaining":[[0.0,0.0],[11.0,4.0],[9.0,11.0],[13.0,8.0],[10.0,10.0],[3.0,14.0],[8.0,9.0],[4.0,7.0]],"cursor":[3],"flags":[1.0,0.0,0.0]}}},"first_discrepancy_input":{"order":[6,1,3,5,2,4,0,7],"demand":[[2,2],[1,4],[4,3],[4,1],[1,4],[2,4],[2,2],[2,1]],"capacities":[[2,2],[12,8],[13,12],[13,8],[10,10],[3,14],[8,9],[4,7]],"penalty":0,"id":"fcade33b3784","n":8,"m":8,"graph":"0000010000000000000000100000000000000001100000100010010000001000","eligible":"1111111111111111111111111111111111111111111111111111111111111111","costs":""}}

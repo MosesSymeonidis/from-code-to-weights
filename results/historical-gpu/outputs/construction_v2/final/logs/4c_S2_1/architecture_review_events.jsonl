@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2307b-9660-7962-a813-44612fd73c49"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"params\": {\"one\": [], \"two\": [], \"bound\": []},\n  \"nodes\": [\n    [\"cursorColumn\", \"axis\", \"Q\", 1],\n    [\"cursorCube\", \"axis\", \"cursorColumn\", 2],\n    [\"activeCursor\", \"relu\", \"activeCursorOffset\"],\n    [\"currentActive\", \"sum\", \"activeCursor\", 0]\n  ],\n  \"out\": {\"A\": \"A\", \"R\": \"R\", \"Q\": \"Q\", \"run\": \"run\", \"done\": \"done\", \"dead\": \"dead\"},\n  \"selector\": \"rivalry\",\n  \"selection_family\": \"pair\"\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":17971,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":488,"reasoning_output_tokens":342}}

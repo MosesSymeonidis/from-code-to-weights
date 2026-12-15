@@ -1,0 +1,474 @@
+[
+  {
+    "algorithm": "A",
+    "batch": 32,
+    "method": "python",
+    "medians": {
+      "end_to_end_ns": 12453720.0,
+      "resident_ns": 10474010.0,
+      "incremental_cuda_bytes": null,
+      "pack_ns": 2149356.0,
+      "transfer_ns": null,
+      "prepared_ns": 10172008.0,
+      "readout_ns": 36359.0
+    },
+    "e2e_speedup": [
+      0.3537671885836709,
+      0.34592868627088497,
+      0.36919474644715555
+    ],
+    "resident_speedup": [
+      1.1287724625218019,
+      0.9657880149818278,
+      1.1470979889463409
+    ]
+  },
+  {
+    "algorithm": "A",
+    "batch": 32,
+    "method": "c",
+    "medians": {
+      "end_to_end_ns": 37630580.0,
+      "resident_ns": 2328887.0,
+      "incremental_cuda_bytes": null,
+      "pack_ns": 34871647.0,
+      "transfer_ns": null,
+      "prepared_ns": 2317045.0,
+      "readout_ns": 295677.0
+    },
+    "e2e_speedup": [
+      1.0813517020164185,
+      1.0283361965346178,
+      1.1290656568550577
+    ],
+    "resident_speedup": [
+      0.24668188331351296,
+      0.2177950817915277,
+      0.25753717157844563
+    ]
+  },
+  {
+    "algorithm": "A",
+    "batch": 32,
+    "method": "plain-inductor",
+    "medians": {
+      "end_to_end_ns": 26380340.0,
+      "resident_ns": 7919612.0,
+      "incremental_cuda_bytes": 233984.0,
+      "pack_ns": 17787534.0,
+      "transfer_ns": 147082.0,
+      "prepared_ns": 7917901.0,
+      "readout_ns": 563389.0
+    },
+    "e2e_speedup": [
+      0.7587456595729256,
+      0.7433649216328493,
+      0.7654607455436717
+    ],
+    "resident_speedup": [
+      0.8515351431375964,
+      0.8389002707386678,
+      0.8893520152875375
+    ]
+  },
+  {
+    "algorithm": "A",
+    "batch": 32,
+    "method": "frozen-inductor",
+    "medians": {
+      "end_to_end_ns": 39579009.0,
+      "resident_ns": 16618928.0,
+      "incremental_cuda_bytes": 5859328.0,
+      "pack_ns": 19412626.0,
+      "transfer_ns": 1615405.0,
+      "prepared_ns": 16913903.0,
+      "readout_ns": 1261518.0
+    },
+    "e2e_speedup": [
+      1.1285974245091215,
+      1.10274026389803,
+      1.1611466509200965
+    ],
+    "resident_speedup": [
+      1.8022999543195795,
+      1.784329718330577,
+      1.8296325906066722
+    ]
+  },
+  {
+    "algorithm": "A",
+    "batch": 32,
+    "method": "s3-opt-inductor",
+    "medians": {
+      "end_to_end_ns": 35431250.0,
+      "resident_ns": 9277386.0,
+      "incremental_cuda_bytes": 1783808.0,
+      "pack_ns": 25062942.0,
+      "transfer_ns": 126803.0,
+      "prepared_ns": 9393333.0,
+      "readout_ns": 486480.0
+    },
+    "e2e_speedup": null,
+    "resident_speedup": null
+  },
+  {
+    "algorithm": "B",
+    "batch": 32,
+    "method": "python",
+    "medians": {
+      "end_to_end_ns": 23537189.0,
+      "resident_ns": 11146516.0,
+      "incremental_cuda_bytes": null,
+      "pack_ns": 12389996.0,
+      "transfer_ns": null,
+      "prepared_ns": 11086797.0,
+      "readout_ns": 37210.0
+    },
+    "e2e_speedup": [
+      1.1094968876043085,
+      1.0127757942851425,
+      1.3036295843445724
+    ],
+    "resident_speedup": [
+      1.039974452631565,
+      0.9709271516159973,
+      1.453637452320145
+    ]
+  },
+  {
+    "algorithm": "B",
+    "batch": 32,
+    "method": "c",
+    "medians": {
+      "end_to_end_ns": 20366737.0,
+      "resident_ns": 340439.0,
+      "incremental_cuda_bytes": null,
+      "pack_ns": 17591016.0,
+      "transfer_ns": null,
+      "prepared_ns": 301247.0,
+      "readout_ns": 2445998.0
+    },
+    "e2e_speedup": [
+      0.9903921688420978,
+      0.8901701443573206,
+      1.003834343423156
+    ],
+    "resident_speedup": [
+      0.03253916427895878,
+      0.02942578568332576,
+      0.038279070124467
+    ]
+  },
+  {
+    "algorithm": "B",
+    "batch": 32,
+    "method": "plain-inductor",
+    "medians": {
+      "end_to_end_ns": 28133805.0,
+      "resident_ns": 9374124.0,
+      "incremental_cuda_bytes": 268800.0,
+      "pack_ns": 17979683.0,
+      "transfer_ns": 151733.0,
+      "prepared_ns": 9510709.0,
+      "readout_ns": 530098.0
+    },
+    "e2e_speedup": [
+      1.34700370126829,
+      1.303039823114427,
+      1.362191698512921
+    ],
+    "resident_speedup": [
+      0.9221727574450151,
+      0.8819704522067121,
+      0.9262941445144417
+    ]
+  },
+  {
+    "algorithm": "B",
+    "batch": 32,
+    "method": "frozen-inductor",
+    "medians": {
+      "end_to_end_ns": 39655613.0,
+      "resident_ns": 16493693.0,
+      "incremental_cuda_bytes": 5859328.0,
+      "pack_ns": 19723346.0,
+      "transfer_ns": 1640584.0,
+      "prepared_ns": 16787768.0,
+      "readout_ns": 1324334.0
+    },
+    "e2e_speedup": [
+      1.8780587466507797,
+      1.8338665294061314,
+      2.117188101522249
+    ],
+    "resident_speedup": [
+      1.6406719256376412,
+      1.599552115337109,
+      1.661304443382146
+    ]
+  },
+  {
+    "algorithm": "B",
+    "batch": 32,
+    "method": "s3-opt-inductor",
+    "medians": {
+      "end_to_end_ns": 20614719.0,
+      "resident_ns": 10165258.0,
+      "incremental_cuda_bytes": 661504.0,
+      "pack_ns": 9906004.0,
+      "transfer_ns": 147561.0,
+      "prepared_ns": 10111548.0,
+      "readout_ns": 509522.0
+    },
+    "e2e_speedup": null,
+    "resident_speedup": null
+  },
+  {
+    "algorithm": "C",
+    "batch": 32,
+    "method": "python",
+    "medians": {
+      "end_to_end_ns": 225736482.0,
+      "resident_ns": 213295150.0,
+      "incremental_cuda_bytes": null,
+      "pack_ns": 12986461.0,
+      "transfer_ns": null,
+      "prepared_ns": 213026711.0,
+      "readout_ns": 54006.0
+    },
+    "e2e_speedup": [
+      4.512579486126451,
+      3.89470732775096,
+      4.863051978948028
+    ],
+    "resident_speedup": [
+      14.430657207554757,
+      11.387772067384931,
+      15.986979650528454
+    ]
+  },
+  {
+    "algorithm": "C",
+    "batch": 32,
+    "method": "c",
+    "medians": {
+      "end_to_end_ns": 21628455.0,
+      "resident_ns": 809758.0,
+      "incremental_cuda_bytes": null,
+      "pack_ns": 18425439.0,
+      "transfer_ns": null,
+      "prepared_ns": 627231.0,
+      "readout_ns": 2561745.0
+    },
+    "e2e_speedup": [
+      0.4178866851595273,
+      0.4001446343711655,
+      0.4329524599542176
+    ],
+    "resident_speedup": [
+      0.05434980754418215,
+      0.04487016917105574,
+      0.059862494730348714
+    ]
+  },
+  {
+    "algorithm": "C",
+    "batch": 32,
+    "method": "compact-inductor",
+    "medians": {
+      "end_to_end_ns": 47763380.0,
+      "resident_ns": 10498108.0,
+      "incremental_cuda_bytes": 2497536.0,
+      "pack_ns": 35558148.0,
+      "transfer_ns": 859980.0,
+      "prepared_ns": 10734947.0,
+      "readout_ns": 564064.0
+    },
+    "e2e_speedup": [
+      0.9149095427464945,
+      0.8967702132136686,
+      0.9543272617174045
+    ],
+    "resident_speedup": [
+      0.7143032544214503,
+      0.6859064683036824,
+      0.7263815043880708
+    ]
+  },
+  {
+    "algorithm": "C",
+    "batch": 32,
+    "method": "dense-gather-inductor",
+    "medians": {
+      "end_to_end_ns": 138086912.0,
+      "resident_ns": 10117207.0,
+      "incremental_cuda_bytes": 33954816.0,
+      "pack_ns": 119167384.0,
+      "transfer_ns": 7167649.0,
+      "prepared_ns": 10467392.0,
+      "readout_ns": 670677.0
+    },
+    "e2e_speedup": [
+      2.6493480221020693,
+      2.3736222272060807,
+      2.896248115684187
+    ],
+    "resident_speedup": [
+      0.686085760771404,
+      0.6661907735577492,
+      0.6928106056070705
+    ]
+  },
+  {
+    "algorithm": "C",
+    "batch": 32,
+    "method": "frozen-inductor",
+    "medians": {
+      "end_to_end_ns": 244542935.0,
+      "resident_ns": 14074264.0,
+      "incremental_cuda_bytes": 137980416.0,
+      "pack_ns": 197320788.0,
+      "transfer_ns": 28284033.0,
+      "prepared_ns": 14765515.0,
+      "readout_ns": 1648355.0
+    },
+    "e2e_speedup": [
+      4.7311332057433635,
+      4.448132122324138,
+      4.886298216755304
+    ],
+    "resident_speedup": [
+      0.9559600365983295,
+      0.9376605250334655,
+      0.9739548688254154
+    ]
+  },
+  {
+    "algorithm": "C",
+    "batch": 32,
+    "method": "s3-opt-inductor",
+    "medians": {
+      "end_to_end_ns": 51247349.0,
+      "resident_ns": 14845081.0,
+      "incremental_cuda_bytes": 2234880.0,
+      "pack_ns": 35112256.0,
+      "transfer_ns": 656178.0,
+      "prepared_ns": 15070697.0,
+      "readout_ns": 548649.0
+    },
+    "e2e_speedup": null,
+    "resident_speedup": null
+  },
+  {
+    "algorithm": "B",
+    "batch": 128,
+    "method": "python",
+    "medians": {
+      "end_to_end_ns": 96108539.0,
+      "resident_ns": 43634631.0,
+      "incremental_cuda_bytes": null,
+      "pack_ns": 51882049.0,
+      "transfer_ns": null,
+      "prepared_ns": 43363424.0,
+      "readout_ns": 184570.0
+    },
+    "e2e_speedup": [
+      1.7413640140813644,
+      1.6535782069291542,
+      1.915054996062269
+    ],
+    "resident_speedup": [
+      4.083223078319973,
+      3.1736865370990253,
+      5.1658575521124614
+    ]
+  },
+  {
+    "algorithm": "B",
+    "batch": 128,
+    "method": "c",
+    "medians": {
+      "end_to_end_ns": 82198261.0,
+      "resident_ns": 1302502.0,
+      "incremental_cuda_bytes": null,
+      "pack_ns": 71145746.0,
+      "transfer_ns": null,
+      "prepared_ns": 1229388.0,
+      "readout_ns": 10037746.0
+    },
+    "e2e_speedup": [
+      1.5713652187533889,
+      1.4279597983134078,
+      1.5930002735103332
+    ],
+    "resident_speedup": [
+      0.12807202532226322,
+      0.11391082712356408,
+      0.15457849461825146
+    ]
+  },
+  {
+    "algorithm": "B",
+    "batch": 128,
+    "method": "plain-inductor",
+    "medians": {
+      "end_to_end_ns": 83831217.0,
+      "resident_ns": 9503131.0,
+      "incremental_cuda_bytes": 1063424.0,
+      "pack_ns": 71466188.0,
+      "transfer_ns": 319913.0,
+      "prepared_ns": 9702497.0,
+      "readout_ns": 2120215.0
+    },
+    "e2e_speedup": [
+      1.5986243923108159,
+      1.523185686699794,
+      1.6628796300562585
+    ],
+    "resident_speedup": [
+      0.9256849864902696,
+      0.9083076128179541,
+      0.9549613269775686
+    ]
+  },
+  {
+    "algorithm": "B",
+    "batch": 128,
+    "method": "frozen-inductor",
+    "medians": {
+      "end_to_end_ns": 106685830.0,
+      "resident_ns": 16610259.0,
+      "incremental_cuda_bytes": 23431168.0,
+      "pack_ns": 79735324.0,
+      "transfer_ns": 5408678.0,
+      "prepared_ns": 16943555.0,
+      "readout_ns": 4445111.0
+    },
+    "e2e_speedup": [
+      2.016468214210551,
+      1.9458450964121923,
+      2.0549271769908306
+    ],
+    "resident_speedup": [
+      1.643448490931717,
+      1.5979849693728247,
+      1.656707125360104
+    ]
+  },
+  {
+    "algorithm": "B",
+    "batch": 128,
+    "method": "s3-opt-inductor",
+    "medians": {
+      "end_to_end_ns": 52279736.0,
+      "resident_ns": 10231110.0,
+      "incremental_cuda_bytes": 2635264.0,
+      "pack_ns": 39617563.0,
+      "transfer_ns": 307147.0,
+      "prepared_ns": 10421662.0,
+      "readout_ns": 2199869.0
+    },
+    "e2e_speedup": null,
+    "resident_speedup": null
+  }
+]

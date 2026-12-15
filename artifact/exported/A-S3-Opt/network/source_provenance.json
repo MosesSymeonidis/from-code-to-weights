@@ -1,0 +1,25 @@
+{
+  "registry": {
+    "algorithm": "A",
+    "method": "S3-Opt",
+    "checkpoint": "codex_pilots/A",
+    "architecture": "batched transition with integer commit",
+    "implementation": "representation_aware_synthesis/batched_pilots.py",
+    "implementation_sha256": "ca39a6539a2dbb17d31b26e7ab439c70a2a892c6b53a7efa9e72851b14e9da4f",
+    "record_file": "representation_aware_synthesis/codex_pilots/A/coefficients_response.json",
+    "record_sha256": "3db9edd547110b52a020cd78f7b1007ee4ab4c13388a6d238bb87c2c8f45b99f",
+    "original_source": "representation_aware_synthesis/codex_pilots/A/coefficients_response.json",
+    "architecture_response": "representation_aware_synthesis/codex_pilots/A/architecture_response.md",
+    "coefficient_pointer": "",
+    "refinement": null,
+    "example": "circuits/example-opt-A.json",
+    "domain_document": "CIRCUITS.md",
+    "architecture_export": "circuits/architecture/representation_aware_synthesis_batched_pilots.json",
+    "static_call_graph": "circuits/architecture/representation_aware_synthesis_batched_pilots.dot"
+  },
+  "derived_source_files": {
+    "representation_aware_synthesis/batched_pilots.py": "ca39a6539a2dbb17d31b26e7ab439c70a2a892c6b53a7efa9e72851b14e9da4f",
+    "representation_aware_synthesis/pilot_backend.py": "032a3f11b9adf3fe8fbff7d17306e71563dc366b51a0cd0cd04c07c28b336933",
+    "representation_aware_synthesis/codex_pilots/C/refinement_patch.json": "d4c423375c1c4735843e2f18f684ec536084a397dfc8486bb598ecd483e36bad"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "construction_trials": 75,
+  "construction_outcomes": {
+    "success": 71,
+    "holdout_failed": 4
+  },
+  "historical_s3_successes": 15,
+  "numerical_arms": {
+    "F1": 5,
+    "F2": 5,
+    "F3": 45
+  },
+  "balanced_cases": 900,
+  "balanced": {
+    "numpy": {
+      "evaluations": 4500,
+      "exact_ticks": 88500
+    },
+    "cuda": {
+      "evaluations": 4500,
+      "exact_ticks": 88500
+    }
+  },
+  "distinct_batch_512_lanes": 5120,
+  "pruned_a_batch_512_raw_rows": 100
+}

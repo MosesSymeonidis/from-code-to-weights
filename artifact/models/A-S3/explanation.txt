@@ -1,0 +1,56 @@
+What this model is
+
+This is not a conventional trained neural network. It's a small, fixed-shape recurrent transition function (one "tick" of a state machine) written as a PyTorch graph and exported with torch.export to transition.pt2. It has no learned weight matrices. All the constants are tiny coefficient vectors containing only 0, 1 and -1, so the "network" works as a ReLU-based logic circuit over 0/1 tensors.
+
+I couldn't run it here because there's no torch in my sandbox. Instead I read the exported graph (models/model.json, 138 ops) and its constants directly. The verification.json and fixture files that model.py expects weren't uploaded, so the input names below are positional (arg0…arg11) and the semantic reading is my inference from the math.
+
+How model.py uses it
+
+model.py is a replay and verification harness:
+
+load_model() loads the .pt2 as a callable module.
+verify() loops over meta['ticks']. For each tick it builds the input tuple from recorded fixtures.
+From tick 1 on, it overwrites the feedback inputs (feedback_input_indices) with the previous tick's outputs. That is what makes it recurrent.
+It asserts that every output equals the recorded expected tensor with torch.equal, a bit-exact comparison, not a tolerance check.
+Interface
+
+State (fed back each tick):
+
+Input	Shape	Output
+arg8 (A)	8×8	add_22 (A′)
+arg9 (B)	8×2	add_23 (B′)
+arg10 (c)	1	relu_11 (c′)
+
+Per-tick inputs, all float32:
+
+arg11 is the tick index t (int64, shape [1]).
+arg0 (8×8), arg1 (8×2) and arg7 (8×8) are lookup tables, read as row t with index_select.
+arg6 is a fixed 8×8 matrix.
+arg2, arg3, arg4 and arg5 are also consumed, but see the dead branches below.
+
+So the model is basically an 8-node system: A is an 8×8 adjacency or relation matrix, and B is an 8×2 attribute matrix. Each tick picks which nodes "fire" and records the consequences into A and B.
+
+What one tick computes
+
+Write x0 = arg0[t], x1 = arg1[t], x7 = arg7[t].
+
+Count active parents. relu1[i,j] = relu(A[j,i] + x0[j] − 1), which is an AND of an edge and an active flag. Summing over j gives sum_1[i], the number of active predecessors of node i.
+Find roots. r = relu(1 − sum_1) is 1 for nodes with no active parent (a NOT of "has parents").
+Apply the lateral coupling. mv = W6 · r is the only real matrix-vector product.
+Compute a global gate. g = relu(sum(A) − 7) is a threshold on the total edge count. It is 1 when the count is exactly 8 and grows if it is higher.
+Decide which nodes fire. f = relu(r − W6·r − (c + g)). A node fires if it is a root, isn't suppressed by the coupling, and the flag c + g is 0.
+Write back into the state.
+A′ = A + relu(x7[i] + f[j] − 1), an outer-product AND that adds edges.
+B′ = B + relu(f[i] + x1[k] − 1), which stamps the table row x1 onto the nodes that fired.
+c′ = relu(1 − Σf − g), an "idle" flag that is 1 only if nothing fired and the edge threshold wasn't hit.
+
+The idioms are the standard ones for building logic from ReLUs: relu(a+b−1) is AND, relu(1−x) is NOT, and relu(Σ − k) is a threshold.
+
+Dead branches
+
+Several coefficient vectors (constant1, constant2, constant3, constant4, constant5) are all zeros. The terms using arg2, arg3, arg4, arg5, arg9 in the "parent" computation and the sum_2, sum_3, sum_5 paths are multiplied by 0 and contribute nothing. The graph looks like a general template with more mechanisms (extra gating and attribute-dependent terms) that this particular variant switches off through its constants. This matches the variant field in model.py's metadata. A different variant would presumably reuse the same graph with different constants.
+
+Caveats
+The exact meaning of the nodes, the "2" attribute dimension and the tables is not recoverable from the graph alone.
+The logic readings (AND, NOT, "roots") are exact only for 0/1 inputs. With other values the ops are just ReLU arithmetic.
+If you upload verification.json and the .npz fixtures, I can read the input names and, with torch available, check the replay.

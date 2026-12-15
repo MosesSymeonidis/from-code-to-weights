@@ -1,0 +1,109 @@
+batch,mode,model,implementation,status,origin,instances_per_second
+1,prepared,python,Original Python,measured,recovered,263.6457781874247
+1,prepared,attention,Programmed Attention,measured,recovered,7.566202093030919
+1,prepared,mlp,Programmed MLP,measured,recovered,58.95702893363361
+1,prepared,C1-3,S1 · C1-3,measured,recovered,114.09014422021042
+1,prepared,C-range-1,S2 · C-range-1,measured,recovered,111.7922488620667
+1,prepared,C3-1,S3 · C3-1,measured,recovered,110.85393613782337
+1,end_to_end,python,Original Python,measured,recovered,60.10443446009614
+1,end_to_end,attention,Programmed Attention,measured,recovered,6.930361852904317
+1,end_to_end,mlp,Programmed MLP,measured,recovered,36.27155409898666
+1,end_to_end,C1-3,S1 · C1-3,measured,recovered,53.691410657519505
+1,end_to_end,C-range-1,S2 · C-range-1,measured,recovered,53.35398630573904
+1,end_to_end,C3-1,S3 · C3-1,measured,recovered,53.135218317601364
+4,prepared,python,Original Python,measured,newly measured,261.23081904547695
+4,prepared,attention,Programmed Attention,measured,newly measured,29.4629971750952
+4,prepared,mlp,Programmed MLP,measured,newly measured,188.54236530450936
+4,prepared,C1-3,S1 · C1-3,measured,newly measured,450.4296535858142
+4,prepared,C-range-1,S2 · C-range-1,measured,newly measured,444.30873281038936
+4,prepared,C3-1,S3 · C3-1,measured,newly measured,437.10128849810576
+4,end_to_end,python,Original Python,measured,newly measured,49.80244800696019
+4,end_to_end,attention,Programmed Attention,measured,newly measured,22.61450651845059
+4,end_to_end,mlp,Programmed MLP,measured,newly measured,67.07347399378638
+4,end_to_end,C1-3,S1 · C1-3,measured,newly measured,82.03708080154084
+4,end_to_end,C-range-1,S2 · C-range-1,measured,newly measured,81.62139430603848
+4,end_to_end,C3-1,S3 · C3-1,measured,newly measured,81.74013967673328
+8,prepared,python,Original Python,measured,recovered,264.2062154611265
+8,prepared,attention,Programmed Attention,measured,recovered,60.276091472494954
+8,prepared,mlp,Programmed MLP,measured,recovered,386.6413667888308
+8,prepared,C1-3,S1 · C1-3,measured,recovered,902.9645001764168
+8,prepared,C-range-1,S2 · C-range-1,measured,recovered,903.7573032062824
+8,prepared,C3-1,S3 · C3-1,measured,recovered,905.2731766482747
+8,end_to_end,python,Original Python,measured,recovered,11.65881134213908
+8,end_to_end,attention,Programmed Attention,measured,recovered,37.09752197039296
+8,end_to_end,mlp,Programmed MLP,measured,recovered,78.8170067770754
+8,end_to_end,C1-3,S1 · C1-3,measured,recovered,90.02321135975897
+8,end_to_end,C-range-1,S2 · C-range-1,measured,recovered,91.87221764271118
+8,end_to_end,C3-1,S3 · C3-1,measured,recovered,90.35312502913534
+16,prepared,python,Original Python,measured,newly measured,263.0677161621669
+16,prepared,attention,Programmed Attention,measured,newly measured,116.95409548828232
+16,prepared,mlp,Programmed MLP,measured,newly measured,755.485259750706
+16,prepared,C1-3,S1 · C1-3,measured,newly measured,1797.0836477293735
+16,prepared,C-range-1,S2 · C-range-1,measured,newly measured,1772.9252812829066
+16,prepared,C3-1,S3 · C3-1,measured,newly measured,1722.8196398424009
+16,end_to_end,python,Original Python,measured,newly measured,22.44525045089422
+16,end_to_end,attention,Programmed Attention,measured,newly measured,53.94224453773921
+16,end_to_end,mlp,Programmed MLP,measured,newly measured,91.16885792156292
+16,end_to_end,C1-3,S1 · C1-3,measured,newly measured,96.91786177293493
+16,end_to_end,C-range-1,S2 · C-range-1,measured,newly measured,97.02802492584466
+16,end_to_end,C3-1,S3 · C3-1,measured,newly measured,97.04556189659344
+32,prepared,python,Original Python,measured,newly measured,259.7902145306999
+32,prepared,attention,Programmed Attention,measured,newly measured,171.7343855957097
+32,prepared,mlp,Programmed MLP,measured,newly measured,1483.6006951781958
+32,prepared,C1-3,S1 · C1-3,measured,newly measured,3502.845131225883
+32,prepared,C-range-1,S2 · C-range-1,measured,newly measured,3506.0908467581917
+32,prepared,C3-1,S3 · C3-1,measured,newly measured,3433.608286670239
+32,end_to_end,python,Original Python,measured,newly measured,25.99357428121419
+32,end_to_end,attention,Programmed Attention,measured,newly measured,62.23604526278206
+32,end_to_end,mlp,Programmed MLP,measured,newly measured,94.98062932395976
+32,end_to_end,C1-3,S1 · C1-3,measured,newly measured,97.82757364322174
+32,end_to_end,C-range-1,S2 · C-range-1,measured,newly measured,98.42736569158407
+32,end_to_end,C3-1,S3 · C3-1,measured,newly measured,98.05389913750626
+64,prepared,python,Original Python,measured,newly measured,250.8370471456539
+64,prepared,attention,Programmed Attention,measured,newly measured,221.50920025830325
+64,prepared,mlp,Programmed MLP,measured,newly measured,2956.8339663345046
+64,prepared,C1-3,S1 · C1-3,measured,newly measured,6988.4895209783535
+64,prepared,C-range-1,S2 · C-range-1,measured,newly measured,7000.283402098357
+64,prepared,C3-1,S3 · C3-1,measured,newly measured,6817.548967578081
+64,end_to_end,python,Original Python,measured,newly measured,30.260196178657985
+64,end_to_end,attention,Programmed Attention,measured,newly measured,65.99689633920703
+64,end_to_end,mlp,Programmed MLP,measured,newly measured,97.70962605999391
+64,end_to_end,C1-3,S1 · C1-3,measured,newly measured,98.46947570724647
+64,end_to_end,C-range-1,S2 · C-range-1,measured,newly measured,98.3059281929232
+64,end_to_end,C3-1,S3 · C3-1,measured,newly measured,97.85835252399336
+128,prepared,python,Original Python,measured,newly measured,247.73912548286125
+128,prepared,attention,Programmed Attention,measured,newly measured,257.4607944434747
+128,prepared,mlp,Programmed MLP,measured,newly measured,4092.5690520311964
+128,prepared,C1-3,S1 · C1-3,measured,newly measured,13764.895794899612
+128,prepared,C-range-1,S2 · C-range-1,measured,newly measured,13642.223106835127
+128,prepared,C3-1,S3 · C3-1,measured,newly measured,13460.729321243776
+128,end_to_end,python,Original Python,measured,newly measured,33.18659922561679
+128,end_to_end,attention,Programmed Attention,measured,newly measured,69.34184342085841
+128,end_to_end,mlp,Programmed MLP,measured,newly measured,98.78216340391278
+128,end_to_end,C1-3,S1 · C1-3,measured,newly measured,98.7227537038795
+128,end_to_end,C-range-1,S2 · C-range-1,measured,newly measured,97.97509040427578
+128,end_to_end,C3-1,S3 · C3-1,measured,newly measured,99.26624154673408
+256,prepared,python,Original Python,measured,newly measured,234.39214650654748
+256,prepared,attention,Programmed Attention,measured,newly measured,287.5589381108453
+256,prepared,mlp,Programmed MLP,measured,newly measured,4384.4384564509055
+256,prepared,C1-3,S1 · C1-3,measured,newly measured,27290.05102813135
+256,prepared,C-range-1,S2 · C-range-1,measured,newly measured,27755.894712350266
+256,prepared,C3-1,S3 · C3-1,measured,newly measured,26881.342185415317
+256,end_to_end,python,Original Python,measured,newly measured,29.16202867763098
+256,end_to_end,attention,Programmed Attention,measured,newly measured,71.1470806837724
+256,end_to_end,mlp,Programmed MLP,measured,newly measured,97.06733056312297
+256,end_to_end,C1-3,S1 · C1-3,measured,newly measured,97.75208365277216
+256,end_to_end,C-range-1,S2 · C-range-1,measured,newly measured,97.30847661532961
+256,end_to_end,C3-1,S3 · C3-1,measured,newly measured,98.45891805317211
+512,prepared,python,Original Python,measured,newly measured,211.20109965548556
+512,prepared,attention,Programmed Attention,measured,newly measured,298.35161154180105
+512,prepared,mlp,Programmed MLP,measured,newly measured,4524.139638312178
+512,prepared,C1-3,S1 · C1-3,measured,newly measured,53066.59079802513
+512,prepared,C-range-1,S2 · C-range-1,measured,newly measured,53116.36956253587
+512,prepared,C3-1,S3 · C3-1,measured,newly measured,52479.65875101897
+512,end_to_end,python,Original Python,measured,newly measured,30.248216106344834
+512,end_to_end,attention,Programmed Attention,measured,newly measured,70.83612398896203
+512,end_to_end,mlp,Programmed MLP,measured,newly measured,95.85928149846833
+512,end_to_end,C1-3,S1 · C1-3,measured,newly measured,97.41343392437824
+512,end_to_end,C-range-1,S2 · C-range-1,measured,newly measured,97.41563699240538
+512,end_to_end,C3-1,S3 · C3-1,measured,newly measured,97.52483988767506

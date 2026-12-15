@@ -1,0 +1,16 @@
+Relative to S3, median T4 end-to-end speedups are 1.19$\times$, 1.50$\times$, and 0.75$\times$ for Algorithms A, B, and C, respectively. Their median resident speedups are 1.71$\times$, 1.54$\times$, and 0.67$\times$. With structured interference, the median Algorithm C end-to-end speedup and incremental GPU memory reduction are 1.89$\times$ and 56.60$\times$, respectively. With arbitrary interference, the median end-to-end speedup is 0.74$\times$ and the optimized representation uses 4.20$\times$ as much incremental allocator memory as S3. Table~\ref{tab:final-wins} reports the number of wins and denominators for each conventional baseline. The common Azure S3 comparisons cover 20, 20, and 13 configurations for A, B, and C, with median end-to-end speedups of 1.03$\times$, 0.46$\times$, and 1.14$\times$ on the CPU host and 1.29$\times$, 1.64$\times$, and 1.56$\times$ on the T4 host. The hosts differ in runtime and hardware. Absolute CPU-to-T4 latency ratios use independent configuration medians. Across the entire CPU population, the end-to-end factors over S3 are 0.93$\times$, 0.84$\times$, and 0.77$\times$ for A, B and C. For the Azure trace alone on the T4, median S3 end-to-end speedups are 1.38$\times$, 1.64$\times$, and 1.89$\times$. Median allocator-memory reduction factors are 3.29$\times$, 9.25$\times$, and 56.60$\times$. Across the canonical configurations with both eager and compiled S3-Opt measurements, the T4 resident speedups from compilation are 3.12$\times$, 5.87$\times$, and 5.28$\times$ for A, B and C, respectively. Their matched denominators are 63, 52, and 62.
+
+\begin{table*}\centering
+\caption{Configurations in which S3-Opt is faster than each conventional method. Each comparator has its own matched denominator.}\label{tab:final-wins}
+\begin{tabular}{lrrrr}\toprule Comparator & E2E wins/total & E2E wins & Resident wins/total & Resident wins \\\midrule
+A Python & 0/71 & 0.0\% & 24/71 & 33.8\% \\
+A Optimized C & 11/71 & 15.5\% & 14/71 & 19.7\% \\
+A Direct & 1/68 & 1.5\% & 0/68 & 0.0\% \\
+B Python & 17/60 & 28.3\% & 21/60 & 35.0\% \\
+B Optimized C & 14/60 & 23.3\% & 2/60 & 3.3\% \\
+B Direct & 29/57 & 50.9\% & 0/57 & 0.0\% \\
+C Python & 26/73 & 35.6\% & 36/73 & 49.3\% \\
+C Optimized C & 0/73 & 0.0\% & 4/73 & 5.5\% \\
+C Direct dense & 12/67 & 17.9\% & 2/67 & 3.0\% \\
+C Direct compact & 0/18 & 0.0\% & 0/18 & 0.0\% \\
+\bottomrule\end{tabular}\end{table*}

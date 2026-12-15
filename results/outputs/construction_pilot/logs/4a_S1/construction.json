@@ -1,0 +1,48 @@
+{
+  "policy": "4a",
+  "method": "S1",
+  "rounds": [
+    {
+      "stage": "round_1",
+      "elapsed_s": 25.338,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 32004,
+        "cached_input_tokens": 15232,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 864,
+        "reasoning_output_tokens": 160
+      },
+      "thread_id": "01a22c64-8c3d-75e3-b450-3fec3e601e40",
+      "construction_stage": "architecture",
+      "development": "Architecture received; numerical bank pending."
+    },
+    {
+      "stage": "round_2",
+      "elapsed_s": 4.956,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 32539,
+        "cached_input_tokens": 13184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11,
+        "reasoning_output_tokens": 0
+      },
+      "thread_id": "01a22c64-ef3b-7ce2-9e5b-7662d66f4c2b",
+      "construction_stage": "numerical",
+      "development": {
+        "cases": 32,
+        "stored_coefficients": 1,
+        "ticks": 608,
+        "terminal_checks": 50,
+        "exact_ticks": 608,
+        "terminal_preserved": 50,
+        "exact_cases": 32,
+        "first_discrepancy": null
+      }
+    }
+  ],
+  "selected_round": 2,
+  "elapsed_s": 30.846,
+  "candidate_evaluations": 1
+}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a22c74-c48a-70e3-95b8-a40554e14205"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"params\":{\"one\":[],\"two\":[],\"cost_bound\":[],\"demand_bound\":[]},\n  \"nodes\":[\n    [\"cursor\",\"relu\",\"cursor_raw\"],\n    [\"cursor_raw\",\"sub\",\"cursor_sum\",\"one\"]\n  ],\n  \"out\":{}\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":17855,"cached_input_tokens":6528,"cache_write_input_tokens":0,"output_tokens":455,"reasoning_output_tokens":395}}

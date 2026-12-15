@@ -1,0 +1,11 @@
+candidate,domain,n,m,scenarios,decisions,correct_decisions,ticks,correct_transitions,exact_finals,exact_assignments,assignment_accuracy,violations,decision_accuracy,transition_accuracy,final_accuracy,violation_rate,absorbing_rate,evaluation_ns,categories
+C-S2-1,fresh range-transfer,6,2,14,39,39,84,84,14,14,1.0,0,1.0,1.0,1.0,0.0,1.0,25562083,{}
+C-range-1,fresh range-transfer,6,2,14,39,39,84,84,14,14,1.0,0,1.0,1.0,1.0,0.0,1.0,22866481,{}
+C-S2-1,fresh range-transfer,8,8,14,91,91,112,112,14,14,1.0,0,1.0,1.0,1.0,0.0,1.0,39727982,{}
+C-range-1,fresh range-transfer,8,8,14,91,91,112,112,14,14,1.0,0,1.0,1.0,1.0,0.0,1.0,37023088,{}
+C-S2-1,fresh range-transfer,16,16,14,174,174,224,224,14,14,1.0,0,1.0,1.0,1.0,0.0,1.0,106552300,{}
+C-range-1,fresh range-transfer,16,16,14,174,174,224,224,14,14,1.0,0,1.0,1.0,1.0,0.0,1.0,106942234,{}
+C-S2-1,fresh range-transfer,32,32,14,347,347,448,448,14,14,1.0,0,1.0,1.0,1.0,0.0,1.0,449244131,{}
+C-range-1,fresh range-transfer,32,32,14,347,347,448,448,14,14,1.0,0,1.0,1.0,1.0,0.0,1.0,448606395,{}
+C-S2-1,known barrier witness,6,2,1,6,5,6,5,0,0,0.0,0,0.8333333333333334,0.8333333333333334,0.0,0.0,1.0,2214053,"{""selection"": 1, ""state-divergence"": 1}"
+C-range-1,known barrier witness,6,2,1,6,6,6,6,1,1,1.0,0,1.0,1.0,1.0,0.0,1.0,1674758,{}

@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "dimensions": [
+    [
+      16,
+      16
+    ],
+    [
+      32,
+      32
+    ],
+    [
+      64,
+      32
+    ],
+    [
+      64,
+      64
+    ],
+    [
+      128,
+      64
+    ],
+    [
+      128,
+      128
+    ],
+    [
+      256,
+      128
+    ],
+    [
+      256,
+      256
+    ]
+  ],
+  "batches": [
+    1,
+    32,
+    128
+  ],
+  "cohorts": 5,
+  "rounds": 5,
+  "warmups": 3,
+  "bootstrap": 10000,
+  "seed": 20201201,
+  "capacity_units": 16,
+  "directional_cost_max": 7,
+  "activation_cost_max": 16,
+  "azure": {
+    "revision": "1 (20201105)",
+    "documentation": "https://github.com/Azure/AzurePublicDataset/blob/master/AzureTracesForPacking2020.md",
+    "asset": "https://github.com/Azure/AzurePublicDataset/releases/download/dataset-packing-2020/azurevmallocation_dataset2020_AzurePackingTraceV1.zip",
+    "archive_sha256": "af967499c4f2c38bb37f8fbb202768115cff6c2e522272a498a414762d85fe16",
+    "release_assets": "https://github.com/Azure/AzurePublicDataset/releases/expanded_assets/dataset-packing-2020",
+    "sqlite_sha256": "bb7e935b0bea31389b99060035f50371e384bb192baf8ed5e75b863f00b8159e",
+    "archive_bytes": 53416762,
+    "sqlite_bytes": 181116928,
+    "tables": {
+      "vm": [
+        "vmId",
+        "tenantId",
+        "vmTypeId",
+        "priority",
+        "starttime",
+        "endtime"
+      ],
+      "vmType": [
+        "id",
+        "vmTypeId",
+        "machineId",
+        "core",
+        "memory",
+        "hdd",
+        "ssd",
+        "nic"
+      ]
+    }
+  },
+  "models": [
+    {
+      "policy": "4b",
+      "family": "synth",
+      "name": "B2-1",
+      "label": "S2",
+      "arch": "pair-v2",
+      "sha256": "ad71d70927dbed561c92a0d5e22d291fa109f654137cdf30f2b6eabcb42ab73b",
+      "source": "outputs/phase10b/replication/B2-1/candidate-1.json"
+    },
+    {
+      "policy": "4b",
+      "family": "synth",
+      "name": "B3-1",
+      "label": "S3",
+      "arch": "prefix-v2",
+      "sha256": "3cf16ead00eb29265027366b7f633d58c3c850659cf459afb337939782927290",
+      "source": "outputs/phase10b/replication/B3-1/candidate-1.json"
+    },
+    {
+      "policy": "4c",
+      "family": "synth",
+      "name": "C2-1",
+      "label": "S2",
+      "arch": "pair-v2",
+      "sha256": "93df4be649716aea97fedf19d2cdd25ef86e6194efcd48540414d74026d8e7dd",
+      "source": "outputs/phase10b/replication/C2-1/candidate-1.json"
+    },
+    {
+      "policy": "4c",
+      "family": "synth",
+      "name": "C3-1",
+      "label": "S3",
+      "arch": "masked-rank-v2",
+      "sha256": "28974729dacf781d9827e06dd6ec53369b27ec2dd77f6bdd5c29b778dff059ab",
+      "source": "outputs/phase10b/replication/C3-1/candidate-1.json"
+    },
+    {
+      "policy": "4b",
+      "family": "synth",
+      "name": "B-S2-1",
+      "label": "control",
+      "arch": "pair-v2",
+      "sha256": "07e4993c2f5d53b15330883850e26c649cb3a0215930e7872e14364f68e9d734",
+      "source": "outputs/phase10/checkpoints/B-S2-1.json"
+    },
+    {
+      "policy": "4c",
+      "family": "synth",
+      "name": "C-S2-1",
+      "label": "control",
+      "arch": "pair-v2",
+      "sha256": "4f52df805d96cbf4ec127643f00692b6feb17ee28fb54e872a759cd65dbdf7a4",
+      "source": "outputs/phase10/checkpoints/C-S2-1.json"
+    }
+  ],
+  "scenario": {
+    "cohort_order": "even time strata over 14 days; disjoint contiguous arrivals; starttime then vmId",
+    "strata": [
+      "headroom",
+      "pressure",
+      "forced_failure"
+    ],
+    "offered_load_targets": [
+      0.2,
+      0.85,
+      1.15
+    ],
+    "conflict_probability": 0.025,
+    "directional_formula": "(tx[workload,host]+rx[peer,host]) mod 8"
+  }
+}

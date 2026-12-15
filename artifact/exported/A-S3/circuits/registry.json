@@ -1,0 +1,21 @@
+{
+  "A-S3": {
+    "algorithm": "A",
+    "method": "S3",
+    "checkpoint": "A-S3v2-3",
+    "original_source": "outputs/phase10/checkpoints/A-S3v2-3.json",
+    "historical_digest": "8c77beacb9b41b3b395aa9832d04975a93662c918dc18208a0e6602a8e057040",
+    "digest_kind": "file SHA-256",
+    "architecture": "prefix-v2",
+    "implementation": "outputs/phase10/circuit.py",
+    "implementation_sha256": "0e387a604ffa1ecd986af5c331bd2967e6062c832b5f61c7d257ecb51b5e5306",
+    "record_file": "outputs/phase11/checkpoints.json",
+    "record_sha256": "c96ad223554f92d24f4973f9f1d7ee47d78044559a36d323bf465d583c93b485",
+    "record_index": 15,
+    "coefficient_pointer": "/15/weights",
+    "example": "circuits/example-A.json",
+    "domain_document": "CIRCUITS.md",
+    "architecture_export": "circuits/architecture/outputs_phase10_circuit.json",
+    "static_call_graph": "circuits/architecture/outputs_phase10_circuit.dot"
+  }
+}

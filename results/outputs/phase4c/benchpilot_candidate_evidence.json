@@ -1,0 +1,723 @@
+[
+  {
+    "host": "orin",
+    "victim": "marketing-campaign",
+    "peer": "resnet50-tf/streaming",
+    "candidate_source": "datasets/second dataset/results/orin/successful experiments/mlTFStr-stm_orin.json",
+    "candidate_sha256": "78cf79e9a72d819d12a702045323c53df29ae8e7c7eea835ffbf91b866a76816",
+    "reference_source": "datasets/second dataset/results/orin/successful experiments/stm_orin.json",
+    "reference_sha256": "1c8e6b630492f855ef4bd1a3fbb0b74a74a4712feacbe2dfd478b770241abc50",
+    "candidate_run": "e854cfde343f0d8901578bd63c30bcd6aae929d8e9d50ba9087e51e85ff1fc83",
+    "reference_run": "6968d13a50d33c7b4f1e244a5569704b858e1e923ccb4b7e9b7ff499b8b26b57",
+    "candidate_instance": "mlTFStr-stm_orin_marketing-campaign_1",
+    "reference_instance": "stm_orin_marketing-campaign_0",
+    "victim_config": "cbace9b633a97eb927d55ca944803ee5e2f03174b41c045ff67babad4b623b53",
+    "same_configuration": true,
+    "distinct_trial": true,
+    "isolated_window": {
+      "service": "stm_orin_marketing-campaign_0_client",
+      "snapshot": "2026-01-21T14:36:59.249000",
+      "approximate_start": "2026-01-21T14:16:59.249000",
+      "uptime_seconds": 1200,
+      "version": "2.2.0",
+      "latency_raw": "3048.299",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 5363500
+    },
+    "colocated_window": {
+      "service": "mlTFStr-stm_orin_marketing-campaign_1_client",
+      "snapshot": "2026-01-21T16:50:56.266000",
+      "approximate_start": "2026-01-21T16:30:55.266000",
+      "uptime_seconds": 1201,
+      "version": "2.2.0",
+      "latency_raw": "4668.655",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 3235160
+    },
+    "peers": [
+      {
+        "config": "a3d81ac14f6d1585b40daac1713cd40ff58e75e7fca434a62791c6966a954639",
+        "start": "2026-01-21T16:30:15Z",
+        "end": "2026-01-21T16:52:46Z",
+        "activity": [
+          {
+            "service": "mlTFStr-stm_orin_mlperf_0_MlPerf_server",
+            "activity_samples": 0,
+            "first": null,
+            "last": null,
+            "benchmark_result": true
+          },
+          {
+            "service": "mlTFStr-stm_orin_mlperf_0_MlPerf_worker_0",
+            "activity_samples": 1682,
+            "first": "2026-01-21T16:32:20",
+            "last": "2026-01-21T16:52:46",
+            "benchmark_result": false
+          }
+        ],
+        "observed_boundary_coverage": false
+      }
+    ],
+    "admitted": false
+  },
+  {
+    "host": "raspberrypi5",
+    "victim": "marketing-campaign",
+    "peer": "database",
+    "candidate_source": "datasets/second dataset/results/rpi5/successful_experiments/mdb-stm_rpi5.json",
+    "candidate_sha256": "948ceb9dbfc88631e624451db7c97c974d196a5ca5bff829fa4bcaa79c8de622",
+    "reference_source": "datasets/second dataset/results/rpi5/successful_experiments/stm_rpi5.json",
+    "reference_sha256": "08cbc0ebe8aa683905bca54311af5b84b5fb7cc2c29463ed4f294d4cacec0937",
+    "candidate_run": "dbaf5e45329e90e2fa1867abbae10e9d96c28f0addfcc72374c0215af922410f",
+    "reference_run": "ff460c54315c5ec305fda4f1700afa280b32dd130e562ff3d127564d423a0e9f",
+    "candidate_instance": "mdb-stm_rpi5_marketing-campaign_1",
+    "reference_instance": "stm_rpi5_marketing-campaign_0",
+    "victim_config": "bc8e0ad79ff312380d8e62d57528eab238f0345e04cfd03c25984a1fadb80963",
+    "same_configuration": true,
+    "distinct_trial": true,
+    "isolated_window": {
+      "service": "stm_rpi5_marketing-campaign_0_client",
+      "snapshot": "2026-01-18T06:30:42.601000",
+      "approximate_start": "2026-01-18T06:11:04.601000",
+      "uptime_seconds": 1178,
+      "version": "2.2.0",
+      "latency_raw": "312.192",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 11308160
+    },
+    "colocated_window": {
+      "service": "mdb-stm_rpi5_marketing-campaign_1_client",
+      "snapshot": "2026-01-15T05:34:22.241000",
+      "approximate_start": "2026-01-15T05:14:21.241000",
+      "uptime_seconds": 1201,
+      "version": "2.2.0",
+      "latency_raw": "6602.207",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 9156860
+    },
+    "peers": [
+      {
+        "config": "2cf9aa2322acd12c4d1b9a6febbff3b491a651f933fd89159581a0eb5a641713",
+        "start": "2026-01-15T05:12:13Z",
+        "end": "2026-01-15T05:32:13Z",
+        "activity": [
+          {
+            "service": "mdb-stm_rpi5_database_0_db_0",
+            "activity_samples": 117,
+            "first": "2026-01-15T05:12:23",
+            "last": "2026-01-15T05:32:06",
+            "benchmark_result": false
+          }
+        ],
+        "observed_boundary_coverage": false
+      }
+    ],
+    "admitted": false
+  },
+  {
+    "host": "raspberrypi5",
+    "victim": "marketing-campaign",
+    "peer": "resnet50-ncnn",
+    "candidate_source": "datasets/second dataset/results/rpi5/successful_experiments/mlN-stm_rpi5.json",
+    "candidate_sha256": "42f99dca9ea67f36f41d09f17e1c4990e608340b8a4d6730eaa4177138c2a111",
+    "reference_source": "datasets/second dataset/results/rpi5/successful_experiments/stm_rpi5.json",
+    "reference_sha256": "08cbc0ebe8aa683905bca54311af5b84b5fb7cc2c29463ed4f294d4cacec0937",
+    "candidate_run": "11f0aafaf36a6a299374842bbe67d76e0405024b391ee278bbb31df8f102b7a2",
+    "reference_run": "ff460c54315c5ec305fda4f1700afa280b32dd130e562ff3d127564d423a0e9f",
+    "candidate_instance": "mlN-stm_rpi5_marketing-campaign_1",
+    "reference_instance": "stm_rpi5_marketing-campaign_0",
+    "victim_config": "bc8e0ad79ff312380d8e62d57528eab238f0345e04cfd03c25984a1fadb80963",
+    "same_configuration": true,
+    "distinct_trial": true,
+    "isolated_window": {
+      "service": "stm_rpi5_marketing-campaign_0_client",
+      "snapshot": "2026-01-18T06:30:42.601000",
+      "approximate_start": "2026-01-18T06:11:04.601000",
+      "uptime_seconds": 1178,
+      "version": "2.2.0",
+      "latency_raw": "312.192",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 11308160
+    },
+    "colocated_window": {
+      "service": "mlN-stm_rpi5_marketing-campaign_1_client",
+      "snapshot": "2026-01-17T08:44:57.294000",
+      "approximate_start": "2026-01-17T08:24:57.294000",
+      "uptime_seconds": 1200,
+      "version": "2.2.0",
+      "latency_raw": "408.983",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 11402660
+    },
+    "peers": [
+      {
+        "config": "9e0db92420cf7617d2304631090cd67b590113f668767cd212ee1debffac71de",
+        "start": "2026-01-17T08:23:29Z",
+        "end": "2026-01-17T08:46:59Z",
+        "activity": [
+          {
+            "service": "mlN-stm_rpi5_mlperf_0_MlPerf_worker_0",
+            "activity_samples": 0,
+            "first": null,
+            "last": null,
+            "benchmark_result": true
+          }
+        ],
+        "observed_boundary_coverage": false
+      }
+    ],
+    "admitted": false
+  },
+  {
+    "host": "raspberrypi5",
+    "victim": "marketing-campaign",
+    "peer": "resnet50-ncnn/streaming",
+    "candidate_source": "datasets/second dataset/results/rpi5/successful_experiments/mlNStr-stm_rpi5.json",
+    "candidate_sha256": "cdce08aa64a80c705a4717a4d59009691a6b3cece72735bdbd8b9f74aeef7ff3",
+    "reference_source": "datasets/second dataset/results/rpi5/successful_experiments/stm_rpi5.json",
+    "reference_sha256": "08cbc0ebe8aa683905bca54311af5b84b5fb7cc2c29463ed4f294d4cacec0937",
+    "candidate_run": "1499b8f7a8e7b34a91e6d8b4ea5f12ed00fd4d110a8185c3c3d019d6f545cf43",
+    "reference_run": "ff460c54315c5ec305fda4f1700afa280b32dd130e562ff3d127564d423a0e9f",
+    "candidate_instance": "mlNStr-stm_rpi5_marketing-campaign_1",
+    "reference_instance": "stm_rpi5_marketing-campaign_0",
+    "victim_config": "bc8e0ad79ff312380d8e62d57528eab238f0345e04cfd03c25984a1fadb80963",
+    "same_configuration": true,
+    "distinct_trial": true,
+    "isolated_window": {
+      "service": "stm_rpi5_marketing-campaign_0_client",
+      "snapshot": "2026-01-18T06:30:42.601000",
+      "approximate_start": "2026-01-18T06:11:04.601000",
+      "uptime_seconds": 1178,
+      "version": "2.2.0",
+      "latency_raw": "312.192",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 11308160
+    },
+    "colocated_window": {
+      "service": "mlNStr-stm_rpi5_marketing-campaign_1_client",
+      "snapshot": "2026-01-17T23:23:02.248000",
+      "approximate_start": "2026-01-17T23:03:01.248000",
+      "uptime_seconds": 1201,
+      "version": "2.2.0",
+      "latency_raw": "909.053",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 11312000
+    },
+    "peers": [
+      {
+        "config": "84c28e90cda3f900ab0f1a57e1e59f82882567ca049919210f223ef81e6f965e",
+        "start": "2026-01-17T23:02:18Z",
+        "end": "2026-01-17T23:25:03Z",
+        "activity": [
+          {
+            "service": "mlNStr-stm_rpi5_mlperf_0_MlPerf_server",
+            "activity_samples": 0,
+            "first": null,
+            "last": null,
+            "benchmark_result": true
+          },
+          {
+            "service": "mlNStr-stm_rpi5_mlperf_0_MlPerf_worker_0",
+            "activity_samples": 1716,
+            "first": "2026-01-17T23:02:26",
+            "last": "2026-01-17T23:25:02",
+            "benchmark_result": false
+          }
+        ],
+        "observed_boundary_coverage": true
+      }
+    ],
+    "admitted": false
+  },
+  {
+    "host": "raspberrypi5",
+    "victim": "marketing-campaign",
+    "peer": "resnet50-onnxruntime",
+    "candidate_source": "datasets/second dataset/results/rpi5/successful_experiments/mlO-stm_rpi5.json",
+    "candidate_sha256": "e8b82c4607c5ad32936c187ce739caa270899b6759b1e740177f525ced972d6e",
+    "reference_source": "datasets/second dataset/results/rpi5/successful_experiments/stm_rpi5.json",
+    "reference_sha256": "08cbc0ebe8aa683905bca54311af5b84b5fb7cc2c29463ed4f294d4cacec0937",
+    "candidate_run": "b267a65219c96d55413aa843a50d1a3d1610f3997b872e86311f130dbfa748c2",
+    "reference_run": "ff460c54315c5ec305fda4f1700afa280b32dd130e562ff3d127564d423a0e9f",
+    "candidate_instance": "mlO-stm_rpi5_marketing-campaign_1",
+    "reference_instance": "stm_rpi5_marketing-campaign_0",
+    "victim_config": "bc8e0ad79ff312380d8e62d57528eab238f0345e04cfd03c25984a1fadb80963",
+    "same_configuration": true,
+    "distinct_trial": true,
+    "isolated_window": {
+      "service": "stm_rpi5_marketing-campaign_0_client",
+      "snapshot": "2026-01-18T06:30:42.601000",
+      "approximate_start": "2026-01-18T06:11:04.601000",
+      "uptime_seconds": 1178,
+      "version": "2.2.0",
+      "latency_raw": "312.192",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 11308160
+    },
+    "colocated_window": {
+      "service": "mlO-stm_rpi5_marketing-campaign_1_client",
+      "snapshot": "2026-01-17T16:25:16.273000",
+      "approximate_start": "2026-01-17T16:05:15.273000",
+      "uptime_seconds": 1201,
+      "version": "2.2.0",
+      "latency_raw": "446.289",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 11230020
+    },
+    "peers": [
+      {
+        "config": "78ecb0e76940f247283f5bda600a940c39832df995ac920938055202d176a5ca",
+        "start": "2026-01-17T16:03:19Z",
+        "end": "2026-01-17T16:27:29Z",
+        "activity": [
+          {
+            "service": "mlO-stm_rpi5_mlperf_0_MlPerf_worker_0",
+            "activity_samples": 0,
+            "first": null,
+            "last": null,
+            "benchmark_result": true
+          }
+        ],
+        "observed_boundary_coverage": false
+      }
+    ],
+    "admitted": false
+  },
+  {
+    "host": "raspberrypi5",
+    "victim": "marketing-campaign",
+    "peer": "resnet50-tf",
+    "candidate_source": "datasets/second dataset/results/rpi5/successful_experiments/mlTF-stm_rpi5.json",
+    "candidate_sha256": "1cb2a298586e12aed7f3291bccf37708d08d84130f0ed5a8621f32194905893c",
+    "reference_source": "datasets/second dataset/results/rpi5/successful_experiments/stm_rpi5.json",
+    "reference_sha256": "08cbc0ebe8aa683905bca54311af5b84b5fb7cc2c29463ed4f294d4cacec0937",
+    "candidate_run": "852380132a8c771c4f88139e03264f83aa1de32f9922f1978f35c0cc09336564",
+    "reference_run": "ff460c54315c5ec305fda4f1700afa280b32dd130e562ff3d127564d423a0e9f",
+    "candidate_instance": "mlTF-stm_rpi5_marketing-campaign_1",
+    "reference_instance": "stm_rpi5_marketing-campaign_0",
+    "victim_config": "bc8e0ad79ff312380d8e62d57528eab238f0345e04cfd03c25984a1fadb80963",
+    "same_configuration": true,
+    "distinct_trial": true,
+    "isolated_window": {
+      "service": "stm_rpi5_marketing-campaign_0_client",
+      "snapshot": "2026-01-18T06:30:42.601000",
+      "approximate_start": "2026-01-18T06:11:04.601000",
+      "uptime_seconds": 1178,
+      "version": "2.2.0",
+      "latency_raw": "312.192",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 11308160
+    },
+    "colocated_window": {
+      "service": "mlTF-stm_rpi5_marketing-campaign_1_client",
+      "snapshot": "2026-01-17T19:53:41.345000",
+      "approximate_start": "2026-01-17T19:33:40.345000",
+      "uptime_seconds": 1201,
+      "version": "2.2.0",
+      "latency_raw": "951.036",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 11670500
+    },
+    "peers": [
+      {
+        "config": "8a629085db84a5019f2455c05190328899b9dd823452eb26c64acd4eda2418cd",
+        "start": "2026-01-17T19:32:20Z",
+        "end": "2026-01-17T19:56:21Z",
+        "activity": [
+          {
+            "service": "mlTF-stm_rpi5_mlperf_0_MlPerf_worker_0",
+            "activity_samples": 0,
+            "first": null,
+            "last": null,
+            "benchmark_result": true
+          }
+        ],
+        "observed_boundary_coverage": false
+      }
+    ],
+    "admitted": false
+  },
+  {
+    "host": "raspberrypi5",
+    "victim": "marketing-campaign",
+    "peer": "resnet50-tf/streaming",
+    "candidate_source": "datasets/second dataset/results/rpi5/successful_experiments/mlTFStr-stm_rpi5.json",
+    "candidate_sha256": "52ce4d61fc0b21715f44d482ceabecaf8be39710920145ce556615fe9801b760",
+    "reference_source": "datasets/second dataset/results/rpi5/successful_experiments/stm_rpi5.json",
+    "reference_sha256": "08cbc0ebe8aa683905bca54311af5b84b5fb7cc2c29463ed4f294d4cacec0937",
+    "candidate_run": "1a81a708aa8e623055a9acf98fe799b1578b4c26655fe27b8ecf4207995dbbf5",
+    "reference_run": "ff460c54315c5ec305fda4f1700afa280b32dd130e562ff3d127564d423a0e9f",
+    "candidate_instance": "mlTFStr-stm_rpi5_marketing-campaign_1",
+    "reference_instance": "stm_rpi5_marketing-campaign_0",
+    "victim_config": "bc8e0ad79ff312380d8e62d57528eab238f0345e04cfd03c25984a1fadb80963",
+    "same_configuration": true,
+    "distinct_trial": true,
+    "isolated_window": {
+      "service": "stm_rpi5_marketing-campaign_0_client",
+      "snapshot": "2026-01-18T06:30:42.601000",
+      "approximate_start": "2026-01-18T06:11:04.601000",
+      "uptime_seconds": 1178,
+      "version": "2.2.0",
+      "latency_raw": "312.192",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 11308160
+    },
+    "colocated_window": {
+      "service": "mlTFStr-stm_rpi5_marketing-campaign_1_client",
+      "snapshot": "2026-01-17T10:00:30.222000",
+      "approximate_start": "2026-01-17T09:40:29.222000",
+      "uptime_seconds": 1201,
+      "version": "2.2.0",
+      "latency_raw": "635.689",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 11225820
+    },
+    "peers": [
+      {
+        "config": "14c09f874ac7aee6d4ff7c4b847cb81b20c9d93e35ca2be463df9a162f96241c",
+        "start": "2026-01-17T09:39:46Z",
+        "end": "2026-01-17T10:02:42Z",
+        "activity": [
+          {
+            "service": "mlTFStr-stm_rpi5_mlperf_0_MlPerf_server",
+            "activity_samples": 0,
+            "first": null,
+            "last": null,
+            "benchmark_result": true
+          },
+          {
+            "service": "mlTFStr-stm_rpi5_mlperf_0_MlPerf_worker_0",
+            "activity_samples": 1065,
+            "first": "2026-01-17T09:41:47",
+            "last": "2026-01-17T10:02:41",
+            "benchmark_result": false
+          }
+        ],
+        "observed_boundary_coverage": false
+      }
+    ],
+    "admitted": false
+  },
+  {
+    "host": "raspberrypi5",
+    "victim": "marketing-campaign",
+    "peer": "resnet50-onnxruntime/streaming",
+    "candidate_source": "datasets/second dataset/results/rpi5/successful_experiments/mlOStr-stm_rpi5.json",
+    "candidate_sha256": "88c2f8bfe4d04f0be18ee7ce4d98aae0d2c593b9166ab9e104a063204f781235",
+    "reference_source": "datasets/second dataset/results/rpi5/successful_experiments/stm_rpi5.json",
+    "reference_sha256": "08cbc0ebe8aa683905bca54311af5b84b5fb7cc2c29463ed4f294d4cacec0937",
+    "candidate_run": "afcbd8c46aa025543262b1bc2ec167ef43723e688e351abc5ca9e30cc8cdc9f4",
+    "reference_run": "ff460c54315c5ec305fda4f1700afa280b32dd130e562ff3d127564d423a0e9f",
+    "candidate_instance": "mlOStr-stm_rpi5_marketing-campaign_1",
+    "reference_instance": "stm_rpi5_marketing-campaign_0",
+    "victim_config": "bc8e0ad79ff312380d8e62d57528eab238f0345e04cfd03c25984a1fadb80963",
+    "same_configuration": true,
+    "distinct_trial": true,
+    "isolated_window": {
+      "service": "stm_rpi5_marketing-campaign_0_client",
+      "snapshot": "2026-01-18T06:30:42.601000",
+      "approximate_start": "2026-01-18T06:11:04.601000",
+      "uptime_seconds": 1178,
+      "version": "2.2.0",
+      "latency_raw": "312.192",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 11308160
+    },
+    "colocated_window": {
+      "service": "mlOStr-stm_rpi5_marketing-campaign_1_client",
+      "snapshot": "2026-01-18T03:45:04.266000",
+      "approximate_start": "2026-01-18T03:25:04.266000",
+      "uptime_seconds": 1200,
+      "version": "2.2.0",
+      "latency_raw": "732.612",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 11322240
+    },
+    "peers": [
+      {
+        "config": "bf4c5d9afd700ba69c56589c49c615a7e9e8cce7dc2773337af857e018d90b21",
+        "start": "2026-01-18T03:24:20Z",
+        "end": "2026-01-18T03:47:05Z",
+        "activity": [
+          {
+            "service": "mlOStr-stm_rpi5_mlperf_0_MlPerf_server",
+            "activity_samples": 0,
+            "first": null,
+            "last": null,
+            "benchmark_result": true
+          },
+          {
+            "service": "mlOStr-stm_rpi5_mlperf_0_MlPerf_worker_0",
+            "activity_samples": 1409,
+            "first": "2026-01-18T03:24:27",
+            "last": "2026-01-18T03:47:04",
+            "benchmark_result": false
+          }
+        ],
+        "observed_boundary_coverage": true
+      }
+    ],
+    "admitted": false
+  },
+  {
+    "host": "xavier",
+    "victim": "marketing-campaign",
+    "peer": "database",
+    "candidate_source": "datasets/second dataset/results/xavier/successful_experiments/mdb-stm_xavier.json",
+    "candidate_sha256": "f6cda94a679b3c462d59b986a9ca3cd8336ead55f16f9f91f53c138ff1ef4a37",
+    "reference_source": "datasets/second dataset/results/xavier/successful_experiments/stm_xavier.json",
+    "reference_sha256": "d6fb9f1fabe3826333a1e232f51a3d528fe50d542c8e08dfa0b0cee540178d7a",
+    "candidate_run": "e879c3b52cfa120f9a96273067a42f665c28b1373b339644e07df63c3f1fef9f",
+    "reference_run": "075125e55057547f5dd82d836e4cda1a0a7bbe9c667fb83931d63642cfe54950",
+    "candidate_instance": "mdb-stm_xavier_marketing-campaign_1",
+    "reference_instance": "stm_xavier_marketing-campaign_0",
+    "victim_config": "098c630262fbad47a33405eb3d64235bceb000fe723e0f0eac51a5ee9c467fea",
+    "same_configuration": true,
+    "distinct_trial": true,
+    "isolated_window": {
+      "service": "stm_xavier_marketing-campaign_0_client",
+      "snapshot": "2026-01-18T22:11:02.222000",
+      "approximate_start": "2026-01-18T21:51:01.222000",
+      "uptime_seconds": 1201,
+      "version": "2.2.0",
+      "latency_raw": "778.643",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 11360240
+    },
+    "colocated_window": {
+      "service": "mdb-stm_xavier_marketing-campaign_1_client",
+      "snapshot": "2026-01-21T10:58:56.272000",
+      "approximate_start": "2026-01-21T10:38:55.272000",
+      "uptime_seconds": 1201,
+      "version": "2.2.0",
+      "latency_raw": "5659.192",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 5190660
+    },
+    "peers": [
+      {
+        "config": "c259ea0675ceaf15d2d2a083cdaa0f3bb0900820ade980c4d49f72e844b1d2b6",
+        "start": "2026-01-21T10:34:58Z",
+        "end": "2026-01-21T10:54:58Z",
+        "activity": [
+          {
+            "service": "mdb-stm_xavier_database_0_db_0",
+            "activity_samples": 120,
+            "first": "2026-01-21T10:35:06",
+            "last": "2026-01-21T10:54:56",
+            "benchmark_result": false
+          }
+        ],
+        "observed_boundary_coverage": false
+      }
+    ],
+    "admitted": false
+  },
+  {
+    "host": "xavier",
+    "victim": "marketing-campaign",
+    "peer": "resnet50-ncnn/streaming",
+    "candidate_source": "datasets/second dataset/results/xavier/successful_experiments/mlNStr-stm_xavier.json",
+    "candidate_sha256": "2c9606f80dde7067c87d21bc61019084200a774ea7bf022100f38d71f5d51cbc",
+    "reference_source": "datasets/second dataset/results/xavier/successful_experiments/stm_xavier.json",
+    "reference_sha256": "d6fb9f1fabe3826333a1e232f51a3d528fe50d542c8e08dfa0b0cee540178d7a",
+    "candidate_run": "19a72db4b27587161c3545c853f5f9580ff75292c11603f71b14f174d1397876",
+    "reference_run": "075125e55057547f5dd82d836e4cda1a0a7bbe9c667fb83931d63642cfe54950",
+    "candidate_instance": "mlNStr-stm_xavier_marketing-campaign_1",
+    "reference_instance": "stm_xavier_marketing-campaign_0",
+    "victim_config": "098c630262fbad47a33405eb3d64235bceb000fe723e0f0eac51a5ee9c467fea",
+    "same_configuration": true,
+    "distinct_trial": true,
+    "isolated_window": {
+      "service": "stm_xavier_marketing-campaign_0_client",
+      "snapshot": "2026-01-18T22:11:02.222000",
+      "approximate_start": "2026-01-18T21:51:01.222000",
+      "uptime_seconds": 1201,
+      "version": "2.2.0",
+      "latency_raw": "778.643",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 11360240
+    },
+    "colocated_window": {
+      "service": "mlNStr-stm_xavier_marketing-campaign_1_client",
+      "snapshot": "2026-01-19T14:01:39.244000",
+      "approximate_start": "2026-01-19T13:41:39.244000",
+      "uptime_seconds": 1200,
+      "version": "2.2.0",
+      "latency_raw": "3326.170",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 11327120
+    },
+    "peers": [
+      {
+        "config": "7e99ebc6859e3aca7c84039f576090f79410ae08977f9615ba3744be170bebee",
+        "start": "2026-01-19T13:40:35Z",
+        "end": "2026-01-19T14:03:40Z",
+        "activity": [
+          {
+            "service": "mlNStr-stm_xavier_mlperf_0_MlPerf_server",
+            "activity_samples": 0,
+            "first": null,
+            "last": null,
+            "benchmark_result": true
+          },
+          {
+            "service": "mlNStr-stm_xavier_mlperf_0_MlPerf_worker_0",
+            "activity_samples": 1378,
+            "first": "2026-01-19T13:41:12",
+            "last": "2026-01-19T14:03:39",
+            "benchmark_result": false
+          }
+        ],
+        "observed_boundary_coverage": true
+      }
+    ],
+    "admitted": false
+  },
+  {
+    "host": "xavier",
+    "victim": "marketing-campaign",
+    "peer": "resnet50-onnxruntime/streaming",
+    "candidate_source": "datasets/second dataset/results/xavier/successful_experiments/mlOStr-stm_xavier.json",
+    "candidate_sha256": "3deb88004261a8ce299b5ba84f1aa425771c4caa4da64c59744a2b4433df8317",
+    "reference_source": "datasets/second dataset/results/xavier/successful_experiments/stm_xavier.json",
+    "reference_sha256": "d6fb9f1fabe3826333a1e232f51a3d528fe50d542c8e08dfa0b0cee540178d7a",
+    "candidate_run": "a82a69bdaf5177ebdc266d223b95a30241780380a2831469142ee9e10a683a29",
+    "reference_run": "075125e55057547f5dd82d836e4cda1a0a7bbe9c667fb83931d63642cfe54950",
+    "candidate_instance": "mlOStr-stm_xavier_marketing-campaign_1",
+    "reference_instance": "stm_xavier_marketing-campaign_0",
+    "victim_config": "098c630262fbad47a33405eb3d64235bceb000fe723e0f0eac51a5ee9c467fea",
+    "same_configuration": true,
+    "distinct_trial": true,
+    "isolated_window": {
+      "service": "stm_xavier_marketing-campaign_0_client",
+      "snapshot": "2026-01-18T22:11:02.222000",
+      "approximate_start": "2026-01-18T21:51:01.222000",
+      "uptime_seconds": 1201,
+      "version": "2.2.0",
+      "latency_raw": "778.643",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 11360240
+    },
+    "colocated_window": {
+      "service": "mlOStr-stm_xavier_marketing-campaign_1_client",
+      "snapshot": "2026-01-22T20:27:26.283000",
+      "approximate_start": "2026-01-22T20:07:26.283000",
+      "uptime_seconds": 1200,
+      "version": "2.2.0",
+      "latency_raw": "6359.611",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 3496940
+    },
+    "peers": [
+      {
+        "config": "09ee34960c188812bda6516a6a638c200037252f7d28328e949607cdfc5be78f",
+        "start": "2026-01-22T20:06:22Z",
+        "end": "2026-01-22T20:29:07Z",
+        "activity": [
+          {
+            "service": "mlOStr-stm_xavier_mlperf_0_MlPerf_server",
+            "activity_samples": 0,
+            "first": null,
+            "last": null,
+            "benchmark_result": true
+          },
+          {
+            "service": "mlOStr-stm_xavier_mlperf_0_MlPerf_worker_0",
+            "activity_samples": 1203,
+            "first": "2026-01-22T20:06:58",
+            "last": "2026-01-22T20:29:05",
+            "benchmark_result": false
+          }
+        ],
+        "observed_boundary_coverage": true
+      }
+    ],
+    "admitted": false
+  },
+  {
+    "host": "xavier",
+    "victim": "marketing-campaign",
+    "peer": "resnet50-tf/streaming",
+    "candidate_source": "datasets/second dataset/results/xavier/successful_experiments/mlTFStr-stm_xavier.json",
+    "candidate_sha256": "f9d1012a4b5ed22661c546f7781f2b3fc18101ddca3aa15e49580391bec35c10",
+    "reference_source": "datasets/second dataset/results/xavier/successful_experiments/stm_xavier.json",
+    "reference_sha256": "d6fb9f1fabe3826333a1e232f51a3d528fe50d542c8e08dfa0b0cee540178d7a",
+    "candidate_run": "f31a114b961aa47ac0a0ee555e2d7483ebd16c253fe48a71c0ead8cc00531b58",
+    "reference_run": "075125e55057547f5dd82d836e4cda1a0a7bbe9c667fb83931d63642cfe54950",
+    "candidate_instance": "mlTFStr-stm_xavier_marketing-campaign_1",
+    "reference_instance": "stm_xavier_marketing-campaign_0",
+    "victim_config": "098c630262fbad47a33405eb3d64235bceb000fe723e0f0eac51a5ee9c467fea",
+    "same_configuration": true,
+    "distinct_trial": true,
+    "isolated_window": {
+      "service": "stm_xavier_marketing-campaign_0_client",
+      "snapshot": "2026-01-18T22:11:02.222000",
+      "approximate_start": "2026-01-18T21:51:01.222000",
+      "uptime_seconds": 1201,
+      "version": "2.2.0",
+      "latency_raw": "778.643",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 11360240
+    },
+    "colocated_window": {
+      "service": "mlTFStr-stm_xavier_marketing-campaign_1_client",
+      "snapshot": "2026-01-19T21:36:46.264000",
+      "approximate_start": "2026-01-19T21:16:45.264000",
+      "uptime_seconds": 1201,
+      "version": "2.2.0",
+      "latency_raw": "1890.435",
+      "topology": "streaming-topology",
+      "topology_version": null,
+      "acked": 11352420
+    },
+    "peers": [
+      {
+        "config": "2e2aa71989814cca4d50ad94c11267478a80d580b92c60f28886d2fb5e4572d4",
+        "start": "2026-01-19T21:15:48Z",
+        "end": "2026-01-19T21:38:47Z",
+        "activity": [
+          {
+            "service": "mlTFStr-stm_xavier_mlperf_0_MlPerf_server",
+            "activity_samples": 0,
+            "first": null,
+            "last": null,
+            "benchmark_result": true
+          },
+          {
+            "service": "mlTFStr-stm_xavier_mlperf_0_MlPerf_worker_0",
+            "activity_samples": 769,
+            "first": "2026-01-19T21:20:14",
+            "last": "2026-01-19T21:38:45",
+            "benchmark_result": false
+          }
+        ],
+        "observed_boundary_coverage": false
+      }
+    ],
+    "admitted": false
+  }
+]

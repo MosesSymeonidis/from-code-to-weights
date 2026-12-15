@@ -1,0 +1,25 @@
+B  16 B2-1   e2e=    5.131 ms  peak=    8.15 MiB
+B  16 B3-1   e2e=    5.444 ms  peak=    8.15 MiB
+B  16 c      e2e=    0.058 ms  peak=    0.00 MiB
+B  16 python e2e=    0.094 ms  peak=    0.00 MiB
+B  16 torch  e2e=    4.262 ms  peak=    8.15 MiB
+B  64 B2-1   e2e=   20.684 ms  peak=    9.71 MiB
+B  64 B3-1   e2e=   23.171 ms  peak=    9.71 MiB
+B  64 c      e2e=    2.116 ms  peak=    0.00 MiB
+B  64 python e2e=   15.966 ms  peak=    0.00 MiB
+B  64 torch  e2e=   17.340 ms  peak=    9.62 MiB
+C  16 C2-1   e2e=    5.190 ms  peak=    0.06 MiB
+C  16 C3-1   e2e=    5.219 ms  peak=    0.06 MiB
+C  16 c      e2e=    0.058 ms  peak=    0.00 MiB
+C  16 python e2e=    1.261 ms  peak=    0.00 MiB
+C  16 torch  e2e=    4.453 ms  peak=    0.03 MiB
+C  64 C2-1   e2e=   30.950 ms  peak=   33.58 MiB
+C  64 C3-1   e2e=   31.111 ms  peak=   33.58 MiB
+C  64 c      e2e=    2.290 ms  peak=    0.00 MiB
+C  64 python e2e=  231.104 ms  peak=    0.00 MiB
+C  64 torch  e2e=   17.910 ms  peak=    1.49 MiB
+Pilot wall seconds: {'small-correctness': 77.167, 'small-performance': 101.49000000000001, 'medium-correctness': 102.23400000000001, 'medium-performance': 129.543}
+Fixed two-phase overhead projection: 1.37 hours
+Tick-only timing scenario: 1.68 total hours
+Operation-scaled timing scenario: 8.54 total hours
+These scenarios hold correctness and compile overhead fixed per cohort. Large cases can exceed both estimates.

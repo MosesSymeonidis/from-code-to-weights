@@ -1,0 +1,145 @@
+{
+  "_tensor_constant0": {
+    "shape": [
+      3
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "conflict",
+      "write",
+      "retain"
+    ]
+  },
+  "_tensor_constant1": {
+    "shape": [
+      3
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "deficit",
+      "missing"
+    ]
+  },
+  "_tensor_constant2": {
+    "shape": [
+      3
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "deficit",
+      "missing"
+    ]
+  },
+  "_tensor_constant3": {
+    "shape": [
+      2
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "gate_cost"
+    ]
+  },
+  "_tensor_constant4": {
+    "shape": [
+      2
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "idle"
+    ]
+  },
+  "_tensor_constant5": {
+    "shape": [
+      2
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "gate_idle"
+    ]
+  },
+  "_tensor_constant6": {
+    "shape": [
+      5
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "legal"
+    ]
+  },
+  "_tensor_constant7": {
+    "shape": [
+      4
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "rank"
+    ]
+  },
+  "_tensor_constant8": {
+    "shape": [
+      2
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "complete"
+    ]
+  },
+  "_tensor_constant9": {
+    "shape": [
+      3
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "pick"
+    ]
+  },
+  "_tensor_constant10": {
+    "shape": [
+      3
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "conflict",
+      "write",
+      "retain"
+    ]
+  },
+  "_tensor_constant11": {
+    "shape": [
+      3
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "subtract"
+    ]
+  },
+  "_tensor_constant12": {
+    "shape": [
+      3
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "conflict",
+      "write",
+      "retain"
+    ]
+  },
+  "_tensor_constant13": {
+    "shape": [
+      3
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "halt"
+    ]
+  },
+  "_tensor_constant14": {
+    "shape": [
+      1
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "absorb"
+    ]
+  }
+}

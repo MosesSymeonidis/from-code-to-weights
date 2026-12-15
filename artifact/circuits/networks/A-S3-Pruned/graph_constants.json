@@ -1,0 +1,76 @@
+{
+  "_tensor_constant0": {
+    "shape": [
+      3
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "conflict",
+      "write"
+    ]
+  },
+  "_tensor_constant1": {
+    "shape": [
+      2
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "legal"
+    ]
+  },
+  "_tensor_constant2": {
+    "shape": [
+      2
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "complete"
+    ]
+  },
+  "_tensor_constant3": {
+    "shape": [
+      3
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "pick"
+    ]
+  },
+  "_tensor_constant4": {
+    "shape": [
+      3
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "conflict",
+      "write"
+    ]
+  },
+  "_tensor_constant5": {
+    "shape": [
+      3
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "halt"
+    ]
+  },
+  "_tensor_constant6": {
+    "shape": [
+      1
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "absorb"
+    ]
+  },
+  "_tensor_constant7": {
+    "shape": [
+      1
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "retain"
+    ]
+  }
+}

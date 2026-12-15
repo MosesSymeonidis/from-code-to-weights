@@ -1,0 +1,1 @@
+{"engine": "python", "round": 3, "position": 0, "total_ns": 217082473, "prepared_ns": 143206097, "prepared_forward_ns": 142631914, "pack_ns": 68303749, "forward_ns": 148261852, "readout_ns": 516872, "compile_first_tick_ns": null, "stream_ns": null, "compiler_backend_ns": null, "peak_gpu_bytes": null, "prepared_peak_gpu_bytes": null, "input_bytes": 54258621}

@@ -1,0 +1,1 @@
+{"cases": [{"stratum": "penalty-bound-witness", "weighted": true, "success": true, "steps": 6}], "final": [[[0, 0, 0, 0, 0, 0], 6, "done", [[16, 16], [16, 16]]]], "trace_hashes": ["6da3fd7c8e151e5616b07ea7dc5de66f9ce76d598378b7ff39ee9ce9d8bca18c"]}

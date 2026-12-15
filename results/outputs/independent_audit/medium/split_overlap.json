@@ -1,0 +1,72 @@
+{
+  "phase10": {
+    "4a": {
+      "graph": {
+        "unique_holdout": 46,
+        "shared_unique": 21,
+        "shared_draws": 110
+      },
+      "inputs": {
+        "unique_holdout": 46,
+        "shared_unique": 21,
+        "shared_draws": 110
+      },
+      "actions": {
+        "unique_holdout": 37,
+        "shared_unique": 26,
+        "shared_draws": 118
+      }
+    },
+    "4b": {
+      "graph": {
+        "unique_holdout": 52,
+        "shared_unique": 21,
+        "shared_draws": 102
+      },
+      "inputs": {
+        "unique_holdout": 140,
+        "shared_unique": 0,
+        "shared_draws": 0
+      },
+      "actions": {
+        "unique_holdout": 74,
+        "shared_unique": 24,
+        "shared_draws": 69
+      }
+    },
+    "4c": {
+      "graph": {
+        "unique_holdout": 52,
+        "shared_unique": 21,
+        "shared_draws": 102
+      },
+      "inputs": {
+        "unique_holdout": 140,
+        "shared_unique": 0,
+        "shared_draws": 0
+      },
+      "actions": {
+        "unique_holdout": 67,
+        "shared_unique": 24,
+        "shared_draws": 73
+      }
+    }
+  },
+  "phase10b": {
+    "4a": {
+      "draws": 800,
+      "seen_in_same_trial_dev": 62,
+      "distinct_across_five_trials": 341
+    },
+    "4b": {
+      "draws": 800,
+      "seen_in_same_trial_dev": 0,
+      "distinct_across_five_trials": 800
+    },
+    "4c": {
+      "draws": 810,
+      "seen_in_same_trial_dev": 0,
+      "distinct_across_five_trials": 810
+    }
+  }
+}

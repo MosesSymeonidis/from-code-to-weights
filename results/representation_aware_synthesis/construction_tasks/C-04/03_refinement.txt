@@ -1,0 +1,3 @@
+Numerical refinement stage. Use the same frozen architecture, your trial's previous bank,
+and only the supplied DEVELOPMENT_EXACT marker or first development counterexample.
+Return the final machine-readable bank. Keep the architecture and representation contract unchanged.

@@ -1,0 +1,11 @@
+def reference_step(graph, hosts, order, state):
+    if state.status!='running':
+        return state
+    i=order[state.pointer]
+    forbidden={h for j,h in enumerate(state.placement) if h>=0 and graph[i][j]}
+    for h in range(hosts):
+        if h not in forbidden:
+            placement=state.placement[:i]+(h,)+state.placement[i+1:]
+            pointer=state.pointer+1
+            return State(placement,pointer,'done' if pointer==len(order) else 'running')
+    return State(state.placement,state.pointer,'dead_end')

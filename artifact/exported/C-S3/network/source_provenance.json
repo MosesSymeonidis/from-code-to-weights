@@ -1,0 +1,27 @@
+{
+  "registry": {
+    "algorithm": "C",
+    "method": "S3",
+    "checkpoint": "C3-1",
+    "original_source": "outputs/phase10b/replication/C3-1/candidate-1.json",
+    "historical_digest": "28974729dacf781d9827e06dd6ec53369b27ec2dd77f6bdd5c29b778dff059ab",
+    "digest_kind": "file SHA-256",
+    "architecture": "masked-rank-v2",
+    "implementation": "outputs/phase10b/replication/weighted_assisted_architecture.py",
+    "implementation_sha256": "219e42a4ec0db3839047ac105fc10ef3a66cfd3bbd78a8118372f59722ebb94a",
+    "record_file": "outputs/phase13/models.json",
+    "record_sha256": "8a4daa0d3d6304b981de15410094b00f03e33dbbb0829795c49e56f861276e9f",
+    "record_index": 6,
+    "coefficient_pointer": "/6/weights",
+    "example": "circuits/example-C.json",
+    "domain_document": "CIRCUITS.md",
+    "architecture_export": "circuits/architecture/outputs_phase10b_replication_weighted_assisted_architecture.json",
+    "static_call_graph": "circuits/architecture/outputs_phase10b_replication_weighted_assisted_architecture.dot"
+  },
+  "derived_source_files": {
+    "outputs/phase11/equations.py": "d175dd736ff4f9bbc9b1804b2d83440375e1df583db3884a350c25ec2231b54f",
+    "outputs/phase11/tensor_ops.py": "a4cd0910e7551bffcfb8321449607de4278d6dc17fa61824b7f946fdd3641937",
+    "outputs/phase11/prepare.py": "93bd680c694ea79b52ad8edfe735b3de305d101b33ac80585414fc92eaf018a7",
+    "outputs/phase11/benchmark.py": "531b685ef2df54d12971cb71a72587fa0efd321db93737a7c110b3a2decaca30"
+  }
+}

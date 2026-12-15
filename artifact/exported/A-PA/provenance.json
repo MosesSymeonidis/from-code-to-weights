@@ -1,0 +1,343 @@
+{
+  "id": "A-PA",
+  "registry": {
+    "algorithm": "A",
+    "method": "PA",
+    "checkpoint": "attention",
+    "original_source": "LoopedPlacement",
+    "historical_digest": "0a4e01bb6996df449ff4d489d49e4d8096819da6e843767f377d4e29b8ec9c8f",
+    "digest_kind": "runtime circuit digest",
+    "architecture": "4a",
+    "implementation": "src/bp_wsp/wsp/model.py",
+    "implementation_sha256": "87148293f17b1ed148fa437f1b394a7721ae1f45390612fe6d699596142b1ea7",
+    "record_file": "outputs/phase13/models.json",
+    "record_sha256": "8a4daa0d3d6304b981de15410094b00f03e33dbbb0829795c49e56f861276e9f",
+    "record_index": 0,
+    "coefficient_pointer": "/0/weights",
+    "example": "circuits/example-A.json",
+    "domain_document": "CIRCUITS.md",
+    "architecture_export": "circuits/architecture/src_bp_wsp_wsp_model.json",
+    "static_call_graph": "circuits/architecture/src_bp_wsp_wsp_model.dot"
+  },
+  "copied_files": {
+    "CIRCUITS.md": {
+      "source": "CIRCUITS.md",
+      "sha256": "29be65766751b4c34820aa4885fc6e987a7436d52ca9a9ea2e53b538c0dd0778"
+    },
+    "artifact.py": {
+      "source": "artifact.py",
+      "sha256": "816c9c955c6f7b26c5f9fb927dc375e890ad3b269ef5987e56e2426766b3b1c3"
+    },
+    "circuits/architecture/src_bp_wsp_wsp_model.dot": {
+      "source": "circuits/architecture/src_bp_wsp_wsp_model.dot",
+      "sha256": "82de2cbb58863532d447a653bc1068a2e7ee493f2300f7b5e9e87e44a15cd721"
+    },
+    "circuits/architecture/src_bp_wsp_wsp_model.json": {
+      "source": "circuits/architecture/src_bp_wsp_wsp_model.json",
+      "sha256": "b0d72af3ec3db8a1520fbc6a5be9da2fe9e65dfb74989e5cf6220a789889e08c"
+    },
+    "circuits/example-A.json": {
+      "source": "circuits/example-A.json",
+      "sha256": "99d4b704ae19aa920ca25634c83a89f0e022905b6d97632b9cc6ac2989f73156"
+    },
+    "circuits/export.py": {
+      "source": "circuits/export.py",
+      "sha256": "47c5e8a324660b29394add4ee7ae63e2bd768872c6b01f7039d369e6a4b7dddf"
+    },
+    "circuits/package.py": {
+      "source": "circuits/package.py",
+      "sha256": "f0d9f13752388099b56eb601081f394c08976468f94e45d43a50d45525c4b419"
+    },
+    "outputs/correctness_evaluation/run.py": {
+      "source": "outputs/correctness_evaluation/run.py",
+      "sha256": "c59aacd246d69f94234b4ba0bc2d5911988b423565fdf4c6d3bc7016ee8dd698"
+    },
+    "outputs/phase10/circuit.py": {
+      "source": "outputs/phase10/circuit.py",
+      "sha256": "0e387a604ffa1ecd986af5c331bd2967e6062c832b5f61c7d257ecb51b5e5306"
+    },
+    "outputs/phase10/evaluate.py": {
+      "source": "outputs/phase10/evaluate.py",
+      "sha256": "3119d07ba8f5f0671ad21eab01f9cd94eabd800c1cda08df40ff4b36c36d9663"
+    },
+    "outputs/phase10/experiment.py": {
+      "source": "outputs/phase10/experiment.py",
+      "sha256": "44165a1d785ec6dcdd889ea47a4760f305cc3685e9e4577257aadc9cac02b55f"
+    },
+    "outputs/phase10b/optimize.py": {
+      "source": "outputs/phase10b/optimize.py",
+      "sha256": "3c5f157c38dfc8be2b1c3de6a45ab7ab05ea5527bc36c20c5f110ab573623ceb"
+    },
+    "outputs/phase10b/replicate.py": {
+      "source": "outputs/phase10b/replicate.py",
+      "sha256": "377efe9361153b4082a634e5139cb5fdd36b8d827392865cec3c40b44a6ab0c3"
+    },
+    "outputs/phase10b/replication/weighted_assisted_architecture.py": {
+      "source": "outputs/phase10b/replication/weighted_assisted_architecture.py",
+      "sha256": "219e42a4ec0db3839047ac105fc10ef3a66cfd3bbd78a8118372f59722ebb94a"
+    },
+    "outputs/phase10b/run.py": {
+      "source": "outputs/phase10b/run.py",
+      "sha256": "456ab9f465ab1a7f9623c61e68198ccd9137495d6ac7f42dbddb6d53a97c92b5"
+    },
+    "outputs/phase13/freeze.py": {
+      "source": "outputs/phase13/freeze.py",
+      "sha256": "4a7cfdcb8818cf347b3b25947067bc07ede6586ec2b2ccd0603ca728c2e30397"
+    },
+    "outputs/phase13/models.json": {
+      "source": "outputs/phase13/models.json",
+      "sha256": "8a4daa0d3d6304b981de15410094b00f03e33dbbb0829795c49e56f861276e9f"
+    },
+    "outputs/phase13/numpy_check.py": {
+      "source": "outputs/phase13/numpy_check.py",
+      "sha256": "fbfacfd7c3991d7d09b75039c9c9609335da44c746f8940785228d942b81e723"
+    },
+    "pyproject.toml": {
+      "source": "pyproject.toml",
+      "sha256": "04666dd1e7a159ec629ec82a4fbde7dbcf2f563e7dd98a9f9d6e3ed6cd7df50d"
+    },
+    "requirements.txt": {
+      "source": "requirements.txt",
+      "sha256": "8aaf24e8d553eb41d9e027f90ce7352917e94b65f408d07c38347e9d43dfa07f"
+    },
+    "src/bp_wsp/__init__.py": {
+      "source": "src/bp_wsp/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "src/bp_wsp/__main__.py": {
+      "source": "src/bp_wsp/__main__.py",
+      "sha256": "385e8392ad0e91767ad2b6b9ba9523158e901f39b4bebc53994c02a6449a1ec1"
+    },
+    "src/bp_wsp/audit.py": {
+      "source": "src/bp_wsp/audit.py",
+      "sha256": "e40b0e176d90d51ba7c23f7a292ea8ae59ae4f724bdee7f1c41198249c2a24e6"
+    },
+    "src/bp_wsp/baselines.py": {
+      "source": "src/bp_wsp/baselines.py",
+      "sha256": "08a373e525a7c9bba966484dde0bebfc59233ffcef230bd3a2383e94474c8166"
+    },
+    "src/bp_wsp/benchmark.py": {
+      "source": "src/bp_wsp/benchmark.py",
+      "sha256": "55bd5044c59a2c3e5259318f2da5b02fbb3be033328e7126e716243fd69ec3a5"
+    },
+    "src/bp_wsp/benchpilot_adapter.py": {
+      "source": "src/bp_wsp/benchpilot_adapter.py",
+      "sha256": "7f7310ebd0803d8d15398d03e7605046e6952c9847b974c758fd908d56035a9a"
+    },
+    "src/bp_wsp/evaluation.py": {
+      "source": "src/bp_wsp/evaluation.py",
+      "sha256": "26f608f30c7999baa758185f9e0450833c1f121b1c81bda48dc3ed701718ada1"
+    },
+    "src/bp_wsp/evaluation_cases.py": {
+      "source": "src/bp_wsp/evaluation_cases.py",
+      "sha256": "5a023612efab60b8e8ef989dc771b4865381ca3e49b3c6e13be7f815815414d9"
+    },
+    "src/bp_wsp/evaluation_report.py": {
+      "source": "src/bp_wsp/evaluation_report.py",
+      "sha256": "11f00a050c519191d93043aee18be3409a59321cc2f05b2ffc0af206cb5d0c3f"
+    },
+    "src/bp_wsp/layout_evaluation.py": {
+      "source": "src/bp_wsp/layout_evaluation.py",
+      "sha256": "314eb07333c36256a8074a0c91a2d6dd6177ec8ab9325d99138a8060bb7b70a9"
+    },
+    "src/bp_wsp/layout_report.py": {
+      "source": "src/bp_wsp/layout_report.py",
+      "sha256": "5d4e0e7884980e7fcd9921bda38d1c84dfb8685aa103e635575f1271607ca45b"
+    },
+    "src/bp_wsp/mlp_evaluation.py": {
+      "source": "src/bp_wsp/mlp_evaluation.py",
+      "sha256": "1698fc500446bdf54f347f7946b2cda0d5fc71a03ee3cb4bd4ab3c0088941f00"
+    },
+    "src/bp_wsp/mlp_report.py": {
+      "source": "src/bp_wsp/mlp_report.py",
+      "sha256": "0a5525a1b3d7e267cac438dfff7921d406f39714700c1f954859eda648a6156a"
+    },
+    "src/bp_wsp/problem.py": {
+      "source": "src/bp_wsp/problem.py",
+      "sha256": "33c1f2ef9dc7950ec8b311f12e9c375aa2aa0af5ac740d3348cdce3dfde15cb5"
+    },
+    "src/bp_wsp/recovery.py": {
+      "source": "src/bp_wsp/recovery.py",
+      "sha256": "febea9438d135f124fe3c30c848a53df5a716b1911156c6854d44ddf38c7b522"
+    },
+    "src/bp_wsp/report.py": {
+      "source": "src/bp_wsp/report.py",
+      "sha256": "961ca3914d55e5ef0b3295967bbf94384b45effeaa989d4c0f3094435fa70acb"
+    },
+    "src/bp_wsp/simulator.py": {
+      "source": "src/bp_wsp/simulator.py",
+      "sha256": "bc5e81f53c1335ada47318e0893adadcf81426aadd1494f6315dce34134ee5af"
+    },
+    "src/bp_wsp/splits.py": {
+      "source": "src/bp_wsp/splits.py",
+      "sha256": "da1f0d9af766227ca1adc708fc58144d1163c78b4de87de9292b750cb41bcd7e"
+    },
+    "src/bp_wsp/wsp/__init__.py": {
+      "source": "src/bp_wsp/wsp/__init__.py",
+      "sha256": "19ffdd0824ceb85fe892ac94eef0aa42b70cb54e460274bfbb74357bea550068"
+    },
+    "src/bp_wsp/wsp/capacity.py": {
+      "source": "src/bp_wsp/wsp/capacity.py",
+      "sha256": "50f8002060e406e18c9074bf0fc2516dccea0c4bb780404d7bea9d1f18b84a5a"
+    },
+    "src/bp_wsp/wsp/capacity_report.py": {
+      "source": "src/bp_wsp/wsp/capacity_report.py",
+      "sha256": "691c1e8b1714fca7f2f2741a8777e3c7934ffab1eb7da23a5473910056870fb6"
+    },
+    "src/bp_wsp/wsp/capacity_verification.py": {
+      "source": "src/bp_wsp/wsp/capacity_verification.py",
+      "sha256": "ea305d7380bf7fd3ab3a0cc393fe3e6eaed919c3e9f017a2a7b889e5f2a35f9d"
+    },
+    "src/bp_wsp/wsp/circuits.py": {
+      "source": "src/bp_wsp/wsp/circuits.py",
+      "sha256": "ff41bed528efc2abbc01f974f35834d6b15fd1a6ed1664f4f91d7ee69fc460f9"
+    },
+    "src/bp_wsp/wsp/decode.py": {
+      "source": "src/bp_wsp/wsp/decode.py",
+      "sha256": "9b79d70552712aa7ec68639db68da4b1f026eb2c4be0ff2f342a535b938a9fdb"
+    },
+    "src/bp_wsp/wsp/encoding.py": {
+      "source": "src/bp_wsp/wsp/encoding.py",
+      "sha256": "b2e17ab91bd7bdcda5c4e577982f21e624071aee70502a122ab0962361b3e7d8"
+    },
+    "src/bp_wsp/wsp/interference.py": {
+      "source": "src/bp_wsp/wsp/interference.py",
+      "sha256": "600dbcbebf68f5e475a00115a2528ce4bf537a581d3281ab58f28e25fc27b26d"
+    },
+    "src/bp_wsp/wsp/interference_report.py": {
+      "source": "src/bp_wsp/wsp/interference_report.py",
+      "sha256": "d95d70d397f3c16ed61ff24b787cc230ab97fe6980dcf5a5b11798fac07f2df1"
+    },
+    "src/bp_wsp/wsp/interference_verification.py": {
+      "source": "src/bp_wsp/wsp/interference_verification.py",
+      "sha256": "d2ae28ec56d0e64e02608c2d9fb173d042dc773804194ac8d06370d075e94402"
+    },
+    "src/bp_wsp/wsp/mlp.py": {
+      "source": "src/bp_wsp/wsp/mlp.py",
+      "sha256": "2e2b2e5a49103e812c16d3c57e1dc96a2afd77b1c4c75f279dbf859726f49f4b"
+    },
+    "src/bp_wsp/wsp/model.py": {
+      "source": "src/bp_wsp/wsp/model.py",
+      "sha256": "87148293f17b1ed148fa437f1b394a7721ae1f45390612fe6d699596142b1ea7"
+    },
+    "src/bp_wsp/wsp/report.py": {
+      "source": "src/bp_wsp/wsp/report.py",
+      "sha256": "d30b541dee359e2638778e0937485dcf485b9952b3ec5000ff6402fc054b248e"
+    },
+    "src/bp_wsp/wsp/storm_validation.py": {
+      "source": "src/bp_wsp/wsp/storm_validation.py",
+      "sha256": "479af8b139883b52caedb372aa1dfe4082e4480b3f6c9d392eedaea9bae91cfe"
+    },
+    "src/bp_wsp/wsp/verification.py": {
+      "source": "src/bp_wsp/wsp/verification.py",
+      "sha256": "a444e1c8728bfb73a8038daa8106fc95a15c9526f3d166e97b60bafaa7f22e3d"
+    },
+    "architecture.py": {
+      "source": "src/bp_wsp/wsp/model.py",
+      "sha256": "87148293f17b1ed148fa437f1b394a7721ae1f45390612fe6d699596142b1ea7"
+    },
+    "architecture.json": {
+      "source": "circuits/architecture/src_bp_wsp_wsp_model.json",
+      "sha256": "b0d72af3ec3db8a1520fbc6a5be9da2fe9e65dfb74989e5cf6220a789889e08c"
+    },
+    "architecture.dot": {
+      "source": "circuits/architecture/src_bp_wsp_wsp_model.dot",
+      "sha256": "82de2cbb58863532d447a653bc1068a2e7ee493f2300f7b5e9e87e44a15cd721"
+    },
+    "example.json": {
+      "source": "circuits/example-A.json",
+      "sha256": "99d4b704ae19aa920ca25634c83a89f0e022905b6d97632b9cc6ac2989f73156"
+    },
+    "network/SHA256SUMS": {
+      "source": "circuits/networks/A-PA/SHA256SUMS",
+      "sha256": "49139b4be96ce7749ce63f86da6636fa66e57bbe99d2c3a8289d3d5022807af7"
+    },
+    "network/coefficient_bank.json": {
+      "source": "circuits/networks/A-PA/coefficient_bank.json",
+      "sha256": "66cccbdf1a73ebb432cc380b54fe2b3cee92c5b0758826eb641e0778abb50de8"
+    },
+    "network/computational_graph.dot": {
+      "source": "circuits/networks/A-PA/computational_graph.dot",
+      "sha256": "b11ee00507000102605eb7e08ea508cd2daffca32f46e90171f4828669509ad9"
+    },
+    "network/computational_graph.json": {
+      "source": "circuits/networks/A-PA/computational_graph.json",
+      "sha256": "1598f63bfceee7e2648f18df8d930ed8e597740439ba833f854c2af4fe9ec197"
+    },
+    "network/computational_graph.svg": {
+      "source": "circuits/networks/A-PA/computational_graph.svg",
+      "sha256": "80598344f56550dcc625030dd1625cd6fa358130389001857b4a54f6e3eb1892"
+    },
+    "network/expected_state_tensors.npz": {
+      "source": "circuits/networks/A-PA/expected_state_tensors.npz",
+      "sha256": "eef762badd486ee226ed244fd8ff471d1e581f0d53c00ebefaecefa152a4fffb"
+    },
+    "network/expected_trajectory.json": {
+      "source": "circuits/networks/A-PA/expected_trajectory.json",
+      "sha256": "ddbfbd8277a13d076220ed68049591575c77f982b1a0ae649d6b6ba34591740c"
+    },
+    "network/fixture_inputs.npz": {
+      "source": "circuits/networks/A-PA/fixture_inputs.npz",
+      "sha256": "2ea5b83aa71a352719bb0a5e08878b128e6079e29c60590e5bfff7668892397c"
+    },
+    "network/graph_constants.json": {
+      "source": "circuits/networks/A-PA/graph_constants.json",
+      "sha256": "31c6f1d20f9fcbbfc87317d0a16369660d434cf650b93f9110161fbdbded31cb"
+    },
+    "network/graph_constants.npz": {
+      "source": "circuits/networks/A-PA/graph_constants.npz",
+      "sha256": "42181a6d17159f7fec41eaf8143d1220d076bfd4ad5628d7afbe78efcc0c437e"
+    },
+    "network/model.py": {
+      "source": "circuits/networks/A-PA/model.py",
+      "sha256": "23f8d041bb297c0a576027faefeb384b3bfbe20780b246f4e07e69b460f7d240"
+    },
+    "network/requirements.txt": {
+      "source": "circuits/networks/A-PA/requirements.txt",
+      "sha256": "5ccf8113539c75f93465f8765044fac98807f6cf7561dcc680cc91c0b7c40658"
+    },
+    "network/source_provenance.json": {
+      "source": "circuits/networks/A-PA/source_provenance.json",
+      "sha256": "3ecff007c8b049e258629122d06896a4edb60a0c65de59c14a7cd4d4c396abf0"
+    },
+    "network/specification.md": {
+      "source": "circuits/networks/A-PA/specification.md",
+      "sha256": "122ae3b17e7ba7d370d259394aed73902cb8216100320c8481c79c4b1610d03b"
+    },
+    "network/transition.pt2": {
+      "source": "circuits/networks/A-PA/transition.pt2",
+      "sha256": "196c132db88e44c381ed1baaa2aece40beb78d05f868caee0d101dcdfb862123"
+    },
+    "network/transition_graph.py": {
+      "source": "circuits/networks/A-PA/transition_graph.py",
+      "sha256": "18969cf26e96b44cbc8ba94e50a1464feeeb48f99eb3a57a9a4e2e7e9e04dc61"
+    },
+    "network/verification.json": {
+      "source": "circuits/networks/A-PA/verification.json",
+      "sha256": "047e35058f6900f04e532d83149ea8aeca607ff5efb8fe7e0520de79a5710f08"
+    },
+    "network/weights.npz": {
+      "source": "circuits/networks/A-PA/weights.npz",
+      "sha256": "2265824cd512399fcf9396ab24fb36528e6dda5cad397dbe6d853450e6d34ccb"
+    }
+  },
+  "derived_files": {
+    "coefficients.json": {
+      "source": "outputs/phase13/models.json",
+      "pointer": "/0/weights"
+    },
+    "expected_trajectory.json": {
+      "source": "circuits/expected-trajectories.json",
+      "key": "A-PA"
+    },
+    "circuits/registry.json": {
+      "source": "circuits/registry.json",
+      "key": "A-PA"
+    },
+    "circuits/expected-trajectories.json": {
+      "source": "circuits/expected-trajectories.json",
+      "key": "A-PA"
+    }
+  },
+  "note": "Original implementations and frozen source files are unmodified. Shared dependencies and original record bundles may contain other circuits."
+}

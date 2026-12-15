@@ -1,0 +1,3 @@
+# BenchPilot integration
+
+Imported 12 Phase 1 Storm candidates with source paths, host names, workload configuration hashes, instance identifiers and isolated references. The adapter anchors a two-workload assumption-based example to an observed pair. All demands and capacities are assumed. Both interference directions remain unknown, so the shared validator requires separate hosts. The source telemetry includes node and service consumption fields. Scenario alignment, units, limits and capacity allocations require reconciliation before those fields can supply placement features. The open collection separately documents nominal hardware capacities. The benchmark uses seeded synthetic inputs. Phase 1 candidate relationships supply lineage only.

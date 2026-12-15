@@ -1,0 +1,187 @@
+% Requires amsmath, amssymb, booktabs, and tabularx.
+% Standalone evidence references and source locations are in evidence_matrix.csv.
+\subsection{Architecture construction}
+All five methods used a coding agent to implement fixed-order greedy
+transitions for conflict-aware, capacity-aware, and directed
+interference-aware placement. We distinguish \emph{LLM-assisted
+mathematical programming} (PA and PM) from \emph{LLM-assisted
+weight-space synthesis} (S1--S3) by how the numerical bank was
+constructed and selected.
+
+In PA, the phase briefs supplied the placement policy, token and domain
+requirements, and programmable-network references. The agent jointly
+implemented typed projected hard attention and explicit affine maps.
+The squared-distance logit \(2ij-j^2\) addresses a requested token;
+bounded ReLU gates implement writes and resource debits. The resource
+and interference variants reuse the earlier controller and write maps.
+The interference extension adds membership gates, unit-weight sum
+attention and an integer priority with bounded score separation. The
+repository records an exact-arithmetic induction over legal prefixes,
+together with primitive and transition tests.
+
+In PM, the phase brief requested analytical coefficients for the same
+policies, without attention, and allowed padding. The agent jointly
+implemented a one-hot register layout and explicit affine/ReLU maps.
+The construction uses integer thresholds \(R(x)-R(x-1)\), bounded
+gates \(R(x+Kb-K)\), and separately masks better rivals by legality.
+It adapts familiar programmable-network operations to the scheduling
+state and documents their arithmetic and recurrent semantics.
+Development tests cover the primitives, complete transitions and a
+near-tie witness. These checks support the implemented scope.
+The analytical constructions were tested and debugged during
+development. Their numerical maps were derived from the policy and
+bounds and evaluated as fixed banks in the registered comparisons.
+
+For Phase~10, the construction brief requested a new recurrent network
+and separate feedback-guided numerical proposals. The coding agent first
+implemented a common recurrent cell with pairwise ranking and a first-fit
+prefix variant. After correctly scheduled pilot traces drifted on an
+additional terminal tick, it added a completion detector and cancellation
+term to both variants and restarted their coefficient chains. The
+architecture stayed fixed within a chain. Mathematical reasoning still
+informed numerical proposals. Later replication tasks
+received one already implemented architecture per trial.
+
+For a graph version \(v\), this workflow can be expressed as
+\[
+ (E_v,\phi_v,D_v,\Theta_v,\mathcal T_v)
+   =\mathcal H_v(\mathcal A,\mathcal K_{\rm arch},f_{<v}),
+\]
+where \(E,D\) are the encoder and decoder, \(\Theta\) is the slot
+schema, and \(\mathcal T\) is the template library. The notation
+\(\mathcal H_v\) represents interactive engineering. Prior feedback
+may trigger revision between versions. Given a fixed \(v\), the updates were
+\begin{align}
+ f_k&=\operatorname{Evaluate}(\mathcal A,E_v,\phi_v,D_v,\theta_k),\\
+  p_k&=\mathcal G_{\rm weight}
+ (\phi_v,\theta_k,\operatorname{Expose}(f_k),\mathcal K_{\rm weight}),\\
+ \theta_{k+1}&=\operatorname{Apply}_{\mathcal T_v}(\theta_k,p_k).
+\end{align}
+Apply denotes a vector patch, template expansion with a patch, or full bank
+replacement according to the trial protocol.
+
+\subsection{Common S1 and S2 recurrent cell}
+For \(N\) workloads and \(M\) hosts, the state consists of assignment
+\(A\in\mathbb R^{N\times M}\), resource balances \(B\in\mathbb R^{M\times2}\)
+and dead-end bit \(z\). The encoder initializes \(A,z\) to zero and \(B\)
+to capacity. The inputs are \(g\in\{0,1\}^{N\times N}\),
+\(d\in\mathbb R^{N\times2}\), \(e\in\{0,1\}^{N\times M}\),
+cost and knownness arrays \(C,K\) of shape \(M\times N\times N\times2\),
+activation price \(\lambda\), and \(P_{hk}=\mathbb{1}[k<h]\).
+An external clock presents workload \(i\) and its one-hot address.
+Let \(R(x)=\max(0,x)\) and \(w_{g,s}\) denote slot \(s\), starting at
+zero, of group \(g\). The following abbreviations denote coefficient
+vectors: \(f\) conflict, \(d_f\) deficit, \(m\) missing, \(g_c\) gate cost,
+\(b\) idle, \(g_a\) gate idle, \(\ell\) legal, \(r\) rank, \(q\) complete,
+\(p\) pick, \(w\) write, \(s\) subtract, \(t\) retain, \(n\) halt, and
+\(a\) absorb. The subscript on each vector below denotes its slot.
+\begin{align}
+ F_h &= \sum_j R(f_0 A_{jh}+f_1g_{ij}+f_2),\\
+ D_{hu} &= R(d_{f,0}d_{iu}+d_{f,1}B_{hu}+d_{f,2}),\\
+ U_h &= \sum_{j,\tau}R(m_0A_{jh}+m_1K_{hij\tau}+m_2),\\
+ V_{h\tau}&=\sum_j R(g_{c,0}C_{hij\tau}+g_{c,1}(1-A_{jh})),\\
+ I_h&=R(b_0\textstyle\sum_jA_{jh}+b_1),\\
+ S_h&=\textstyle\sum_\tau V_{h\tau}+R(g_{a,0}\lambda+g_{a,1}(1-I_h)),\\
+ L_h&=R\bigl(\ell_0+\ell_1F_h+\ell_2\textstyle\sum_uD_{hu}\\
+    &\qquad+\ell_3 U_h+\ell_4(1-e_{ih})\bigr),\\
+ E_h&=S_h+r_0(1-L_h),\\
+ Q_h&=\sum_k R(r_1E_h+r_2E_k+r_3P_{hk}),\\
+ c&=R(q_0(\textstyle\sum_{jh}A_{jh}-N)+q_1),\\
+ Y_h&=R(p_0L_h+p_1Q_h+p_2(z+c)),\\
+ W_{jh}&=R(w_0Y_h+w_1\mathbf 1[j=i]+w_2),\\
+ \Delta_{hu}&=R(s_0d_{iu}+s_1Y_h+s_2),\\
+ A'_{jh}&=t_0A_{jh}+W_{jh},\\
+ B'_{hu}&=t_1B_{hu}+t_2\Delta_{hu},\\
+ z'&=R(n_0z+n_1+n_2\textstyle\sum_hY_h+a_0c).
+\end{align}
+Here the index \(u\) on \(d,B,D,\Delta\) is the resource component.
+The 15 groups contain 42 stored scalar slots, including biases and
+zeros. Coefficients broadcast over each relevant axis and recur unchanged
+at every tick. Reductions, the workload address and \(P\) are fixed
+operators. Decoding validates the registers, maps rows of \(A\) to host
+indices, and derives pointer and completion from the assignment count.
+The archived NumPy cell uses \(O(NM+M^2+N^2)\) work per tick including
+clock identity construction, and \(O(MN^2+M^2+NM+N^2)\) encoded space.
+
+\subsection{Numerical proposals and architecture assistance}
+S1 directly assigns named coefficient vectors. S2 retains the S1 graph
+and can generate vectors via conjunction \((1,1,-1)\), positive
+difference \((1,-1,0)\), bounded mask \((1,-K)\), and selected debit
+\((1,K,-K)\). S2 can also assign other vectors directly. Phase~10
+initialized first-fit banks to zero and transferred the selected S2
+bank from conflict to capacity and then weighted placement.
+Structured diagnostics include reference states and decisions, raw
+states and activations, and replay from reference prefixes. Candidate
+ranking prioritizes exact transitions, exact final states, fewer
+violations and terminal absorption, using validation to break ties.
+Selected checkpoint banks were frozen before held-out evaluation.
+
+S3 permits an alternative graph. For first fit its fixed prefix matrix
+replaces \(Q\) by \(PL\), giving 38 slots in the terminal-safe variant.
+In the later weighted replication, the supplied 42-slot graph saturates
+the cost/index margin and masks illegal rivals:
+\begin{align}
+ m_{hk}&=r_1S_h+r_2S_k+r_3P_{hk},\\
+ Q_h&=\sum_k R\bigl(R(m_{hk})-R(m_{hk}-r_0)+L_k-1\bigr).
+\end{align}
+The replication interface fixes the graph for each trial. Its numerical
+banks start from seeded integers in \(\{-1,0,1\}\), with a three-proposal
+budget on 35 fixed development cases. The agent selects a checkpoint
+before holdout. These updates use agent reasoning and deterministic
+expansion and evaluation. Gradient-free coordinate mutation was a
+separate comparator. Subsequent conflict pruning copied active
+coefficients from a selected prefix bank and removed dormant branches.
+
+\begin{table*}[t]
+\centering\small
+\caption{Five agent-assisted methods. The PA and PM rows use mathematical programming; the S1--S3 rows use weight-space synthesis. Counts include
+zeros and biases. Initial Phase~10 pair and prefix pilots used 39 and 35.}
+\begin{tabularx}{\linewidth}{@{}lXXXXr@{}}
+\toprule
+Method & Construction & Graph flexibility & Numerical method &
+Guidance and feedback & Slots\\
+\midrule
+PA & Agent implements and extends typed attention & Fixed per policy
+& Analytical projections and gates & Policy, literature, margin arguments and trace checks & 314/433/622\\
+PM & Agent implements padded ReLU graph & Fixed per policy
+& Analytical ReLU gates & Matched policy, literature, primitive and trace tests & 1107\\
+S1 & Pair graph built before proposals & Fixed per chain
+& Direct numeric vectors & Diagnostics; replication varies visibility & 42\\
+S2 & Same pair graph & Fixed per chain
+& Templates plus direct vectors & Arithmetic recipes and diagnostics & 42\\
+S3 & Agent-built prefix or masked rank & Alternative supplied per trial
+& Prefix templates or direct maps & Specialist topology and diagnostics & 38/42\\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\paragraph{Construction and evaluation pseudocode.}
+\begin{enumerate}
+\item Specify the reference transition, workload order, bounded features
+and terminal semantics. Implement encoding, recurrence, readout and a
+coefficient schema. For PA and PM jointly instantiate the analytical
+maps and proceed to validation.
+\item Start a Phase~10 chain with the graph version and a zero or transferred
+bank. In replication use the configured graph and seeded starting bank.
+\item Execute candidate and oracle traces. Expose the feedback permitted
+by the protocol. Apply the submitted finite vectors or template expansions
+and score the resulting bank. Repeat within the budget.
+\item If a pilot exposes a structural defect, record a new graph version
+and initialize a new chain. Keep registered candidates and their outcomes.
+\item Select by the registered metric order or the replication selection
+protocol. Freeze the selected bank and evaluate on the separate holdout.
+\end{enumerate}
+
+\paragraph{Limitations.}
+The synthesis task is domain specific. Encoders and topology supply
+addressing, priority wiring, feature semantics and recurrent update
+paths. The agent constructs coefficients for arithmetic operations within
+that design. The experiments establish feasibility for the specified
+greedy policies. Analytical programming admits implementation and
+finite-precision errors. Correctness arguments require integer bounds,
+legal initialization and score separation. Reference agreement on held-out and finite
+exhaustive tests is scoped to those cases and execution formats. The
+weighted barrier and packed attention logits produce counterexamples
+outside some tested or assumed conditions. The study leaves general
+architecture search, other scheduling domains, causal benefits of
+diagnostic detail and comparisons against broader numerical search open.

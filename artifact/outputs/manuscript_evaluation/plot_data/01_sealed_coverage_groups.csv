@@ -1,0 +1,16 @@
+policy,shape,stratum,unique
+4a,8x3,sparse,20
+4a,8x3,dense,20
+4a,8x3,trap,20
+4a,8x8,mixed,8
+4a,16x4,sparse,20
+4a,16x4,dense,20
+4a,16x4,trap,20
+4a,16x16,mixed,5120
+4a,32x32,mixed,8
+4b,8x8,mixed,8
+4b,16x16,mixed,8
+4b,32x32,mixed,8
+4c,8x8,mixed,8
+4c,16x16,mixed,8
+4c,32x32,mixed,8

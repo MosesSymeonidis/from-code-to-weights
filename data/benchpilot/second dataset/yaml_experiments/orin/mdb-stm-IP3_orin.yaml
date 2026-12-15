@@ -1,0 +1,50 @@
+idle_between_experiments: "2m"
+experiments:
+  - experiment:
+      record_name: "mdb-stm-IP3_orin"  # keep < 20 chars if that rule applies
+      repetition: 1
+      duration: "default"
+      workloads:
+        - name: "database"
+          duration: "20m"
+          cluster: ["orin"]
+          parameters:
+            db: "mongodb"
+            threads: 8
+
+        - name: "marketing-campaign"
+          cluster: ["orin"] # workers' hostnames
+          duration: "20m"
+          parameters:
+            num_of_campaigns: 100000000
+            capacity_per_window: 10000000
+            kafka_event_count: 100000000000
+            time_divisor: 10000000
+            workload_tuples_per_second_emission: 1000000000
+            engine:
+              name: "storm"
+              parameters:
+                ackers: 2
+                executors_per_node: [ 4 ]
+                ui_port: "8080"
+
+        - name: "simple"
+          duration: "20m"
+          cluster: [ "manager" ] # workers' hostnames
+          orchestrator: "swarm"
+          parameters:
+            service: "iperf3"
+            options:
+              - "-s": ""
+              - "-p": "8083"
+            expose_ports:
+              - "8083": "8083"
+
+        - name: "simple"
+          duration: "20m"
+          cluster: [ "orin" ] # workers' hostnames
+          parameters:
+            service: "iperf3"
+            options:
+              - "-c": "10.16.27.23"
+              - "-p": "8083"

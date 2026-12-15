@@ -1,0 +1,28 @@
+idle_between_experiments: "2m"
+experiments:
+  - experiment:
+      record_name: "mlN-svm_rpi5"  # keep < 20 chars if that rule applies
+      repetition: 1
+      duration: "default"
+      workloads:
+        - name: "mlperf"
+          cluster: ["raspberrypi5"] # workers' hostnames
+          orchestrator: "swarm"
+          duration: "20m"
+          parameters:
+            dataset_folder: "imagenet2012"
+            model_file: "resnet50_v1"
+            profile: "resnet50-ncnn"
+            data_volume_path: "/mlperf/data"
+            model_volume_path: "/mlperf/model"
+            output_volume_path: "/mlperf/output"
+            worker_threads: 4
+
+        - name: "simple"
+          duration: "20m"
+          cluster: ["raspberrypi5"]
+          parameters:
+            service: "stress"
+            options:
+             -  "--vm": "8"
+             -  "--vm-bytes": "1024M"

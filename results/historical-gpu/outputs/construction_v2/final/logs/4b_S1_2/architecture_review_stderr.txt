@@ -1,0 +1,3 @@
+2026-12-01T07:23:27.202071Z  WARN codex_core_plugins::remote::remote_installed_plugin_sync: failed to download remote installed plugin bundle remote_plugin_id=plugin_connector_1p_e1a10c53223481918a42f1510ec46c1e plugin=plugin-creator marketplace=openai-curated-remote error=remote plugin bundle download from sdmntprsouthcentralus.oaiusercontent.com failed with status 503 Service Unavailable: ﻿<?xml version="1.0" encoding="utf-8"?><Error><Code>ServerBusy</Code><Message>The server is busy.
+RequestId:f1c5503f-f01e-00b4-0e64-816341000000
+Time:2026-12-01T07:23:27.0881331Z</Message></Error>

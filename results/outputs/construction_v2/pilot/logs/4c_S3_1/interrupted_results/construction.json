@@ -1,0 +1,71 @@
+{
+  "trial": "4c_S3_1",
+  "policy": "4c",
+  "method": "S3",
+  "replicate": 1,
+  "randomized_order": 5,
+  "rounds": [
+    {
+      "stage": "architecture_review",
+      "elapsed_s": 47.296,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 17923,
+        "cached_input_tokens": 15232,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2115,
+        "reasoning_output_tokens": 208
+      },
+      "thread_id": "01a22c74-c46d-70a3-97ce-a130dd16176a",
+      "start_epoch": 1796042179.3232448,
+      "contract_submission": false,
+      "verification_s": null,
+      "lint_s": 0.07397,
+      "artifact_hash": "1f2ab59ae909e787b87b2a542ccf8c0e0a63f0a3eeb856a9d8e61d40c960702d",
+      "graph_hash": "56fc09e8b2d60d53578e3b052b445c0322734a2b31cce3354a004e6efb5d4c3d",
+      "revision": null,
+      "valid_graph": true,
+      "stored_coefficients": null,
+      "phase": "architecture",
+      "architecture_review": "Valid topology and tensor shapes. Graph can be corrected before Candidate 1 freeze."
+    },
+    {
+      "stage": "candidate_1",
+      "elapsed_s": 3.187,
+      "exit_code": 1,
+      "usage": {},
+      "thread_id": "01a22c75-7d00-7843-8bd3-39643dffe8d1",
+      "start_epoch": 1796042226.69697,
+      "contract_submission": true,
+      "verification_s": null,
+      "lint_s": null,
+      "artifact_hash": null,
+      "graph_hash": null,
+      "revision": null,
+      "valid_graph": false,
+      "stored_coefficients": null,
+      "phase": "numerical",
+      "error": "agent runtime failure"
+    },
+    {
+      "stage": "candidate_2",
+      "elapsed_s": 3.209,
+      "exit_code": 1,
+      "usage": {},
+      "thread_id": "01a22c75-89b3-77a1-93b8-8a07ef6ea33a",
+      "start_epoch": 1796042229.8844697,
+      "contract_submission": true,
+      "verification_s": null,
+      "lint_s": null,
+      "artifact_hash": null,
+      "graph_hash": null,
+      "revision": null,
+      "valid_graph": false,
+      "stored_coefficients": null,
+      "phase": "numerical",
+      "error": "agent runtime failure"
+    }
+  ],
+  "selected": null,
+  "construction_wall_s": 55.6258
+}

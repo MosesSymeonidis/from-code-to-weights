@@ -1,0 +1,145 @@
+{
+  "stage": "candidate_1",
+  "elapsed_s": 37.374,
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 19227,
+    "cached_input_tokens": 15232,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1566,
+    "reasoning_output_tokens": 111
+  },
+  "thread_id": "01a2307f-01e6-75f1-b3c7-831438e01de2",
+  "start_epoch": 1796109959.3582466,
+  "contract_submission": true,
+  "verification_s": 2.27472,
+  "lint_s": 0.05727,
+  "artifact_hash": "b8d9e6b5dbed0bd2fa28fb9023c2833ba85b5e9e849226dc5704a8a48197385c",
+  "graph_hash": "0e3b6885bb64ec4feb23c8c644f7673a44fa519d13d250f675b3486ecfc3ec78",
+  "revision": "graph_and_or_bank",
+  "valid_graph": true,
+  "stored_coefficients": 4,
+  "phase": "joint",
+  "development": {
+    "cases": 32,
+    "stored_coefficients": 4,
+    "ticks": 608,
+    "terminal_checks": 102,
+    "exact_ticks": 576,
+    "terminal_preserved": 102,
+    "exact_cases": 16,
+    "first_discrepancy": {
+      "case": "340b06a6004e56f409e5a7ac651362a35def625d20e0274b88a5967a83df0042",
+      "tick": 8,
+      "wrong": [
+        "Q"
+      ],
+      "expected": {
+        "placement": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          3,
+          2,
+          5
+        ],
+        "remaining": [
+          [
+            1.0,
+            1.0
+          ],
+          [
+            4.0,
+            3.0
+          ],
+          [
+            5.0,
+            1.0
+          ],
+          [
+            2.0,
+            4.0
+          ],
+          [
+            2.0,
+            12.0
+          ],
+          [
+            5.0,
+            12.0
+          ],
+          [
+            11.0,
+            13.0
+          ],
+          [
+            11.0,
+            11.0
+          ]
+        ],
+        "cursor": [],
+        "flags": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "observed": {
+        "placement": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          3,
+          2,
+          5
+        ],
+        "remaining": [
+          [
+            1.0,
+            1.0
+          ],
+          [
+            4.0,
+            3.0
+          ],
+          [
+            5.0,
+            1.0
+          ],
+          [
+            2.0,
+            4.0
+          ],
+          [
+            2.0,
+            12.0
+          ],
+          [
+            5.0,
+            12.0
+          ],
+          [
+            11.0,
+            13.0
+          ],
+          [
+            11.0,
+            11.0
+          ]
+        ],
+        "cursor": [
+          8
+        ],
+        "flags": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "unique": 5304,
+  "archive_graphs": 1665,
+  "archive_intersection": 0,
+  "rejected": {
+    "archive": 6
+  },
+  "groups": {
+    "4a/8x3/sparse": 20,
+    "4a/8x3/dense": 20,
+    "4a/8x3/trap": 20,
+    "4a/8x8/mixed": 8,
+    "4a/16x4/sparse": 20,
+    "4a/16x4/dense": 20,
+    "4a/16x4/trap": 20,
+    "4a/16x16/mixed": 5120,
+    "4a/32x32/mixed": 8,
+    "4b/8x8/mixed": 8,
+    "4b/16x16/mixed": 8,
+    "4b/32x32/mixed": 8,
+    "4c/8x8/mixed": 8,
+    "4c/16x16/mixed": 8,
+    "4c/32x32/mixed": 8
+  },
+  "scenarios_sha256": "afa2915ae015e467dd319704964bf2482b1dab41eaa96859a833541c8b5ebab2",
+  "graph_index_sha256": "84a784f585c67f2ebd40ee1bca8c4e78e1776642ade824a6f6409ce4ef67eafc",
+  "freeze_sha256": "db330578ae0f31991323f7386649f9d5b5c2d3d7870fc13a5316039a4b8bce8d",
+  "scope": "Instance disjoint against indexed archives. No family holdout.",
+  "postseal_archive_graphs": 1710,
+  "postseal_overlap": [],
+  "unique_by_policy": {
+    "4a": 5256,
+    "4b": 24,
+    "4c": 24
+  },
+  "postseal_index_sha256": "ce97c6a3ee8dddf6f0f237c9982dd5aaa45e638c9908d99a28965edf7884f136"
+}

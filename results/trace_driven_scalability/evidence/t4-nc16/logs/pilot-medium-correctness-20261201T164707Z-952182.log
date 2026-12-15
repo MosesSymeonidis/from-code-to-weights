@@ -1,0 +1,8 @@
+Tue Dec  1 16:47:07 UTC 2026
+phase=correctness shapes=64x32 batches=32 output=results/t4-azure
+Visited 10 cohort configurations in results/t4-azure
+
+real	1m42.234s
+user	1m32.049s
+sys	0m17.607s
+Tue Dec  1 16:48:49 UTC 2026

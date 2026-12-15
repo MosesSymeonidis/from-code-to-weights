@@ -1,0 +1,6 @@
+policy,n,m,batch,stratum,scenarios,success_rate,mean_executed_steps
+C,32,32,1,penalty-bound-witness,1,1.0,32.0
+C,34,32,1,penalty-bound-witness,1,1.0,34.0
+C,64,32,1,penalty-bound-witness,1,1.0,64.0
+C,128,128,1,penalty-bound-witness,1,1.0,128.0
+C,256,256,1,penalty-bound-witness,1,1.0,256.0

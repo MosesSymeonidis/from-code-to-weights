@@ -1,0 +1,98 @@
+{
+  "candidate": "C-range-1",
+  "parent": "C-S2-1",
+  "architecture": "pair-v2",
+  "policy": "4c",
+  "weights": {
+    "conflict": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "deficit": [
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "missing": [
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "gate_cost": [
+      1.0,
+      -7.0
+    ],
+    "idle": [
+      -1.0,
+      1.0
+    ],
+    "gate_idle": [
+      1.0,
+      -16.0
+    ],
+    "legal": [
+      1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "rank": [
+      435.0,
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "pick": [
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    "write": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "subtract": [
+      1.0,
+      16.0,
+      -16.0
+    ],
+    "retain": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "halt": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "complete": [
+      1.0,
+      1.0
+    ],
+    "absorb": [
+      -1.0
+    ]
+  },
+  "patch": {
+    "rank": [
+      435,
+      1,
+      -1,
+      1
+    ]
+  },
+  "changes": [
+    {
+      "layer": "rank",
+      "index": 0,
+      "before": 59,
+      "after": 435,
+      "mechanism": "direct"
+    }
+  ],
+  "rationale": "Maximum occupied-host cost at 32 workloads is 14*31=434."
+}

@@ -1,0 +1,16 @@
+order,trial,algorithm,status
+1,B-05,B,prepared_not_dispatched
+2,A-02,A,prepared_not_dispatched
+3,C-02,C,prepared_not_dispatched
+4,A-01,A,prepared_not_dispatched
+5,A-05,A,prepared_not_dispatched
+6,B-02,B,prepared_not_dispatched
+7,A-03,A,prepared_not_dispatched
+8,A-04,A,prepared_not_dispatched
+9,C-01,C,prepared_not_dispatched
+10,B-03,B,prepared_not_dispatched
+11,B-01,B,prepared_not_dispatched
+12,C-03,C,prepared_not_dispatched
+13,C-05,C,prepared_not_dispatched
+14,C-04,C,prepared_not_dispatched
+15,B-04,B,prepared_not_dispatched

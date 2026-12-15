@@ -1,0 +1,70 @@
+Summary
+
+This is not a trained neural network. It is a hand-compiled, fixed-shape logic circuit written in PyTorch ops, with every weight equal to 0, 1 or -1. Each call to the model is one step of a small state machine over a 32-node graph. model.py replays that machine for a number of ticks and checks every output tensor for exact equality against stored expected values.
+
+I got this by unpacking transition.pt2 and reading its exported graph (214 ops). I couldn't run it because PyTorch isn't installed here. verification.json and the .npz fixture files weren't uploaded, so I haven't seen real data.
+
+model.py
+load_model() loads the exported program with torch.export.load(...).module().
+verify() reads verification.json (tick count, input names, feedback indices, state output names).
+On each tick it feeds the fixture inputs, but after tick 0 it overwrites the state inputs with the previous tick's outputs. That is the recurrence.
+It then asserts torch.equal against the expected tensors. Exact equality is realistic because all the arithmetic is on small integer-valued float32 numbers.
+What the archive contains
+0 learned parameters.
+6 constants totalling 1,068 floats.
+11 state tensors passed in and out.
+A 158 KB graph JSON that makes up most of the file.
+
+The constants are:
+
+Constant	Value	Role
+c0	[0, 1]	scalar 0 and 1
+c1	[1, 1, -1]	AND gate: relu(x + y - 1)
+c2	32 ones	summing (via mv and dot)
+c3	[1, -1, 0]	subtract two ReLU outputs
+c4	[[1,1],[0,-1]]	step function: relu(x) - relu(x-1)
+c5	32×32 strictly lower-triangular ones	"j comes before i"
+
+So the whole network is built from three gadgets:
+
+AND: relu(a + b - 1).
+Step / saturate: relu(x) - relu(x-1), which turns an integer count into 0 or 1.
+Count: a matrix-vector product with ones.
+The state (11 tensors)
+Tensor	Shape	Behaviour
+arg0, arg3	32×32	relations (adjacency matrices), read-only
+arg6	32	node mask, read-only
+arg1, arg2, arg4, arg5	32×2, 32×2, empty, scalar	unused, passed through
+arg7	33	one-hot cursor (a program counter over the nodes)
+arg8	32×32	relation that gets edges added each tick
+arg9	3	three counters with a conserved total
+arg10	32×5	output only, rebuilt each tick
+One tick, step by step
+Active set. r = arg7[:32] AND arg9[0]. This is the cursor node, switched on only if the first counter is 1.
+Two-hop reach. Push r through arg0, then through arg8, then clamp to 0/1. Call the result reach2.
+Direct hits. Push r through arg3 once to get cnt3.
+Ready mask. ready = clamp(1 + reach2 - cnt3), which is 1 unless an arg3 edge from the cursor has no two-hop witness. blocked = 1 - ready.
+Pick the first blocked node. Using the triangular matrix, count the blocked nodes before each index. first = blocked AND (no blocked node earlier), which is a one-hot of the lowest-index blocked node, or all zeros. dot is the sum of first, so it flags whether anything was blocked.
+Update arg8. arg8 += outer(r, first), which adds an edge from the active node to the first blocked node.
+Update the cursor. If dot == 1, shift arg7 right by one slot. Otherwise it holds.
+Update the counters. Let h = sum(r AND arg6) and r14 = relu(h + dot - 1). Then arg9 ← [dot − r14, a1 + r14, a2 + a0 − dot]. The three entries always sum to the same total.
+Readout. arg10 is four zero columns plus the ready mask. Nothing reads it back.
+Interpretation (my inference, not confirmed)
+
+I can't tell what the domain is, but the behaviour looks like a repair or closure procedure over a graph:
+
+The cursor walks the nodes in order.
+For the current node, it looks for required arg3 edges that have no witnessing two-hop path through arg0 and arg8.
+If it finds one, it adds the missing edge to arg8 and advances.
+It halts when nothing is missing, or when the node it hits is in the arg6 mask.
+The counters look like three bins: still running, hit a masked node, and finished cleanly.
+
+Once arg9[0] is 0, the machine can no longer fire, which is the halt behaviour.
+
+Quirks
+arg1, arg2, arg4, arg5 and arg10 are never read.
+Some ops are no-ops left over from export:
+A subtraction of an all-zero broadcast gives the triangular matrix unchanged.
+A clamp is applied to values that are already 0 or 1.
+An in-place add_ followed by copy_ writes a value back to where it came from.
+The AND and clamp gadgets are exact only for 0/1 inputs. I'm assuming the fixtures are binary, which the structure strongly suggests.

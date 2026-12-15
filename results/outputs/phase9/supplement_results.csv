@@ -1,0 +1,9 @@
+case,n,m,category,arch,seed,type,dtype,witness_verified,reference_steps,reference_status,accepted,iterations,matches,violation_steps,final_match,terminal_stable,valid_complete,dead_end_agreement,status,error
+2x33-host_square-4c,2,33,host_square,4c,,A,float32,True,2,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+2x33-host_square-4c,2,33,host_square,4c,,B,float32,True,2,done,True,2,0,0,True,True,True,False,done,
+2x33-host_square-4c,2,33,host_square,4c,,A,float64,True,2,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+2x33-host_square-4c,2,33,host_square,4c,,B,float64,True,2,done,True,2,0,0,True,True,True,False,done,
+34x2-sum_priority-4c,34,2,sum_priority,4c,,A,float32,True,34,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+34x2-sum_priority-4c,34,2,sum_priority,4c,,B,float32,True,34,done,True,34,33,0,False,True,False,False,dead_end,
+34x2-sum_priority-4c,34,2,sum_priority,4c,,A,float64,True,34,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+34x2-sum_priority-4c,34,2,sum_priority,4c,,B,float64,True,34,done,True,34,33,0,False,True,False,False,dead_end,

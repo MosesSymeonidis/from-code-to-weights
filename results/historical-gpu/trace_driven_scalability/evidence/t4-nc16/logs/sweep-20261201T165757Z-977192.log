@@ -1,0 +1,18 @@
+through-64 correctness
+through-64 performance
+128-small-batch correctness
+128-small-batch performance
+128-large-batch correctness
+128-large-batch performance
+256-small-batch correctness
+256-small-batch performance
+256-large-batch correctness
+256-large-batch performance
+analysis/t4-azure/azure-packing-2020-r1-cuda-df429216e9: 1200 gates, 5900 timings, 236 performance groups
+Visited 5 cohort configurations in results/t4-witness
+
+real	0m46.972s
+user	0m42.318s
+sys	0m12.312s
+analysis/t4-witness/synthetic-penalty-witness-v1-cuda-91ad7ff39c: 25 gates, 0 timings, 0 performance groups
+Tue Dec  1 19:58:09 UTC 2026

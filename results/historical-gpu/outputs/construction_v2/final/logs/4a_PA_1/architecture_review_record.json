@@ -1,0 +1,24 @@
+{
+  "stage": "architecture_review",
+  "elapsed_s": 43.449,
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 17639,
+    "cached_input_tokens": 15232,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1957,
+    "reasoning_output_tokens": 499
+  },
+  "thread_id": "01a2307c-ffc1-7f03-896f-2c0daa586afc",
+  "start_epoch": 1796109827.790588,
+  "contract_submission": false,
+  "verification_s": null,
+  "lint_s": 0.00224,
+  "artifact_hash": "c7445bdfe95a5286cd7ba3deef5cf2b9a76d1378fba27a025fbb21b960985c59",
+  "graph_hash": "3c40a83625807edf42bbde03d193fe594eabf95fd835589158f2094b203422e4",
+  "revision": null,
+  "valid_graph": false,
+  "stored_coefficients": null,
+  "phase": "joint",
+  "error": "matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 1 is different from 8)"
+}

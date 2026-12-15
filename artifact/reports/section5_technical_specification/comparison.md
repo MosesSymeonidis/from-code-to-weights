@@ -1,0 +1,29 @@
+# Architecture and execution comparison
+
+Here A, B, and C denote conflict-aware, capacity-constrained, and interference-aware placement. “Original” designates the source forward pass and its bank. Phase 11 and Phase 12A also export these computations to tensor backends. A backend can pack buffers, precompute address bases, and schedule a fixed number of passes.
+
+| Circuit and policy | Input encoder | Graph and coefficients | Progress and driver | Decoder |
+|---|---|---|---|---|
+| PA, A/B/C | Builds token IDs and squares, workload ranks, directed edge tokens and initial controller. B/C fill balances and demand. C fills both observation directions, knownness, eligibility and scalar activation. | Typed recurrent hard-attention graph. A uses conflict detection, B adds fit and debit, C adds weighted reduction and eligibility. Banks store 314/433/622 slots. | Pointer and terminal status are controller channels. The driver invokes the block and can stop after decoding status or run to the configured clock bound. | Converts IDs to zero-based labels, validates controller bounds and recovers balances in B/C. |
+| Padded PA, A/B/C | Extends both token axes to 32 and retains real completion length. A/B mark padded hosts; C clears their eligibility. | A/B add an OR gate before host choice, with 9 extra slots. C uses the original 622-slot bank. | Same controller; padding affects tensor sizes with the true workload count still governing completion. | Crops padded extents and checks for writes to padding. |
+| PM, A/B/C | Reorders workloads by the supplied permutation; pads workload and host axes to 32, clears eligibility on padded rows and columns, marks the last true row. | Structured affine–ReLU graph with static fan-out and pairwise host comparisons. One 1,107-slot dense bank, with policy-selected branches. A/B still apply the static allowed mask. | Internal one-hot workload address and status. The driver supplies ticks and decodes or reads terminal state. | Validates padded assignment, balance, pointer and status registers, then remaps the workload order. |
+| Pair-v2, A/B/C | Copies dense graph, resource, eligibility and observation banks. Zeroes A demand, initializes A/B knownness to one and builds earlier-host matrix. | Shared 42-slot affine–ReLU graph, with an illegal-host energy barrier. Named A/B/C banks configure different vetoes, costs and debit. | Driver supplies each workload index. Circuit carries assignment, balance and a dead bit. Completion is derived internally from committed mass. Archived full-trace paths issue all scheduled addresses, plus a validation tick where specified. | Checks canonical state and derives progress from assignment mass. |
+| Prefix-v2, A/B | Same generic bank representation. | Dense prefix matrix-vector product replaces weighted rank. 38 slots. Generic cost features still execute. The chosen first feasible host depends on legality and host index. | Same external address and internal terminal guards as pair-v2. | Same weighted-family decoder. |
+| Masked-rank-v2, C | Same generic representation. | 42 slots. A saturated integer comparator and legal-rival mask replace the energy barrier. | Same external address and internal terminal guards. | Same weighted-family decoder. |
+| Pruned prefix, A | Checks conflict-only inputs; builds graph, earlier-host and identity matrices; initializes recurrent registers. | 18 slots. Conflict, legality, prefix choice and terminal/write gates remain. Balances pass through. | Driver supplies the address; the circuit uses precomputed identity rows, assignment count and dead bit. | Same weighted-family decoder. |
+
+Policy-specific work at encoding includes order representation, cost direction expansion and knownness, A's resource projection in some harnesses, A/B's universal-eligibility contract, and padded-host exclusion. The encoder does not compute the selected host. Oracle execution, checking objective/feasibility, and comparing traces are harness responsibilities. The weight-space drivers have no model-selected next workload. The numerical state and flags can inhibit writes after termination even on a fixed external clock. The raw C reference itself needs a caller-side guard, as described in the [reference contract](reference_domains.md).
+
+## Version boundaries
+
+| Variant | Technical change |
+|---|---|
+| Original Phase 10 pair / prefix | 39 / 35 slots. The v2 completion and absorption coefficients are absent. A guard for completed assignments cannot be inferred merely from a correct final assignment. |
+| Revised Phase 10 pair-v2 / prefix-v2 | 42 / 38 slots after adding two completion slots and one absorption slot. Their behavior depends on the selected values. A bank can match the final assignment while failing the extra tick. |
+| C-S2-1 → C-range-1 | Same pair-v2 graph, with illegal-host penalty 59 → 435. C1-3 is another frozen pair-v2 bank with penalty 512. The maximum 32-workload legal score is 434 under the stated bounds. |
+| Masked-rank-v2 | Changed ranking computation with the same number of slots. Replay beyond 32 workloads supports the sampled shapes and cases. Integer comparator resolution and fixed cost gates still bound numerical applicability. |
+| Pruned-A | Specialized 18-slot conflict-only graph derived from A-S3v2-3. Dropped generic banks and cached one-hot address basis change storage and work. |
+| PA Phase 9 Type B / Type C | Type B widens the external encoder domain while preserving the original bank. Type C binds larger design constants for 128. The original public contract stays at 32, and Type B evidence is shape- and input-dependent. |
+| PM Phase 11–13 packed bank | Unused zero bias rows of the reduction and host-order buffers are dropped. 1,074 serialized numerical entries implement the same operational maps as the 1,107-slot dense source bank. |
+
+Sources and breakpoints are in the [evidence index](evidence.md).

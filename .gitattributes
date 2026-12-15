@@ -1,0 +1,4 @@
+# Preserve the original bytes of files covered by the artifact and data checksums.
+/artifact/** -text
+/data/** -text
+/results/** -text

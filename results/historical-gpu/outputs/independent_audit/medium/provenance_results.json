@@ -1,0 +1,137 @@
+{
+  "verify_hashes": {
+    "outputs/phase10/finalized.sha256": {
+      "checked": 6,
+      "failures": []
+    },
+    "outputs/phase10/range_freeze.sha256": {
+      "checked": 1,
+      "failures": []
+    },
+    "outputs/phase10b/protected_inputs.sha256": {
+      "checked": 6244,
+      "failures": []
+    },
+    "outputs/phase10b/synthesis_checkpoints.sha256": {
+      "checked": 168,
+      "failures": []
+    },
+    "outputs/phase11/execution_inputs.sha256": {
+      "checked": 10,
+      "failures": []
+    },
+    "outputs/phase11/remote_execution_inputs.sha256": {
+      "checked": 10,
+      "failures": []
+    },
+    "outputs/phase12/phase11_preservation.sha256": {
+      "checked": 78,
+      "failures": []
+    },
+    "outputs/phase5/registration.sha256": {
+      "checked": 1,
+      "failures": []
+    },
+    "outputs/phase6/reproducibility/source_artifact_hashes.json": {
+      "checked": 107,
+      "failures": []
+    },
+    "outputs/phase8/input_artifact_hashes.json": {
+      "checked": 60,
+      "failures": []
+    }
+  },
+  "verify_models": {
+    "C3-1": {
+      "source": "outputs/phase10b/replication/C3-1/candidate-1.json",
+      "file_sha256": "28974729dacf781d9827e06dd6ec53369b27ec2dd77f6bdd5c29b778dff059ab",
+      "weights_sha256": "483e74ac9426db35fee6aea0b4026c5a8d0a2cf6d48b497b3931f96789a19755",
+      "coefficients": 42
+    },
+    "pruned-A": {
+      "source": "outputs/phase10b/pruned_A_checkpoint.json",
+      "file_sha256": "c356bb99c1adffa73feb176abaa97c7e57cb0ece45fbe5c53ca821d4a31c3e9a",
+      "weights_sha256": "24f144fb223b94b43a0f5c635779930223a1cc00f1f8e9bd1d3269bcafd16424",
+      "coefficients": 18
+    },
+    "B-S2-1": {
+      "source": "outputs/phase10/checkpoints/B-S2-1.json",
+      "file_sha256": "07e4993c2f5d53b15330883850e26c649cb3a0215930e7872e14364f68e9d734",
+      "weights_sha256": "36d77b40901d7f476618ddfce082a8df07ffa832f4818e6c563ed592101c6066",
+      "coefficients": 42
+    },
+    "C-range-1": {
+      "source": "outputs/phase10/checkpoints/C-range-1.range.json",
+      "file_sha256": "23e81281e0dacdf07a4ee65cf775b9fce05c7b4fc71b738a425315a279ff3820",
+      "weights_sha256": "525635a7c9bef27d97c91027ee32e94db8553c06855491e5c401c9b785a98be8",
+      "coefficients": 42
+    },
+    "C1-3": {
+      "source": "outputs/phase10b/replication/C1-3/candidate-2.json",
+      "file_sha256": "a6d5a40c96cb08d6bf21ac25d878226c52498cda8ad33cbf8bd5c68d0311779b",
+      "weights_sha256": "9639e4ffc1cb54160ec84a49d58cbc052cefc879181e38e7180d4fbf9407e2c1",
+      "coefficients": 42
+    }
+  },
+  "datasets": {
+    "fingerprints_matched": 897,
+    "mixed_groups": 48,
+    "grades": {
+      "C": 128,
+      "B": 8
+    },
+    "colocation_keys": 8,
+    "solo_keys": 6,
+    "signed_degradation": {
+      "mlN_stm_rpi0": 0.6859027473721184,
+      "mlO_stm_rpi0": 0.4077169054710153,
+      "mlTFStr_stm_rpi0": 0.34270763657423725,
+      "mlTF_stm_nc12": -0.009467344536820695,
+      "mlNStr-stm_rpi5_marketing-campaign_1": 1.9118395090200901,
+      "mlOStr-stm_rpi5_marketing-campaign_1": 1.346671279212792,
+      "mlNStr-stm_xavier_marketing-campaign_1": 3.2717522664430296,
+      "mlOStr-stm_xavier_marketing-campaign_1": 7.167556890641795
+    }
+  },
+  "synthesis": {
+    "checkpoints": 31,
+    "initial": 10,
+    "edits": {
+      "direct": 143,
+      "template": 35
+    },
+    "test_draws_reusing_ordered_graph_and_host_count": 110,
+    "distinct_selected_vectors": 30,
+    "effective_conflict_graphs": {
+      "dev": 22,
+      "val": 23,
+      "test": 46
+    },
+    "unique_test_graphs_seen_in_dev_or_val": 21,
+    "replication_success": {
+      "F1": 5,
+      "F2": 5,
+      "F3": 5,
+      "S2": 5,
+      "S3": 5,
+      "B1": 5,
+      "B2": 5,
+      "B3": 5,
+      "C1": 5,
+      "C2": 5,
+      "C3": 5
+    },
+    "proposal_counts": {
+      "1": 52,
+      "2": 3
+    },
+    "replication_case_exposures": 8830,
+    "distinct_full_inputs": 2410,
+    "historical_numerical_success": {
+      "False": 100
+    },
+    "paired_numerical_success": {
+      "False": 150
+    }
+  }
+}

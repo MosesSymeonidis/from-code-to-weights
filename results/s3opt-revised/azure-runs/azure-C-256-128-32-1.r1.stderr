@@ -1,0 +1,5 @@
+/usr/local/lib/python3.10/dist-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+V1208 09:58:20.781000 2325253 torch/_dynamo/guards.py:2813] [1/1] [__recompiles] Recompiling function step in /home/users/msymeo03/benchpilot-pilot-eval.L3zErW/representation_aware_synthesis/benchmark_batched_pilots.py:26
+V1208 09:58:20.781000 2325253 torch/_dynamo/guards.py:2813] [1/1] [__recompiles]     triggered by the following guard failure(s):
+V1208 09:58:20.781000 2325253 torch/_dynamo/guards.py:2813] [1/1] [__recompiles]     - 1/0: L['mode'] == 'dense-gather'                                 

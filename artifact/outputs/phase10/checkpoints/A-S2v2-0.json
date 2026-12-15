@@ -1,0 +1,130 @@
+{
+  "candidate": "A-S2v2-0",
+  "parent": null,
+  "policy": "4a",
+  "strategy": "S2",
+  "mode": "structured",
+  "iteration": 0,
+  "architecture": "pair-v2",
+  "reason": "Initialize the explicit terminal-guard variant with all coefficients zero.",
+  "rules": {},
+  "patch": {},
+  "weights": {
+    "conflict": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "deficit": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "missing": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gate_cost": [
+      0.0,
+      0.0
+    ],
+    "idle": [
+      0.0,
+      0.0
+    ],
+    "gate_idle": [
+      0.0,
+      0.0
+    ],
+    "legal": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rank": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pick": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "write": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "subtract": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "retain": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "halt": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "complete": [
+      0.0,
+      0.0
+    ],
+    "absorb": [
+      0.0
+    ]
+  },
+  "changes": [],
+  "coefficient_count": 42,
+  "dev": {
+    "scenarios": 35,
+    "decisions": 104,
+    "correct_decisions": 0,
+    "ticks": 105,
+    "correct_transitions": 0,
+    "exact_finals": 0,
+    "exact_assignments": 0,
+    "assignment_accuracy": 0.0,
+    "violations": 0,
+    "decision_accuracy": 0.0,
+    "transition_accuracy": 0.0,
+    "final_accuracy": 0.0,
+    "violation_rate": 0.0,
+    "absorbing_rate": 1.0,
+    "evaluation_ns": 73226977,
+    "categories": {
+      "comparison": 104,
+      "selection": 104,
+      "state-divergence": 100,
+      "state-update": 4,
+      "terminal-drift": 1
+    }
+  },
+  "val": {
+    "scenarios": 42,
+    "decisions": 120,
+    "correct_decisions": 0,
+    "ticks": 122,
+    "correct_transitions": 0,
+    "exact_finals": 0,
+    "exact_assignments": 0,
+    "assignment_accuracy": 0.0,
+    "violations": 0,
+    "decision_accuracy": 0.0,
+    "transition_accuracy": 0.0,
+    "final_accuracy": 0.0,
+    "violation_rate": 0.0,
+    "absorbing_rate": 1.0,
+    "evaluation_ns": 35284778,
+    "categories": {}
+  }
+}

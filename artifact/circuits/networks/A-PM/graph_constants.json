@@ -1,0 +1,60 @@
+{
+  "_tensor_constant0": {
+    "shape": [
+      2
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "constants"
+    ]
+  },
+  "_tensor_constant1": {
+    "shape": [
+      3,
+      1
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "gates/bit"
+    ]
+  },
+  "_tensor_constant2": {
+    "shape": [
+      32
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "ones"
+    ]
+  },
+  "_tensor_constant3": {
+    "shape": [
+      3,
+      1
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "step_output"
+    ]
+  },
+  "_tensor_constant4": {
+    "shape": [
+      2,
+      2
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "step_features"
+    ]
+  },
+  "_tensor_constant5": {
+    "shape": [
+      32,
+      32
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "tie"
+    ]
+  }
+}

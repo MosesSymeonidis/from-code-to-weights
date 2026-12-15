@@ -1,0 +1,24 @@
+{
+  "stage": "candidate_1",
+  "elapsed_s": 39.379,
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 18064,
+    "cached_input_tokens": 13184,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1778,
+    "reasoning_output_tokens": 213
+  },
+  "thread_id": "01a2307b-df9b-73c3-8cf8-96d34d4bc892",
+  "start_epoch": 1796109753.9277425,
+  "contract_submission": true,
+  "verification_s": null,
+  "lint_s": 0.00059,
+  "artifact_hash": "575e138f562529ea59932568c0f5e556e2d8db952cbb4750ca5cf421ce076c9c",
+  "graph_hash": "30e3a0a44a96adbf926693a02128de3de8c3d1dcc820e24254ebc9241a0d3eb8",
+  "revision": "graph_and_or_bank",
+  "valid_graph": false,
+  "stored_coefficients": null,
+  "phase": "joint",
+  "error": "unknown graph dependency"
+}

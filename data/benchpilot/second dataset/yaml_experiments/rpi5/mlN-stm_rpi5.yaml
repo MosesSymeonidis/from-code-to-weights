@@ -1,0 +1,35 @@
+idle_between_experiments: "2m"
+experiments:
+  - experiment:
+      record_name: "mlN-stm_rpi5"  # keep < 20 chars if that rule applies
+      repetition: 1
+      duration: "default"
+      workloads:
+        - name: "mlperf"
+          cluster: ["raspberrypi5"] # workers' hostnames
+          orchestrator: "swarm"
+          duration: "20m"
+          parameters:
+            dataset_folder: "imagenet2012"
+            model_file: "resnet50_v1"
+            profile: "resnet50-ncnn"
+            data_volume_path: "/mlperf/data"
+            model_volume_path: "/mlperf/model"
+            output_volume_path: "/mlperf/output"
+            worker_threads: 4
+
+        - name: "marketing-campaign"
+          cluster: ["raspberrypi5"] # workers' hostnames
+          duration: "20m"
+          parameters:
+            num_of_campaigns: 100000000
+            capacity_per_window: 10000000
+            kafka_event_count: 100000000000
+            time_divisor: 10000000
+            workload_tuples_per_second_emission: 1000000000
+            engine:
+              name: "storm"
+              parameters:
+                ackers: 2
+                executors_per_node: [ 4 ]
+                ui_port: "8080"

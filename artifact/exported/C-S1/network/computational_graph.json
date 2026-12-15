@@ -1,0 +1,4096 @@
+{
+  "id": "C-S1",
+  "variant": null,
+  "scope": "single recurrent transition, fixed fixture shapes",
+  "inputs": [
+    {
+      "name": "static_graph",
+      "shape": [
+        8,
+        8
+      ],
+      "dtype": "torch.float32"
+    },
+    {
+      "name": "static_demand",
+      "shape": [
+        8,
+        2
+      ],
+      "dtype": "torch.float32"
+    },
+    {
+      "name": "static_eligible",
+      "shape": [
+        8,
+        8
+      ],
+      "dtype": "torch.float32"
+    },
+    {
+      "name": "static_cost",
+      "shape": [
+        8,
+        8,
+        8,
+        2
+      ],
+      "dtype": "torch.float32"
+    },
+    {
+      "name": "static_known",
+      "shape": [
+        8,
+        8,
+        8,
+        2
+      ],
+      "dtype": "torch.float32"
+    },
+    {
+      "name": "static_activation",
+      "shape": [],
+      "dtype": "torch.float32"
+    },
+    {
+      "name": "static_prior",
+      "shape": [
+        8,
+        8
+      ],
+      "dtype": "torch.float32"
+    },
+    {
+      "name": "static_address",
+      "shape": [
+        8,
+        8
+      ],
+      "dtype": "torch.float32"
+    },
+    {
+      "name": "state_assignment",
+      "shape": [
+        8,
+        8
+      ],
+      "dtype": "torch.float32"
+    },
+    {
+      "name": "state_balance",
+      "shape": [
+        8,
+        2
+      ],
+      "dtype": "torch.float32"
+    },
+    {
+      "name": "state_dead",
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32"
+    },
+    {
+      "name": "clock_workload",
+      "shape": [
+        1
+      ],
+      "dtype": "torch.int64"
+    }
+  ],
+  "state_outputs": [
+    "assignment",
+    "balance",
+    "dead"
+  ],
+  "feedback": [
+    {
+      "output": "assignment",
+      "input": "state_assignment"
+    },
+    {
+      "output": "balance",
+      "input": "state_balance"
+    },
+    {
+      "output": "dead",
+      "input": "state_dead"
+    }
+  ],
+  "graph_signature": [
+    {
+      "kind": "InputKind.BUFFER",
+      "name": "b__tensor_constant0",
+      "target": "_tensor_constant0"
+    },
+    {
+      "kind": "InputKind.BUFFER",
+      "name": "b__tensor_constant1",
+      "target": "_tensor_constant1"
+    },
+    {
+      "kind": "InputKind.BUFFER",
+      "name": "b__tensor_constant2",
+      "target": "_tensor_constant2"
+    },
+    {
+      "kind": "InputKind.BUFFER",
+      "name": "b__tensor_constant3",
+      "target": "_tensor_constant3"
+    },
+    {
+      "kind": "InputKind.BUFFER",
+      "name": "b__tensor_constant4",
+      "target": "_tensor_constant4"
+    },
+    {
+      "kind": "InputKind.BUFFER",
+      "name": "b__tensor_constant5",
+      "target": "_tensor_constant5"
+    },
+    {
+      "kind": "InputKind.BUFFER",
+      "name": "b__tensor_constant6",
+      "target": "_tensor_constant6"
+    },
+    {
+      "kind": "InputKind.BUFFER",
+      "name": "b__tensor_constant7",
+      "target": "_tensor_constant7"
+    },
+    {
+      "kind": "InputKind.BUFFER",
+      "name": "b__tensor_constant8",
+      "target": "_tensor_constant8"
+    },
+    {
+      "kind": "InputKind.BUFFER",
+      "name": "b__tensor_constant9",
+      "target": "_tensor_constant9"
+    },
+    {
+      "kind": "InputKind.BUFFER",
+      "name": "b__tensor_constant10",
+      "target": "_tensor_constant10"
+    },
+    {
+      "kind": "InputKind.BUFFER",
+      "name": "b__tensor_constant11",
+      "target": "_tensor_constant11"
+    },
+    {
+      "kind": "InputKind.BUFFER",
+      "name": "b__tensor_constant12",
+      "target": "_tensor_constant12"
+    },
+    {
+      "kind": "InputKind.BUFFER",
+      "name": "b__tensor_constant13",
+      "target": "_tensor_constant13"
+    },
+    {
+      "kind": "InputKind.BUFFER",
+      "name": "b__tensor_constant14",
+      "target": "_tensor_constant14"
+    },
+    {
+      "kind": "InputKind.USER_INPUT",
+      "name": "arg0_1",
+      "target": null
+    },
+    {
+      "kind": "InputKind.USER_INPUT",
+      "name": "arg1_1",
+      "target": null
+    },
+    {
+      "kind": "InputKind.USER_INPUT",
+      "name": "arg2_1",
+      "target": null
+    },
+    {
+      "kind": "InputKind.USER_INPUT",
+      "name": "arg3_1",
+      "target": null
+    },
+    {
+      "kind": "InputKind.USER_INPUT",
+      "name": "arg4_1",
+      "target": null
+    },
+    {
+      "kind": "InputKind.USER_INPUT",
+      "name": "arg5_1",
+      "target": null
+    },
+    {
+      "kind": "InputKind.USER_INPUT",
+      "name": "arg6_1",
+      "target": null
+    },
+    {
+      "kind": "InputKind.USER_INPUT",
+      "name": "arg7_1",
+      "target": null
+    },
+    {
+      "kind": "InputKind.USER_INPUT",
+      "name": "arg8_1",
+      "target": null
+    },
+    {
+      "kind": "InputKind.USER_INPUT",
+      "name": "arg9_1",
+      "target": null
+    },
+    {
+      "kind": "InputKind.USER_INPUT",
+      "name": "arg10_1",
+      "target": null
+    },
+    {
+      "kind": "InputKind.USER_INPUT",
+      "name": "arg11_1",
+      "target": null
+    }
+  ],
+  "nodes": [
+    {
+      "id": "b__tensor_constant0",
+      "kind": "placeholder",
+      "operator": "b__tensor_constant0",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "b__tensor_constant1",
+      "kind": "placeholder",
+      "operator": "b__tensor_constant1",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "b__tensor_constant2",
+      "kind": "placeholder",
+      "operator": "b__tensor_constant2",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "b__tensor_constant3",
+      "kind": "placeholder",
+      "operator": "b__tensor_constant3",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "b__tensor_constant4",
+      "kind": "placeholder",
+      "operator": "b__tensor_constant4",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "b__tensor_constant5",
+      "kind": "placeholder",
+      "operator": "b__tensor_constant5",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "b__tensor_constant6",
+      "kind": "placeholder",
+      "operator": "b__tensor_constant6",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          5
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "b__tensor_constant7",
+      "kind": "placeholder",
+      "operator": "b__tensor_constant7",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          4
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "b__tensor_constant8",
+      "kind": "placeholder",
+      "operator": "b__tensor_constant8",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "b__tensor_constant9",
+      "kind": "placeholder",
+      "operator": "b__tensor_constant9",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "b__tensor_constant10",
+      "kind": "placeholder",
+      "operator": "b__tensor_constant10",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "b__tensor_constant11",
+      "kind": "placeholder",
+      "operator": "b__tensor_constant11",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "b__tensor_constant12",
+      "kind": "placeholder",
+      "operator": "b__tensor_constant12",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "b__tensor_constant13",
+      "kind": "placeholder",
+      "operator": "b__tensor_constant13",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "b__tensor_constant14",
+      "kind": "placeholder",
+      "operator": "b__tensor_constant14",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "arg0_1",
+      "kind": "placeholder",
+      "operator": "arg0_1",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "arg1_1",
+      "kind": "placeholder",
+      "operator": "arg1_1",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "arg2_1",
+      "kind": "placeholder",
+      "operator": "arg2_1",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "arg3_1",
+      "kind": "placeholder",
+      "operator": "arg3_1",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8,
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "arg4_1",
+      "kind": "placeholder",
+      "operator": "arg4_1",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8,
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "arg5_1",
+      "kind": "placeholder",
+      "operator": "arg5_1",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "arg6_1",
+      "kind": "placeholder",
+      "operator": "arg6_1",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "arg7_1",
+      "kind": "placeholder",
+      "operator": "arg7_1",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "arg8_1",
+      "kind": "placeholder",
+      "operator": "arg8_1",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "arg9_1",
+      "kind": "placeholder",
+      "operator": "arg9_1",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "arg10_1",
+      "kind": "placeholder",
+      "operator": "arg10_1",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": []
+    },
+    {
+      "id": "arg11_1",
+      "kind": "placeholder",
+      "operator": "arg11_1",
+      "args": [],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int64"
+      },
+      "inputs": []
+    },
+    {
+      "id": "permute",
+      "kind": "call_function",
+      "operator": "aten.permute.default",
+      "args": [
+        {
+          "node": "arg8_1"
+        },
+        [
+          1,
+          0
+        ]
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "arg8_1"
+      ]
+    },
+    {
+      "id": "select",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant0"
+        },
+        0,
+        0
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant0"
+      ]
+    },
+    {
+      "id": "mul",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select"
+        },
+        {
+          "node": "permute"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select",
+        "permute"
+      ]
+    },
+    {
+      "id": "select_1",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant0"
+        },
+        0,
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant0"
+      ]
+    },
+    {
+      "id": "index_select",
+      "kind": "call_function",
+      "operator": "aten.index_select.default",
+      "args": [
+        {
+          "node": "arg0_1"
+        },
+        0,
+        {
+          "node": "arg11_1"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          1,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "arg0_1",
+        "arg11_1"
+      ]
+    },
+    {
+      "id": "squeeze",
+      "kind": "call_function",
+      "operator": "aten.squeeze.dim",
+      "args": [
+        {
+          "node": "index_select"
+        },
+        0
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "index_select"
+      ]
+    },
+    {
+      "id": "mul_1",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_1"
+        },
+        {
+          "node": "squeeze"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_1",
+        "squeeze"
+      ]
+    },
+    {
+      "id": "add",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "mul"
+        },
+        {
+          "node": "mul_1"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "mul",
+        "mul_1"
+      ]
+    },
+    {
+      "id": "select_2",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant0"
+        },
+        0,
+        2
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant0"
+      ]
+    },
+    {
+      "id": "add_1",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "add"
+        },
+        {
+          "node": "select_2"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add",
+        "select_2"
+      ]
+    },
+    {
+      "id": "relu",
+      "kind": "call_function",
+      "operator": "aten.relu.default",
+      "args": [
+        {
+          "node": "add_1"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_1"
+      ]
+    },
+    {
+      "id": "sum_1",
+      "kind": "call_function",
+      "operator": "aten.sum.dim_IntList",
+      "args": [
+        {
+          "node": "relu"
+        },
+        [
+          1
+        ]
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "relu"
+      ]
+    },
+    {
+      "id": "select_3",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant1"
+        },
+        0,
+        0
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant1"
+      ]
+    },
+    {
+      "id": "index_select_1",
+      "kind": "call_function",
+      "operator": "aten.index_select.default",
+      "args": [
+        {
+          "node": "arg1_1"
+        },
+        0,
+        {
+          "node": "arg11_1"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          1,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "arg1_1",
+        "arg11_1"
+      ]
+    },
+    {
+      "id": "squeeze_1",
+      "kind": "call_function",
+      "operator": "aten.squeeze.dim",
+      "args": [
+        {
+          "node": "index_select_1"
+        },
+        0
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "index_select_1"
+      ]
+    },
+    {
+      "id": "mul_2",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_3"
+        },
+        {
+          "node": "squeeze_1"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_3",
+        "squeeze_1"
+      ]
+    },
+    {
+      "id": "select_4",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant1"
+        },
+        0,
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant1"
+      ]
+    },
+    {
+      "id": "mul_3",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_4"
+        },
+        {
+          "node": "arg9_1"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_4",
+        "arg9_1"
+      ]
+    },
+    {
+      "id": "add_2",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "mul_2"
+        },
+        {
+          "node": "mul_3"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "mul_2",
+        "mul_3"
+      ]
+    },
+    {
+      "id": "select_5",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant1"
+        },
+        0,
+        2
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant1"
+      ]
+    },
+    {
+      "id": "add_3",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "add_2"
+        },
+        {
+          "node": "select_5"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_2",
+        "select_5"
+      ]
+    },
+    {
+      "id": "relu_1",
+      "kind": "call_function",
+      "operator": "aten.relu.default",
+      "args": [
+        {
+          "node": "add_3"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_3"
+      ]
+    },
+    {
+      "id": "select_6",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant2"
+        },
+        0,
+        0
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant2"
+      ]
+    },
+    {
+      "id": "unsqueeze",
+      "kind": "call_function",
+      "operator": "aten.unsqueeze.default",
+      "args": [
+        {
+          "node": "permute"
+        },
+        2
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8,
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "permute"
+      ]
+    },
+    {
+      "id": "mul_4",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_6"
+        },
+        {
+          "node": "unsqueeze"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8,
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_6",
+        "unsqueeze"
+      ]
+    },
+    {
+      "id": "select_7",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant2"
+        },
+        0,
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant2"
+      ]
+    },
+    {
+      "id": "index_select_2",
+      "kind": "call_function",
+      "operator": "aten.index_select.default",
+      "args": [
+        {
+          "node": "arg4_1"
+        },
+        1,
+        {
+          "node": "arg11_1"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          1,
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "arg4_1",
+        "arg11_1"
+      ]
+    },
+    {
+      "id": "squeeze_2",
+      "kind": "call_function",
+      "operator": "aten.squeeze.dim",
+      "args": [
+        {
+          "node": "index_select_2"
+        },
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "index_select_2"
+      ]
+    },
+    {
+      "id": "mul_5",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_7"
+        },
+        {
+          "node": "squeeze_2"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_7",
+        "squeeze_2"
+      ]
+    },
+    {
+      "id": "add_4",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "mul_4"
+        },
+        {
+          "node": "mul_5"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "mul_4",
+        "mul_5"
+      ]
+    },
+    {
+      "id": "select_8",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant2"
+        },
+        0,
+        2
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant2"
+      ]
+    },
+    {
+      "id": "add_5",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "add_4"
+        },
+        {
+          "node": "select_8"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_4",
+        "select_8"
+      ]
+    },
+    {
+      "id": "relu_2",
+      "kind": "call_function",
+      "operator": "aten.relu.default",
+      "args": [
+        {
+          "node": "add_5"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_5"
+      ]
+    },
+    {
+      "id": "sum_2",
+      "kind": "call_function",
+      "operator": "aten.sum.dim_IntList",
+      "args": [
+        {
+          "node": "relu_2"
+        },
+        [
+          1,
+          2
+        ]
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "relu_2"
+      ]
+    },
+    {
+      "id": "select_9",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant3"
+        },
+        0,
+        0
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant3"
+      ]
+    },
+    {
+      "id": "index_select_3",
+      "kind": "call_function",
+      "operator": "aten.index_select.default",
+      "args": [
+        {
+          "node": "arg3_1"
+        },
+        1,
+        {
+          "node": "arg11_1"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          1,
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "arg3_1",
+        "arg11_1"
+      ]
+    },
+    {
+      "id": "squeeze_3",
+      "kind": "call_function",
+      "operator": "aten.squeeze.dim",
+      "args": [
+        {
+          "node": "index_select_3"
+        },
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "index_select_3"
+      ]
+    },
+    {
+      "id": "mul_6",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_9"
+        },
+        {
+          "node": "squeeze_3"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_9",
+        "squeeze_3"
+      ]
+    },
+    {
+      "id": "select_10",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant3"
+        },
+        0,
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant3"
+      ]
+    },
+    {
+      "id": "unsqueeze_1",
+      "kind": "call_function",
+      "operator": "aten.unsqueeze.default",
+      "args": [
+        {
+          "node": "permute"
+        },
+        2
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8,
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "permute"
+      ]
+    },
+    {
+      "id": "rsub",
+      "kind": "call_function",
+      "operator": "aten.rsub.Scalar",
+      "args": [
+        {
+          "node": "unsqueeze_1"
+        },
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8,
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "unsqueeze_1"
+      ]
+    },
+    {
+      "id": "mul_7",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_10"
+        },
+        {
+          "node": "rsub"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8,
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_10",
+        "rsub"
+      ]
+    },
+    {
+      "id": "add_6",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "mul_6"
+        },
+        {
+          "node": "mul_7"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "mul_6",
+        "mul_7"
+      ]
+    },
+    {
+      "id": "relu_3",
+      "kind": "call_function",
+      "operator": "aten.relu.default",
+      "args": [
+        {
+          "node": "add_6"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_6"
+      ]
+    },
+    {
+      "id": "sum_3",
+      "kind": "call_function",
+      "operator": "aten.sum.dim_IntList",
+      "args": [
+        {
+          "node": "relu_3"
+        },
+        [
+          1
+        ]
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "relu_3"
+      ]
+    },
+    {
+      "id": "select_11",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant4"
+        },
+        0,
+        0
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant4"
+      ]
+    },
+    {
+      "id": "sum_4",
+      "kind": "call_function",
+      "operator": "aten.sum.dim_IntList",
+      "args": [
+        {
+          "node": "permute"
+        },
+        [
+          1
+        ]
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "permute"
+      ]
+    },
+    {
+      "id": "mul_8",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_11"
+        },
+        {
+          "node": "sum_4"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_11",
+        "sum_4"
+      ]
+    },
+    {
+      "id": "select_12",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant4"
+        },
+        0,
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant4"
+      ]
+    },
+    {
+      "id": "add_7",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "mul_8"
+        },
+        {
+          "node": "select_12"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "mul_8",
+        "select_12"
+      ]
+    },
+    {
+      "id": "relu_4",
+      "kind": "call_function",
+      "operator": "aten.relu.default",
+      "args": [
+        {
+          "node": "add_7"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_7"
+      ]
+    },
+    {
+      "id": "sum_5",
+      "kind": "call_function",
+      "operator": "aten.sum.dim_IntList",
+      "args": [
+        {
+          "node": "sum_3"
+        },
+        [
+          1
+        ]
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "sum_3"
+      ]
+    },
+    {
+      "id": "select_13",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant5"
+        },
+        0,
+        0
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant5"
+      ]
+    },
+    {
+      "id": "mul_9",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_13"
+        },
+        {
+          "node": "arg5_1"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_13",
+        "arg5_1"
+      ]
+    },
+    {
+      "id": "select_14",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant5"
+        },
+        0,
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant5"
+      ]
+    },
+    {
+      "id": "rsub_1",
+      "kind": "call_function",
+      "operator": "aten.rsub.Scalar",
+      "args": [
+        {
+          "node": "relu_4"
+        },
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "relu_4"
+      ]
+    },
+    {
+      "id": "mul_10",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_14"
+        },
+        {
+          "node": "rsub_1"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_14",
+        "rsub_1"
+      ]
+    },
+    {
+      "id": "add_8",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "mul_9"
+        },
+        {
+          "node": "mul_10"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "mul_9",
+        "mul_10"
+      ]
+    },
+    {
+      "id": "relu_5",
+      "kind": "call_function",
+      "operator": "aten.relu.default",
+      "args": [
+        {
+          "node": "add_8"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_8"
+      ]
+    },
+    {
+      "id": "add_9",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "sum_5"
+        },
+        {
+          "node": "relu_5"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "sum_5",
+        "relu_5"
+      ]
+    },
+    {
+      "id": "select_15",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant6"
+        },
+        0,
+        0
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant6"
+      ]
+    },
+    {
+      "id": "select_16",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant6"
+        },
+        0,
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant6"
+      ]
+    },
+    {
+      "id": "mul_11",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_16"
+        },
+        {
+          "node": "sum_1"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_16",
+        "sum_1"
+      ]
+    },
+    {
+      "id": "add_10",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "select_15"
+        },
+        {
+          "node": "mul_11"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_15",
+        "mul_11"
+      ]
+    },
+    {
+      "id": "select_17",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant6"
+        },
+        0,
+        2
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant6"
+      ]
+    },
+    {
+      "id": "sum_6",
+      "kind": "call_function",
+      "operator": "aten.sum.dim_IntList",
+      "args": [
+        {
+          "node": "relu_1"
+        },
+        [
+          1
+        ]
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "relu_1"
+      ]
+    },
+    {
+      "id": "mul_12",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_17"
+        },
+        {
+          "node": "sum_6"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_17",
+        "sum_6"
+      ]
+    },
+    {
+      "id": "add_11",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "add_10"
+        },
+        {
+          "node": "mul_12"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_10",
+        "mul_12"
+      ]
+    },
+    {
+      "id": "select_18",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant6"
+        },
+        0,
+        3
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant6"
+      ]
+    },
+    {
+      "id": "mul_13",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_18"
+        },
+        {
+          "node": "sum_2"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_18",
+        "sum_2"
+      ]
+    },
+    {
+      "id": "add_12",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "add_11"
+        },
+        {
+          "node": "mul_13"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_11",
+        "mul_13"
+      ]
+    },
+    {
+      "id": "select_19",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant6"
+        },
+        0,
+        4
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant6"
+      ]
+    },
+    {
+      "id": "index_select_4",
+      "kind": "call_function",
+      "operator": "aten.index_select.default",
+      "args": [
+        {
+          "node": "arg2_1"
+        },
+        0,
+        {
+          "node": "arg11_1"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          1,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "arg2_1",
+        "arg11_1"
+      ]
+    },
+    {
+      "id": "squeeze_4",
+      "kind": "call_function",
+      "operator": "aten.squeeze.dim",
+      "args": [
+        {
+          "node": "index_select_4"
+        },
+        0
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "index_select_4"
+      ]
+    },
+    {
+      "id": "rsub_2",
+      "kind": "call_function",
+      "operator": "aten.rsub.Scalar",
+      "args": [
+        {
+          "node": "squeeze_4"
+        },
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "squeeze_4"
+      ]
+    },
+    {
+      "id": "mul_14",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_19"
+        },
+        {
+          "node": "rsub_2"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_19",
+        "rsub_2"
+      ]
+    },
+    {
+      "id": "add_13",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "add_12"
+        },
+        {
+          "node": "mul_14"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_12",
+        "mul_14"
+      ]
+    },
+    {
+      "id": "relu_6",
+      "kind": "call_function",
+      "operator": "aten.relu.default",
+      "args": [
+        {
+          "node": "add_13"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_13"
+      ]
+    },
+    {
+      "id": "select_20",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant7"
+        },
+        0,
+        0
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant7"
+      ]
+    },
+    {
+      "id": "rsub_3",
+      "kind": "call_function",
+      "operator": "aten.rsub.Scalar",
+      "args": [
+        {
+          "node": "relu_6"
+        },
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "relu_6"
+      ]
+    },
+    {
+      "id": "mul_15",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_20"
+        },
+        {
+          "node": "rsub_3"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_20",
+        "rsub_3"
+      ]
+    },
+    {
+      "id": "add_14",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "add_9"
+        },
+        {
+          "node": "mul_15"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_9",
+        "mul_15"
+      ]
+    },
+    {
+      "id": "select_21",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant7"
+        },
+        0,
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant7"
+      ]
+    },
+    {
+      "id": "unsqueeze_2",
+      "kind": "call_function",
+      "operator": "aten.unsqueeze.default",
+      "args": [
+        {
+          "node": "add_14"
+        },
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_14"
+      ]
+    },
+    {
+      "id": "mul_16",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_21"
+        },
+        {
+          "node": "unsqueeze_2"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_21",
+        "unsqueeze_2"
+      ]
+    },
+    {
+      "id": "select_22",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant7"
+        },
+        0,
+        2
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant7"
+      ]
+    },
+    {
+      "id": "mul_17",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_22"
+        },
+        {
+          "node": "add_14"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_22",
+        "add_14"
+      ]
+    },
+    {
+      "id": "add_15",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "mul_16"
+        },
+        {
+          "node": "mul_17"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "mul_16",
+        "mul_17"
+      ]
+    },
+    {
+      "id": "select_23",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant7"
+        },
+        0,
+        3
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant7"
+      ]
+    },
+    {
+      "id": "mul_18",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_23"
+        },
+        {
+          "node": "arg6_1"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_23",
+        "arg6_1"
+      ]
+    },
+    {
+      "id": "add_16",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "add_15"
+        },
+        {
+          "node": "mul_18"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_15",
+        "mul_18"
+      ]
+    },
+    {
+      "id": "relu_7",
+      "kind": "call_function",
+      "operator": "aten.relu.default",
+      "args": [
+        {
+          "node": "add_16"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_16"
+      ]
+    },
+    {
+      "id": "sum_7",
+      "kind": "call_function",
+      "operator": "aten.sum.dim_IntList",
+      "args": [
+        {
+          "node": "relu_7"
+        },
+        [
+          1
+        ]
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "relu_7"
+      ]
+    },
+    {
+      "id": "select_24",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant8"
+        },
+        0,
+        0
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant8"
+      ]
+    },
+    {
+      "id": "sum_8",
+      "kind": "call_function",
+      "operator": "aten.sum.default",
+      "args": [
+        {
+          "node": "arg8_1"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "arg8_1"
+      ]
+    },
+    {
+      "id": "sub",
+      "kind": "call_function",
+      "operator": "aten.sub.Tensor",
+      "args": [
+        {
+          "node": "sum_8"
+        },
+        8
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "sum_8"
+      ]
+    },
+    {
+      "id": "mul_19",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_24"
+        },
+        {
+          "node": "sub"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_24",
+        "sub"
+      ]
+    },
+    {
+      "id": "select_25",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant8"
+        },
+        0,
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant8"
+      ]
+    },
+    {
+      "id": "add_17",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "mul_19"
+        },
+        {
+          "node": "select_25"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "mul_19",
+        "select_25"
+      ]
+    },
+    {
+      "id": "relu_8",
+      "kind": "call_function",
+      "operator": "aten.relu.default",
+      "args": [
+        {
+          "node": "add_17"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_17"
+      ]
+    },
+    {
+      "id": "select_26",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant9"
+        },
+        0,
+        0
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant9"
+      ]
+    },
+    {
+      "id": "mul_20",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_26"
+        },
+        {
+          "node": "relu_6"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_26",
+        "relu_6"
+      ]
+    },
+    {
+      "id": "select_27",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant9"
+        },
+        0,
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant9"
+      ]
+    },
+    {
+      "id": "mul_21",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_27"
+        },
+        {
+          "node": "sum_7"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_27",
+        "sum_7"
+      ]
+    },
+    {
+      "id": "add_18",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "mul_20"
+        },
+        {
+          "node": "mul_21"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "mul_20",
+        "mul_21"
+      ]
+    },
+    {
+      "id": "select_28",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant9"
+        },
+        0,
+        2
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant9"
+      ]
+    },
+    {
+      "id": "add_19",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "arg10_1"
+        },
+        {
+          "node": "relu_8"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "arg10_1",
+        "relu_8"
+      ]
+    },
+    {
+      "id": "mul_22",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_28"
+        },
+        {
+          "node": "add_19"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_28",
+        "add_19"
+      ]
+    },
+    {
+      "id": "add_20",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "add_18"
+        },
+        {
+          "node": "mul_22"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_18",
+        "mul_22"
+      ]
+    },
+    {
+      "id": "relu_9",
+      "kind": "call_function",
+      "operator": "aten.relu.default",
+      "args": [
+        {
+          "node": "add_20"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_20"
+      ]
+    },
+    {
+      "id": "index_select_5",
+      "kind": "call_function",
+      "operator": "aten.index_select.default",
+      "args": [
+        {
+          "node": "arg7_1"
+        },
+        0,
+        {
+          "node": "arg11_1"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          1,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "arg7_1",
+        "arg11_1"
+      ]
+    },
+    {
+      "id": "squeeze_5",
+      "kind": "call_function",
+      "operator": "aten.squeeze.dim",
+      "args": [
+        {
+          "node": "index_select_5"
+        },
+        0
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "index_select_5"
+      ]
+    },
+    {
+      "id": "unsqueeze_3",
+      "kind": "call_function",
+      "operator": "aten.unsqueeze.default",
+      "args": [
+        {
+          "node": "squeeze_5"
+        },
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "squeeze_5"
+      ]
+    },
+    {
+      "id": "select_29",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant10"
+        },
+        0,
+        0
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant10"
+      ]
+    },
+    {
+      "id": "mul_23",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_29"
+        },
+        {
+          "node": "relu_9"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_29",
+        "relu_9"
+      ]
+    },
+    {
+      "id": "select_30",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant10"
+        },
+        0,
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant10"
+      ]
+    },
+    {
+      "id": "mul_24",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_30"
+        },
+        {
+          "node": "unsqueeze_3"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_30",
+        "unsqueeze_3"
+      ]
+    },
+    {
+      "id": "add_21",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "mul_23"
+        },
+        {
+          "node": "mul_24"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "mul_23",
+        "mul_24"
+      ]
+    },
+    {
+      "id": "select_31",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant10"
+        },
+        0,
+        2
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant10"
+      ]
+    },
+    {
+      "id": "add_22",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "add_21"
+        },
+        {
+          "node": "select_31"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_21",
+        "select_31"
+      ]
+    },
+    {
+      "id": "relu_10",
+      "kind": "call_function",
+      "operator": "aten.relu.default",
+      "args": [
+        {
+          "node": "add_22"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_22"
+      ]
+    },
+    {
+      "id": "select_32",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant11"
+        },
+        0,
+        0
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant11"
+      ]
+    },
+    {
+      "id": "index_select_6",
+      "kind": "call_function",
+      "operator": "aten.index_select.default",
+      "args": [
+        {
+          "node": "arg1_1"
+        },
+        0,
+        {
+          "node": "arg11_1"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          1,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "arg1_1",
+        "arg11_1"
+      ]
+    },
+    {
+      "id": "squeeze_6",
+      "kind": "call_function",
+      "operator": "aten.squeeze.dim",
+      "args": [
+        {
+          "node": "index_select_6"
+        },
+        0
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "index_select_6"
+      ]
+    },
+    {
+      "id": "mul_25",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_32"
+        },
+        {
+          "node": "squeeze_6"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_32",
+        "squeeze_6"
+      ]
+    },
+    {
+      "id": "select_33",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant11"
+        },
+        0,
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant11"
+      ]
+    },
+    {
+      "id": "unsqueeze_4",
+      "kind": "call_function",
+      "operator": "aten.unsqueeze.default",
+      "args": [
+        {
+          "node": "relu_9"
+        },
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "relu_9"
+      ]
+    },
+    {
+      "id": "mul_26",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_33"
+        },
+        {
+          "node": "unsqueeze_4"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_33",
+        "unsqueeze_4"
+      ]
+    },
+    {
+      "id": "add_23",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "mul_25"
+        },
+        {
+          "node": "mul_26"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "mul_25",
+        "mul_26"
+      ]
+    },
+    {
+      "id": "select_34",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant11"
+        },
+        0,
+        2
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant11"
+      ]
+    },
+    {
+      "id": "add_24",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "add_23"
+        },
+        {
+          "node": "select_34"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_23",
+        "select_34"
+      ]
+    },
+    {
+      "id": "relu_11",
+      "kind": "call_function",
+      "operator": "aten.relu.default",
+      "args": [
+        {
+          "node": "add_24"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_24"
+      ]
+    },
+    {
+      "id": "select_35",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant12"
+        },
+        0,
+        0
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant12"
+      ]
+    },
+    {
+      "id": "mul_27",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_35"
+        },
+        {
+          "node": "arg8_1"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_35",
+        "arg8_1"
+      ]
+    },
+    {
+      "id": "add_25",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "mul_27"
+        },
+        {
+          "node": "relu_10"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          8
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "mul_27",
+        "relu_10"
+      ]
+    },
+    {
+      "id": "select_36",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant12"
+        },
+        0,
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant12"
+      ]
+    },
+    {
+      "id": "mul_28",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_36"
+        },
+        {
+          "node": "arg9_1"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_36",
+        "arg9_1"
+      ]
+    },
+    {
+      "id": "select_37",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant12"
+        },
+        0,
+        2
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant12"
+      ]
+    },
+    {
+      "id": "mul_29",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_37"
+        },
+        {
+          "node": "relu_11"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_37",
+        "relu_11"
+      ]
+    },
+    {
+      "id": "add_26",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "mul_28"
+        },
+        {
+          "node": "mul_29"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          8,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "mul_28",
+        "mul_29"
+      ]
+    },
+    {
+      "id": "select_38",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant13"
+        },
+        0,
+        0
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant13"
+      ]
+    },
+    {
+      "id": "mul_30",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_38"
+        },
+        {
+          "node": "arg10_1"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_38",
+        "arg10_1"
+      ]
+    },
+    {
+      "id": "select_39",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant13"
+        },
+        0,
+        1
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant13"
+      ]
+    },
+    {
+      "id": "add_27",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "mul_30"
+        },
+        {
+          "node": "select_39"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "mul_30",
+        "select_39"
+      ]
+    },
+    {
+      "id": "select_40",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant13"
+        },
+        0,
+        2
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant13"
+      ]
+    },
+    {
+      "id": "sum_9",
+      "kind": "call_function",
+      "operator": "aten.sum.default",
+      "args": [
+        {
+          "node": "relu_9"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "relu_9"
+      ]
+    },
+    {
+      "id": "mul_31",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_40"
+        },
+        {
+          "node": "sum_9"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_40",
+        "sum_9"
+      ]
+    },
+    {
+      "id": "add_28",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "add_27"
+        },
+        {
+          "node": "mul_31"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_27",
+        "mul_31"
+      ]
+    },
+    {
+      "id": "select_41",
+      "kind": "call_function",
+      "operator": "aten.select.int",
+      "args": [
+        {
+          "node": "b__tensor_constant14"
+        },
+        0,
+        0
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "b__tensor_constant14"
+      ]
+    },
+    {
+      "id": "mul_32",
+      "kind": "call_function",
+      "operator": "aten.mul.Tensor",
+      "args": [
+        {
+          "node": "select_41"
+        },
+        {
+          "node": "relu_8"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "select_41",
+        "relu_8"
+      ]
+    },
+    {
+      "id": "add_29",
+      "kind": "call_function",
+      "operator": "aten.add.Tensor",
+      "args": [
+        {
+          "node": "add_28"
+        },
+        {
+          "node": "mul_32"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_28",
+        "mul_32"
+      ]
+    },
+    {
+      "id": "relu_12",
+      "kind": "call_function",
+      "operator": "aten.relu.default",
+      "args": [
+        {
+          "node": "add_29"
+        }
+      ],
+      "kwargs": {},
+      "value": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "inputs": [
+        "add_29"
+      ]
+    },
+    {
+      "id": "output",
+      "kind": "output",
+      "operator": "output",
+      "args": [
+        [
+          {
+            "node": "add_25"
+          },
+          {
+            "node": "add_26"
+          },
+          {
+            "node": "relu_12"
+          }
+        ]
+      ],
+      "kwargs": {},
+      "value": "None",
+      "inputs": [
+        "add_25",
+        "add_26",
+        "relu_12"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "holdout_float64": {
+    "cases": 160,
+    "stored_coefficients": 4,
+    "ticks": 3040,
+    "terminal_checks": 507,
+    "exact_ticks": 2880,
+    "terminal_preserved": 507,
+    "exact_cases": 80,
+    "first_discrepancy": {
+      "case": "b9dc7b0e739b1918398b4488a06f11fc63ff51ded394e65fe5a9b9c686a331b7",
+      "tick": 8,
+      "wrong": [
+        "Q"
+      ],
+      "expected": {
+        "placement": [
+          0,
+          1,
+          2,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "remaining": [
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ],
+          [
+            10.0,
+            7.0
+          ],
+          [
+            9.0,
+            3.0
+          ],
+          [
+            12.0,
+            2.0
+          ],
+          [
+            1.0,
+            4.0
+          ],
+          [
+            7.0,
+            11.0
+          ],
+          [
+            9.0,
+            8.0
+          ]
+        ],
+        "cursor": [],
+        "flags": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "observed": {
+        "placement": [
+          0,
+          1,
+          2,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "remaining": [
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ],
+          [
+            10.0,
+            7.0
+          ],
+          [
+            9.0,
+            3.0
+          ],
+          [
+            12.0,
+            2.0
+          ],
+          [
+            1.0,
+            4.0
+          ],
+          [
+            7.0,
+            11.0
+          ],
+          [
+            9.0,
+            8.0
+          ]
+        ],
+        "cursor": [
+          8
+        ],
+        "flags": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      }
+    },
+    "verification_s": 18.10327
+  },
+  "holdout_float32": {
+    "cases": 160,
+    "stored_coefficients": 4,
+    "ticks": 3040,
+    "terminal_checks": 507,
+    "exact_ticks": 2880,
+    "terminal_preserved": 507,
+    "exact_cases": 80,
+    "first_discrepancy": {
+      "case": "b9dc7b0e739b1918398b4488a06f11fc63ff51ded394e65fe5a9b9c686a331b7",
+      "tick": 8,
+      "wrong": [
+        "Q"
+      ],
+      "expected": {
+        "placement": [
+          0,
+          1,
+          2,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "remaining": [
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ],
+          [
+            10.0,
+            7.0
+          ],
+          [
+            9.0,
+            3.0
+          ],
+          [
+            12.0,
+            2.0
+          ],
+          [
+            1.0,
+            4.0
+          ],
+          [
+            7.0,
+            11.0
+          ],
+          [
+            9.0,
+            8.0
+          ]
+        ],
+        "cursor": [],
+        "flags": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "observed": {
+        "placement": [
+          0,
+          1,
+          2,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "remaining": [
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ],
+          [
+            10.0,
+            7.0
+          ],
+          [
+            9.0,
+            3.0
+          ],
+          [
+            12.0,
+            2.0
+          ],
+          [
+            1.0,
+            4.0
+          ],
+          [
+            7.0,
+            11.0
+          ],
+          [
+            9.0,
+            8.0
+          ]
+        ],
+        "cursor": [
+          8
+        ],
+        "flags": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      }
+    },
+    "verification_s": 10.38515
+  },
+  "stress_float64": {
+    "cases": 12,
+    "stored_coefficients": 4,
+    "ticks": 228,
+    "terminal_checks": 27,
+    "exact_ticks": 214,
+    "terminal_preserved": 27,
+    "exact_cases": 5,
+    "first_discrepancy": {
+      "case": "cb454edff3dee067fc0b178d1b0ff649e8360fabe3de6c3bacea02b309c826f9",
+      "tick": 8,
+      "wrong": [
+        "Q"
+      ],
+      "expected": {
+        "placement": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "remaining": [
+          [
+            2.0,
+            2.0
+          ],
+          [
+            8.0,
+            5.0
+          ]
+        ],
+        "cursor": [],
+        "flags": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "observed": {
+        "placement": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "remaining": [
+          [
+            2.0,
+            2.0
+          ],
+          [
+            8.0,
+            5.0
+          ]
+        ],
+        "cursor": [
+          8
+        ],
+        "flags": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      }
+    },
+    "verification_s": 0.78238
+  },
+  "stress_float32": {
+    "cases": 12,
+    "stored_coefficients": 4,
+    "ticks": 228,
+    "terminal_checks": 27,
+    "exact_ticks": 214,
+    "terminal_preserved": 27,
+    "exact_cases": 5,
+    "first_discrepancy": {
+      "case": "cb454edff3dee067fc0b178d1b0ff649e8360fabe3de6c3bacea02b309c826f9",
+      "tick": 8,
+      "wrong": [
+        "Q"
+      ],
+      "expected": {
+        "placement": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "remaining": [
+          [
+            2.0,
+            2.0
+          ],
+          [
+            8.0,
+            5.0
+          ]
+        ],
+        "cursor": [],
+        "flags": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "observed": {
+        "placement": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "remaining": [
+          [
+            2.0,
+            2.0
+          ],
+          [
+            8.0,
+            5.0
+          ]
+        ],
+        "cursor": [
+          8
+        ],
+        "flags": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      }
+    },
+    "verification_s": 0.6878
+  }
+}

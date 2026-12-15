@@ -1,0 +1,86 @@
+[
+  {
+    "engine": "A-finalv2-2",
+    "category": "numerical",
+    "context": "one-workload terminal witness",
+    "case": "equal-628424-1x1",
+    "n": 1,
+    "m": 1,
+    "step": 2,
+    "input": {
+      "policy": "4a",
+      "order": [
+        0
+      ],
+      "penalty": 0,
+      "demands": [
+        [
+          0,
+          0
+        ]
+      ],
+      "capacities": [
+        [
+          7,
+          5
+        ]
+      ],
+      "graph": [
+        [
+          false
+        ]
+      ],
+      "eligible": [
+        [
+          true
+        ]
+      ],
+      "interference": []
+    },
+    "reference": [
+      [
+        [
+          0
+        ],
+        1,
+        "done",
+        [
+          [
+            7,
+            5
+          ]
+        ]
+      ],
+      [
+        [
+          0
+        ],
+        1,
+        "done",
+        [
+          [
+            7,
+            5
+          ]
+        ]
+      ]
+    ],
+    "actual": [
+      [
+        [
+          0
+        ],
+        1,
+        "done",
+        [
+          [
+            7,
+            5
+          ]
+        ]
+      ],
+      null
+    ],
+    "absorbing": false
+  }
+]

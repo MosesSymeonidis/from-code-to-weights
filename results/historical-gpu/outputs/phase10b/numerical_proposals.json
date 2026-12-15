@@ -1,0 +1,8712 @@
+[
+  {
+    "chain": "A-S1v2",
+    "seed": 610971,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "missing": [
+        -1.0,
+        -64.0,
+        -64.0
+      ],
+      "gate_cost": [
+        64.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        7.0,
+        0.0
+      ],
+      "rank": [
+        0.0,
+        -1.0,
+        0.0,
+        -16.0
+      ],
+      "pick": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "write": [
+        0.0,
+        64.0,
+        -64.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        16.0
+      ],
+      "halt": [
+        0.0,
+        -64.0,
+        0.0
+      ],
+      "complete": [
+        -1.0,
+        -2.0
+      ],
+      "absorb": [
+        2.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610971,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        1.0,
+        16.0,
+        0.0
+      ],
+      "missing": [
+        -1.0,
+        -2.0,
+        2.0
+      ],
+      "gate_idle": [
+        0.0,
+        -16.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        16.0,
+        16.0
+      ],
+      "rank": [
+        0.0,
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        64.0,
+        -1.0
+      ],
+      "write": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "subtract": [
+        -1.0,
+        64.0,
+        0.0
+      ],
+      "retain": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "complete": [
+        0.0,
+        -2.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610971,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        -64.0,
+        0.0,
+        0.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        7.0
+      ],
+      "missing": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        16.0,
+        0.0
+      ],
+      "idle": [
+        -2.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        -64.0
+      ],
+      "write": [
+        -64.0,
+        0.0,
+        0.0
+      ],
+      "complete": [
+        -64.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610972,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "deficit": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        7.0
+      ],
+      "gate_idle": [
+        0.0,
+        -1.0
+      ],
+      "write": [
+        0.0,
+        -7.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "complete": [
+        0.0,
+        64.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610972,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        -64.0,
+        16.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        -64.0
+      ],
+      "gate_cost": [
+        2.0,
+        1.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        2.0,
+        64.0,
+        0.0
+      ],
+      "rank": [
+        -2.0,
+        0.0,
+        -2.0,
+        -64.0
+      ],
+      "write": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "subtract": [
+        -1.0,
+        0.0,
+        16.0
+      ],
+      "halt": [
+        0.0,
+        -1.0,
+        -64.0
+      ],
+      "absorb": [
+        1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610972,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "halt": [
+        0.0,
+        7.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610973,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        -7.0,
+        0.0
+      ],
+      "idle": [
+        -2.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        16.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        2.0,
+        -2.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        0.0,
+        64.0
+      ],
+      "write": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "subtract": [
+        0.0,
+        64.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610973,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        7.0,
+        0.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        64.0
+      ],
+      "missing": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        1.0
+      ],
+      "legal": [
+        -16.0,
+        0.0,
+        0.0,
+        2.0,
+        0.0
+      ],
+      "rank": [
+        -7.0,
+        2.0,
+        0.0,
+        -1.0
+      ],
+      "pick": [
+        -2.0,
+        0.0,
+        16.0
+      ],
+      "write": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        -7.0
+      ],
+      "halt": [
+        16.0,
+        0.0,
+        0.0
+      ],
+      "complete": [
+        0.0,
+        -16.0
+      ],
+      "absorb": [
+        -16.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610973,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        7.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610974,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        64.0
+      ],
+      "gate_cost": [
+        -2.0,
+        2.0
+      ],
+      "idle": [
+        7.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        -7.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      "rank": [
+        2.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        -1.0,
+        -1.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        0.0,
+        64.0
+      ],
+      "subtract": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        64.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "complete": [
+        0.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610974,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        1.0,
+        16.0,
+        0.0
+      ],
+      "rank": [
+        0.0,
+        0.0,
+        1.0,
+        -7.0
+      ],
+      "pick": [
+        0.0,
+        7.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "complete": [
+        0.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610974,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "rank": [
+        64.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610975,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "write": [
+        -64.0,
+        0.0,
+        0.0
+      ],
+      "subtract": [
+        -7.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610975,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        -7.0,
+        16.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        -7.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        7.0,
+        0.0
+      ],
+      "pick": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "subtract": [
+        1.0,
+        0.0,
+        7.0
+      ],
+      "complete": [
+        0.0,
+        1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610975,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        -2.0,
+        2.0
+      ],
+      "missing": [
+        -7.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        -1.0,
+        0.0
+      ],
+      "gate_idle": [
+        -2.0,
+        -7.0
+      ],
+      "legal": [
+        0.0,
+        -16.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        -1.0,
+        7.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        7.0,
+        -2.0,
+        0.0
+      ],
+      "write": [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "subtract": [
+        -2.0,
+        0.0,
+        7.0
+      ],
+      "complete": [
+        0.0,
+        -7.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610976,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "rank": [
+        -2.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "halt": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610976,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "gate_idle": [
+        0.0,
+        -7.0
+      ],
+      "rank": [
+        -64.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610976,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        2.0,
+        64.0
+      ],
+      "gate_cost": [
+        7.0,
+        64.0
+      ],
+      "idle": [
+        -64.0,
+        16.0
+      ],
+      "legal": [
+        0.0,
+        -1.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        -16.0,
+        7.0,
+        16.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        0.0,
+        -64.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        -64.0
+      ],
+      "retain": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "complete": [
+        0.0,
+        -64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610977,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "idle": [
+        1.0,
+        0.0
+      ],
+      "pick": [
+        7.0,
+        0.0,
+        0.0
+      ],
+      "complete": [
+        0.0,
+        64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610977,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "rank": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610977,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "deficit": [
+        0.0,
+        -7.0,
+        0.0
+      ],
+      "missing": [
+        -2.0,
+        -64.0,
+        -64.0
+      ],
+      "legal": [
+        1.0,
+        0.0,
+        0.0,
+        2.0,
+        0.0
+      ],
+      "rank": [
+        -2.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "pick": [
+        7.0,
+        -1.0,
+        0.0
+      ],
+      "subtract": [
+        2.0,
+        -7.0,
+        0.0
+      ],
+      "retain": [
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        -7.0,
+        0.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610978,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "gate_cost": [
+        0.0,
+        -7.0
+      ],
+      "idle": [
+        64.0,
+        0.0
+      ],
+      "legal": [
+        -16.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        -7.0,
+        0.0
+      ],
+      "subtract": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        -16.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        0.0,
+        64.0
+      ],
+      "complete": [
+        2.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610978,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "rank": [
+        -7.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        16.0,
+        0.0,
+        0.0
+      ],
+      "complete": [
+        0.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610978,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "write": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610979,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "rank": [
+        0.0,
+        7.0,
+        0.0,
+        16.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        -7.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610979,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        64.0,
+        0.0,
+        0.0
+      ],
+      "deficit": [
+        0.0,
+        -2.0,
+        16.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "legal": [
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        -64.0
+      ],
+      "complete": [
+        -16.0,
+        0.0
+      ],
+      "absorb": [
+        -16.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610979,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "deficit": [
+        0.0,
+        -64.0,
+        0.0
+      ],
+      "missing": [
+        -64.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        -7.0,
+        0.0,
+        0.0,
+        -2.0
+      ],
+      "pick": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "halt": [
+        0.0,
+        0.0,
+        7.0
+      ],
+      "complete": [
+        2.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610980,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "rank": [
+        0.0,
+        0.0,
+        64.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610980,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "rank": [
+        0.0,
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        -64.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610980,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "pick": [
+        7.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610981,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "idle": [
+        -7.0,
+        0.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "complete": [
+        -1.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610981,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        -64.0
+      ],
+      "gate_idle": [
+        -64.0,
+        7.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "rank": [
+        -64.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        -64.0,
+        0.0,
+        0.0
+      ],
+      "absorb": [
+        -64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610981,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        0.0,
+        0.0,
+        -64.0
+      ],
+      "gate_cost": [
+        -16.0,
+        0.0
+      ],
+      "idle": [
+        -64.0,
+        0.0
+      ],
+      "gate_idle": [
+        -2.0,
+        64.0
+      ],
+      "legal": [
+        0.0,
+        7.0,
+        2.0,
+        2.0,
+        -16.0
+      ],
+      "rank": [
+        -16.0,
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        1.0,
+        2.0,
+        0.0
+      ],
+      "subtract": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "halt": [
+        64.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610982,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        7.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610982,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        0.0,
+        -7.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        7.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        7.0
+      ],
+      "gate_cost": [
+        -7.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        16.0
+      ],
+      "legal": [
+        0.0,
+        -16.0,
+        16.0,
+        0.0,
+        64.0
+      ],
+      "rank": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        2.0,
+        2.0
+      ],
+      "subtract": [
+        16.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        16.0,
+        -2.0
+      ],
+      "halt": [
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "absorb": [
+        7.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610982,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "idle": [
+        2.0,
+        0.0
+      ],
+      "gate_idle": [
+        16.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        0.0,
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        16.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        -1.0,
+        -16.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610983,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        2.0,
+        16.0
+      ],
+      "deficit": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        1.0,
+        0.0
+      ],
+      "idle": [
+        -64.0,
+        16.0
+      ],
+      "gate_idle": [
+        0.0,
+        -1.0
+      ],
+      "legal": [
+        0.0,
+        -64.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        2.0,
+        0.0,
+        -7.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "write": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        -2.0
+      ],
+      "halt": [
+        0.0,
+        0.0,
+        -7.0
+      ],
+      "absorb": [
+        -16.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610983,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        2.0,
+        64.0
+      ],
+      "missing": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        7.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        2.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        0.0,
+        7.0
+      ],
+      "write": [
+        0.0,
+        0.0,
+        -2.0
+      ],
+      "halt": [
+        -7.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610983,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "rank": [
+        0.0,
+        0.0,
+        0.0,
+        2.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610984,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "gate_idle": [
+        -16.0,
+        0.0
+      ],
+      "subtract": [
+        0.0,
+        7.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        7.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610984,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "halt": [
+        0.0,
+        2.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610984,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        64.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        -7.0,
+        1.0,
+        -7.0
+      ],
+      "rank": [
+        0.0,
+        64.0,
+        0.0,
+        16.0
+      ],
+      "complete": [
+        0.0,
+        -64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610985,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "gate_cost": [
+        -7.0,
+        -7.0
+      ],
+      "idle": [
+        0.0,
+        -16.0
+      ],
+      "rank": [
+        7.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        64.0,
+        0.0
+      ],
+      "halt": [
+        16.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610985,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        0.0,
+        2.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610985,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610986,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        7.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "rank": [
+        0.0,
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "retain": [
+        0.0,
+        64.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        -2.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610986,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        -16.0,
+        0.0
+      ],
+      "deficit": [
+        16.0,
+        1.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        -16.0
+      ],
+      "legal": [
+        0.0,
+        -64.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        -7.0
+      ],
+      "halt": [
+        2.0,
+        0.0,
+        -64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610986,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "idle": [
+        -1.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "complete": [
+        0.0,
+        -64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610987,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        -7.0,
+        7.0
+      ],
+      "pick": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610987,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "rank": [
+        7.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        0.0,
+        -64.0
+      ],
+      "subtract": [
+        7.0,
+        -1.0,
+        -7.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610987,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "subtract": [
+        16.0,
+        0.0,
+        -64.0
+      ],
+      "absorb": [
+        64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610988,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        0.0,
+        0.0,
+        -7.0
+      ],
+      "gate_idle": [
+        0.0,
+        -7.0
+      ],
+      "subtract": [
+        7.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610988,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        0.0,
+        64.0
+      ],
+      "subtract": [
+        16.0,
+        -64.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610988,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610989,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "write": [
+        0.0,
+        0.0,
+        -2.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610989,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        2.0,
+        0.0,
+        64.0
+      ],
+      "idle": [
+        0.0,
+        -1.0
+      ],
+      "gate_idle": [
+        0.0,
+        -7.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        -16.0,
+        0.0,
+        7.0
+      ],
+      "rank": [
+        0.0,
+        0.0,
+        0.0,
+        -7.0
+      ],
+      "pick": [
+        -7.0,
+        -16.0,
+        -7.0
+      ],
+      "write": [
+        -1.0,
+        64.0,
+        0.0
+      ],
+      "subtract": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        0.0,
+        -64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610989,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "idle": [
+        0.0,
+        16.0
+      ],
+      "pick": [
+        0.0,
+        -64.0,
+        0.0
+      ],
+      "complete": [
+        0.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610990,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        -1.0,
+        0.0,
+        1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610990,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "legal": [
+        -16.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S1v2",
+    "seed": 610990,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "gate_idle": [
+        7.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611071,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        0.0,
+        -64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611071,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "gate_cost": [
+        0.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611071,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        64.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        -64.0,
+        0.0
+      ],
+      "gate_cost": [
+        -1.0,
+        1.0
+      ],
+      "idle": [
+        0.0,
+        16.0
+      ],
+      "gate_idle": [
+        0.0,
+        16.0
+      ],
+      "legal": [
+        16.0,
+        0.0,
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "rank": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        -7.0,
+        64.0,
+        1.0
+      ],
+      "subtract": [
+        16.0,
+        0.0,
+        0.0
+      ],
+      "halt": [
+        16.0,
+        -16.0,
+        0.0
+      ],
+      "complete": [
+        0.0,
+        -16.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611072,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        0.0,
+        64.0
+      ],
+      "deficit": [
+        -2.0,
+        0.0,
+        1.0
+      ],
+      "missing": [
+        0.0,
+        -16.0,
+        0.0
+      ],
+      "legal": [
+        64.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        -16.0,
+        0.0,
+        -7.0,
+        2.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611072,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        -16.0,
+        -7.0
+      ],
+      "gate_cost": [
+        16.0,
+        0.0
+      ],
+      "idle": [
+        2.0,
+        16.0
+      ],
+      "legal": [
+        0.0,
+        16.0,
+        0.0,
+        -16.0,
+        1.0
+      ],
+      "rank": [
+        2.0,
+        0.0,
+        0.0,
+        2.0
+      ],
+      "pick": [
+        0.0,
+        0.0,
+        64.0
+      ],
+      "subtract": [
+        7.0,
+        -7.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        -7.0
+      ],
+      "halt": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611072,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "subtract": [
+        0.0,
+        0.0,
+        -64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611073,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "subtract": [
+        0.0,
+        7.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611073,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        0.0,
+        -2.0
+      ],
+      "missing": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611073,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        16.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        -2.0,
+        -16.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "subtract": [
+        16.0,
+        0.0,
+        16.0
+      ],
+      "retain": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611074,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        64.0,
+        -1.0,
+        0.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "idle": [
+        2.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        1.0
+      ],
+      "rank": [
+        0.0,
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "pick": [
+        0.0,
+        64.0,
+        2.0
+      ],
+      "write": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "subtract": [
+        0.0,
+        64.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        -1.0,
+        -2.0
+      ],
+      "halt": [
+        0.0,
+        -16.0,
+        -1.0
+      ],
+      "complete": [
+        -64.0,
+        0.0
+      ],
+      "absorb": [
+        1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611074,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "rank": [
+        0.0,
+        -64.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611074,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        16.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        -2.0
+      ],
+      "idle": [
+        64.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        -1.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "rank": [
+        0.0,
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        -64.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611075,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        0.0,
+        0.0,
+        -2.0
+      ],
+      "idle": [
+        0.0,
+        64.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611075,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "gate_cost": [
+        16.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        -2.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611075,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "deficit": [
+        -7.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        -64.0
+      ],
+      "idle": [
+        -64.0,
+        0.0
+      ],
+      "legal": [
+        16.0,
+        0.0,
+        2.0,
+        1.0,
+        -1.0
+      ],
+      "rank": [
+        2.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        -16.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        -64.0,
+        -7.0
+      ],
+      "halt": [
+        0.0,
+        0.0,
+        16.0
+      ],
+      "complete": [
+        0.0,
+        64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611076,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "rank": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        64.0,
+        0.0
+      ],
+      "write": [
+        64.0,
+        0.0,
+        -1.0
+      ],
+      "retain": [
+        -1.0,
+        0.0,
+        -16.0
+      ],
+      "complete": [
+        0.0,
+        -64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611076,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        0.0,
+        -2.0
+      ],
+      "gate_cost": [
+        0.0,
+        1.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "rank": [
+        0.0,
+        16.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        -7.0,
+        -2.0
+      ],
+      "halt": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611076,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611077,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "legal": [
+        0.0,
+        -7.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611077,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "absorb": [
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611077,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        16.0,
+        0.0,
+        0.0
+      ],
+      "absorb": [
+        -7.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611078,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        2.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611078,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        0.0,
+        -7.0
+      ],
+      "pick": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "write": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611078,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        -64.0,
+        0.0
+      ],
+      "idle": [
+        -16.0,
+        64.0
+      ],
+      "legal": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        7.0
+      ],
+      "halt": [
+        7.0,
+        0.0,
+        0.0
+      ],
+      "complete": [
+        64.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611079,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "halt": [
+        -2.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611079,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        64.0,
+        0.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        64.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        0.0,
+        7.0
+      ],
+      "subtract": [
+        -7.0,
+        16.0,
+        0.0
+      ],
+      "halt": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "complete": [
+        0.0,
+        16.0
+      ],
+      "absorb": [
+        -16.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611079,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611080,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        -64.0,
+        0.0
+      ],
+      "deficit": [
+        0.0,
+        -16.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "gate_idle": [
+        1.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        -2.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        -64.0,
+        -1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        0.0,
+        -7.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611080,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "legal": [
+        7.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611080,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "missing": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        -1.0,
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        -64.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "absorb": [
+        1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611081,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        -64.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        -7.0,
+        0.0
+      ],
+      "complete": [
+        0.0,
+        1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611081,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "pick": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        0.0,
+        16.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611081,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "deficit": [
+        0.0,
+        -16.0,
+        -7.0
+      ],
+      "missing": [
+        -16.0,
+        0.0,
+        -16.0
+      ],
+      "gate_cost": [
+        0.0,
+        -64.0
+      ],
+      "idle": [
+        -1.0,
+        0.0
+      ],
+      "gate_idle": [
+        1.0,
+        1.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        -1.0,
+        -2.0,
+        0.0
+      ],
+      "rank": [
+        0.0,
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "halt": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "complete": [
+        0.0,
+        -1.0
+      ],
+      "absorb": [
+        64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611082,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        0.0,
+        7.0
+      ],
+      "missing": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        64.0
+      ],
+      "legal": [
+        0.0,
+        16.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        -64.0,
+        0.0,
+        0.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        16.0
+      ],
+      "retain": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "halt": [
+        2.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611082,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "rank": [
+        0.0,
+        0.0,
+        0.0,
+        -16.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611082,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        64.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        64.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        16.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "halt": [
+        16.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611083,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "absorb": [
+        16.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611083,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "missing": [
+        16.0,
+        64.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        -64.0
+      ],
+      "gate_idle": [
+        0.0,
+        2.0
+      ],
+      "legal": [
+        0.0,
+        7.0,
+        0.0,
+        2.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        0.0,
+        16.0
+      ],
+      "subtract": [
+        -16.0,
+        0.0,
+        2.0
+      ],
+      "retain": [
+        0.0,
+        -7.0,
+        0.0
+      ],
+      "complete": [
+        -64.0,
+        7.0
+      ],
+      "absorb": [
+        64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611083,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "pick": [
+        -16.0,
+        -16.0,
+        0.0
+      ],
+      "complete": [
+        1.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611084,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        0.0,
+        -2.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        64.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        -64.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        64.0,
+        -1.0
+      ],
+      "write": [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        -2.0
+      ],
+      "halt": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611084,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        7.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        7.0
+      ],
+      "gate_idle": [
+        0.0,
+        64.0
+      ],
+      "legal": [
+        0.0,
+        -7.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        0.0,
+        -7.0
+      ],
+      "subtract": [
+        0.0,
+        7.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        7.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611084,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        0.0,
+        -7.0
+      ],
+      "missing": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "rank": [
+        0.0,
+        64.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611085,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "gate_cost": [
+        0.0,
+        -7.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        7.0,
+        7.0,
+        0.0
+      ],
+      "pick": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        -7.0,
+        0.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        16.0
+      ],
+      "complete": [
+        -16.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611085,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        -7.0,
+        -7.0
+      ],
+      "missing": [
+        0.0,
+        64.0,
+        0.0
+      ],
+      "gate_cost": [
+        16.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        7.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "rank": [
+        0.0,
+        -64.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        -16.0,
+        0.0,
+        1.0
+      ],
+      "subtract": [
+        -64.0,
+        -1.0,
+        0.0
+      ],
+      "retain": [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "halt": [
+        2.0,
+        64.0,
+        0.0
+      ],
+      "complete": [
+        0.0,
+        -7.0
+      ],
+      "absorb": [
+        -7.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611085,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        7.0,
+        0.0,
+        0.0
+      ],
+      "subtract": [
+        -1.0,
+        -16.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611086,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "deficit": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        -64.0,
+        0.0
+      ],
+      "rank": [
+        0.0,
+        0.0,
+        -64.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        0.0,
+        64.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "retain": [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        0.0,
+        64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611086,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "gate_cost": [
+        -1.0,
+        0.0
+      ],
+      "legal": [
+        64.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        0.0,
+        -7.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611086,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "legal": [
+        0.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611087,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        -16.0,
+        0.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "gate_cost": [
+        0.0,
+        1.0
+      ],
+      "gate_idle": [
+        0.0,
+        64.0
+      ],
+      "pick": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "complete": [
+        -64.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611087,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        0.0,
+        0.0,
+        7.0,
+        7.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611087,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "subtract": [
+        64.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611088,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        -64.0,
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        64.0
+      ],
+      "legal": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        -64.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        0.0,
+        -2.0
+      ],
+      "complete": [
+        0.0,
+        -2.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611088,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        0.0,
+        64.0,
+        0.0
+      ],
+      "gate_cost": [
+        16.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        2.0,
+        1.0
+      ],
+      "subtract": [
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        -64.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        0.0,
+        -2.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611088,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        64.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        7.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611089,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        0.0,
+        2.0,
+        -64.0
+      ],
+      "gate_cost": [
+        -16.0,
+        0.0
+      ],
+      "gate_idle": [
+        2.0,
+        -2.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        16.0,
+        0.0,
+        64.0,
+        0.0
+      ],
+      "write": [
+        -2.0,
+        16.0,
+        -2.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        64.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        7.0
+      ],
+      "halt": [
+        0.0,
+        16.0,
+        -16.0
+      ],
+      "complete": [
+        0.0,
+        -7.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611089,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        -64.0,
+        0.0
+      ],
+      "deficit": [
+        64.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        -7.0,
+        -2.0,
+        0.0
+      ],
+      "pick": [
+        7.0,
+        7.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "complete": [
+        64.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611089,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        2.0,
+        64.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        7.0
+      ],
+      "gate_cost": [
+        0.0,
+        64.0
+      ],
+      "rank": [
+        0.0,
+        7.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        7.0
+      ],
+      "halt": [
+        0.0,
+        -16.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611090,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        -1.0,
+        0.0
+      ],
+      "idle": [
+        2.0,
+        0.0
+      ],
+      "gate_idle": [
+        16.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        -64.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        16.0,
+        -1.0
+      ],
+      "complete": [
+        -1.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611090,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "complete": [
+        0.0,
+        -2.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S2v2",
+    "seed": 611090,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        -7.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        0.0,
+        -2.0
+      ],
+      "retain": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611171,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "gate_cost": [
+        0.0,
+        1.0
+      ],
+      "idle": [
+        7.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        7.0
+      ],
+      "write": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        -7.0
+      ],
+      "halt": [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "absorb": [
+        -16.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611171,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        -16.0,
+        0.0
+      ],
+      "deficit": [
+        2.0,
+        0.0,
+        64.0
+      ],
+      "missing": [
+        -1.0,
+        64.0,
+        -16.0
+      ],
+      "gate_cost": [
+        0.0,
+        -7.0
+      ],
+      "idle": [
+        -64.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        64.0,
+        -16.0,
+        -7.0
+      ],
+      "pick": [
+        7.0,
+        -2.0,
+        -7.0
+      ],
+      "subtract": [
+        0.0,
+        7.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        -2.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611171,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        16.0
+      ],
+      "gate_cost": [
+        0.0,
+        -16.0
+      ],
+      "legal": [
+        2.0,
+        -7.0,
+        1.0,
+        0.0,
+        2.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611172,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "idle": [
+        -64.0,
+        0.0
+      ],
+      "absorb": [
+        16.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611172,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "gate_cost": [
+        -16.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        16.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611172,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        64.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        64.0
+      ],
+      "complete": [
+        0.0,
+        64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611173,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        -16.0,
+        7.0
+      ],
+      "missing": [
+        -64.0,
+        0.0,
+        -64.0
+      ],
+      "gate_cost": [
+        2.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        2.0
+      ],
+      "legal": [
+        -7.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        -64.0,
+        1.0,
+        0.0
+      ],
+      "subtract": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "halt": [
+        7.0,
+        0.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        7.0
+      ],
+      "absorb": [
+        2.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611173,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "missing": [
+        2.0,
+        0.0,
+        -16.0
+      ],
+      "idle": [
+        0.0,
+        2.0
+      ],
+      "gate_idle": [
+        0.0,
+        64.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        7.0,
+        0.0
+      ],
+      "subtract": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        -7.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611173,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "pick": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "retain": [
+        -64.0,
+        0.0,
+        0.0
+      ],
+      "halt": [
+        -64.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611174,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        0.0,
+        -2.0
+      ],
+      "gate_cost": [
+        64.0,
+        64.0
+      ],
+      "gate_idle": [
+        -2.0,
+        0.0
+      ],
+      "legal": [
+        -64.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        64.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        0.0,
+        7.0
+      ],
+      "complete": [
+        0.0,
+        -7.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611174,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        7.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        64.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0
+      ],
+      "pick": [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "retain": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "complete": [
+        0.0,
+        16.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611174,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "pick": [
+        64.0,
+        -16.0,
+        0.0
+      ],
+      "write": [
+        16.0,
+        -7.0,
+        0.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        -64.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "complete": [
+        16.0,
+        0.0
+      ],
+      "absorb": [
+        1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611175,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "gate_idle": [
+        0.0,
+        7.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        2.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611175,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "subtract": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611175,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -2.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611176,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        2.0,
+        -1.0,
+        0.0
+      ],
+      "deficit": [
+        -64.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        -1.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        -7.0
+      ],
+      "pick": [
+        64.0,
+        0.0,
+        0.0
+      ],
+      "subtract": [
+        -16.0,
+        0.0,
+        16.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611176,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        64.0,
+        0.0
+      ],
+      "gate_idle": [
+        1.0,
+        0.0
+      ],
+      "pick": [
+        2.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611176,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "gate_idle": [
+        0.0,
+        7.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "subtract": [
+        -2.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611177,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "legal": [
+        7.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611177,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "gate_cost": [
+        -2.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        -2.0
+      ],
+      "write": [
+        -64.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611177,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        16.0
+      ],
+      "write": [
+        0.0,
+        0.0,
+        64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611178,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "gate_cost": [
+        0.0,
+        7.0
+      ],
+      "idle": [
+        -16.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        64.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        64.0,
+        64.0,
+        0.0
+      ],
+      "subtract": [
+        -2.0,
+        2.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611178,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        0.0,
+        64.0
+      ],
+      "gate_cost": [
+        -64.0,
+        -2.0
+      ],
+      "idle": [
+        -7.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        -7.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        -2.0,
+        -2.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        -16.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611178,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        -64.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "gate_cost": [
+        2.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        7.0
+      ],
+      "legal": [
+        7.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "subtract": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "absorb": [
+        -16.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611179,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "gate_cost": [
+        0.0,
+        -64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611179,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        -2.0,
+        -1.0
+      ],
+      "missing": [
+        0.0,
+        2.0,
+        64.0
+      ],
+      "idle": [
+        1.0,
+        0.0
+      ],
+      "gate_idle": [
+        -64.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        16.0
+      ],
+      "pick": [
+        0.0,
+        64.0,
+        -16.0
+      ],
+      "write": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "subtract": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "retain": [
+        2.0,
+        0.0,
+        -64.0
+      ],
+      "halt": [
+        0.0,
+        7.0,
+        0.0
+      ],
+      "complete": [
+        0.0,
+        -16.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611179,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        0.0,
+        -2.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        -7.0
+      ],
+      "legal": [
+        -64.0,
+        -16.0,
+        0.0,
+        0.0,
+        -2.0
+      ],
+      "pick": [
+        0.0,
+        0.0,
+        -64.0
+      ],
+      "subtract": [
+        0.0,
+        -16.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        16.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611180,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        -16.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611180,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "legal": [
+        0.0,
+        0.0,
+        -7.0,
+        0.0,
+        2.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        -64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611180,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611181,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "write": [
+        0.0,
+        0.0,
+        -16.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611181,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        -16.0,
+        -64.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "gate_cost": [
+        0.0,
+        -64.0
+      ],
+      "idle": [
+        0.0,
+        16.0
+      ],
+      "gate_idle": [
+        -1.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "write": [
+        7.0,
+        64.0,
+        -1.0
+      ],
+      "retain": [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        0.0,
+        16.0
+      ],
+      "complete": [
+        64.0,
+        0.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611181,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "deficit": [
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "idle": [
+        0.0,
+        -16.0
+      ],
+      "gate_idle": [
+        16.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        16.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        -1.0,
+        64.0
+      ],
+      "subtract": [
+        2.0,
+        0.0,
+        16.0
+      ],
+      "retain": [
+        0.0,
+        -2.0,
+        1.0
+      ],
+      "halt": [
+        0.0,
+        7.0,
+        -7.0
+      ],
+      "complete": [
+        0.0,
+        -7.0
+      ],
+      "absorb": [
+        -64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611182,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        7.0,
+        0.0,
+        2.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611182,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        -2.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611182,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        0.0,
+        16.0
+      ],
+      "deficit": [
+        64.0,
+        1.0,
+        64.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        -64.0
+      ],
+      "gate_cost": [
+        -64.0,
+        0.0
+      ],
+      "idle": [
+        1.0,
+        0.0
+      ],
+      "gate_idle": [
+        16.0,
+        -16.0
+      ],
+      "legal": [
+        16.0,
+        2.0,
+        64.0,
+        16.0,
+        7.0
+      ],
+      "write": [
+        0.0,
+        -16.0,
+        0.0
+      ],
+      "subtract": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611183,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "gate_cost": [
+        0.0,
+        -16.0
+      ],
+      "idle": [
+        -64.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        -7.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "retain": [
+        0.0,
+        -16.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "complete": [
+        -64.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611183,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        -64.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        -2.0
+      ],
+      "gate_cost": [
+        -1.0,
+        -2.0
+      ],
+      "legal": [
+        1.0,
+        0.0,
+        7.0,
+        0.0,
+        -7.0
+      ],
+      "pick": [
+        2.0,
+        0.0,
+        1.0
+      ],
+      "write": [
+        0.0,
+        -64.0,
+        64.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        16.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "halt": [
+        2.0,
+        7.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      1.2142857142857144
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611183,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        -16.0,
+        0.0
+      ],
+      "missing": [
+        -64.0,
+        16.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        -16.0
+      ],
+      "gate_idle": [
+        1.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        0.0,
+        -2.0
+      ],
+      "write": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611184,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "subtract": [
+        7.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611184,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        -64.0,
+        16.0
+      ],
+      "deficit": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        16.0
+      ],
+      "idle": [
+        0.0,
+        -64.0
+      ],
+      "legal": [
+        -2.0,
+        0.0,
+        0.0,
+        7.0,
+        16.0
+      ],
+      "pick": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        -2.0,
+        -7.0
+      ],
+      "subtract": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        -64.0,
+        1.0
+      ],
+      "complete": [
+        -2.0,
+        0.0
+      ],
+      "absorb": [
+        16.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611184,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "gate_cost": [
+        0.0,
+        16.0
+      ],
+      "pick": [
+        -1.0,
+        16.0,
+        0.0
+      ],
+      "write": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "subtract": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        -16.0,
+        0.0
+      ],
+      "halt": [
+        -64.0,
+        7.0,
+        -1.0
+      ],
+      "complete": [
+        2.0,
+        0.0
+      ],
+      "absorb": [
+        -16.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611185,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "idle": [
+        64.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        2.0,
+        1.0
+      ],
+      "complete": [
+        -7.0,
+        -64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611185,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        -64.0,
+        16.0,
+        0.0
+      ],
+      "gate_cost": [
+        -16.0,
+        0.0
+      ],
+      "gate_idle": [
+        -1.0,
+        -16.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        64.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        -7.0,
+        0.0,
+        64.0
+      ],
+      "write": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "subtract": [
+        -7.0,
+        -64.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        -2.0
+      ],
+      "halt": [
+        0.0,
+        64.0,
+        -2.0
+      ],
+      "complete": [
+        0.0,
+        64.0
+      ],
+      "absorb": [
+        1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      1.380952380952381
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611185,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "deficit": [
+        64.0,
+        7.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "gate_cost": [
+        0.0,
+        -64.0
+      ],
+      "idle": [
+        -7.0,
+        0.0
+      ],
+      "gate_idle": [
+        -1.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        -7.0,
+        2.0
+      ],
+      "pick": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "write": [
+        0.0,
+        -64.0,
+        0.0
+      ],
+      "halt": [
+        -7.0,
+        7.0,
+        0.0
+      ],
+      "complete": [
+        0.0,
+        7.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611186,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        -1.0,
+        0.0,
+        64.0
+      ],
+      "missing": [
+        -16.0,
+        -64.0,
+        2.0
+      ],
+      "gate_cost": [
+        1.0,
+        -2.0
+      ],
+      "gate_idle": [
+        -1.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -7.0
+      ],
+      "pick": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "subtract": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        -64.0
+      ],
+      "halt": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "complete": [
+        7.0,
+        -64.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611186,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "deficit": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "missing": [
+        -64.0,
+        0.0,
+        -16.0
+      ],
+      "gate_cost": [
+        0.0,
+        -1.0
+      ],
+      "idle": [
+        2.0,
+        0.0
+      ],
+      "gate_idle": [
+        -7.0,
+        -7.0
+      ],
+      "legal": [
+        64.0,
+        2.0,
+        -16.0,
+        0.0,
+        -2.0
+      ],
+      "pick": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "retain": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "complete": [
+        2.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611186,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        64.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611187,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        0.0,
+        -7.0
+      ],
+      "missing": [
+        0.0,
+        -16.0,
+        0.0
+      ],
+      "idle": [
+        -7.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        7.0,
+        0.0
+      ],
+      "subtract": [
+        -7.0,
+        64.0,
+        64.0
+      ],
+      "retain": [
+        -64.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611187,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        -64.0,
+        0.0,
+        0.0
+      ],
+      "deficit": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        16.0,
+        0.0,
+        -16.0
+      ],
+      "gate_cost": [
+        2.0,
+        0.0
+      ],
+      "idle": [
+        1.0,
+        -64.0
+      ],
+      "gate_idle": [
+        -7.0,
+        0.0
+      ],
+      "legal": [
+        -64.0,
+        0.0,
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "write": [
+        0.0,
+        0.0,
+        -64.0
+      ],
+      "subtract": [
+        7.0,
+        0.0,
+        -64.0
+      ],
+      "retain": [
+        16.0,
+        0.0,
+        0.0
+      ],
+      "halt": [
+        1.0,
+        0.0,
+        7.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611187,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        -64.0,
+        -64.0,
+        7.0
+      ],
+      "deficit": [
+        -2.0,
+        0.0,
+        -1.0
+      ],
+      "missing": [
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        -7.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        -16.0
+      ],
+      "legal": [
+        0.0,
+        -2.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "write": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "subtract": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "retain": [
+        -16.0,
+        -64.0,
+        -2.0
+      ],
+      "halt": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611188,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "gate_cost": [
+        0.0,
+        2.0
+      ],
+      "pick": [
+        0.0,
+        0.0,
+        -64.0
+      ],
+      "write": [
+        0.0,
+        0.0,
+        -7.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611188,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "pick": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611188,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        1.0,
+        -7.0,
+        -16.0
+      ],
+      "deficit": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        -16.0
+      ],
+      "legal": [
+        0.0,
+        16.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "write": [
+        -2.0,
+        -64.0,
+        -2.0
+      ],
+      "subtract": [
+        -64.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        0.0,
+        -7.0,
+        16.0
+      ],
+      "halt": [
+        0.0,
+        0.0,
+        64.0
+      ],
+      "complete": [
+        -64.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611189,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "gate_cost": [
+        0.0,
+        -16.0
+      ],
+      "legal": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        7.0
+      ],
+      "complete": [
+        -64.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611189,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "gate_cost": [
+        0.0,
+        1.0
+      ],
+      "write": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "complete": [
+        0.0,
+        64.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611189,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "gate_cost": [
+        0.0,
+        2.0
+      ],
+      "retain": [
+        -1.0,
+        0.0,
+        -2.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611190,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "missing": [
+        2.0,
+        2.0,
+        0.0
+      ],
+      "pick": [
+        0.0,
+        0.0,
+        64.0
+      ],
+      "halt": [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "complete": [
+        0.0,
+        -2.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611190,
+    "iteration": 2,
+    "accepted": false,
+    "patch": {
+      "pick": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "A-S3v2",
+    "seed": 611190,
+    "iteration": 3,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        7.0
+      ],
+      "gate_idle": [
+        0.0,
+        -2.0
+      ],
+      "pick": [
+        0.0,
+        0.0,
+        -7.0
+      ],
+      "write": [
+        0.0,
+        -64.0,
+        -1.0
+      ],
+      "retain": [
+        0.0,
+        64.0,
+        0.0
+      ],
+      "complete": [
+        -1.0,
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "B-S2",
+    "seed": 611271,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "retain": [
+        1.0,
+        -63.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "B-S2",
+    "seed": 611272,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        -2.0,
+        0.0
+      ]
+    },
+    "objective": [
+      2,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "B-S2",
+    "seed": 611273,
+    "iteration": 1,
+    "accepted": true,
+    "patch": {
+      "gate_idle": [
+        2.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        15.0,
+        0.0,
+        0.0,
+        -2.0
+      ],
+      "rank": [
+        -15.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        -6.0,
+        -17.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        8.0
+      ],
+      "absorb": [
+        0.0
+      ]
+    },
+    "objective": [
+      36,
+      12,
+      2.0
+    ]
+  },
+  {
+    "chain": "B-S2",
+    "seed": 611274,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        -6.0,
+        1.0,
+        1.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "gate_cost": [
+        7.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        -7.0
+      ],
+      "legal": [
+        1.0,
+        15.0,
+        0.0,
+        1.0,
+        2.0
+      ],
+      "rank": [
+        1.0,
+        65.0,
+        -1.0,
+        1.0
+      ],
+      "retain": [
+        17.0,
+        8.0,
+        -2.0
+      ],
+      "halt": [
+        2.0,
+        1.0,
+        -17.0
+      ],
+      "complete": [
+        -15.0,
+        1.0
+      ],
+      "absorb": [
+        1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "B-S2",
+    "seed": 611275,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "idle": [
+        16.0,
+        16.0
+      ],
+      "gate_idle": [
+        -16.0,
+        0.0
+      ],
+      "legal": [
+        17.0,
+        -1.0,
+        2.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        3.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "B-S2",
+    "seed": 611276,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "idle": [
+        -16.0,
+        0.0
+      ],
+      "gate_idle": [
+        2.0,
+        -7.0
+      ],
+      "rank": [
+        2.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "retain": [
+        1.0,
+        17.0,
+        -1.0
+      ],
+      "absorb": [
+        -3.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "B-S2",
+    "seed": 611277,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        1.0,
+        17.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "gate_cost": [
+        16.0,
+        0.0
+      ],
+      "legal": [
+        0.0,
+        -1.0,
+        0.0,
+        -64.0,
+        0.0
+      ],
+      "rank": [
+        17.0,
+        8.0,
+        63.0,
+        1.0
+      ],
+      "pick": [
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "subtract": [
+        0.0,
+        -7.0,
+        0.0
+      ],
+      "halt": [
+        -7.0,
+        17.0,
+        1.0
+      ],
+      "absorb": [
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "B-S2",
+    "seed": 611278,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        -16.0,
+        -7.0,
+        0.0
+      ],
+      "missing": [
+        -2.0,
+        2.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        7.0
+      ],
+      "idle": [
+        -2.0,
+        0.0
+      ],
+      "legal": [
+        -1.0,
+        -8.0,
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        8.0,
+        -8.0,
+        -1.0
+      ],
+      "write": [
+        0.0,
+        1.0,
+        -8.0
+      ],
+      "subtract": [
+        64.0,
+        7.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        -15.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.02857142857142857
+    ]
+  },
+  {
+    "chain": "B-S2",
+    "seed": 611279,
+    "iteration": 1,
+    "accepted": true,
+    "patch": {
+      "conflict": [
+        1.0,
+        2.0,
+        15.0
+      ],
+      "deficit": [
+        0.0,
+        -16.0,
+        -64.0
+      ],
+      "missing": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -64.0,
+        -1.0
+      ],
+      "rank": [
+        2.0,
+        1.0,
+        -2.0,
+        8.0
+      ],
+      "write": [
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -3.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -3.0
+      ],
+      "complete": [
+        0.0,
+        -15.0
+      ]
+    },
+    "objective": [
+      36,
+      12,
+      2.0
+    ]
+  },
+  {
+    "chain": "B-S2",
+    "seed": 611280,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "legal": [
+        -15.0,
+        -1.0,
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        15.0,
+        -1.0
+      ],
+      "retain": [
+        1.0,
+        -63.0,
+        -1.0
+      ],
+      "halt": [
+        2.0,
+        1.0,
+        -1.0
+      ],
+      "absorb": [
+        0.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "B-S2",
+    "seed": 611281,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -2.0
+      ]
+    },
+    "objective": [
+      2,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "B-S2",
+    "seed": 611282,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        1.0,
+        1.0,
+        -3.0
+      ]
+    },
+    "objective": [
+      2,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "B-S2",
+    "seed": 611283,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        64.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        2.0,
+        -1.0
+      ],
+      "idle": [
+        0.0,
+        16.0
+      ],
+      "legal": [
+        1.0,
+        63.0,
+        0.0,
+        -7.0,
+        16.0
+      ],
+      "rank": [
+        1.0,
+        2.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        2.0,
+        -65.0,
+        -1.0
+      ],
+      "write": [
+        17.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "retain": [
+        1.0,
+        3.0,
+        -2.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -8.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "B-S2",
+    "seed": 611284,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "idle": [
+        -16.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -2.0,
+        8.0
+      ],
+      "pick": [
+        1.0,
+        6.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        -6.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        -1.0,
+        -2.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "B-S2",
+    "seed": 611285,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        -6.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        -2.0,
+        1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "gate_cost": [
+        2.0,
+        0.0
+      ],
+      "idle": [
+        64.0,
+        0.0
+      ],
+      "gate_idle": [
+        -1.0,
+        0.0
+      ],
+      "legal": [
+        65.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        -6.0,
+        -1.0,
+        -8.0
+      ],
+      "subtract": [
+        7.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        -63.0,
+        -6.0,
+        -3.0
+      ],
+      "halt": [
+        16.0,
+        -63.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "B-S2",
+    "seed": 611286,
+    "iteration": 1,
+    "accepted": true,
+    "patch": {
+      "deficit": [
+        0.0,
+        0.0,
+        64.0
+      ],
+      "idle": [
+        0.0,
+        -1.0
+      ],
+      "gate_idle": [
+        0.0,
+        7.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        -15.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        65.0,
+        -1.0,
+        6.0
+      ],
+      "subtract": [
+        -7.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      12,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "B-S2",
+    "seed": 611287,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        1.0,
+        8.0,
+        -1.0
+      ],
+      "deficit": [
+        2.0,
+        16.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        -7.0,
+        0.0
+      ],
+      "idle": [
+        2.0,
+        -16.0
+      ],
+      "gate_idle": [
+        -7.0,
+        0.0
+      ],
+      "rank": [
+        -1.0,
+        2.0,
+        -17.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        6.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        3.0,
+        -1.0
+      ],
+      "halt": [
+        7.0,
+        1.0,
+        -3.0
+      ],
+      "complete": [
+        2.0,
+        -15.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "B-S2",
+    "seed": 611288,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        65.0,
+        1.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      2,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "B-S2",
+    "seed": 611289,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "subtract": [
+        16.0,
+        0.0,
+        0.0
+      ]
+    },
+    "objective": [
+      2,
+      0,
+      0.02857142857142857
+    ]
+  },
+  {
+    "chain": "B-S2",
+    "seed": 611290,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        1.0,
+        2.0,
+        -1.0
+      ],
+      "gate_idle": [
+        7.0,
+        0.0
+      ],
+      "legal": [
+        65.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "complete": [
+        1.0,
+        3.0
+      ],
+      "absorb": [
+        -2.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "C-S2",
+    "seed": 611371,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "missing": [
+        -64.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        -1.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        -15.0,
+        -1.0,
+        1.0
+      ]
+    },
+    "objective": [
+      211,
+      69,
+      2.0
+    ]
+  },
+  {
+    "chain": "C-S2",
+    "seed": 611372,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        -2.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        7.0
+      ],
+      "gate_cost": [
+        0.0,
+        -64.0
+      ],
+      "idle": [
+        0.0,
+        -16.0
+      ],
+      "gate_idle": [
+        0.0,
+        -2.0
+      ],
+      "legal": [
+        -63.0,
+        -1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        -1.0,
+        1.0,
+        -3.0,
+        1.0
+      ],
+      "subtract": [
+        -1.0,
+        16.0,
+        -17.0
+      ],
+      "retain": [
+        1.0,
+        3.0,
+        -2.0
+      ],
+      "halt": [
+        16.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        8.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "C-S2",
+    "seed": 611373,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "gate_idle": [
+        7.0,
+        0.0
+      ]
+    },
+    "objective": [
+      211,
+      69,
+      2.0
+    ]
+  },
+  {
+    "chain": "C-S2",
+    "seed": 611374,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        -63.0,
+        1.0,
+        15.0
+      ],
+      "deficit": [
+        0.0,
+        -65.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "gate_cost": [
+        -16.0,
+        0.0
+      ],
+      "idle": [
+        -64.0,
+        -7.0
+      ],
+      "legal": [
+        -63.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        -6.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "write": [
+        17.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -17.0
+      ],
+      "retain": [
+        2.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        -16.0,
+        8.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "C-S2",
+    "seed": 611375,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        65.0,
+        -1.0,
+        0.0
+      ],
+      "idle": [
+        -64.0,
+        1.0
+      ],
+      "gate_idle": [
+        64.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        -64.0
+      ],
+      "write": [
+        17.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        -6.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        8.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "C-S2",
+    "seed": 611376,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "write": [
+        1.0,
+        1.0,
+        -3.0
+      ]
+    },
+    "objective": [
+      36,
+      12,
+      0.8476190476190476
+    ]
+  },
+  {
+    "chain": "C-S2",
+    "seed": 611377,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "gate_idle": [
+        0.0,
+        16.0
+      ],
+      "rank": [
+        65.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "subtract": [
+        1.0,
+        15.0,
+        -16.0
+      ]
+    },
+    "objective": [
+      38,
+      12,
+      2.0
+    ]
+  },
+  {
+    "chain": "C-S2",
+    "seed": 611378,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        17.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        64.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        1.0,
+        -1.0,
+        -1.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        -6.0
+      ],
+      "pick": [
+        17.0,
+        -1.0,
+        -1.0
+      ],
+      "retain": [
+        1.0,
+        -6.0,
+        -1.0
+      ],
+      "complete": [
+        8.0,
+        1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "C-S2",
+    "seed": 611379,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        2.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -65.0,
+        1.0
+      ],
+      "missing": [
+        7.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        -1.0,
+        -16.0
+      ],
+      "legal": [
+        1.0,
+        6.0,
+        -1.0,
+        -2.0,
+        0.0
+      ],
+      "rank": [
+        -6.0,
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -3.0
+      ],
+      "write": [
+        1.0,
+        65.0,
+        -1.0
+      ],
+      "subtract": [
+        17.0,
+        16.0,
+        -17.0
+      ],
+      "retain": [
+        -1.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        2.0,
+        1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "C-S2",
+    "seed": 611380,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        17.0,
+        1.0,
+        -1.0
+      ],
+      "missing": [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        1.0
+      ],
+      "gate_idle": [
+        2.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -16.0,
+        0.0
+      ],
+      "subtract": [
+        17.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        3.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      2,
+      0,
+      0.02857142857142857
+    ]
+  },
+  {
+    "chain": "C-S2",
+    "seed": 611381,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        1.0,
+        17.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        7.0,
+        -16.0
+      ],
+      "gate_cost": [
+        2.0,
+        0.0
+      ],
+      "gate_idle": [
+        64.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -65.0,
+        64.0,
+        1.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        3.0,
+        -65.0
+      ],
+      "subtract": [
+        17.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        65.0,
+        -1.0
+      ],
+      "halt": [
+        -1.0,
+        -6.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "C-S2",
+    "seed": 611382,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        -6.0,
+        -15.0,
+        -1.0
+      ],
+      "gate_cost": [
+        16.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        7.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        16.0
+      ],
+      "pick": [
+        1.0,
+        15.0,
+        -1.0
+      ],
+      "write": [
+        -1.0,
+        1.0,
+        -1.0
+      ],
+      "retain": [
+        1.0,
+        17.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "C-S2",
+    "seed": 611383,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        1.0,
+        65.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      106,
+      35,
+      2.0
+    ]
+  },
+  {
+    "chain": "C-S2",
+    "seed": 611384,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "write": [
+        1.0,
+        1.0,
+        -8.0
+      ]
+    },
+    "objective": [
+      36,
+      12,
+      0.8476190476190476
+    ]
+  },
+  {
+    "chain": "C-S2",
+    "seed": 611385,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        1.0,
+        17.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        -64.0
+      ],
+      "missing": [
+        64.0,
+        0.0,
+        -1.0
+      ],
+      "gate_cost": [
+        2.0,
+        7.0
+      ],
+      "idle": [
+        -16.0,
+        0.0
+      ],
+      "legal": [
+        -63.0,
+        -1.0,
+        0.0,
+        0.0,
+        64.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "write": [
+        1.0,
+        -63.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -17.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "halt": [
+        -2.0,
+        1.0,
+        -3.0
+      ]
+    },
+    "objective": [
+      12,
+      0,
+      0.0
+    ]
+  },
+  {
+    "chain": "C-S2",
+    "seed": 611386,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "retain": [
+        -6.0,
+        1.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      99,
+      12,
+      0.3142857142857143
+    ]
+  },
+  {
+    "chain": "C-S2",
+    "seed": 611387,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        -6.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        2.0,
+        1.0,
+        -1.0,
+        -63.0
+      ],
+      "subtract": [
+        0.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -65.0
+      ],
+      "halt": [
+        0.0,
+        65.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "C-S2",
+    "seed": 611388,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "deficit": [
+        1.0,
+        15.0,
+        0.0
+      ],
+      "gate_cost": [
+        -7.0,
+        0.0
+      ],
+      "idle": [
+        7.0,
+        -64.0
+      ],
+      "gate_idle": [
+        1.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -64.0,
+        0.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "retain": [
+        17.0,
+        1.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      37,
+      12,
+      1.9523809523809523
+    ]
+  },
+  {
+    "chain": "C-S2",
+    "seed": 611389,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "conflict": [
+        1.0,
+        1.0,
+        15.0
+      ],
+      "deficit": [
+        1.0,
+        -3.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        -1.0,
+        2.0
+      ],
+      "gate_cost": [
+        0.0,
+        7.0
+      ],
+      "idle": [
+        1.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        2.0
+      ],
+      "legal": [
+        1.0,
+        -8.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        2.0,
+        1.0,
+        15.0,
+        1.0
+      ],
+      "pick": [
+        65.0,
+        -3.0,
+        -1.0
+      ],
+      "halt": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "complete": [
+        0.0,
+        -63.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      2.0
+    ]
+  },
+  {
+    "chain": "C-S2",
+    "seed": 611390,
+    "iteration": 1,
+    "accepted": false,
+    "patch": {
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -7.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        65.0
+      ],
+      "retain": [
+        1.0,
+        2.0,
+        -1.0
+      ]
+    },
+    "objective": [
+      0,
+      0,
+      0.0
+    ]
+  }
+]

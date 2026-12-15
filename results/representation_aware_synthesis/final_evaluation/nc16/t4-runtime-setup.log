@@ -1,0 +1,5 @@
+Collecting numpy==1.26.4
+  Downloading numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.2/18.2 MB 57.4 MB/s eta 0:00:00
+Installing collected packages: numpy
+Successfully installed numpy-1.26.4

@@ -1,0 +1,175 @@
+{
+  "identity": [
+    "collection",
+    "experiment key",
+    "trial_id",
+    "starting_timestamp",
+    "workload instance key"
+  ],
+  "placement": "workload_conf.cluster on the individual workload record",
+  "configuration": "SHA-256 of sorted JSON of the complete workload_conf, including parameters, cluster, duration and shift",
+  "timestamps": "ISO UTC in trial and workload records. CSV row index has no documented seconds conversion.",
+  "software": "storm_version checked against runtime stormVersion. Other backend and model identifiers lack build identity.",
+  "missing": "Blank means unavailable or inapplicable. CSV null and duplicate statistics cover all rows including the index.",
+  "roles": {
+    "source documentation": {
+      "files": 1,
+      "example": "datasets/open-dataset/README.md",
+      "fields": []
+    },
+    "wide application summary": {
+      "files": 4,
+      "example": "datasets/open-dataset/application_metrics/db.csv",
+      "fields": [
+        "Workload",
+        "Raspberry Pi",
+        "Small Server",
+        "Medium Server",
+        "Large Server"
+      ]
+    },
+    "trial logs": {
+      "files": 662,
+      "example": "datasets/open-dataset/application_metrics/original/mlN-mongo-simple_nc1_rpi.json",
+      "fields": [
+        "experiments"
+      ]
+    },
+    "indexed resource telemetry": {
+      "files": 953,
+      "example": "datasets/open-dataset/utilization_metrics/IP3_nc1.csv",
+      "fields": [
+        "Unnamed: 0",
+        "nc1_disk_reads_IP3_nc1_simple_1_simple_0",
+        "nc1_memory_IP3_nc1_simple_1_simple_0",
+        "nc1_network_sent_IP3_nc1_simple_1_simple_0",
+        "nc1_network_received_IP3_nc1_simple_1_simple_0",
+        "nc1_cpu_IP3_nc1_simple_1_simple_0",
+        "nc1_temp",
+        "nc1_memory",
+        "nc1_disk_writes",
+        "nc1_disk_reads",
+        "nc1_network_sent",
+        "nc1_network_received",
+        "nc1_power",
+        "nc1_cpu"
+      ]
+    },
+    "index only, no metric": {
+      "files": 13,
+      "example": "datasets/open-dataset/utilization_metrics/mlN_svm_rpi0.csv",
+      "fields": [
+        "Unnamed: 0"
+      ]
+    },
+    "wide energy summary": {
+      "files": 3,
+      "example": "datasets/open-dataset/utilization_metrics/energy_summary/db_energy.csv",
+      "fields": [
+        "Workload(s)",
+        "Large Server",
+        "Medium Server",
+        "Small Server",
+        "Raspberry Pi"
+      ]
+    },
+    "experiment specification": {
+      "files": 424,
+      "example": "datasets/second dataset/yaml_experiments/jetson1/mdb-IP3_jetson1.yaml",
+      "fields": [
+        "idle_between_experiments",
+        "experiments"
+      ]
+    }
+  },
+  "sources": {
+    "datasets/open-dataset": {
+      "formats": {
+        "md": 1,
+        "csv": 514,
+        "json": 134
+      },
+      "parameters": [
+        "benchmark_mode",
+        "capacity_per_window",
+        "data_volume_path",
+        "dataset_folder",
+        "db",
+        "engine",
+        "expose_ports",
+        "kafka_brokers",
+        "kafka_event_count",
+        "kafka_partitions",
+        "kafka_port",
+        "kafka_topic",
+        "maximize_data",
+        "model_file",
+        "model_volume_path",
+        "num_of_campaigns",
+        "options",
+        "output_volume_path",
+        "process_cores",
+        "profile",
+        "redis_host",
+        "service",
+        "storm_ackers",
+        "storm_executors_per_node",
+        "storm_partitions",
+        "storm_ui_port",
+        "storm_version",
+        "storm_workers",
+        "threads",
+        "time_divisor",
+        "worker_threads",
+        "workload_duration",
+        "workload_tuples_per_second_emission",
+        "zookeeper_port",
+        "zookeeper_servers"
+      ]
+    },
+    "datasets/second dataset": {
+      "formats": {
+        "csv": 459,
+        "json": 528,
+        "yaml": 424
+      },
+      "parameters": [
+        "benchmark_mode",
+        "capacity_per_window",
+        "data_volume_path",
+        "dataset_folder",
+        "db",
+        "engine",
+        "expose_ports",
+        "kafka_brokers",
+        "kafka_event_count",
+        "kafka_partitions",
+        "kafka_port",
+        "kafka_topic",
+        "maximize_data",
+        "model_file",
+        "model_volume_path",
+        "num_of_campaigns",
+        "options",
+        "output_volume_path",
+        "process_cores",
+        "profile",
+        "redis_host",
+        "service",
+        "storm_ackers",
+        "storm_executors_per_node",
+        "storm_partitions",
+        "storm_ui_port",
+        "storm_version",
+        "storm_workers",
+        "threads",
+        "time_divisor",
+        "worker_threads",
+        "workload_duration",
+        "workload_tuples_per_second_emission",
+        "zookeeper_port",
+        "zookeeper_servers"
+      ]
+    }
+  }
+}

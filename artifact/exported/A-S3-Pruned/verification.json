@@ -1,0 +1,7 @@
+{
+  "id": "A-S3-Pruned",
+  "exact": true,
+  "states": 9,
+  "python": "3.10.12",
+  "scope": "archived CPU fixture; not a new experiment"
+}

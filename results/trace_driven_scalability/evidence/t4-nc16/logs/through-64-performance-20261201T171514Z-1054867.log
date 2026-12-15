@@ -1,0 +1,8 @@
+Tue Dec  1 17:15:14 UTC 2026
+phase=performance shapes=16x16,32x32,64x32,64x64 batches=1,32,128 output=results/t4-azure
+Visited 120 cohort configurations in results/t4-azure
+
+real	22m22.491s
+user	20m37.716s
+sys	1m42.761s
+Tue Dec  1 17:38:08 UTC 2026

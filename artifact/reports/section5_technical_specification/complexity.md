@@ -1,0 +1,34 @@
+# Computational and memory complexity
+
+\(N,M,R\) are the true workload, host, and resource extents. The executable manual circuits use \(R=2\) for resource policies. A does not test resources, although several layouts still carry resource slots. \(T\) counts actual forward invocations. From an empty state early-stop drivers use \(1\le T\le N\), fixed clocks use \(T=N\), and validation can add an extra call. The table gives arithmetic and space in scalar entries for one instance, excluding caller-owned raw input copies, trace accumulation, Python overhead, and backend-dependent workspace. The run column gives the recurrent component. Add one encoder call and decoder work as specified below.
+
+Let \(F=N^3+MN^2\), \(F_P=P_N^3+P_M P_N^2\), \(S=NM+MR+M^2+N^2\), and \(X=MN^2+N^2+NM+NR+M^2\). For PM set \(P=32\) and \(U=P^2+PR\), \(V=P^3+PR\).
+
+| Implementation and policy | Work per tick | Recurrent run work, worst case | Static input/bases | Mutable state | Peak tick intermediates | Stored coefficients |
+|---|---:|---:|---:|---:|---:|---:|
+| Python reference A | \(O(N+M)\) | \(O(N(N+M))\) | \(\Theta(N^2+N)\) | \(\Theta(N)\) | \(O(N+M)\) | 0 |
+| Python reference B | \(O(M(N+R))\) | \(O(NM(N+R))\) | \(O(N^2+NM+NR+MR)\) for the full Problem | \(\Theta(N+MR)\) | \(O(N+M+R)\) | 0 |
+| Python reference C | \(O(N+M(1+R))\) expected | \(O(N[N+M(1+R)])\) expected | \(\Theta(N^2+NM+NR+MR+K)\), \(K\) known directional entries | \(\Theta(N+MR)\) | \(O(N+M+R)\) | 0 |
+| Packed compiled transition A/B/C | \(O(M[N+R])\), A omits \(R\) | \(O(NM[N+R])\) | Dense graph, resource and eligibility buffers when supplied; C adds \(\Theta(MN^2)\) | \(\Theta(N+MR)\) including balance buffer | \(\Theta(1)\) kernel scratch | 0 |
+| Original PA A | \(\Theta(F)\) | \(\Theta(NF)\) | \(\Theta(N^2+N+M)\) | \(\Theta(N)\) | \(\Theta(F)\) order bound | 314 |
+| Original PA B | \(\Theta(F)\) | \(\Theta(NF)\) | \(\Theta(N^2+N+M)\) | \(\Theta(N+M)\) | \(\Theta(F)\) order bound | 433 |
+| Original PA C | \(\Theta(F)\) | \(\Theta(NF)\) | \(\Theta(MN^2+MN+N^2+N+M)\) | \(\Theta(N+M)\) | \(\Theta(F)\) order bound | 622 |
+| Padded PA A/B/C | \(\Theta(F_P)\) | \(\Theta(NF_P)\) | As PA with \(N,M\to P_N,P_M\) | As PA with padded extents | \(\Theta(F_P)\) order bound | 323/442/622 |
+| PM A/B | \(\Theta(P^2)\) A, \(\Theta(U)\) B | \(\Theta(NP^2)\) A, \(\Theta(NU)\) B | \(\Theta(U)\) | \(\Theta(U)\), A retains its balances | \(\Theta(P^2)\) A, \(\Theta(U)\) B | 1,107 at \(P=32\); \(\Theta(P^2)\) if resized the same way |
+| PM C | \(\Theta(V)\) | \(\Theta(NV)\) | \(\Theta(V)\) | \(\Theta(U)\) | \(\Theta(V)\) | Same PM bank |
+| Generic NumPy pair / pair-v2, configured A/B/C | \(\Theta(S)\) | \(\Theta(NS)\) | \(\Theta(X)\) | \(\Theta(NM+MR)\) | \(\Theta(S)\) | 39/42 |
+| Generic NumPy prefix / prefix-v2, configured A/B | \(\Theta(S)\) | \(\Theta(NS)\) | \(\Theta(X)\) | \(\Theta(NM+MR)\) | \(\Theta(NM+MR+N^2)\) array workspace | 35/38 |
+| NumPy masked-rank-v2 C | \(\Theta(S)\) | \(\Theta(NS)\) | \(\Theta(X)\) | \(\Theta(NM+MR)\) | \(\Theta(S)\) | 42 |
+| NumPy pruned prefix A | \(\Theta(NM+M^2)\) | \(\Theta(N(NM+M^2))\) | \(\Theta(N^2+M^2)\) | \(\Theta(NM+MR)\), balance passed through | \(\Theta(NM+M)\) | 18 |
+
+Each fixed PA bank and each weighted scalar bank stores \(\Theta(1)\) entries as extents vary with the same topology. The \(PR\) terms for PM and \(MR,NR\) terms for the weighted graphs expose resource-axis accounting. A hypothetical PA with \(R\) separately read, tested and debited using elementwise independent resource maps would add order \(R(N+M)\) work and stored features, given thin projections. The source fixes the projection widths and has no such \(R\)-generic constructor. PM's reserve vectors and fixed two-shortage sum also require changes for other \(R\). Its cubic term assumes both padded axes scale together. With separate extents \(P_N,P_M\), the corresponding fixed-wiring terms are \(P_N^2+P_NP_M+P_M^2+R(P_N+P_M)\), plus \(P_N^2P_M\) for C. These symbolic sizes describe the corresponding tensor operations, not tested variants.
+
+## Dominant operators and lifecycle costs
+
+- PA materializes peer logits of shape \(N^2\times N\) and blocker logits \(M\times N^2\) in separate heads. C also builds geometry, contributions and projected values scaling as \(M\times N^2\) with constant channel widths. A peak bound written as a sum is asymptotically equivalent to the maximum of the two head sizes. The bound does not imply both dense score arrays coexist.
+- PM operates on all padded rows, including zero-data rows. Graph and assignment gates and host-pair rivals are quadratic. C broadcasts every victim/resident/host triple and allocates membership, cost and missingness arrays. The encoder initializes each dense bank once. PM decoding scans the padded assignment, and can contribute \(O(P^2+PR)\) per read.
+- All generic weighted NumPy policy banks run the arithmetic in the table even if a site's coefficients are zero. The direction hinges read a current victim slice of size \(M\times N\times2\), while the full cost and knownness tensors persist. Pair and masked rank materialize \(M\times M\) comparisons. Prefix does a dense \(M\times M\) matvec, with \(M\)-length output and no separate rival grid. A prefix scan would cost \(\Theta(M)\) and remove the dense earlier-host basis if the encoder and kernel were changed. The source allocates an \(N\times N\) identity every generic NumPy tick. Tensor exports can cache it, trading \(\Theta(N^2)\) persistent basis for removal of that per-tick allocation and work. The pruned NumPy path already precomputes it. A directly constructed one-hot vector could use \(\Theta(N)\) address storage and time instead.
+- The Python C oracle groups residents once per step. Across all hosts the directional iteration visits at most \(2N\) known or missing keys, with fixed-size tuples and expected constant-time dictionary operations. Python B instead repeatedly scans the full assignment. The compiled transition repeats that scan for each passed host, short-circuits on veto, and holds scalar scratch in the loop.
+- Neural encoders initialize space proportional to the dense static and state extents they materialize, with optional sparse observation lookups or scatters. PA decoding is \(O(N+M)\) at the fixed channel width and PM and weighted decoders check their dense matrices. Weighted decoding is \(O(NM+MR)\). Per-tick decoding of weighted states does not increase the leading dense forward bound. Returning a whole decoded trace adds up to \(O(T(N+MR))\) stored scalars. Raw validation snapshots may require a full copy of the recurrent arrays for each tick. Batch size multiplies lane tensors and arithmetic, while a shared coefficient bank stays fixed.
+
+See the [evidence index](evidence.md) for the source operators and the report scopes.

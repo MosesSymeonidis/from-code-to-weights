@@ -1,0 +1,16 @@
+{
+  "rules": {
+    "conflict": ["and"],
+    "deficit": ["at_least"],
+    "write": ["and"]
+  },
+  "patch": {
+    "gate_cost": [0, 0],
+    "gate_idle": [0, 0],
+    "legal": [1, -1, 0, 0, 0],
+    "rank": [1, 1, -1, 1],
+    "retain": [1, 1, 0],
+    "complete": [1, 1],
+    "absorb": [-1]
+  }
+}

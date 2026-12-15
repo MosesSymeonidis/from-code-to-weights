@@ -1,0 +1,13 @@
+policy,method,artifact,graph_hash,creation_wall_s,creation_input_tokens,creation_output_tokens,reuse_wall_s,reuse_input_tokens,reuse_output_tokens,reuse_scope
+4a,S1,trial_scaffold,d821953356f9df1863c6fb9acd2379ab3a4d85602488403dab2d6403699f87fa,25.338,32004,864,4.956,32539,11,within-trial numerical stage
+4a,S2,trial_scaffold,0d66b0cddc8869c6ff14f27198bc34002466271e6e879e655a061a0d10bdcb5f,26.627,32009,1065,5.01,32563,11,within-trial numerical stage
+4a,S2,provided positive/gate adapters,,,,,,,,provided prototype runner infrastructure; adapter-level usage unmetered
+4a,S3,trial_scaffold,770b9602c61468e3d8d047811d237423917a59e98dffc055b25175e639c23b91,21.112,32012,795,6.495,32565,43,within-trial numerical stage
+4b,S1,trial_scaffold,512771516302e942de4f97f2aa78746a7871a640c963c25fd04d488f4dc2780d,24.532,32005,904,4.761,32585,21,within-trial numerical stage
+4b,S2,trial_scaffold,2d67b8e2f11cd4c0940f3b8e74f7cf81d1cfda69f90eff7e1e9bca276e09671b,28.013,32010,1135,5.651,32769,17,within-trial numerical stage
+4b,S2,provided positive/gate adapters,,,,,,,,provided prototype runner infrastructure; adapter-level usage unmetered
+4b,S3,trial_scaffold,5c3c7b79c82649b1bfdea347ca1baf2c34be0cd5fe41b4891eb82b8c053d0714,29.312,32013,1200,5.076,32763,17,within-trial numerical stage
+4c,S1,trial_scaffold,bd9ea9979a9d31fbe2919e91416a6aa014c724251ed0115614d69433154f0de0,41.272,163979,1785,6.113,165083,44,within-trial numerical stage
+4c,S2,trial_scaffold,9dc512e325063e1805f86144450b696e831a01f870b78c71442c9176a3236854,47.939,163984,2114,6.402,165238,40,within-trial numerical stage
+4c,S2,provided positive/gate adapters,,,,,,,,provided prototype runner infrastructure; adapter-level usage unmetered
+4c,S3,trial_scaffold,9d52c3d69412c6a31251234bbf9dacb7e6a0bf5b57c05a77020855a982bebc84,47.059,163987,2058,6.773,165259,104,within-trial numerical stage

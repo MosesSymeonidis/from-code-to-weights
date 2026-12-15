@@ -1,0 +1,6 @@
+2026-12-01T07:22:22.018878Z  WARN codex_core_plugins::remote::remote_installed_plugin_sync: failed to download remote installed plugin bundle remote_plugin_id=plugin_connector_1p_ab21a553bfbc81919ea8fd1858e3ffa7 plugin=google-drive marketplace=openai-curated-remote error=remote plugin bundle download from sdmntprsouthcentralus.oaiusercontent.com failed with status 503 Service Unavailable: ﻿<?xml version="1.0" encoding="utf-8"?><Error><Code>ServerBusy</Code><Message>The server is busy.
+RequestId:c187092e-701e-0029-3b64-81842a000000
+Time:2026-12-01T07:22:21.9110602Z</Message></Error>
+2026-12-01T07:22:22.605252Z  WARN codex_core_plugins::remote::remote_installed_plugin_sync: failed to download remote installed plugin bundle remote_plugin_id=plugin_connector_1p_e1a10c53223481918a42f1510ec46c1e plugin=plugin-creator marketplace=openai-curated-remote error=remote plugin bundle download from sdmntprsouthcentralus.oaiusercontent.com failed with status 503 Service Unavailable: ﻿<?xml version="1.0" encoding="utf-8"?><Error><Code>ServerBusy</Code><Message>The server is busy.
+RequestId:c1870ad2-701e-0029-4364-81842a000000
+Time:2026-12-01T07:22:22.4975443Z</Message></Error>

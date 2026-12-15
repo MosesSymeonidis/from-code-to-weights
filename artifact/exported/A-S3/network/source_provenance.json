@@ -1,0 +1,27 @@
+{
+  "registry": {
+    "algorithm": "A",
+    "method": "S3",
+    "checkpoint": "A-S3v2-3",
+    "original_source": "outputs/phase10/checkpoints/A-S3v2-3.json",
+    "historical_digest": "8c77beacb9b41b3b395aa9832d04975a93662c918dc18208a0e6602a8e057040",
+    "digest_kind": "file SHA-256",
+    "architecture": "prefix-v2",
+    "implementation": "outputs/phase10/circuit.py",
+    "implementation_sha256": "0e387a604ffa1ecd986af5c331bd2967e6062c832b5f61c7d257ecb51b5e5306",
+    "record_file": "outputs/phase11/checkpoints.json",
+    "record_sha256": "c96ad223554f92d24f4973f9f1d7ee47d78044559a36d323bf465d583c93b485",
+    "record_index": 15,
+    "coefficient_pointer": "/15/weights",
+    "example": "circuits/example-A.json",
+    "domain_document": "CIRCUITS.md",
+    "architecture_export": "circuits/architecture/outputs_phase10_circuit.json",
+    "static_call_graph": "circuits/architecture/outputs_phase10_circuit.dot"
+  },
+  "derived_source_files": {
+    "outputs/phase11/equations.py": "d175dd736ff4f9bbc9b1804b2d83440375e1df583db3884a350c25ec2231b54f",
+    "outputs/phase11/tensor_ops.py": "a4cd0910e7551bffcfb8321449607de4278d6dc17fa61824b7f946fdd3641937",
+    "outputs/phase11/prepare.py": "93bd680c694ea79b52ad8edfe735b3de305d101b33ac80585414fc92eaf018a7",
+    "outputs/phase11/benchmark.py": "531b685ef2df54d12971cb71a72587fa0efd321db93737a7c110b3a2decaca30"
+  }
+}

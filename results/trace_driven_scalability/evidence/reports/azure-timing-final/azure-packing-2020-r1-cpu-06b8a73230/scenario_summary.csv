@@ -1,0 +1,7 @@
+policy,n,m,batch,stratum,scenarios,success_rate,mean_executed_steps,mean_absolute_quantization_error,max_absolute_quantization_error,clipping,raw_individually_infeasible,quantized_individually_infeasible,raw_feasible_at_first_failure,mean_scaled_offered_load,mean_quantized_offered_load
+B,16,16,3,forced_failure,5,0.0,0.0,0.034665870809962605,0.05859375,0,80,80,0,,
+B,16,16,3,headroom,5,1.0,16.0,0.03558669101623202,0.05859375,0,0,0,0,0.11843133012820514,0.1484375
+B,16,16,3,pressure,5,1.0,16.0,0.03402047692975427,0.060546875,0,0,0,0,0.5001378205128205,0.7137499999999999
+C,16,16,3,forced_failure,5,0.0,0.0,0.034665870809962605,0.05859375,0,80,80,0,,
+C,16,16,3,headroom,5,1.0,16.0,0.03558669101623202,0.05859375,0,0,0,0,0.11843133012820514,0.1484375
+C,16,16,3,pressure,5,0.2,12.2,0.03402047692975427,0.060546875,0,0,0,0,0.5001378205128206,0.7137499999999999

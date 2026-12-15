@@ -1,0 +1,484 @@
+case,n,m,iterations,matching_steps,final_match,reference_status,status,termination_match,dead_end_match,valid_complete,violating_steps,feasible_after_dead
+"exhaustive-1-()-1-(0,)",1,1,1,1,True,done,done,True,True,True,0,
+"exhaustive-1-()-2-(0,)",1,2,1,1,True,done,done,True,True,True,0,
+"exhaustive-1-()-3-(0,)",1,3,1,1,True,done,done,True,True,True,0,
+"exhaustive-2-(0,)-1-(0, 1)",2,1,2,2,True,done,done,True,True,True,0,
+"exhaustive-2-(0,)-1-(1, 0)",2,1,2,2,True,done,done,True,True,True,0,
+"exhaustive-2-(0,)-2-(0, 1)",2,2,2,2,True,done,done,True,True,True,0,
+"exhaustive-2-(0,)-2-(1, 0)",2,2,2,2,True,done,done,True,True,True,0,
+"exhaustive-2-(0,)-3-(0, 1)",2,3,2,2,True,done,done,True,True,True,0,
+"exhaustive-2-(0,)-3-(1, 0)",2,3,2,2,True,done,done,True,True,True,0,
+"exhaustive-2-(1,)-1-(0, 1)",2,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-2-(1,)-1-(1, 0)",2,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-2-(1,)-2-(0, 1)",2,2,2,2,True,done,done,True,True,True,0,
+"exhaustive-2-(1,)-2-(1, 0)",2,2,2,2,True,done,done,True,True,True,0,
+"exhaustive-2-(1,)-3-(0, 1)",2,3,2,2,True,done,done,True,True,True,0,
+"exhaustive-2-(1,)-3-(1, 0)",2,3,2,2,True,done,done,True,True,True,0,
+"exhaustive-3-(0, 0, 0)-1-(0, 1, 2)",3,1,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(0, 0, 0)-1-(2, 1, 0)",3,1,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(0, 0, 0)-2-(0, 1, 2)",3,2,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(0, 0, 0)-2-(2, 1, 0)",3,2,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(0, 0, 0)-3-(0, 1, 2)",3,3,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(0, 0, 0)-3-(2, 1, 0)",3,3,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(0, 0, 1)-1-(0, 1, 2)",3,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-3-(0, 0, 1)-1-(2, 1, 0)",3,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-3-(0, 0, 1)-2-(0, 1, 2)",3,2,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(0, 0, 1)-2-(2, 1, 0)",3,2,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(0, 0, 1)-3-(0, 1, 2)",3,3,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(0, 0, 1)-3-(2, 1, 0)",3,3,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(0, 1, 0)-1-(0, 1, 2)",3,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-3-(0, 1, 0)-1-(2, 1, 0)",3,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-3-(0, 1, 0)-2-(0, 1, 2)",3,2,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(0, 1, 0)-2-(2, 1, 0)",3,2,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(0, 1, 0)-3-(0, 1, 2)",3,3,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(0, 1, 0)-3-(2, 1, 0)",3,3,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(0, 1, 1)-1-(0, 1, 2)",3,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-3-(0, 1, 1)-1-(2, 1, 0)",3,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-3-(0, 1, 1)-2-(0, 1, 2)",3,2,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(0, 1, 1)-2-(2, 1, 0)",3,2,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(0, 1, 1)-3-(0, 1, 2)",3,3,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(0, 1, 1)-3-(2, 1, 0)",3,3,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(1, 0, 0)-1-(0, 1, 2)",3,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-3-(1, 0, 0)-1-(2, 1, 0)",3,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-3-(1, 0, 0)-2-(0, 1, 2)",3,2,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(1, 0, 0)-2-(2, 1, 0)",3,2,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(1, 0, 0)-3-(0, 1, 2)",3,3,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(1, 0, 0)-3-(2, 1, 0)",3,3,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(1, 0, 1)-1-(0, 1, 2)",3,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-3-(1, 0, 1)-1-(2, 1, 0)",3,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-3-(1, 0, 1)-2-(0, 1, 2)",3,2,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(1, 0, 1)-2-(2, 1, 0)",3,2,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(1, 0, 1)-3-(0, 1, 2)",3,3,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(1, 0, 1)-3-(2, 1, 0)",3,3,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(1, 1, 0)-1-(0, 1, 2)",3,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-3-(1, 1, 0)-1-(2, 1, 0)",3,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-3-(1, 1, 0)-2-(0, 1, 2)",3,2,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(1, 1, 0)-2-(2, 1, 0)",3,2,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(1, 1, 0)-3-(0, 1, 2)",3,3,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(1, 1, 0)-3-(2, 1, 0)",3,3,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(1, 1, 1)-1-(0, 1, 2)",3,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-3-(1, 1, 1)-1-(2, 1, 0)",3,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-3-(1, 1, 1)-2-(0, 1, 2)",3,2,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-3-(1, 1, 1)-2-(2, 1, 0)",3,2,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-3-(1, 1, 1)-3-(0, 1, 2)",3,3,3,3,True,done,done,True,True,True,0,
+"exhaustive-3-(1, 1, 1)-3-(2, 1, 0)",3,3,3,3,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 0, 0, 0)-1-(0, 1, 2, 3)",4,1,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 0, 0, 0)-1-(3, 2, 1, 0)",4,1,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 0, 0, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 0, 0, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 0, 0, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 0, 0, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 0, 0, 1)-1-(0, 1, 2, 3)",4,1,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 0, 0, 0, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 0, 0, 0, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 0, 0, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 0, 0, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 0, 0, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 0, 1, 0)-1-(0, 1, 2, 3)",4,1,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 0, 0, 1, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 0, 0, 1, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 0, 1, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 0, 1, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 0, 1, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 0, 1, 1)-1-(0, 1, 2, 3)",4,1,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 0, 0, 1, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 0, 0, 1, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 0, 1, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 0, 1, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 0, 1, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 1, 0, 0)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 0, 1, 0, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 0, 1, 0, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 1, 0, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 1, 0, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 1, 0, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 1, 0, 1)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 0, 1, 0, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 0, 1, 0, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 1, 0, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 1, 0, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 1, 0, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 1, 1, 0)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 0, 1, 1, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 0, 1, 1, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 1, 1, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 1, 1, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 1, 1, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 1, 1, 1)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 0, 1, 1, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 0, 1, 1, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 0, 1, 1, 1)-2-(3, 2, 1, 0)",4,2,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 0, 1, 1, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 0, 1, 1, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 0, 0, 0)-1-(0, 1, 2, 3)",4,1,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 1, 0, 0, 0)-1-(3, 2, 1, 0)",4,1,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 1, 0, 0, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 0, 0, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 0, 0, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 0, 0, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 0, 0, 1)-1-(0, 1, 2, 3)",4,1,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 1, 0, 0, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 1, 0, 0, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 0, 0, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 0, 0, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 0, 0, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 0, 1, 0)-1-(0, 1, 2, 3)",4,1,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 1, 0, 1, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 1, 0, 1, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 0, 1, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 0, 1, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 0, 1, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 0, 1, 1)-1-(0, 1, 2, 3)",4,1,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 1, 0, 1, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 1, 0, 1, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 0, 1, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 0, 1, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 0, 1, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 1, 0, 0)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 1, 1, 0, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 1, 1, 0, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 1, 0, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 1, 0, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 1, 0, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 1, 0, 1)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 1, 1, 0, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 1, 1, 0, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,True
+"exhaustive-4-(0, 0, 1, 1, 0, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 1, 0, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 1, 0, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 1, 1, 0)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 1, 1, 1, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 1, 1, 1, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 1, 1, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 1, 1, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 1, 1, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 1, 1, 1)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 1, 1, 1, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 1, 1, 1, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 1, 1, 1, 1)-2-(3, 2, 1, 0)",4,2,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 0, 1, 1, 1, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 0, 1, 1, 1, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 0, 0, 0)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 0, 0, 0, 0)-1-(3, 2, 1, 0)",4,1,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 0, 0, 0, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 0, 0, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 0, 0, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 0, 0, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 0, 0, 1)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 0, 0, 0, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 0, 0, 0, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 0, 0, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 0, 0, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 0, 0, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 0, 1, 0)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 0, 0, 1, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 0, 0, 1, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 0, 1, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 0, 1, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 0, 1, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 0, 1, 1)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 0, 0, 1, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 0, 0, 1, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,True
+"exhaustive-4-(0, 1, 0, 0, 1, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 0, 1, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 0, 1, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 1, 0, 0)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 0, 1, 0, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 0, 1, 0, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 1, 0, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 1, 0, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 1, 0, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 1, 0, 1)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 0, 1, 0, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 0, 1, 0, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 1, 0, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 1, 0, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 1, 0, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 1, 1, 0)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 0, 1, 1, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 0, 1, 1, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 1, 1, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 1, 1, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 1, 1, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 1, 1, 1)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 0, 1, 1, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 0, 1, 1, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 0, 1, 1, 1)-2-(3, 2, 1, 0)",4,2,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 0, 1, 1, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 0, 1, 1, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 0, 0, 0)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 0, 0, 0)-1-(3, 2, 1, 0)",4,1,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 0, 0, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 0, 0, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 0, 0, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 0, 0, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 0, 0, 1)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 0, 0, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 0, 0, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 0, 0, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 0, 0, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 0, 0, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 0, 1, 0)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 0, 1, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 0, 1, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 0, 1, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 0, 1, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 0, 1, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 0, 1, 1)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 0, 1, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 0, 1, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 0, 1, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 0, 1, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 0, 1, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 1, 0, 0)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 1, 0, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 1, 0, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 1, 0, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 1, 0, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 1, 0, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 1, 0, 1)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 1, 0, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 1, 0, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 1, 0, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 1, 0, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 1, 0, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 1, 1, 0)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 1, 1, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 1, 1, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 1, 1, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 1, 1, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 1, 1, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 1, 1, 1)-1-(0, 1, 2, 3)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 1, 1, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 1, 1, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 1, 1, 1)-2-(3, 2, 1, 0)",4,2,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(0, 1, 1, 1, 1, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(0, 1, 1, 1, 1, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 0, 0, 0)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 0, 0, 0, 0)-1-(3, 2, 1, 0)",4,1,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 0, 0, 0, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 0, 0, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 0, 0, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 0, 0, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 0, 0, 1)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 0, 0, 0, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 0, 0, 0, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 0, 0, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 0, 0, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 0, 0, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 0, 1, 0)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 0, 0, 1, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 0, 0, 1, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 0, 1, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 0, 1, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 0, 1, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 0, 1, 1)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 0, 0, 1, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 0, 0, 1, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,True
+"exhaustive-4-(1, 0, 0, 0, 1, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 0, 1, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 0, 1, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 1, 0, 0)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 0, 1, 0, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 0, 1, 0, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 1, 0, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 1, 0, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 1, 0, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 1, 0, 1)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 0, 1, 0, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 0, 1, 0, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 1, 0, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 1, 0, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 1, 0, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 1, 1, 0)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 0, 1, 1, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 0, 1, 1, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 1, 1, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 1, 1, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 1, 1, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 1, 1, 1)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 0, 1, 1, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 0, 1, 1, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 0, 1, 1, 1)-2-(3, 2, 1, 0)",4,2,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 0, 1, 1, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 0, 1, 1, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 0, 0, 0)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 0, 0, 0)-1-(3, 2, 1, 0)",4,1,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 0, 0, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 0, 0, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 0, 0, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 0, 0, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 0, 0, 1)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 0, 0, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 0, 0, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 0, 0, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 0, 0, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 0, 0, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 0, 1, 0)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 0, 1, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 0, 1, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 0, 1, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 0, 1, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 0, 1, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 0, 1, 1)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 0, 1, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 0, 1, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 0, 1, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 0, 1, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 0, 1, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 1, 0, 0)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 1, 0, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 1, 0, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 1, 0, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,True
+"exhaustive-4-(1, 0, 1, 1, 0, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 1, 0, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 1, 0, 1)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 1, 0, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 1, 0, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 1, 0, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 1, 0, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 1, 0, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 1, 1, 0)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 1, 1, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 1, 1, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 1, 1, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 1, 1, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 1, 1, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 1, 1, 1)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 1, 1, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 1, 1, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 1, 1, 1)-2-(3, 2, 1, 0)",4,2,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 0, 1, 1, 1, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 0, 1, 1, 1, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 0, 0, 0)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 0, 0, 0)-1-(3, 2, 1, 0)",4,1,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 0, 0, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 0, 0, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 0, 0, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 0, 0, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 0, 0, 1)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 0, 0, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 0, 0, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 0, 0, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,True
+"exhaustive-4-(1, 1, 0, 0, 0, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 0, 0, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 0, 1, 0)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 0, 1, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 0, 1, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 0, 1, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,True
+"exhaustive-4-(1, 1, 0, 0, 1, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 0, 1, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 0, 1, 1)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 0, 1, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 0, 1, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 0, 1, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 0, 1, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 0, 1, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 1, 0, 0)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 1, 0, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 1, 0, 0)-2-(0, 1, 2, 3)",4,2,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 1, 0, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 1, 0, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 1, 0, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 1, 0, 1)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 1, 0, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 1, 0, 1)-2-(0, 1, 2, 3)",4,2,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 1, 0, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 1, 0, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 1, 0, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 1, 1, 0)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 1, 1, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 1, 1, 0)-2-(0, 1, 2, 3)",4,2,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 1, 1, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 1, 1, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 1, 1, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 1, 1, 1)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 1, 1, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 1, 1, 1)-2-(0, 1, 2, 3)",4,2,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 1, 1, 1)-2-(3, 2, 1, 0)",4,2,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 0, 1, 1, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 0, 1, 1, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 1, 0, 0, 0)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 0, 0, 0)-1-(3, 2, 1, 0)",4,1,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 0, 0, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 1, 0, 0, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 1, 0, 0, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 1, 0, 0, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 1, 0, 0, 1)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 0, 0, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 0, 0, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 0, 0, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 0, 0, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 1, 0, 0, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 1, 0, 1, 0)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 0, 1, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 0, 1, 0)-2-(0, 1, 2, 3)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 0, 1, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 0, 1, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 1, 0, 1, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 1, 0, 1, 1)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 0, 1, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 0, 1, 1)-2-(0, 1, 2, 3)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 0, 1, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 0, 1, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 1, 0, 1, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 1, 1, 0, 0)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 1, 0, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 1, 0, 0)-2-(0, 1, 2, 3)",4,2,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 1, 0, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 1, 0, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 1, 1, 0, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 1, 1, 0, 1)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 1, 0, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 1, 0, 1)-2-(0, 1, 2, 3)",4,2,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 1, 0, 1)-2-(3, 2, 1, 0)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 1, 0, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 1, 1, 0, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 1, 1, 1, 0)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 1, 1, 0)-1-(3, 2, 1, 0)",4,1,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 1, 1, 0)-2-(0, 1, 2, 3)",4,2,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 1, 1, 0)-2-(3, 2, 1, 0)",4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 1, 1, 0)-3-(0, 1, 2, 3)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 1, 1, 1, 0)-3-(3, 2, 1, 0)",4,3,4,4,True,done,done,True,True,True,0,
+"exhaustive-4-(1, 1, 1, 1, 1, 1)-1-(0, 1, 2, 3)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 1, 1, 1)-1-(3, 2, 1, 0)",4,1,2,2,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 1, 1, 1)-2-(0, 1, 2, 3)",4,2,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 1, 1, 1)-2-(3, 2, 1, 0)",4,2,3,3,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 1, 1, 1)-3-(0, 1, 2, 3)",4,3,4,4,True,dead_end,dead_end,True,True,False,0,False
+"exhaustive-4-(1, 1, 1, 1, 1, 1)-3-(3, 2, 1, 0)",4,3,4,4,True,dead_end,dead_end,True,True,False,0,False
+seed-1400,4,2,4,4,True,done,done,True,True,True,0,
+seed-1401,4,2,4,4,True,done,done,True,True,True,0,
+seed-1402,4,2,4,4,True,done,done,True,True,True,0,
+seed-1403,4,2,4,4,True,dead_end,dead_end,True,True,False,0,False
+seed-1404,4,2,4,4,True,done,done,True,True,True,0,
+seed-1405,4,2,4,4,True,done,done,True,True,True,0,
+seed-1406,4,2,4,4,True,done,done,True,True,True,0,
+seed-1407,4,2,4,4,True,done,done,True,True,True,0,
+seed-1408,4,2,4,4,True,done,done,True,True,True,0,
+seed-1409,4,2,4,4,True,done,done,True,True,True,0,
+seed-1410,4,2,4,4,True,done,done,True,True,True,0,
+seed-1411,4,2,3,3,True,dead_end,dead_end,True,True,False,0,False
+seed-1600,6,3,6,6,True,done,done,True,True,True,0,
+seed-1601,6,3,6,6,True,done,done,True,True,True,0,
+seed-1602,6,3,6,6,True,done,done,True,True,True,0,
+seed-1603,6,3,6,6,True,done,done,True,True,True,0,
+seed-1604,6,3,4,4,True,dead_end,dead_end,True,True,False,0,False
+seed-1605,6,3,6,6,True,done,done,True,True,True,0,
+seed-1606,6,3,6,6,True,done,done,True,True,True,0,
+seed-1607,6,3,6,6,True,done,done,True,True,True,0,
+seed-1608,6,3,6,6,True,done,done,True,True,True,0,
+seed-1609,6,3,6,6,True,done,done,True,True,True,0,
+seed-1610,6,3,4,4,True,dead_end,dead_end,True,True,False,0,False
+seed-1611,6,3,4,4,True,dead_end,dead_end,True,True,False,0,False
+seed-1800,8,4,8,8,True,done,done,True,True,True,0,
+seed-1801,8,4,8,8,True,done,done,True,True,True,0,
+seed-1802,8,4,8,8,True,done,done,True,True,True,0,
+seed-1803,8,4,8,8,True,done,done,True,True,True,0,
+seed-1804,8,4,7,7,True,dead_end,dead_end,True,True,False,0,False
+seed-1805,8,4,8,8,True,done,done,True,True,True,0,
+seed-1806,8,4,8,8,True,done,done,True,True,True,0,
+seed-1807,8,4,8,8,True,done,done,True,True,True,0,
+seed-1808,8,4,8,8,True,done,done,True,True,True,0,
+seed-1809,8,4,8,8,True,done,done,True,True,True,0,
+seed-1810,8,4,7,7,True,dead_end,dead_end,True,True,False,0,True
+seed-1811,8,4,5,5,True,dead_end,dead_end,True,True,False,0,False

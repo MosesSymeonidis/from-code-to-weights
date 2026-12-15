@@ -1,0 +1,1 @@
+{"engine": "C2-1", "planned_input_bytes": 1102592, "budget_estimate_bytes": 1299200, "budget_limit_bytes": 8589934592, "compile_first_tick_ns": null, "actual_input_bytes": 1103116, "status": "pass", "mismatch": null}

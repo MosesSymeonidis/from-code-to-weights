@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a23083-bc8f-75a0-a001-f8736ef8c2de"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"bank\":{\"one\":1,\"two\":2,\"costBound\":16,\"demandBound\":16,\"bidirectionalBound\":14}}"}}
+{"type":"turn.completed","usage":{"input_tokens":19381,"cached_input_tokens":13184,"cache_write_input_tokens":0,"output_tokens":32,"reasoning_output_tokens":0}}

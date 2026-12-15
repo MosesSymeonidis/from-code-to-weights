@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a22c75-5994-7df2-a568-03693e85d3c6"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"bank\": {\n    \"one\": 1,\n    \"demand_bound\": 16,\n    \"cost_bound\": 7,\n    \"penalty_bound\": 16\n  }\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":19055,"cached_input_tokens":15232,"cache_write_input_tokens":0,"output_tokens":46,"reasoning_output_tokens":0}}

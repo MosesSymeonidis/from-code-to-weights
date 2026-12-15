@@ -1,0 +1,17 @@
+\begin{table*}\centering
+\caption{Algorithm B backend diagnostics at $256\times256$ and batch size 32. Cohort zero uses five rounds for each successful backend.}\label{tab:final-b-compiler}
+\begin{tabular}{lrrrl}\toprule Backend & Exact checks & E2E (ms) & Resident (ms) & Outcome \\ \midrule
+eager & 8224 & 516.13 & 377.23 & exact \\
+inductor & --- & --- & --- & compilation failure \\
+inductor-nosplit & 8224 & 176.59 & 42.37 & exact \\
+inductor-fusion1 & 8224 & 216.87 & 75.17 & exact \\
+\bottomrule\end{tabular}\end{table*}
+\begin{table*}\centering
+\small\caption{Isolated S3-C allocator observations. Peaks are maxima over the indicated phase and available cohorts. Device and host values are MiB.}\label{tab:final-c-isolation}
+\begin{tabular}{lrrrrr}\toprule Shape and phase & Obs. & Host RSS HWM & CUDA allocated & CUDA reserved & CUDA increment \\ \midrule
+$128\times128$ single copy & 1 & 2051.2 & 1038.2 & 1046.0 & 1038.2 \\
+$128\times128$ E2E & 5 & 2158.2 & 2072.3 & 2090.0 & 1038.2 \\
+$256\times128$ single copy & 6 & 6359.3 & 4370.4 & 4384.0 & 4370.3 \\
+$256\times128$ E2E & 25 & 6524.8 & 8252.4 & 8254.0 & 4130.2 \\
+$256\times256$ single copy & 1 & 12088.9 & 8484.4 & 8500.0 & 8484.4 \\
+\bottomrule\end{tabular}\end{table*}

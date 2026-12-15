@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "/home/users/msymeo03/benchpilot-balanced-correctness-extension/outputs/correctness_evaluation/extend.py", line 218, in <module>
+    main()
+  File "/home/users/msymeo03/benchpilot-balanced-correctness-extension/outputs/correctness_evaluation/extend.py", line 214, in main
+    execute(args.command, records, cases)
+  File "/home/users/msymeo03/benchpilot-balanced-correctness-extension/outputs/correctness_evaluation/extend.py", line 110, in execute
+    replay.replay(backend, records=[record], panels=('balanced',), output=temp)
+  File "/home/users/msymeo03/benchpilot-balanced-correctness-extension/outputs/correctness_evaluation/run.py", line 129, in replay
+    from evaluate13 import Python
+  File "/home/users/msymeo03/benchpilot-balanced-correctness-extension/outputs/phase13/evaluate13.py", line 10, in <module>
+    from run_controlled import CPU,GPU,FUSED,measure
+  File "/home/users/msymeo03/benchpilot-balanced-correctness-extension/outputs/phase12a/run_controlled.py", line 22, in <module>
+    from encoding_variants import Adapter, VARIANTS, SYNTH, PRUNED
+  File "/home/users/msymeo03/benchpilot-balanced-correctness-extension/outputs/phase12a/encoding_variants.py", line 13, in <module>
+    from circuit import encode as phase10_encode
+ModuleNotFoundError: No module named 'circuit'
+cuda balanced 4a 8 8 100
+cuda balanced 4a 16 16 100
+cuda balanced 4a 32 32 100
+cuda balanced 4a 8 8 100
+cuda balanced 4a 16 16 100
+cuda balanced 4a 32 32 100
+cuda balanced 4b 8 8 100
+cuda balanced 4b 16 16 100
+cuda balanced 4b 32 32 100
+cuda balanced 4b 8 8 100
+cuda balanced 4b 16 16 100
+cuda balanced 4b 32 32 100

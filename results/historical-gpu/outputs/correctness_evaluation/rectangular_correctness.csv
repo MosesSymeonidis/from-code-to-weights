@@ -1,0 +1,13 @@
+policy,n,m,backend,model,scenarios,exact,ticks,matched_ticks,decisions,intermediate,final,terminal,full_trace,fast_decoder
+4a,8,3,cuda,attention,60,60,540,540,60,60,60,60,60,60
+4a,8,3,cuda,mlp,60,60,540,540,60,60,60,60,60,60
+4a,8,3,cuda,pruned-A,60,60,540,540,60,60,60,60,60,60
+4a,8,3,numpy,attention,60,60,540,540,60,60,60,60,60,
+4a,8,3,numpy,mlp,60,60,540,540,60,60,60,60,60,
+4a,8,3,numpy,pruned-A,60,60,540,540,60,60,60,60,60,
+4a,16,4,cuda,attention,60,60,1020,1020,60,60,60,60,60,60
+4a,16,4,cuda,mlp,60,60,1020,1020,60,60,60,60,60,60
+4a,16,4,cuda,pruned-A,60,60,1020,1020,60,60,60,60,60,60
+4a,16,4,numpy,attention,60,60,1020,1020,60,60,60,60,60,
+4a,16,4,numpy,mlp,60,60,1020,1020,60,60,60,60,60,
+4a,16,4,numpy,pruned-A,60,60,1020,1020,60,60,60,60,60,

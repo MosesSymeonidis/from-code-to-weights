@@ -1,0 +1,4 @@
+Numerical synthesis stage. The attached architecture is frozen.
+Return only a machine-readable bank of finite coefficients matching its parameter slot names and shapes.
+Derive weights analytically for the exact decision/update contract. No training or architecture change.
+The validator runs a fixed development corpus and returns one standardized feedback record.

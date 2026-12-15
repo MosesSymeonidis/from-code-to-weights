@@ -1,0 +1,3958 @@
+{
+  "T4 / overall / A / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 71,
+      "faster": 44,
+      "percent": 61.971830985915496,
+      "median": 1.1905133019235539,
+      "minimum": 0.32056364156715417,
+      "maximum": 1.8481215897923118
+    },
+    "resident_ns": {
+      "n": 71,
+      "faster": 71,
+      "percent": 100.0,
+      "median": 1.71354646573502,
+      "minimum": 1.2463976335936273,
+      "maximum": 2.132584726878406
+    },
+    "incremental_cuda_bytes": {
+      "n": 71,
+      "faster": 70,
+      "percent": 98.59154929577464,
+      "median": 2.116954296326494,
+      "minimum": 0.9545454545454546,
+      "maximum": 5.010625737898465
+    }
+  },
+  "T4 / overall / A / pruned-inductor": {
+    "end_to_end_ns": {
+      "n": 63,
+      "faster": 38,
+      "percent": 60.317460317460316,
+      "median": 1.0892514555812074,
+      "minimum": 0.32466129998477933,
+      "maximum": 1.654478342242449
+    },
+    "resident_ns": {
+      "n": 63,
+      "faster": 63,
+      "percent": 100.0,
+      "median": 1.4567079477521692,
+      "minimum": 1.166877479641097,
+      "maximum": 1.6635654975568366
+    },
+    "incremental_cuda_bytes": {
+      "n": 63,
+      "faster": 57,
+      "percent": 90.47619047619048,
+      "median": 2.0870827285921627,
+      "minimum": 0.9090909090909091,
+      "maximum": 5.005903187721369
+    }
+  },
+  "T4 / overall / A / python": {
+    "end_to_end_ns": {
+      "n": 71,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.09997356226540956,
+      "minimum": 0.014127540451531672,
+      "maximum": 0.7171125935355862
+    },
+    "resident_ns": {
+      "n": 71,
+      "faster": 24,
+      "percent": 33.80281690140845,
+      "median": 0.12334122029387046,
+      "minimum": 0.008509822059208427,
+      "maximum": 11.44196861553792
+    }
+  },
+  "T4 / overall / A / c": {
+    "end_to_end_ns": {
+      "n": 71,
+      "faster": 11,
+      "percent": 15.492957746478874,
+      "median": 0.3466859351862884,
+      "minimum": 0.04793031470682432,
+      "maximum": 2.3119330999075793
+    },
+    "resident_ns": {
+      "n": 71,
+      "faster": 14,
+      "percent": 19.718309859154928,
+      "median": 0.11035597375374714,
+      "minimum": 0.006651609107365614,
+      "maximum": 5.534492237542333
+    }
+  },
+  "T4 / overall / A / plain-inductor": {
+    "end_to_end_ns": {
+      "n": 68,
+      "faster": 1,
+      "percent": 1.4705882352941178,
+      "median": 0.7028513071781668,
+      "minimum": 0.3715314644635692,
+      "maximum": 1.2911311497991698
+    },
+    "resident_ns": {
+      "n": 68,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.853929099862016,
+      "minimum": 0.7247053848819918,
+      "maximum": 0.9559912875112662
+    },
+    "incremental_cuda_bytes": {
+      "n": 68,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.19462093455057508,
+      "minimum": 0.09364375036016827,
+      "maximum": 0.8947368421052632
+    }
+  },
+  "T4 / overall / B / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 60,
+      "faster": 60,
+      "percent": 100.0,
+      "median": 1.502018137209826,
+      "minimum": 1.1121777910280062,
+      "maximum": 2.329131287340143
+    },
+    "resident_ns": {
+      "n": 60,
+      "faster": 60,
+      "percent": 100.0,
+      "median": 1.541125284037265,
+      "minimum": 1.1333617169444383,
+      "maximum": 1.8453174478847092
+    },
+    "incremental_cuda_bytes": {
+      "n": 60,
+      "faster": 55,
+      "percent": 91.66666666666667,
+      "median": 5.698558128008422,
+      "minimum": 0.8636363636363636,
+      "maximum": 12.233023717197222
+    }
+  },
+  "T4 / overall / B / python": {
+    "end_to_end_ns": {
+      "n": 60,
+      "faster": 17,
+      "percent": 28.333333333333332,
+      "median": 0.16312577898204422,
+      "minimum": 0.021857137413714783,
+      "maximum": 2.23056156826317
+    },
+    "resident_ns": {
+      "n": 60,
+      "faster": 21,
+      "percent": 35.0,
+      "median": 0.18192717301071493,
+      "minimum": 0.014167877508215982,
+      "maximum": 26.969866056161216
+    }
+  },
+  "T4 / overall / B / c": {
+    "end_to_end_ns": {
+      "n": 60,
+      "faster": 14,
+      "percent": 23.333333333333332,
+      "median": 0.25069081830373185,
+      "minimum": 0.0402691043462474,
+      "maximum": 1.5713652187533889
+    },
+    "resident_ns": {
+      "n": 60,
+      "faster": 2,
+      "percent": 3.3333333333333335,
+      "median": 0.022720919924878902,
+      "minimum": 0.0004380914103662063,
+      "maximum": 1.535439990904774
+    }
+  },
+  "T4 / overall / B / plain-inductor": {
+    "end_to_end_ns": {
+      "n": 57,
+      "faster": 29,
+      "percent": 50.87719298245614,
+      "median": 1.0046547644654764,
+      "minimum": 0.8259071191716477,
+      "maximum": 1.6838358892856597
+    },
+    "resident_ns": {
+      "n": 57,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.9256849864902696,
+      "minimum": 0.817476308233615,
+      "maximum": 0.9867896863281633
+    },
+    "incremental_cuda_bytes": {
+      "n": 57,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.656934306569343,
+      "minimum": 0.2942930886148552,
+      "maximum": 0.9565217391304348
+    }
+  },
+  "T4 / overall / C / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 68,
+      "faster": 14,
+      "percent": 20.58823529411765,
+      "median": 0.7529853220042783,
+      "minimum": 0.6541704839007311,
+      "maximum": 12.055360583663711
+    },
+    "resident_ns": {
+      "n": 68,
+      "faster": 3,
+      "percent": 4.411764705882353,
+      "median": 0.6745610684402035,
+      "minimum": 0.260528591280052,
+      "maximum": 1.1693857422150933
+    },
+    "incremental_cuda_bytes": {
+      "n": 68,
+      "faster": 16,
+      "percent": 23.529411764705884,
+      "median": 0.2513759376536042,
+      "minimum": 0.2072106534056949,
+      "maximum": 269.45973496432214
+    }
+  },
+  "T4 / overall / C / python": {
+    "end_to_end_ns": {
+      "n": 73,
+      "faster": 26,
+      "percent": 35.61643835616438,
+      "median": 0.4513652514490586,
+      "minimum": 0.04682916851698516,
+      "maximum": 5.570151264909746
+    },
+    "resident_ns": {
+      "n": 73,
+      "faster": 36,
+      "percent": 49.31506849315068,
+      "median": 0.9060017857992662,
+      "minimum": 0.03632787775783629,
+      "maximum": 76.84937550827259
+    }
+  },
+  "T4 / overall / C / c": {
+    "end_to_end_ns": {
+      "n": 73,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.49723445732303007,
+      "minimum": 0.03628120491513452,
+      "maximum": 0.7624475732185799
+    },
+    "resident_ns": {
+      "n": 73,
+      "faster": 4,
+      "percent": 5.47945205479452,
+      "median": 0.04334876577389969,
+      "minimum": 0.0009472857453736605,
+      "maximum": 2.8353789831282263
+    }
+  },
+  "T4 / overall / C / compact-inductor": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.9075925035544081,
+      "minimum": 0.7625294745604148,
+      "maximum": 0.9932663124374504
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7249248410787312,
+      "minimum": 0.7043600987597705,
+      "maximum": 0.8593780351351371
+    },
+    "incremental_cuda_bytes": {
+      "n": 18,
+      "faster": 13,
+      "percent": 72.22222222222223,
+      "median": 1.11754593414052,
+      "minimum": 0.7618793379604912,
+      "maximum": 1.3041551246537395
+    }
+  },
+  "T4 / overall / C / dense-gather-inductor": {
+    "end_to_end_ns": {
+      "n": 67,
+      "faster": 12,
+      "percent": 17.91044776119403,
+      "median": 0.7113512461970257,
+      "minimum": 0.5848011477526873,
+      "maximum": 19.506171854421314
+    },
+    "resident_ns": {
+      "n": 67,
+      "faster": 2,
+      "percent": 2.985074626865672,
+      "median": 0.5236851331662626,
+      "minimum": 0.22695171000653566,
+      "maximum": 4.2091367876489345
+    },
+    "incremental_cuda_bytes": {
+      "n": 67,
+      "faster": 15,
+      "percent": 22.388059701492537,
+      "median": 0.07293354943273905,
+      "minimum": 0.05075668826356181,
+      "maximum": 73.26830161054173
+    }
+  },
+  "T4 / overall / C structured / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 15,
+      "faster": 14,
+      "percent": 93.33333333333333,
+      "median": 1.894329243150822,
+      "minimum": 0.9956431394639472,
+      "maximum": 12.055360583663711
+    },
+    "resident_ns": {
+      "n": 15,
+      "faster": 3,
+      "percent": 20.0,
+      "median": 0.953745252809853,
+      "minimum": 0.9323843475033605,
+      "maximum": 1.1693857422150933
+    },
+    "incremental_cuda_bytes": {
+      "n": 15,
+      "faster": 15,
+      "percent": 100.0,
+      "median": 56.59665970772443,
+      "minimum": 4.8125,
+      "maximum": 269.45973496432214
+    }
+  },
+  "T4 / overall / C structured / python": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 13,
+      "percent": 65.0,
+      "median": 3.4817086744824794,
+      "minimum": 0.19529866142571933,
+      "maximum": 5.570151264909746
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 13,
+      "percent": 65.0,
+      "median": 9.116566325366016,
+      "minimum": 0.19480467737607482,
+      "maximum": 55.67745222268242
+    }
+  },
+  "T4 / overall / C structured / c": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.41111515176283064,
+      "minimum": 0.03628120491513452,
+      "maximum": 0.6789048494855449
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.05440959421565182,
+      "minimum": 0.0009472857453736605,
+      "maximum": 0.3045707943119143
+    }
+  },
+  "T4 / overall / C structured / compact-inductor": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.9075925035544081,
+      "minimum": 0.7625294745604148,
+      "maximum": 0.9932663124374504
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7249248410787312,
+      "minimum": 0.7043600987597705,
+      "maximum": 0.8593780351351371
+    },
+    "incremental_cuda_bytes": {
+      "n": 18,
+      "faster": 13,
+      "percent": 72.22222222222223,
+      "median": 1.11754593414052,
+      "minimum": 0.7618793379604912,
+      "maximum": 1.3041551246537395
+    }
+  },
+  "T4 / overall / C structured / dense-gather-inductor": {
+    "end_to_end_ns": {
+      "n": 15,
+      "faster": 12,
+      "percent": 80.0,
+      "median": 1.577179321654185,
+      "minimum": 0.7659069288404237,
+      "maximum": 19.506171854421314
+    },
+    "resident_ns": {
+      "n": 15,
+      "faster": 2,
+      "percent": 13.333333333333334,
+      "median": 0.7138966877410275,
+      "minimum": 0.6837149989552688,
+      "maximum": 4.2091367876489345
+    },
+    "incremental_cuda_bytes": {
+      "n": 15,
+      "faster": 15,
+      "percent": 100.0,
+      "median": 13.934029227557412,
+      "minimum": 1.75,
+      "maximum": 73.26830161054173
+    }
+  },
+  "T4 / overall / C arbitrary / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 53,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7390926851640037,
+      "minimum": 0.6541704839007311,
+      "maximum": 0.8117324891071219
+    },
+    "resident_ns": {
+      "n": 53,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.6694101853302474,
+      "minimum": 0.260528591280052,
+      "maximum": 0.6962616160915672
+    },
+    "incremental_cuda_bytes": {
+      "n": 53,
+      "faster": 1,
+      "percent": 1.8867924528301887,
+      "median": 0.23815554333631178,
+      "minimum": 0.2072106534056949,
+      "maximum": 6.336842105263158
+    }
+  },
+  "T4 / overall / C arbitrary / python": {
+    "end_to_end_ns": {
+      "n": 53,
+      "faster": 13,
+      "percent": 24.528301886792452,
+      "median": 0.41998460140228244,
+      "minimum": 0.04682916851698516,
+      "maximum": 1.8405548674874384
+    },
+    "resident_ns": {
+      "n": 53,
+      "faster": 23,
+      "percent": 43.39622641509434,
+      "median": 0.6101005017085643,
+      "minimum": 0.03632787775783629,
+      "maximum": 76.84937550827259
+    }
+  },
+  "T4 / overall / C arbitrary / c": {
+    "end_to_end_ns": {
+      "n": 53,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.5489873647656509,
+      "minimum": 0.06632506808083703,
+      "maximum": 0.7624475732185799
+    },
+    "resident_ns": {
+      "n": 53,
+      "faster": 4,
+      "percent": 7.547169811320755,
+      "median": 0.04311456385790729,
+      "minimum": 0.0036526298515976072,
+      "maximum": 2.8353789831282263
+    }
+  },
+  "T4 / overall / C arbitrary / dense-gather-inductor": {
+    "end_to_end_ns": {
+      "n": 52,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.6822127249295933,
+      "minimum": 0.5848011477526873,
+      "maximum": 0.7742892995586654
+    },
+    "resident_ns": {
+      "n": 52,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.507437388089902,
+      "minimum": 0.22695171000653566,
+      "maximum": 0.5841005771906145
+    },
+    "incremental_cuda_bytes": {
+      "n": 52,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.0586157554301846,
+      "minimum": 0.05075668826356181,
+      "maximum": 0.78125
+    }
+  },
+  "T4 / Azure / A / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 21,
+      "faster": 14,
+      "percent": 66.66666666666667,
+      "median": 1.3782714689552138,
+      "minimum": 0.4298774305098364,
+      "maximum": 1.8481215897923118
+    },
+    "resident_ns": {
+      "n": 21,
+      "faster": 21,
+      "percent": 100.0,
+      "median": 1.756861615117164,
+      "minimum": 1.6425364082199347,
+      "maximum": 2.132584726878406
+    },
+    "incremental_cuda_bytes": {
+      "n": 21,
+      "faster": 21,
+      "percent": 100.0,
+      "median": 3.2888250089831117,
+      "minimum": 1.2692307692307692,
+      "maximum": 5.010625737898465
+    }
+  },
+  "T4 / Azure / A / pruned-inductor": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 13,
+      "percent": 65.0,
+      "median": 1.2274003502496513,
+      "minimum": 0.41045753312570216,
+      "maximum": 1.654478342242449
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 20,
+      "percent": 100.0,
+      "median": 1.5102298052699121,
+      "minimum": 1.4286185222066379,
+      "maximum": 1.6635654975568366
+    },
+    "incremental_cuda_bytes": {
+      "n": 20,
+      "faster": 20,
+      "percent": 100.0,
+      "median": 3.2683940506428857,
+      "minimum": 1.1923076923076923,
+      "maximum": 5.005903187721369
+    }
+  },
+  "T4 / Azure / A / python": {
+    "end_to_end_ns": {
+      "n": 21,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.2341128384132701,
+      "minimum": 0.019267483382882325,
+      "maximum": 0.7171125935355862
+    },
+    "resident_ns": {
+      "n": 21,
+      "faster": 11,
+      "percent": 52.38095238095238,
+      "median": 1.1233281863889881,
+      "minimum": 0.015029449267412238,
+      "maximum": 7.670882723232338
+    }
+  },
+  "T4 / Azure / A / c": {
+    "end_to_end_ns": {
+      "n": 21,
+      "faster": 8,
+      "percent": 38.095238095238095,
+      "median": 0.6902485329488061,
+      "minimum": 0.06033375217065974,
+      "maximum": 2.3119330999075793
+    },
+    "resident_ns": {
+      "n": 21,
+      "faster": 3,
+      "percent": 14.285714285714286,
+      "median": 0.25353467204275143,
+      "minimum": 0.007044527877187426,
+      "maximum": 1.3792307813770617
+    }
+  },
+  "T4 / Azure / A / plain-inductor": {
+    "end_to_end_ns": {
+      "n": 19,
+      "faster": 1,
+      "percent": 5.2631578947368425,
+      "median": 0.8091297629647031,
+      "minimum": 0.40619114911526716,
+      "maximum": 1.2911311497991698
+    },
+    "resident_ns": {
+      "n": 19,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.8532408698010919,
+      "minimum": 0.8153106426518746,
+      "maximum": 0.9559912875112662
+    },
+    "incremental_cuda_bytes": {
+      "n": 19,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.1769358101894427,
+      "minimum": 0.09364375036016827,
+      "maximum": 0.6538461538461539
+    }
+  },
+  "T4 / Azure / B / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 21,
+      "faster": 21,
+      "percent": 100.0,
+      "median": 1.6445783979184991,
+      "minimum": 1.217330537946127,
+      "maximum": 2.329131287340143
+    },
+    "resident_ns": {
+      "n": 21,
+      "faster": 21,
+      "percent": 100.0,
+      "median": 1.6269827527034701,
+      "minimum": 1.432920195970005,
+      "maximum": 1.8453174478847092
+    },
+    "incremental_cuda_bytes": {
+      "n": 21,
+      "faster": 21,
+      "percent": 100.0,
+      "median": 9.246753246753247,
+      "minimum": 1.5,
+      "maximum": 12.233023717197222
+    }
+  },
+  "T4 / Azure / B / python": {
+    "end_to_end_ns": {
+      "n": 21,
+      "faster": 10,
+      "percent": 47.61904761904762,
+      "median": 0.9419863084832015,
+      "minimum": 0.033751904063208604,
+      "maximum": 1.7413640140813644
+    },
+    "resident_ns": {
+      "n": 21,
+      "faster": 11,
+      "percent": 52.38095238095238,
+      "median": 1.039974452631565,
+      "minimum": 0.01657244582199505,
+      "maximum": 6.6546225103736125
+    }
+  },
+  "T4 / Azure / B / c": {
+    "end_to_end_ns": {
+      "n": 21,
+      "faster": 7,
+      "percent": 33.333333333333336,
+      "median": 0.8214679004311339,
+      "minimum": 0.04627065166718138,
+      "maximum": 1.5713652187533889
+    },
+    "resident_ns": {
+      "n": 21,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.02195891814588473,
+      "minimum": 0.0004380914103662063,
+      "maximum": 0.37583298694895645
+    }
+  },
+  "T4 / Azure / B / plain-inductor": {
+    "end_to_end_ns": {
+      "n": 19,
+      "faster": 14,
+      "percent": 73.6842105263158,
+      "median": 1.1932443224488105,
+      "minimum": 0.9463847312497242,
+      "maximum": 1.6838358892856597
+    },
+    "resident_ns": {
+      "n": 19,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.9276378641027369,
+      "minimum": 0.9145251785460428,
+      "maximum": 0.9867896863281633
+    },
+    "incremental_cuda_bytes": {
+      "n": 19,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.4862784471218206,
+      "minimum": 0.2942930886148552,
+      "maximum": 0.9545454545454546
+    }
+  },
+  "T4 / Azure / C / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 15,
+      "faster": 14,
+      "percent": 93.33333333333333,
+      "median": 1.894329243150822,
+      "minimum": 0.9956431394639472,
+      "maximum": 12.055360583663711
+    },
+    "resident_ns": {
+      "n": 15,
+      "faster": 3,
+      "percent": 20.0,
+      "median": 0.953745252809853,
+      "minimum": 0.9323843475033605,
+      "maximum": 1.1693857422150933
+    },
+    "incremental_cuda_bytes": {
+      "n": 15,
+      "faster": 15,
+      "percent": 100.0,
+      "median": 56.59665970772443,
+      "minimum": 4.8125,
+      "maximum": 269.45973496432214
+    }
+  },
+  "T4 / Azure / C / python": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 13,
+      "percent": 65.0,
+      "median": 3.4817086744824794,
+      "minimum": 0.19529866142571933,
+      "maximum": 5.570151264909746
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 13,
+      "percent": 65.0,
+      "median": 9.116566325366016,
+      "minimum": 0.19480467737607482,
+      "maximum": 55.67745222268242
+    }
+  },
+  "T4 / Azure / C / c": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.41111515176283064,
+      "minimum": 0.03628120491513452,
+      "maximum": 0.6789048494855449
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.05440959421565182,
+      "minimum": 0.0009472857453736605,
+      "maximum": 0.3045707943119143
+    }
+  },
+  "T4 / Azure / C / compact-inductor": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.9075925035544081,
+      "minimum": 0.7625294745604148,
+      "maximum": 0.9932663124374504
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7249248410787312,
+      "minimum": 0.7043600987597705,
+      "maximum": 0.8593780351351371
+    },
+    "incremental_cuda_bytes": {
+      "n": 18,
+      "faster": 13,
+      "percent": 72.22222222222223,
+      "median": 1.11754593414052,
+      "minimum": 0.7618793379604912,
+      "maximum": 1.3041551246537395
+    }
+  },
+  "T4 / Azure / C / dense-gather-inductor": {
+    "end_to_end_ns": {
+      "n": 15,
+      "faster": 12,
+      "percent": 80.0,
+      "median": 1.577179321654185,
+      "minimum": 0.7659069288404237,
+      "maximum": 19.506171854421314
+    },
+    "resident_ns": {
+      "n": 15,
+      "faster": 2,
+      "percent": 13.333333333333334,
+      "median": 0.7138966877410275,
+      "minimum": 0.6837149989552688,
+      "maximum": 4.2091367876489345
+    },
+    "incremental_cuda_bytes": {
+      "n": 15,
+      "faster": 15,
+      "percent": 100.0,
+      "median": 13.934029227557412,
+      "minimum": 1.75,
+      "maximum": 73.26830161054173
+    }
+  },
+  "T4 / Azure / C structured / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 15,
+      "faster": 14,
+      "percent": 93.33333333333333,
+      "median": 1.894329243150822,
+      "minimum": 0.9956431394639472,
+      "maximum": 12.055360583663711
+    },
+    "resident_ns": {
+      "n": 15,
+      "faster": 3,
+      "percent": 20.0,
+      "median": 0.953745252809853,
+      "minimum": 0.9323843475033605,
+      "maximum": 1.1693857422150933
+    },
+    "incremental_cuda_bytes": {
+      "n": 15,
+      "faster": 15,
+      "percent": 100.0,
+      "median": 56.59665970772443,
+      "minimum": 4.8125,
+      "maximum": 269.45973496432214
+    }
+  },
+  "T4 / Azure / C structured / python": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 13,
+      "percent": 65.0,
+      "median": 3.4817086744824794,
+      "minimum": 0.19529866142571933,
+      "maximum": 5.570151264909746
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 13,
+      "percent": 65.0,
+      "median": 9.116566325366016,
+      "minimum": 0.19480467737607482,
+      "maximum": 55.67745222268242
+    }
+  },
+  "T4 / Azure / C structured / c": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.41111515176283064,
+      "minimum": 0.03628120491513452,
+      "maximum": 0.6789048494855449
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.05440959421565182,
+      "minimum": 0.0009472857453736605,
+      "maximum": 0.3045707943119143
+    }
+  },
+  "T4 / Azure / C structured / compact-inductor": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.9075925035544081,
+      "minimum": 0.7625294745604148,
+      "maximum": 0.9932663124374504
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7249248410787312,
+      "minimum": 0.7043600987597705,
+      "maximum": 0.8593780351351371
+    },
+    "incremental_cuda_bytes": {
+      "n": 18,
+      "faster": 13,
+      "percent": 72.22222222222223,
+      "median": 1.11754593414052,
+      "minimum": 0.7618793379604912,
+      "maximum": 1.3041551246537395
+    }
+  },
+  "T4 / Azure / C structured / dense-gather-inductor": {
+    "end_to_end_ns": {
+      "n": 15,
+      "faster": 12,
+      "percent": 80.0,
+      "median": 1.577179321654185,
+      "minimum": 0.7659069288404237,
+      "maximum": 19.506171854421314
+    },
+    "resident_ns": {
+      "n": 15,
+      "faster": 2,
+      "percent": 13.333333333333334,
+      "median": 0.7138966877410275,
+      "minimum": 0.6837149989552688,
+      "maximum": 4.2091367876489345
+    },
+    "incremental_cuda_bytes": {
+      "n": 15,
+      "faster": 15,
+      "percent": 100.0,
+      "median": 13.934029227557412,
+      "minimum": 1.75,
+      "maximum": 73.26830161054173
+    }
+  },
+  "T4 / distinct synthetic / A / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 7,
+      "faster": 2,
+      "percent": 28.571428571428573,
+      "median": 0.746428946704086,
+      "minimum": 0.5587023223314531,
+      "maximum": 1.5162916429439224
+    },
+    "resident_ns": {
+      "n": 7,
+      "faster": 7,
+      "percent": 100.0,
+      "median": 1.7419293422790063,
+      "minimum": 1.554779952089062,
+      "maximum": 1.7502530813585653
+    },
+    "incremental_cuda_bytes": {
+      "n": 7,
+      "faster": 7,
+      "percent": 100.0,
+      "median": 2.3937397034596377,
+      "minimum": 2.020408163265306,
+      "maximum": 2.3966175105702794
+    }
+  },
+  "T4 / distinct synthetic / A / python": {
+    "end_to_end_ns": {
+      "n": 7,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.28069278660797337,
+      "minimum": 0.022240509369127578,
+      "maximum": 0.3279319189060363
+    },
+    "resident_ns": {
+      "n": 7,
+      "faster": 4,
+      "percent": 57.142857142857146,
+      "median": 1.4823925439475043,
+      "minimum": 0.019387729935854796,
+      "maximum": 11.44196861553792
+    }
+  },
+  "T4 / distinct synthetic / A / c": {
+    "end_to_end_ns": {
+      "n": 7,
+      "faster": 1,
+      "percent": 14.285714285714286,
+      "median": 0.8778586999747258,
+      "minimum": 0.07203589049786867,
+      "maximum": 1.002981264856663
+    },
+    "resident_ns": {
+      "n": 7,
+      "faster": 3,
+      "percent": 42.857142857142854,
+      "median": 0.5934088188350123,
+      "minimum": 0.008287447110854489,
+      "maximum": 4.665319408765677
+    }
+  },
+  "T4 / distinct synthetic / A / plain-inductor": {
+    "end_to_end_ns": {
+      "n": 7,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.5580585611731154,
+      "minimum": 0.49610608401013767,
+      "maximum": 0.7987214390022568
+    },
+    "resident_ns": {
+      "n": 7,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.8532036594458212,
+      "minimum": 0.8124529434727021,
+      "maximum": 0.8621314498687055
+    },
+    "incremental_cuda_bytes": {
+      "n": 7,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.13550247116968697,
+      "minimum": 0.12883861685766732,
+      "maximum": 0.3673469387755102
+    }
+  },
+  "T4 / distinct synthetic / B / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 7,
+      "faster": 7,
+      "percent": 100.0,
+      "median": 1.650231496104544,
+      "minimum": 1.4838543424084951,
+      "maximum": 1.6761757407485591
+    },
+    "resident_ns": {
+      "n": 7,
+      "faster": 7,
+      "percent": 100.0,
+      "median": 1.6135387446726075,
+      "minimum": 1.4668613181579244,
+      "maximum": 1.617102867738653
+    },
+    "incremental_cuda_bytes": {
+      "n": 7,
+      "faster": 7,
+      "percent": 100.0,
+      "median": 7.4512820512820515,
+      "minimum": 3.96,
+      "maximum": 7.490733279613215
+    }
+  },
+  "T4 / distinct synthetic / B / python": {
+    "end_to_end_ns": {
+      "n": 7,
+      "faster": 5,
+      "percent": 71.42857142857143,
+      "median": 1.4499370333575456,
+      "minimum": 0.05040400559070538,
+      "maximum": 2.23056156826317
+    },
+    "resident_ns": {
+      "n": 7,
+      "faster": 5,
+      "percent": 71.42857142857143,
+      "median": 3.4586254665952754,
+      "minimum": 0.047706047268662496,
+      "maximum": 26.969866056161216
+    }
+  },
+  "T4 / distinct synthetic / B / c": {
+    "end_to_end_ns": {
+      "n": 7,
+      "faster": 3,
+      "percent": 42.857142857142854,
+      "median": 0.8653743296182257,
+      "minimum": 0.04184705654325522,
+      "maximum": 1.3277599238783366
+    },
+    "resident_ns": {
+      "n": 7,
+      "faster": 1,
+      "percent": 14.285714285714286,
+      "median": 0.12546429688252891,
+      "minimum": 0.002302150308169319,
+      "maximum": 1.0130598017956667
+    }
+  },
+  "T4 / distinct synthetic / B / plain-inductor": {
+    "end_to_end_ns": {
+      "n": 7,
+      "faster": 6,
+      "percent": 85.71428571428571,
+      "median": 1.2926874848972258,
+      "minimum": 0.9468577829210476,
+      "maximum": 1.4924916081005264
+    },
+    "resident_ns": {
+      "n": 7,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.9193236117790212,
+      "minimum": 0.9065893488385195,
+      "maximum": 0.9329675056658009
+    },
+    "incremental_cuda_bytes": {
+      "n": 7,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.5089743589743589,
+      "minimum": 0.506204673650282,
+      "maximum": 0.88
+    }
+  },
+  "T4 / distinct synthetic / C / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 7,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7632849427862108,
+      "minimum": 0.7502918703304341,
+      "maximum": 0.7719581130217579
+    },
+    "resident_ns": {
+      "n": 7,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.6635850643545388,
+      "minimum": 0.260528591280052,
+      "maximum": 0.6743024401043715
+    },
+    "incremental_cuda_bytes": {
+      "n": 7,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.23815554333631178,
+      "minimum": 0.23654732243421278,
+      "maximum": 0.24202127659574468
+    }
+  },
+  "T4 / distinct synthetic / C / python": {
+    "end_to_end_ns": {
+      "n": 7,
+      "faster": 2,
+      "percent": 28.571428571428573,
+      "median": 0.9822843322057391,
+      "minimum": 0.3350534329546296,
+      "maximum": 1.3586967551721034
+    },
+    "resident_ns": {
+      "n": 7,
+      "faster": 6,
+      "percent": 85.71428571428571,
+      "median": 23.33585888299327,
+      "minimum": 0.3210614769451604,
+      "maximum": 76.84937550827259
+    }
+  },
+  "T4 / distinct synthetic / C / c": {
+    "end_to_end_ns": {
+      "n": 7,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7563683171087032,
+      "minimum": 0.5349639253844536,
+      "maximum": 0.7624475732185799
+    },
+    "resident_ns": {
+      "n": 7,
+      "faster": 2,
+      "percent": 28.571428571428573,
+      "median": 0.48015476557268566,
+      "minimum": 0.006221718676591015,
+      "maximum": 1.4934186857933318
+    }
+  },
+  "T4 / distinct synthetic / C / dense-gather-inductor": {
+    "end_to_end_ns": {
+      "n": 7,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7516762460385403,
+      "minimum": 0.7007072455286485,
+      "maximum": 0.7608894233079011
+    },
+    "resident_ns": {
+      "n": 7,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.4836552554008537,
+      "minimum": 0.22695171000653566,
+      "maximum": 0.5240209694180719
+    },
+    "incremental_cuda_bytes": {
+      "n": 7,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.05810107223864183,
+      "minimum": 0.05774941124270453,
+      "maximum": 0.0625
+    }
+  },
+  "T4 / distinct synthetic / C arbitrary / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 7,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7632849427862108,
+      "minimum": 0.7502918703304341,
+      "maximum": 0.7719581130217579
+    },
+    "resident_ns": {
+      "n": 7,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.6635850643545388,
+      "minimum": 0.260528591280052,
+      "maximum": 0.6743024401043715
+    },
+    "incremental_cuda_bytes": {
+      "n": 7,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.23815554333631178,
+      "minimum": 0.23654732243421278,
+      "maximum": 0.24202127659574468
+    }
+  },
+  "T4 / distinct synthetic / C arbitrary / python": {
+    "end_to_end_ns": {
+      "n": 7,
+      "faster": 2,
+      "percent": 28.571428571428573,
+      "median": 0.9822843322057391,
+      "minimum": 0.3350534329546296,
+      "maximum": 1.3586967551721034
+    },
+    "resident_ns": {
+      "n": 7,
+      "faster": 6,
+      "percent": 85.71428571428571,
+      "median": 23.33585888299327,
+      "minimum": 0.3210614769451604,
+      "maximum": 76.84937550827259
+    }
+  },
+  "T4 / distinct synthetic / C arbitrary / c": {
+    "end_to_end_ns": {
+      "n": 7,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7563683171087032,
+      "minimum": 0.5349639253844536,
+      "maximum": 0.7624475732185799
+    },
+    "resident_ns": {
+      "n": 7,
+      "faster": 2,
+      "percent": 28.571428571428573,
+      "median": 0.48015476557268566,
+      "minimum": 0.006221718676591015,
+      "maximum": 1.4934186857933318
+    }
+  },
+  "T4 / distinct synthetic / C arbitrary / dense-gather-inductor": {
+    "end_to_end_ns": {
+      "n": 7,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7516762460385403,
+      "minimum": 0.7007072455286485,
+      "maximum": 0.7608894233079011
+    },
+    "resident_ns": {
+      "n": 7,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.4836552554008537,
+      "minimum": 0.22695171000653566,
+      "maximum": 0.5240209694180719
+    },
+    "incremental_cuda_bytes": {
+      "n": 7,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.05810107223864183,
+      "minimum": 0.05774941124270453,
+      "maximum": 0.0625
+    }
+  },
+  "T4 / overall / all algorithms / python": {
+    "end_to_end_ns": {
+      "n": 204,
+      "faster": 43,
+      "percent": 21.07843137254902,
+      "median": 0.24057217566458378,
+      "minimum": 0.014127540451531672,
+      "maximum": 5.570151264909746
+    },
+    "resident_ns": {
+      "n": 204,
+      "faster": 81,
+      "percent": 39.705882352941174,
+      "median": 0.3520236889435597,
+      "minimum": 0.008509822059208427,
+      "maximum": 76.84937550827259
+    }
+  },
+  "T4 / overall / all algorithms / c": {
+    "end_to_end_ns": {
+      "n": 204,
+      "faster": 25,
+      "percent": 12.254901960784315,
+      "median": 0.4073625526360586,
+      "minimum": 0.03628120491513452,
+      "maximum": 2.3119330999075793
+    },
+    "resident_ns": {
+      "n": 204,
+      "faster": 20,
+      "percent": 9.803921568627452,
+      "median": 0.048533559781581984,
+      "minimum": 0.0004380914103662063,
+      "maximum": 5.534492237542333
+    }
+  },
+  "T4 / overall / all algorithms / all Direct variants": {
+    "end_to_end_ns": {
+      "n": 210,
+      "faster": 42,
+      "percent": 20.0,
+      "median": 0.7958849533508412,
+      "minimum": 0.3715314644635692,
+      "maximum": 19.506171854421314
+    },
+    "resident_ns": {
+      "n": 210,
+      "faster": 2,
+      "percent": 0.9523809523809523,
+      "median": 0.8504305816248208,
+      "minimum": 0.22695171000653566,
+      "maximum": 4.2091367876489345
+    },
+    "incremental_cuda_bytes": {
+      "n": 210,
+      "faster": 28,
+      "percent": 13.333333333333334,
+      "median": 0.4175084175084175,
+      "minimum": 0.05075668826356181,
+      "maximum": 73.26830161054173
+    }
+  },
+  "T4 / overall / all algorithms / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 199,
+      "faster": 118,
+      "percent": 59.2964824120603,
+      "median": 1.217330537946127,
+      "minimum": 0.32056364156715417,
+      "maximum": 12.055360583663711
+    },
+    "resident_ns": {
+      "n": 199,
+      "faster": 134,
+      "percent": 67.33668341708542,
+      "median": 1.534007480007777,
+      "minimum": 0.260528591280052,
+      "maximum": 2.132584726878406
+    },
+    "incremental_cuda_bytes": {
+      "n": 199,
+      "faster": 141,
+      "percent": 70.85427135678393,
+      "median": 2.117154049375968,
+      "minimum": 0.2072106534056949,
+      "maximum": 269.45973496432214
+    }
+  },
+  "CPU / overall / A / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 67,
+      "faster": 14,
+      "percent": 20.895522388059703,
+      "median": 0.9268959233972374,
+      "minimum": 0.29923857379655217,
+      "maximum": 2.3333928208337524
+    },
+    "resident_ns": {
+      "n": 67,
+      "faster": 18,
+      "percent": 26.865671641791046,
+      "median": 0.9523964440546829,
+      "minimum": 0.8550874855640013,
+      "maximum": 3.3870630126667303
+    }
+  },
+  "CPU / overall / A / pruned-inductor": {
+    "end_to_end_ns": {
+      "n": 67,
+      "faster": 2,
+      "percent": 2.985074626865672,
+      "median": 0.7984295665748152,
+      "minimum": 0.2677578816997111,
+      "maximum": 1.2031577692764617
+    },
+    "resident_ns": {
+      "n": 67,
+      "faster": 2,
+      "percent": 2.985074626865672,
+      "median": 0.9061000940768822,
+      "minimum": 0.3458905928955433,
+      "maximum": 1.3415095909107762
+    }
+  },
+  "CPU / overall / A / python": {
+    "end_to_end_ns": {
+      "n": 67,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.06663626317117052,
+      "minimum": 0.015538411912918004,
+      "maximum": 0.3944706511420813
+    },
+    "resident_ns": {
+      "n": 67,
+      "faster": 8,
+      "percent": 11.940298507462687,
+      "median": 0.09493020640648735,
+      "minimum": 0.009363328524656274,
+      "maximum": 1.9542862911592198
+    }
+  },
+  "CPU / overall / A / c": {
+    "end_to_end_ns": {
+      "n": 67,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.27562380569941014,
+      "minimum": 0.0736526725192364,
+      "maximum": 0.987081066685225
+    },
+    "resident_ns": {
+      "n": 67,
+      "faster": 3,
+      "percent": 4.477611940298507,
+      "median": 0.05992889239904072,
+      "minimum": 0.00805435029749493,
+      "maximum": 1.6731547238470046
+    }
+  },
+  "CPU / overall / A / plain-inductor": {
+    "end_to_end_ns": {
+      "n": 67,
+      "faster": 8,
+      "percent": 11.940298507462687,
+      "median": 0.6886198195109909,
+      "minimum": 0.388869649434541,
+      "maximum": 1.9881189554533736
+    },
+    "resident_ns": {
+      "n": 67,
+      "faster": 13,
+      "percent": 19.402985074626866,
+      "median": 0.7439452392267447,
+      "minimum": 0.6954257285708969,
+      "maximum": 2.7624225512791853
+    }
+  },
+  "CPU / overall / B / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 58,
+      "faster": 6,
+      "percent": 10.344827586206897,
+      "median": 0.8413247721587103,
+      "minimum": 0.29761269913824706,
+      "maximum": 1.1259379986634115
+    },
+    "resident_ns": {
+      "n": 58,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.8129248092651389,
+      "minimum": 0.23305246018942255,
+      "maximum": 0.9257345549490917
+    }
+  },
+  "CPU / overall / B / python": {
+    "end_to_end_ns": {
+      "n": 58,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.08009631677774205,
+      "minimum": 0.016930436618845482,
+      "maximum": 0.6569237615107199
+    },
+    "resident_ns": {
+      "n": 58,
+      "faster": 2,
+      "percent": 3.4482758620689653,
+      "median": 0.05387925047369932,
+      "minimum": 0.0031190975174447775,
+      "maximum": 1.096799353901099
+    }
+  },
+  "CPU / overall / B / c": {
+    "end_to_end_ns": {
+      "n": 58,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.1599360446985994,
+      "minimum": 0.03166184880801933,
+      "maximum": 0.8524094125364692
+    },
+    "resident_ns": {
+      "n": 58,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.008847632177798806,
+      "minimum": 8.098947650932583e-05,
+      "maximum": 0.14357335091109208
+    }
+  },
+  "CPU / overall / B / plain-inductor": {
+    "end_to_end_ns": {
+      "n": 58,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.711881809914259,
+      "minimum": 0.2660828404208594,
+      "maximum": 0.8435893198966496
+    },
+    "resident_ns": {
+      "n": 58,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.6325479570698238,
+      "minimum": 0.21802440635017398,
+      "maximum": 0.7335186327923785
+    }
+  },
+  "CPU / overall / C / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 55,
+      "faster": 11,
+      "percent": 20.0,
+      "median": 0.7653656546704164,
+      "minimum": 0.6541711408789025,
+      "maximum": 4.460592061962277
+    },
+    "resident_ns": {
+      "n": 55,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7013539768775625,
+      "minimum": 0.1790276671698438,
+      "maximum": 0.9992591606039922
+    }
+  },
+  "CPU / overall / C / python": {
+    "end_to_end_ns": {
+      "n": 60,
+      "faster": 15,
+      "percent": 25.0,
+      "median": 0.45396753131415296,
+      "minimum": 0.10396746923291227,
+      "maximum": 2.2483878182078794
+    },
+    "resident_ns": {
+      "n": 60,
+      "faster": 24,
+      "percent": 40.0,
+      "median": 0.6718547790452005,
+      "minimum": 0.03767652085003531,
+      "maximum": 4.4910005297485664
+    }
+  },
+  "CPU / overall / C / c": {
+    "end_to_end_ns": {
+      "n": 60,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.4239003554565503,
+      "minimum": 0.03208933660166459,
+      "maximum": 0.7115342832431064
+    },
+    "resident_ns": {
+      "n": 60,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.023249969999514803,
+      "minimum": 0.0001859021989264085,
+      "maximum": 0.25898186632815323
+    }
+  },
+  "CPU / overall / C / compact-inductor": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.64207092304749,
+      "minimum": 0.3933110656648919,
+      "maximum": 0.8542063779923635
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.4846147456724549,
+      "minimum": 0.3044186133204929,
+      "maximum": 0.8412955532988163
+    }
+  },
+  "CPU / overall / C / dense-gather-inductor": {
+    "end_to_end_ns": {
+      "n": 30,
+      "faster": 3,
+      "percent": 10.0,
+      "median": 0.7040150034851187,
+      "minimum": 0.6572540143803942,
+      "maximum": 1.8534218409917531
+    },
+    "resident_ns": {
+      "n": 30,
+      "faster": 2,
+      "percent": 6.666666666666667,
+      "median": 0.48206385004221963,
+      "minimum": 0.17918830219711382,
+      "maximum": 1.834462227765197
+    }
+  },
+  "CPU / overall / C / dense-tick-inductor": {
+    "end_to_end_ns": {
+      "n": 17,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7201034442334489,
+      "minimum": 0.6822832389962983,
+      "maximum": 0.7913105830218826
+    },
+    "resident_ns": {
+      "n": 17,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.6162302938366685,
+      "minimum": 0.5104346585827441,
+      "maximum": 0.7188195839278736
+    }
+  },
+  "CPU / overall / C structured / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 13,
+      "faster": 11,
+      "percent": 84.61538461538461,
+      "median": 1.1352923570015325,
+      "minimum": 0.7522196009620167,
+      "maximum": 4.460592061962277
+    },
+    "resident_ns": {
+      "n": 13,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7883353153610069,
+      "minimum": 0.4749702648287896,
+      "maximum": 0.9992591606039922
+    }
+  },
+  "CPU / overall / C structured / python": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 1.3294236314797088,
+      "minimum": 0.10396746923291227,
+      "maximum": 2.2483878182078794
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 1.5268764999579802,
+      "minimum": 0.08889002230605336,
+      "maximum": 4.4910005297485664
+    }
+  },
+  "CPU / overall / C structured / c": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.11548054834147395,
+      "minimum": 0.03208933660166459,
+      "maximum": 0.4568164342859465
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.0045126993444655145,
+      "minimum": 0.0001859021989264085,
+      "maximum": 0.07773352528901496
+    }
+  },
+  "CPU / overall / C structured / compact-inductor": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.64207092304749,
+      "minimum": 0.3933110656648919,
+      "maximum": 0.8542063779923635
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.4846147456724549,
+      "minimum": 0.3044186133204929,
+      "maximum": 0.8412955532988163
+    }
+  },
+  "CPU / overall / C structured / dense-gather-inductor": {
+    "end_to_end_ns": {
+      "n": 6,
+      "faster": 3,
+      "percent": 50.0,
+      "median": 0.9474860935287389,
+      "minimum": 0.8399326613851359,
+      "maximum": 1.8534218409917531
+    },
+    "resident_ns": {
+      "n": 6,
+      "faster": 2,
+      "percent": 33.333333333333336,
+      "median": 0.6198447249215095,
+      "minimum": 0.372271781774252,
+      "maximum": 1.834462227765197
+    }
+  },
+  "CPU / overall / C arbitrary / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 42,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7514843815614013,
+      "minimum": 0.6541711408789025,
+      "maximum": 0.9561108978982152
+    },
+    "resident_ns": {
+      "n": 42,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.6999707416515122,
+      "minimum": 0.1790276671698438,
+      "maximum": 0.811073375999567
+    }
+  },
+  "CPU / overall / C arbitrary / python": {
+    "end_to_end_ns": {
+      "n": 42,
+      "faster": 4,
+      "percent": 9.523809523809524,
+      "median": 0.40079915768675156,
+      "minimum": 0.12333665452324473,
+      "maximum": 1.6254469473811253
+    },
+    "resident_ns": {
+      "n": 42,
+      "faster": 13,
+      "percent": 30.952380952380953,
+      "median": 0.5785151508945608,
+      "minimum": 0.03767652085003531,
+      "maximum": 3.0935556800867383
+    }
+  },
+  "CPU / overall / C arbitrary / c": {
+    "end_to_end_ns": {
+      "n": 42,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.5455692347516179,
+      "minimum": 0.18639638540364267,
+      "maximum": 0.7115342832431064
+    },
+    "resident_ns": {
+      "n": 42,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.028052955018568155,
+      "minimum": 0.007072571683751711,
+      "maximum": 0.25898186632815323
+    }
+  },
+  "CPU / overall / C arbitrary / dense-gather-inductor": {
+    "end_to_end_ns": {
+      "n": 24,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.6957712325786123,
+      "minimum": 0.6572540143803942,
+      "maximum": 0.7532738486243791
+    },
+    "resident_ns": {
+      "n": 24,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.4766464602718319,
+      "minimum": 0.17918830219711382,
+      "maximum": 0.6826919357102829
+    }
+  },
+  "CPU / overall / C arbitrary / dense-tick-inductor": {
+    "end_to_end_ns": {
+      "n": 17,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7201034442334489,
+      "minimum": 0.6822832389962983,
+      "maximum": 0.7913105830218826
+    },
+    "resident_ns": {
+      "n": 17,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.6162302938366685,
+      "minimum": 0.5104346585827441,
+      "maximum": 0.7188195839278736
+    }
+  },
+  "CPU / Azure / A / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 10,
+      "percent": 50.0,
+      "median": 1.026571670324851,
+      "minimum": 0.340671735615731,
+      "maximum": 2.3333928208337524
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 16,
+      "percent": 80.0,
+      "median": 1.457624626147882,
+      "minimum": 0.9426039159690315,
+      "maximum": 3.3870630126667303
+    }
+  },
+  "CPU / Azure / A / pruned-inductor": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 2,
+      "percent": 10.0,
+      "median": 0.8995795208078241,
+      "minimum": 0.3022690295231498,
+      "maximum": 1.2031577692764617
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 2,
+      "percent": 10.0,
+      "median": 0.9062273253579161,
+      "minimum": 0.6811406603476362,
+      "maximum": 1.3415095909107762
+    }
+  },
+  "CPU / Azure / A / python": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.20736356982397092,
+      "minimum": 0.0277200857063452,
+      "maximum": 0.3944706511420813
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 3,
+      "percent": 15.0,
+      "median": 0.4948757928270199,
+      "minimum": 0.021466712383692424,
+      "maximum": 1.546737514624027
+    }
+  },
+  "CPU / Azure / A / c": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.6316572085888652,
+      "minimum": 0.08238286757535822,
+      "maximum": 0.987081066685225
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 1,
+      "percent": 5.0,
+      "median": 0.07835660730316066,
+      "minimum": 0.00805435029749493,
+      "maximum": 1.2239075417347296
+    }
+  },
+  "CPU / Azure / A / plain-inductor": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 8,
+      "percent": 40.0,
+      "median": 0.8460890369500744,
+      "minimum": 0.4123015942150608,
+      "maximum": 1.9881189554533736
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 13,
+      "percent": 65.0,
+      "median": 1.3137747380022236,
+      "minimum": 0.7100412242054572,
+      "maximum": 2.7624225512791853
+    }
+  },
+  "CPU / Azure / B / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.4641381887913688,
+      "minimum": 0.29761269913824706,
+      "maximum": 0.9424517956582757
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.3391823276535525,
+      "minimum": 0.23305246018942255,
+      "maximum": 0.8724183339792532
+    }
+  },
+  "CPU / Azure / B / python": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.11116611965667092,
+      "minimum": 0.024002546623579733,
+      "maximum": 0.6569237615107199
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.07050394429538893,
+      "minimum": 0.0031190975174447775,
+      "maximum": 0.6757977658222923
+    }
+  },
+  "CPU / Azure / B / c": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.09455517106244814,
+      "minimum": 0.03166184880801933,
+      "maximum": 0.8524094125364692
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.002339315768276263,
+      "minimum": 8.098947650932583e-05,
+      "maximum": 0.11663556504894719
+    }
+  },
+  "CPU / Azure / B / plain-inductor": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.43070365429879254,
+      "minimum": 0.2660828404208594,
+      "maximum": 0.787123281930042
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.29534763188380353,
+      "minimum": 0.21802440635017398,
+      "maximum": 0.6863010957412714
+    }
+  },
+  "CPU / Azure / C / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 13,
+      "faster": 11,
+      "percent": 84.61538461538461,
+      "median": 1.1352923570015325,
+      "minimum": 0.7522196009620167,
+      "maximum": 4.460592061962277
+    },
+    "resident_ns": {
+      "n": 13,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7883353153610069,
+      "minimum": 0.4749702648287896,
+      "maximum": 0.9992591606039922
+    }
+  },
+  "CPU / Azure / C / python": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 1.3294236314797088,
+      "minimum": 0.10396746923291227,
+      "maximum": 2.2483878182078794
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 1.5268764999579802,
+      "minimum": 0.08889002230605336,
+      "maximum": 4.4910005297485664
+    }
+  },
+  "CPU / Azure / C / c": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.11548054834147395,
+      "minimum": 0.03208933660166459,
+      "maximum": 0.4568164342859465
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.0045126993444655145,
+      "minimum": 0.0001859021989264085,
+      "maximum": 0.07773352528901496
+    }
+  },
+  "CPU / Azure / C / compact-inductor": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.64207092304749,
+      "minimum": 0.3933110656648919,
+      "maximum": 0.8542063779923635
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.4846147456724549,
+      "minimum": 0.3044186133204929,
+      "maximum": 0.8412955532988163
+    }
+  },
+  "CPU / Azure / C / dense-gather-inductor": {
+    "end_to_end_ns": {
+      "n": 6,
+      "faster": 3,
+      "percent": 50.0,
+      "median": 0.9474860935287389,
+      "minimum": 0.8399326613851359,
+      "maximum": 1.8534218409917531
+    },
+    "resident_ns": {
+      "n": 6,
+      "faster": 2,
+      "percent": 33.333333333333336,
+      "median": 0.6198447249215095,
+      "minimum": 0.372271781774252,
+      "maximum": 1.834462227765197
+    }
+  },
+  "CPU / Azure / C structured / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 13,
+      "faster": 11,
+      "percent": 84.61538461538461,
+      "median": 1.1352923570015325,
+      "minimum": 0.7522196009620167,
+      "maximum": 4.460592061962277
+    },
+    "resident_ns": {
+      "n": 13,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7883353153610069,
+      "minimum": 0.4749702648287896,
+      "maximum": 0.9992591606039922
+    }
+  },
+  "CPU / Azure / C structured / python": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 1.3294236314797088,
+      "minimum": 0.10396746923291227,
+      "maximum": 2.2483878182078794
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 1.5268764999579802,
+      "minimum": 0.08889002230605336,
+      "maximum": 4.4910005297485664
+    }
+  },
+  "CPU / Azure / C structured / c": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.11548054834147395,
+      "minimum": 0.03208933660166459,
+      "maximum": 0.4568164342859465
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.0045126993444655145,
+      "minimum": 0.0001859021989264085,
+      "maximum": 0.07773352528901496
+    }
+  },
+  "CPU / Azure / C structured / compact-inductor": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.64207092304749,
+      "minimum": 0.3933110656648919,
+      "maximum": 0.8542063779923635
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.4846147456724549,
+      "minimum": 0.3044186133204929,
+      "maximum": 0.8412955532988163
+    }
+  },
+  "CPU / Azure / C structured / dense-gather-inductor": {
+    "end_to_end_ns": {
+      "n": 6,
+      "faster": 3,
+      "percent": 50.0,
+      "median": 0.9474860935287389,
+      "minimum": 0.8399326613851359,
+      "maximum": 1.8534218409917531
+    },
+    "resident_ns": {
+      "n": 6,
+      "faster": 2,
+      "percent": 33.333333333333336,
+      "median": 0.6198447249215095,
+      "minimum": 0.372271781774252,
+      "maximum": 1.834462227765197
+    }
+  },
+  "CPU / overall / all algorithms / python": {
+    "end_to_end_ns": {
+      "n": 185,
+      "faster": 15,
+      "percent": 8.108108108108109,
+      "median": 0.17145944658303144,
+      "minimum": 0.015538411912918004,
+      "maximum": 2.2483878182078794
+    },
+    "resident_ns": {
+      "n": 185,
+      "faster": 34,
+      "percent": 18.37837837837838,
+      "median": 0.1809908016874905,
+      "minimum": 0.0031190975174447775,
+      "maximum": 4.4910005297485664
+    }
+  },
+  "CPU / overall / all algorithms / c": {
+    "end_to_end_ns": {
+      "n": 185,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.2602913718202469,
+      "minimum": 0.03166184880801933,
+      "maximum": 0.987081066685225
+    },
+    "resident_ns": {
+      "n": 185,
+      "faster": 3,
+      "percent": 1.6216216216216217,
+      "median": 0.024578114477868847,
+      "minimum": 8.098947650932583e-05,
+      "maximum": 1.6731547238470046
+    }
+  },
+  "CPU / overall / all algorithms / all Direct variants": {
+    "end_to_end_ns": {
+      "n": 190,
+      "faster": 11,
+      "percent": 5.7894736842105265,
+      "median": 0.7019010675566306,
+      "minimum": 0.2660828404208594,
+      "maximum": 1.9881189554533736
+    },
+    "resident_ns": {
+      "n": 190,
+      "faster": 15,
+      "percent": 7.894736842105263,
+      "median": 0.6828070266933557,
+      "minimum": 0.17918830219711382,
+      "maximum": 2.7624225512791853
+    }
+  },
+  "CPU / overall / all algorithms / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 180,
+      "faster": 31,
+      "percent": 17.22222222222222,
+      "median": 0.8189351705166759,
+      "minimum": 0.29761269913824706,
+      "maximum": 4.460592061962277
+    },
+    "resident_ns": {
+      "n": 180,
+      "faster": 18,
+      "percent": 10.0,
+      "median": 0.8645403881596843,
+      "minimum": 0.1790276671698438,
+      "maximum": 3.3870630126667303
+    }
+  },
+  "T4 common Azure / overall / A / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 13,
+      "percent": 65.0,
+      "median": 1.288569227307609,
+      "minimum": 0.4298774305098364,
+      "maximum": 1.8481215897923118
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 20,
+      "percent": 100.0,
+      "median": 1.7518891008066095,
+      "minimum": 1.6425364082199347,
+      "maximum": 1.916770847262557
+    },
+    "incremental_cuda_bytes": {
+      "n": 20,
+      "faster": 20,
+      "percent": 100.0,
+      "median": 3.2867776020805337,
+      "minimum": 1.2692307692307692,
+      "maximum": 5.010625737898465
+    }
+  },
+  "T4 common Azure / overall / A / pruned-inductor": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 13,
+      "percent": 65.0,
+      "median": 1.2274003502496513,
+      "minimum": 0.41045753312570216,
+      "maximum": 1.654478342242449
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 20,
+      "percent": 100.0,
+      "median": 1.5102298052699121,
+      "minimum": 1.4286185222066379,
+      "maximum": 1.6635654975568366
+    },
+    "incremental_cuda_bytes": {
+      "n": 20,
+      "faster": 20,
+      "percent": 100.0,
+      "median": 3.2683940506428857,
+      "minimum": 1.1923076923076923,
+      "maximum": 5.005903187721369
+    }
+  },
+  "T4 common Azure / overall / A / python": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.22113883923545763,
+      "minimum": 0.019267483382882325,
+      "maximum": 0.6756504256691545
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 10,
+      "percent": 50.0,
+      "median": 0.9038861564736793,
+      "minimum": 0.015029449267412238,
+      "maximum": 7.670882723232338
+    }
+  },
+  "T4 common Azure / overall / A / c": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 7,
+      "percent": 35.0,
+      "median": 0.6596974275024257,
+      "minimum": 0.06033375217065974,
+      "maximum": 1.7326979478934716
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 3,
+      "percent": 15.0,
+      "median": 0.25079410080813475,
+      "minimum": 0.007044527877187426,
+      "maximum": 1.3792307813770617
+    }
+  },
+  "T4 common Azure / overall / A / plain-inductor": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.8010891153320643,
+      "minimum": 0.40619114911526716,
+      "maximum": 0.9922127684129465
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.8529882209603963,
+      "minimum": 0.8153106426518746,
+      "maximum": 0.8798970751554103
+    },
+    "incremental_cuda_bytes": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.17779137232516534,
+      "minimum": 0.10122699386503067,
+      "maximum": 0.6538461538461539
+    }
+  },
+  "T4 common Azure / overall / B / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 20,
+      "percent": 100.0,
+      "median": 1.64405103284398,
+      "minimum": 1.217330537946127,
+      "maximum": 2.1199873032218166
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 20,
+      "percent": 100.0,
+      "median": 1.6253675182638974,
+      "minimum": 1.432920195970005,
+      "maximum": 1.7593377285861411
+    },
+    "incremental_cuda_bytes": {
+      "n": 20,
+      "faster": 20,
+      "percent": 100.0,
+      "median": 9.069073145622593,
+      "minimum": 1.5,
+      "maximum": 12.233023717197222
+    }
+  },
+  "T4 common Azure / overall / B / python": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 9,
+      "percent": 45.0,
+      "median": 0.8902916623173671,
+      "minimum": 0.033751904063208604,
+      "maximum": 1.7413640140813644
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 10,
+      "percent": 50.0,
+      "median": 0.9160240879841155,
+      "minimum": 0.01657244582199505,
+      "maximum": 6.6546225103736125
+    }
+  },
+  "T4 common Azure / overall / B / c": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 6,
+      "percent": 30.0,
+      "median": 0.803149928436522,
+      "minimum": 0.04627065166718138,
+      "maximum": 1.5713652187533889
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.02480234856019108,
+      "minimum": 0.0004380914103662063,
+      "maximum": 0.37583298694895645
+    }
+  },
+  "T4 common Azure / overall / B / plain-inductor": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 13,
+      "percent": 72.22222222222223,
+      "median": 1.1815164992735816,
+      "minimum": 0.9463847312497242,
+      "maximum": 1.5986243923108159
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.9271222091316471,
+      "minimum": 0.9145251785460428,
+      "maximum": 0.953802223036755
+    },
+    "incremental_cuda_bytes": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.49683697275705174,
+      "minimum": 0.3129496402877698,
+      "maximum": 0.9545454545454546
+    }
+  },
+  "T4 common Azure / overall / C / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 13,
+      "faster": 12,
+      "percent": 92.3076923076923,
+      "median": 1.5600454849966028,
+      "minimum": 0.9956431394639472,
+      "maximum": 4.7311332057433635
+    },
+    "resident_ns": {
+      "n": 13,
+      "faster": 2,
+      "percent": 15.384615384615385,
+      "median": 0.9493012358621038,
+      "minimum": 0.9323843475033605,
+      "maximum": 1.1693857422150933
+    },
+    "incremental_cuda_bytes": {
+      "n": 13,
+      "faster": 13,
+      "percent": 100.0,
+      "median": 49.348837209302324,
+      "minimum": 4.8125,
+      "maximum": 269.45973496432214
+    }
+  },
+  "T4 common Azure / overall / C / python": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 2.756891870767757,
+      "minimum": 0.19529866142571933,
+      "maximum": 5.570151264909746
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 6.404384796118935,
+      "minimum": 0.19480467737607482,
+      "maximum": 55.67745222268242
+    }
+  },
+  "T4 common Azure / overall / C / c": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.39595331049329274,
+      "minimum": 0.03628120491513452,
+      "maximum": 0.6789048494855449
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.047160122304992586,
+      "minimum": 0.0009472857453736605,
+      "maximum": 0.3045707943119143
+    }
+  },
+  "T4 common Azure / overall / C / compact-inductor": {
+    "end_to_end_ns": {
+      "n": 16,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.8972744620502643,
+      "minimum": 0.7625294745604148,
+      "maximum": 0.9842434045253424
+    },
+    "resident_ns": {
+      "n": 16,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7249248410787312,
+      "minimum": 0.7043600987597705,
+      "maximum": 0.8593780351351371
+    },
+    "incremental_cuda_bytes": {
+      "n": 16,
+      "faster": 11,
+      "percent": 68.75,
+      "median": 1.1124408190035049,
+      "minimum": 0.7618793379604912,
+      "maximum": 1.3041551246537395
+    }
+  },
+  "T4 common Azure / overall / C / dense-gather-inductor": {
+    "end_to_end_ns": {
+      "n": 6,
+      "faster": 6,
+      "percent": 100.0,
+      "median": 1.4378685795922468,
+      "minimum": 1.01278366292432,
+      "maximum": 2.6493480221020693
+    },
+    "resident_ns": {
+      "n": 6,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.6914785539615824,
+      "minimum": 0.6837149989552688,
+      "maximum": 0.7001317911076038
+    },
+    "incremental_cuda_bytes": {
+      "n": 6,
+      "faster": 6,
+      "percent": 100.0,
+      "median": 6.254530157864114,
+      "minimum": 2.3860759493670884,
+      "maximum": 15.193127147766322
+    }
+  },
+  "T4 common Azure / overall / C structured / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 13,
+      "faster": 12,
+      "percent": 92.3076923076923,
+      "median": 1.5600454849966028,
+      "minimum": 0.9956431394639472,
+      "maximum": 4.7311332057433635
+    },
+    "resident_ns": {
+      "n": 13,
+      "faster": 2,
+      "percent": 15.384615384615385,
+      "median": 0.9493012358621038,
+      "minimum": 0.9323843475033605,
+      "maximum": 1.1693857422150933
+    },
+    "incremental_cuda_bytes": {
+      "n": 13,
+      "faster": 13,
+      "percent": 100.0,
+      "median": 49.348837209302324,
+      "minimum": 4.8125,
+      "maximum": 269.45973496432214
+    }
+  },
+  "T4 common Azure / overall / C structured / python": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 2.756891870767757,
+      "minimum": 0.19529866142571933,
+      "maximum": 5.570151264909746
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 6.404384796118935,
+      "minimum": 0.19480467737607482,
+      "maximum": 55.67745222268242
+    }
+  },
+  "T4 common Azure / overall / C structured / c": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.39595331049329274,
+      "minimum": 0.03628120491513452,
+      "maximum": 0.6789048494855449
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.047160122304992586,
+      "minimum": 0.0009472857453736605,
+      "maximum": 0.3045707943119143
+    }
+  },
+  "T4 common Azure / overall / C structured / compact-inductor": {
+    "end_to_end_ns": {
+      "n": 16,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.8972744620502643,
+      "minimum": 0.7625294745604148,
+      "maximum": 0.9842434045253424
+    },
+    "resident_ns": {
+      "n": 16,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7249248410787312,
+      "minimum": 0.7043600987597705,
+      "maximum": 0.8593780351351371
+    },
+    "incremental_cuda_bytes": {
+      "n": 16,
+      "faster": 11,
+      "percent": 68.75,
+      "median": 1.1124408190035049,
+      "minimum": 0.7618793379604912,
+      "maximum": 1.3041551246537395
+    }
+  },
+  "T4 common Azure / overall / C structured / dense-gather-inductor": {
+    "end_to_end_ns": {
+      "n": 6,
+      "faster": 6,
+      "percent": 100.0,
+      "median": 1.4378685795922468,
+      "minimum": 1.01278366292432,
+      "maximum": 2.6493480221020693
+    },
+    "resident_ns": {
+      "n": 6,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.6914785539615824,
+      "minimum": 0.6837149989552688,
+      "maximum": 0.7001317911076038
+    },
+    "incremental_cuda_bytes": {
+      "n": 6,
+      "faster": 6,
+      "percent": 100.0,
+      "median": 6.254530157864114,
+      "minimum": 2.3860759493670884,
+      "maximum": 15.193127147766322
+    }
+  },
+  "T4 common Azure / Azure / A / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 13,
+      "percent": 65.0,
+      "median": 1.288569227307609,
+      "minimum": 0.4298774305098364,
+      "maximum": 1.8481215897923118
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 20,
+      "percent": 100.0,
+      "median": 1.7518891008066095,
+      "minimum": 1.6425364082199347,
+      "maximum": 1.916770847262557
+    },
+    "incremental_cuda_bytes": {
+      "n": 20,
+      "faster": 20,
+      "percent": 100.0,
+      "median": 3.2867776020805337,
+      "minimum": 1.2692307692307692,
+      "maximum": 5.010625737898465
+    }
+  },
+  "T4 common Azure / Azure / A / pruned-inductor": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 13,
+      "percent": 65.0,
+      "median": 1.2274003502496513,
+      "minimum": 0.41045753312570216,
+      "maximum": 1.654478342242449
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 20,
+      "percent": 100.0,
+      "median": 1.5102298052699121,
+      "minimum": 1.4286185222066379,
+      "maximum": 1.6635654975568366
+    },
+    "incremental_cuda_bytes": {
+      "n": 20,
+      "faster": 20,
+      "percent": 100.0,
+      "median": 3.2683940506428857,
+      "minimum": 1.1923076923076923,
+      "maximum": 5.005903187721369
+    }
+  },
+  "T4 common Azure / Azure / A / python": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.22113883923545763,
+      "minimum": 0.019267483382882325,
+      "maximum": 0.6756504256691545
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 10,
+      "percent": 50.0,
+      "median": 0.9038861564736793,
+      "minimum": 0.015029449267412238,
+      "maximum": 7.670882723232338
+    }
+  },
+  "T4 common Azure / Azure / A / c": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 7,
+      "percent": 35.0,
+      "median": 0.6596974275024257,
+      "minimum": 0.06033375217065974,
+      "maximum": 1.7326979478934716
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 3,
+      "percent": 15.0,
+      "median": 0.25079410080813475,
+      "minimum": 0.007044527877187426,
+      "maximum": 1.3792307813770617
+    }
+  },
+  "T4 common Azure / Azure / A / plain-inductor": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.8010891153320643,
+      "minimum": 0.40619114911526716,
+      "maximum": 0.9922127684129465
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.8529882209603963,
+      "minimum": 0.8153106426518746,
+      "maximum": 0.8798970751554103
+    },
+    "incremental_cuda_bytes": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.17779137232516534,
+      "minimum": 0.10122699386503067,
+      "maximum": 0.6538461538461539
+    }
+  },
+  "T4 common Azure / Azure / B / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 20,
+      "percent": 100.0,
+      "median": 1.64405103284398,
+      "minimum": 1.217330537946127,
+      "maximum": 2.1199873032218166
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 20,
+      "percent": 100.0,
+      "median": 1.6253675182638974,
+      "minimum": 1.432920195970005,
+      "maximum": 1.7593377285861411
+    },
+    "incremental_cuda_bytes": {
+      "n": 20,
+      "faster": 20,
+      "percent": 100.0,
+      "median": 9.069073145622593,
+      "minimum": 1.5,
+      "maximum": 12.233023717197222
+    }
+  },
+  "T4 common Azure / Azure / B / python": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 9,
+      "percent": 45.0,
+      "median": 0.8902916623173671,
+      "minimum": 0.033751904063208604,
+      "maximum": 1.7413640140813644
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 10,
+      "percent": 50.0,
+      "median": 0.9160240879841155,
+      "minimum": 0.01657244582199505,
+      "maximum": 6.6546225103736125
+    }
+  },
+  "T4 common Azure / Azure / B / c": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 6,
+      "percent": 30.0,
+      "median": 0.803149928436522,
+      "minimum": 0.04627065166718138,
+      "maximum": 1.5713652187533889
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.02480234856019108,
+      "minimum": 0.0004380914103662063,
+      "maximum": 0.37583298694895645
+    }
+  },
+  "T4 common Azure / Azure / B / plain-inductor": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 13,
+      "percent": 72.22222222222223,
+      "median": 1.1815164992735816,
+      "minimum": 0.9463847312497242,
+      "maximum": 1.5986243923108159
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.9271222091316471,
+      "minimum": 0.9145251785460428,
+      "maximum": 0.953802223036755
+    },
+    "incremental_cuda_bytes": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.49683697275705174,
+      "minimum": 0.3129496402877698,
+      "maximum": 0.9545454545454546
+    }
+  },
+  "T4 common Azure / Azure / C / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 13,
+      "faster": 12,
+      "percent": 92.3076923076923,
+      "median": 1.5600454849966028,
+      "minimum": 0.9956431394639472,
+      "maximum": 4.7311332057433635
+    },
+    "resident_ns": {
+      "n": 13,
+      "faster": 2,
+      "percent": 15.384615384615385,
+      "median": 0.9493012358621038,
+      "minimum": 0.9323843475033605,
+      "maximum": 1.1693857422150933
+    },
+    "incremental_cuda_bytes": {
+      "n": 13,
+      "faster": 13,
+      "percent": 100.0,
+      "median": 49.348837209302324,
+      "minimum": 4.8125,
+      "maximum": 269.45973496432214
+    }
+  },
+  "T4 common Azure / Azure / C / python": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 2.756891870767757,
+      "minimum": 0.19529866142571933,
+      "maximum": 5.570151264909746
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 6.404384796118935,
+      "minimum": 0.19480467737607482,
+      "maximum": 55.67745222268242
+    }
+  },
+  "T4 common Azure / Azure / C / c": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.39595331049329274,
+      "minimum": 0.03628120491513452,
+      "maximum": 0.6789048494855449
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.047160122304992586,
+      "minimum": 0.0009472857453736605,
+      "maximum": 0.3045707943119143
+    }
+  },
+  "T4 common Azure / Azure / C / compact-inductor": {
+    "end_to_end_ns": {
+      "n": 16,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.8972744620502643,
+      "minimum": 0.7625294745604148,
+      "maximum": 0.9842434045253424
+    },
+    "resident_ns": {
+      "n": 16,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7249248410787312,
+      "minimum": 0.7043600987597705,
+      "maximum": 0.8593780351351371
+    },
+    "incremental_cuda_bytes": {
+      "n": 16,
+      "faster": 11,
+      "percent": 68.75,
+      "median": 1.1124408190035049,
+      "minimum": 0.7618793379604912,
+      "maximum": 1.3041551246537395
+    }
+  },
+  "T4 common Azure / Azure / C / dense-gather-inductor": {
+    "end_to_end_ns": {
+      "n": 6,
+      "faster": 6,
+      "percent": 100.0,
+      "median": 1.4378685795922468,
+      "minimum": 1.01278366292432,
+      "maximum": 2.6493480221020693
+    },
+    "resident_ns": {
+      "n": 6,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.6914785539615824,
+      "minimum": 0.6837149989552688,
+      "maximum": 0.7001317911076038
+    },
+    "incremental_cuda_bytes": {
+      "n": 6,
+      "faster": 6,
+      "percent": 100.0,
+      "median": 6.254530157864114,
+      "minimum": 2.3860759493670884,
+      "maximum": 15.193127147766322
+    }
+  },
+  "T4 common Azure / Azure / C structured / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 13,
+      "faster": 12,
+      "percent": 92.3076923076923,
+      "median": 1.5600454849966028,
+      "minimum": 0.9956431394639472,
+      "maximum": 4.7311332057433635
+    },
+    "resident_ns": {
+      "n": 13,
+      "faster": 2,
+      "percent": 15.384615384615385,
+      "median": 0.9493012358621038,
+      "minimum": 0.9323843475033605,
+      "maximum": 1.1693857422150933
+    },
+    "incremental_cuda_bytes": {
+      "n": 13,
+      "faster": 13,
+      "percent": 100.0,
+      "median": 49.348837209302324,
+      "minimum": 4.8125,
+      "maximum": 269.45973496432214
+    }
+  },
+  "T4 common Azure / Azure / C structured / python": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 2.756891870767757,
+      "minimum": 0.19529866142571933,
+      "maximum": 5.570151264909746
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 6.404384796118935,
+      "minimum": 0.19480467737607482,
+      "maximum": 55.67745222268242
+    }
+  },
+  "T4 common Azure / Azure / C structured / c": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.39595331049329274,
+      "minimum": 0.03628120491513452,
+      "maximum": 0.6789048494855449
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.047160122304992586,
+      "minimum": 0.0009472857453736605,
+      "maximum": 0.3045707943119143
+    }
+  },
+  "T4 common Azure / Azure / C structured / compact-inductor": {
+    "end_to_end_ns": {
+      "n": 16,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.8972744620502643,
+      "minimum": 0.7625294745604148,
+      "maximum": 0.9842434045253424
+    },
+    "resident_ns": {
+      "n": 16,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7249248410787312,
+      "minimum": 0.7043600987597705,
+      "maximum": 0.8593780351351371
+    },
+    "incremental_cuda_bytes": {
+      "n": 16,
+      "faster": 11,
+      "percent": 68.75,
+      "median": 1.1124408190035049,
+      "minimum": 0.7618793379604912,
+      "maximum": 1.3041551246537395
+    }
+  },
+  "T4 common Azure / Azure / C structured / dense-gather-inductor": {
+    "end_to_end_ns": {
+      "n": 6,
+      "faster": 6,
+      "percent": 100.0,
+      "median": 1.4378685795922468,
+      "minimum": 1.01278366292432,
+      "maximum": 2.6493480221020693
+    },
+    "resident_ns": {
+      "n": 6,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.6914785539615824,
+      "minimum": 0.6837149989552688,
+      "maximum": 0.7001317911076038
+    },
+    "incremental_cuda_bytes": {
+      "n": 6,
+      "faster": 6,
+      "percent": 100.0,
+      "median": 6.254530157864114,
+      "minimum": 2.3860759493670884,
+      "maximum": 15.193127147766322
+    }
+  },
+  "T4 common Azure / overall / all algorithms / python": {
+    "end_to_end_ns": {
+      "n": 58,
+      "faster": 20,
+      "percent": 34.48275862068966,
+      "median": 0.43417009151872654,
+      "minimum": 0.019267483382882325,
+      "maximum": 5.570151264909746
+    },
+    "resident_ns": {
+      "n": 58,
+      "faster": 31,
+      "percent": 53.44827586206897,
+      "median": 1.126050324455395,
+      "minimum": 0.015029449267412238,
+      "maximum": 55.67745222268242
+    }
+  },
+  "T4 common Azure / overall / all algorithms / c": {
+    "end_to_end_ns": {
+      "n": 58,
+      "faster": 13,
+      "percent": 22.413793103448278,
+      "median": 0.4459460447132928,
+      "minimum": 0.03628120491513452,
+      "maximum": 1.7326979478934716
+    },
+    "resident_ns": {
+      "n": 58,
+      "faster": 3,
+      "percent": 5.172413793103448,
+      "median": 0.036396779340628446,
+      "minimum": 0.0004380914103662063,
+      "maximum": 1.3792307813770617
+    }
+  },
+  "T4 common Azure / overall / all algorithms / all Direct variants": {
+    "end_to_end_ns": {
+      "n": 58,
+      "faster": 19,
+      "percent": 32.758620689655174,
+      "median": 0.9441822946503,
+      "minimum": 0.40619114911526716,
+      "maximum": 2.6493480221020693
+    },
+    "resident_ns": {
+      "n": 58,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.8529882209603963,
+      "minimum": 0.6837149989552688,
+      "maximum": 0.953802223036755
+    },
+    "incremental_cuda_bytes": {
+      "n": 58,
+      "faster": 17,
+      "percent": 29.310344827586206,
+      "median": 0.5519457821568639,
+      "minimum": 0.10122699386503067,
+      "maximum": 15.193127147766322
+    }
+  },
+  "T4 common Azure / overall / all algorithms / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 53,
+      "faster": 45,
+      "percent": 84.90566037735849,
+      "median": 1.5761392806912673,
+      "minimum": 0.4298774305098364,
+      "maximum": 4.7311332057433635
+    },
+    "resident_ns": {
+      "n": 53,
+      "faster": 42,
+      "percent": 79.24528301886792,
+      "median": 1.6400701207169226,
+      "minimum": 0.9323843475033605,
+      "maximum": 1.916770847262557
+    },
+    "incremental_cuda_bytes": {
+      "n": 53,
+      "faster": 53,
+      "percent": 100.0,
+      "median": 7.408163265306122,
+      "minimum": 1.2692307692307692,
+      "maximum": 269.45973496432214
+    }
+  },
+  "CPU common Azure / overall / A / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 10,
+      "percent": 50.0,
+      "median": 1.026571670324851,
+      "minimum": 0.340671735615731,
+      "maximum": 2.3333928208337524
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 16,
+      "percent": 80.0,
+      "median": 1.457624626147882,
+      "minimum": 0.9426039159690315,
+      "maximum": 3.3870630126667303
+    }
+  },
+  "CPU common Azure / overall / A / pruned-inductor": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 2,
+      "percent": 10.0,
+      "median": 0.8995795208078241,
+      "minimum": 0.3022690295231498,
+      "maximum": 1.2031577692764617
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 2,
+      "percent": 10.0,
+      "median": 0.9062273253579161,
+      "minimum": 0.6811406603476362,
+      "maximum": 1.3415095909107762
+    }
+  },
+  "CPU common Azure / overall / A / python": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.20736356982397092,
+      "minimum": 0.0277200857063452,
+      "maximum": 0.3944706511420813
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 3,
+      "percent": 15.0,
+      "median": 0.4948757928270199,
+      "minimum": 0.021466712383692424,
+      "maximum": 1.546737514624027
+    }
+  },
+  "CPU common Azure / overall / A / c": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.6316572085888652,
+      "minimum": 0.08238286757535822,
+      "maximum": 0.987081066685225
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 1,
+      "percent": 5.0,
+      "median": 0.07835660730316066,
+      "minimum": 0.00805435029749493,
+      "maximum": 1.2239075417347296
+    }
+  },
+  "CPU common Azure / overall / A / plain-inductor": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 8,
+      "percent": 44.44444444444444,
+      "median": 0.9094230165892799,
+      "minimum": 0.4123015942150608,
+      "maximum": 1.9881189554533736
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 13,
+      "percent": 72.22222222222223,
+      "median": 1.4560004080391566,
+      "minimum": 0.7100412242054572,
+      "maximum": 2.7624225512791853
+    }
+  },
+  "CPU common Azure / overall / B / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.4641381887913688,
+      "minimum": 0.29761269913824706,
+      "maximum": 0.9424517956582757
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.3391823276535525,
+      "minimum": 0.23305246018942255,
+      "maximum": 0.8724183339792532
+    }
+  },
+  "CPU common Azure / overall / B / python": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.11116611965667092,
+      "minimum": 0.024002546623579733,
+      "maximum": 0.6569237615107199
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.07050394429538893,
+      "minimum": 0.0031190975174447775,
+      "maximum": 0.6757977658222923
+    }
+  },
+  "CPU common Azure / overall / B / c": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.09455517106244814,
+      "minimum": 0.03166184880801933,
+      "maximum": 0.8524094125364692
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.002339315768276263,
+      "minimum": 8.098947650932583e-05,
+      "maximum": 0.11663556504894719
+    }
+  },
+  "CPU common Azure / overall / B / plain-inductor": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.4292943083143884,
+      "minimum": 0.2660828404208594,
+      "maximum": 0.787123281930042
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.2764826074287545,
+      "minimum": 0.21802440635017398,
+      "maximum": 0.6863010957412714
+    }
+  },
+  "CPU common Azure / overall / C / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 13,
+      "faster": 11,
+      "percent": 84.61538461538461,
+      "median": 1.1352923570015325,
+      "minimum": 0.7522196009620167,
+      "maximum": 4.460592061962277
+    },
+    "resident_ns": {
+      "n": 13,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7883353153610069,
+      "minimum": 0.4749702648287896,
+      "maximum": 0.9992591606039922
+    }
+  },
+  "CPU common Azure / overall / C / python": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 1.3294236314797088,
+      "minimum": 0.10396746923291227,
+      "maximum": 2.2483878182078794
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 1.5268764999579802,
+      "minimum": 0.08889002230605336,
+      "maximum": 4.4910005297485664
+    }
+  },
+  "CPU common Azure / overall / C / c": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.11548054834147395,
+      "minimum": 0.03208933660166459,
+      "maximum": 0.4568164342859465
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.0045126993444655145,
+      "minimum": 0.0001859021989264085,
+      "maximum": 0.07773352528901496
+    }
+  },
+  "CPU common Azure / overall / C / compact-inductor": {
+    "end_to_end_ns": {
+      "n": 16,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.6263238749497527,
+      "minimum": 0.3933110656648919,
+      "maximum": 0.8542063779923635
+    },
+    "resident_ns": {
+      "n": 16,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.47128804342435227,
+      "minimum": 0.3044186133204929,
+      "maximum": 0.8412955532988163
+    }
+  },
+  "CPU common Azure / overall / C / dense-gather-inductor": {
+    "end_to_end_ns": {
+      "n": 6,
+      "faster": 3,
+      "percent": 50.0,
+      "median": 0.9474860935287389,
+      "minimum": 0.8399326613851359,
+      "maximum": 1.8534218409917531
+    },
+    "resident_ns": {
+      "n": 6,
+      "faster": 2,
+      "percent": 33.333333333333336,
+      "median": 0.6198447249215095,
+      "minimum": 0.372271781774252,
+      "maximum": 1.834462227765197
+    }
+  },
+  "CPU common Azure / overall / C structured / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 13,
+      "faster": 11,
+      "percent": 84.61538461538461,
+      "median": 1.1352923570015325,
+      "minimum": 0.7522196009620167,
+      "maximum": 4.460592061962277
+    },
+    "resident_ns": {
+      "n": 13,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7883353153610069,
+      "minimum": 0.4749702648287896,
+      "maximum": 0.9992591606039922
+    }
+  },
+  "CPU common Azure / overall / C structured / python": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 1.3294236314797088,
+      "minimum": 0.10396746923291227,
+      "maximum": 2.2483878182078794
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 1.5268764999579802,
+      "minimum": 0.08889002230605336,
+      "maximum": 4.4910005297485664
+    }
+  },
+  "CPU common Azure / overall / C structured / c": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.11548054834147395,
+      "minimum": 0.03208933660166459,
+      "maximum": 0.4568164342859465
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.0045126993444655145,
+      "minimum": 0.0001859021989264085,
+      "maximum": 0.07773352528901496
+    }
+  },
+  "CPU common Azure / overall / C structured / compact-inductor": {
+    "end_to_end_ns": {
+      "n": 16,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.6263238749497527,
+      "minimum": 0.3933110656648919,
+      "maximum": 0.8542063779923635
+    },
+    "resident_ns": {
+      "n": 16,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.47128804342435227,
+      "minimum": 0.3044186133204929,
+      "maximum": 0.8412955532988163
+    }
+  },
+  "CPU common Azure / overall / C structured / dense-gather-inductor": {
+    "end_to_end_ns": {
+      "n": 6,
+      "faster": 3,
+      "percent": 50.0,
+      "median": 0.9474860935287389,
+      "minimum": 0.8399326613851359,
+      "maximum": 1.8534218409917531
+    },
+    "resident_ns": {
+      "n": 6,
+      "faster": 2,
+      "percent": 33.333333333333336,
+      "median": 0.6198447249215095,
+      "minimum": 0.372271781774252,
+      "maximum": 1.834462227765197
+    }
+  },
+  "CPU common Azure / Azure / A / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 10,
+      "percent": 50.0,
+      "median": 1.026571670324851,
+      "minimum": 0.340671735615731,
+      "maximum": 2.3333928208337524
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 16,
+      "percent": 80.0,
+      "median": 1.457624626147882,
+      "minimum": 0.9426039159690315,
+      "maximum": 3.3870630126667303
+    }
+  },
+  "CPU common Azure / Azure / A / pruned-inductor": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 2,
+      "percent": 10.0,
+      "median": 0.8995795208078241,
+      "minimum": 0.3022690295231498,
+      "maximum": 1.2031577692764617
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 2,
+      "percent": 10.0,
+      "median": 0.9062273253579161,
+      "minimum": 0.6811406603476362,
+      "maximum": 1.3415095909107762
+    }
+  },
+  "CPU common Azure / Azure / A / python": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.20736356982397092,
+      "minimum": 0.0277200857063452,
+      "maximum": 0.3944706511420813
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 3,
+      "percent": 15.0,
+      "median": 0.4948757928270199,
+      "minimum": 0.021466712383692424,
+      "maximum": 1.546737514624027
+    }
+  },
+  "CPU common Azure / Azure / A / c": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.6316572085888652,
+      "minimum": 0.08238286757535822,
+      "maximum": 0.987081066685225
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 1,
+      "percent": 5.0,
+      "median": 0.07835660730316066,
+      "minimum": 0.00805435029749493,
+      "maximum": 1.2239075417347296
+    }
+  },
+  "CPU common Azure / Azure / A / plain-inductor": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 8,
+      "percent": 44.44444444444444,
+      "median": 0.9094230165892799,
+      "minimum": 0.4123015942150608,
+      "maximum": 1.9881189554533736
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 13,
+      "percent": 72.22222222222223,
+      "median": 1.4560004080391566,
+      "minimum": 0.7100412242054572,
+      "maximum": 2.7624225512791853
+    }
+  },
+  "CPU common Azure / Azure / B / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.4641381887913688,
+      "minimum": 0.29761269913824706,
+      "maximum": 0.9424517956582757
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.3391823276535525,
+      "minimum": 0.23305246018942255,
+      "maximum": 0.8724183339792532
+    }
+  },
+  "CPU common Azure / Azure / B / python": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.11116611965667092,
+      "minimum": 0.024002546623579733,
+      "maximum": 0.6569237615107199
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.07050394429538893,
+      "minimum": 0.0031190975174447775,
+      "maximum": 0.6757977658222923
+    }
+  },
+  "CPU common Azure / Azure / B / c": {
+    "end_to_end_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.09455517106244814,
+      "minimum": 0.03166184880801933,
+      "maximum": 0.8524094125364692
+    },
+    "resident_ns": {
+      "n": 20,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.002339315768276263,
+      "minimum": 8.098947650932583e-05,
+      "maximum": 0.11663556504894719
+    }
+  },
+  "CPU common Azure / Azure / B / plain-inductor": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.4292943083143884,
+      "minimum": 0.2660828404208594,
+      "maximum": 0.787123281930042
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.2764826074287545,
+      "minimum": 0.21802440635017398,
+      "maximum": 0.6863010957412714
+    }
+  },
+  "CPU common Azure / Azure / C / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 13,
+      "faster": 11,
+      "percent": 84.61538461538461,
+      "median": 1.1352923570015325,
+      "minimum": 0.7522196009620167,
+      "maximum": 4.460592061962277
+    },
+    "resident_ns": {
+      "n": 13,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7883353153610069,
+      "minimum": 0.4749702648287896,
+      "maximum": 0.9992591606039922
+    }
+  },
+  "CPU common Azure / Azure / C / python": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 1.3294236314797088,
+      "minimum": 0.10396746923291227,
+      "maximum": 2.2483878182078794
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 1.5268764999579802,
+      "minimum": 0.08889002230605336,
+      "maximum": 4.4910005297485664
+    }
+  },
+  "CPU common Azure / Azure / C / c": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.11548054834147395,
+      "minimum": 0.03208933660166459,
+      "maximum": 0.4568164342859465
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.0045126993444655145,
+      "minimum": 0.0001859021989264085,
+      "maximum": 0.07773352528901496
+    }
+  },
+  "CPU common Azure / Azure / C / compact-inductor": {
+    "end_to_end_ns": {
+      "n": 16,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.6263238749497527,
+      "minimum": 0.3933110656648919,
+      "maximum": 0.8542063779923635
+    },
+    "resident_ns": {
+      "n": 16,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.47128804342435227,
+      "minimum": 0.3044186133204929,
+      "maximum": 0.8412955532988163
+    }
+  },
+  "CPU common Azure / Azure / C / dense-gather-inductor": {
+    "end_to_end_ns": {
+      "n": 6,
+      "faster": 3,
+      "percent": 50.0,
+      "median": 0.9474860935287389,
+      "minimum": 0.8399326613851359,
+      "maximum": 1.8534218409917531
+    },
+    "resident_ns": {
+      "n": 6,
+      "faster": 2,
+      "percent": 33.333333333333336,
+      "median": 0.6198447249215095,
+      "minimum": 0.372271781774252,
+      "maximum": 1.834462227765197
+    }
+  },
+  "CPU common Azure / Azure / C structured / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 13,
+      "faster": 11,
+      "percent": 84.61538461538461,
+      "median": 1.1352923570015325,
+      "minimum": 0.7522196009620167,
+      "maximum": 4.460592061962277
+    },
+    "resident_ns": {
+      "n": 13,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.7883353153610069,
+      "minimum": 0.4749702648287896,
+      "maximum": 0.9992591606039922
+    }
+  },
+  "CPU common Azure / Azure / C structured / python": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 1.3294236314797088,
+      "minimum": 0.10396746923291227,
+      "maximum": 2.2483878182078794
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 11,
+      "percent": 61.111111111111114,
+      "median": 1.5268764999579802,
+      "minimum": 0.08889002230605336,
+      "maximum": 4.4910005297485664
+    }
+  },
+  "CPU common Azure / Azure / C structured / c": {
+    "end_to_end_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.11548054834147395,
+      "minimum": 0.03208933660166459,
+      "maximum": 0.4568164342859465
+    },
+    "resident_ns": {
+      "n": 18,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.0045126993444655145,
+      "minimum": 0.0001859021989264085,
+      "maximum": 0.07773352528901496
+    }
+  },
+  "CPU common Azure / Azure / C structured / compact-inductor": {
+    "end_to_end_ns": {
+      "n": 16,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.6263238749497527,
+      "minimum": 0.3933110656648919,
+      "maximum": 0.8542063779923635
+    },
+    "resident_ns": {
+      "n": 16,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.47128804342435227,
+      "minimum": 0.3044186133204929,
+      "maximum": 0.8412955532988163
+    }
+  },
+  "CPU common Azure / Azure / C structured / dense-gather-inductor": {
+    "end_to_end_ns": {
+      "n": 6,
+      "faster": 3,
+      "percent": 50.0,
+      "median": 0.9474860935287389,
+      "minimum": 0.8399326613851359,
+      "maximum": 1.8534218409917531
+    },
+    "resident_ns": {
+      "n": 6,
+      "faster": 2,
+      "percent": 33.333333333333336,
+      "median": 0.6198447249215095,
+      "minimum": 0.372271781774252,
+      "maximum": 1.834462227765197
+    }
+  },
+  "CPU common Azure / overall / all algorithms / python": {
+    "end_to_end_ns": {
+      "n": 58,
+      "faster": 11,
+      "percent": 18.96551724137931,
+      "median": 0.27691152483407006,
+      "minimum": 0.024002546623579733,
+      "maximum": 2.2483878182078794
+    },
+    "resident_ns": {
+      "n": 58,
+      "faster": 14,
+      "percent": 24.137931034482758,
+      "median": 0.436591239442366,
+      "minimum": 0.0031190975174447775,
+      "maximum": 4.4910005297485664
+    }
+  },
+  "CPU common Azure / overall / all algorithms / c": {
+    "end_to_end_ns": {
+      "n": 58,
+      "faster": 0,
+      "percent": 0.0,
+      "median": 0.16656642373044822,
+      "minimum": 0.03166184880801933,
+      "maximum": 0.987081066685225
+    },
+    "resident_ns": {
+      "n": 58,
+      "faster": 1,
+      "percent": 1.7241379310344827,
+      "median": 0.008951842610740939,
+      "minimum": 8.098947650932583e-05,
+      "maximum": 1.2239075417347296
+    }
+  },
+  "CPU common Azure / overall / all algorithms / all Direct variants": {
+    "end_to_end_ns": {
+      "n": 58,
+      "faster": 11,
+      "percent": 18.96551724137931,
+      "median": 0.6663850867058305,
+      "minimum": 0.2660828404208594,
+      "maximum": 1.9881189554533736
+    },
+    "resident_ns": {
+      "n": 58,
+      "faster": 15,
+      "percent": 25.862068965517242,
+      "median": 0.5129868328098048,
+      "minimum": 0.21802440635017398,
+      "maximum": 2.7624225512791853
+    }
+  },
+  "CPU common Azure / overall / all algorithms / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 53,
+      "faster": 21,
+      "percent": 39.62264150943396,
+      "median": 0.8808053510681607,
+      "minimum": 0.29761269913824706,
+      "maximum": 4.460592061962277
+    },
+    "resident_ns": {
+      "n": 53,
+      "faster": 16,
+      "percent": 30.18867924528302,
+      "median": 0.823557140087092,
+      "minimum": 0.23305246018942255,
+      "maximum": 3.3870630126667303
+    }
+  }
+}

@@ -1,0 +1,10 @@
+W1202 19:45:02.502000 3 torch/utils/cpp_extension.py:117] [0/0] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+outgoing 0 []
+incoming 0 []
+known 0 []
+legal 0 []
+score 0 []
+choice 8 [((0, 0), 1, 0), ((0, 1), 0, 1), ((4, 0), 0, 1), ((4, 1), 1, 0), ((5, 0), 1, 0), ((5, 3), 0, 1), ((7, 0), 0, 1), ((7, 1), 1, 0)]
+rivals 0 []
+count 16 [((0, 1), 1, 0), ((0, 2), 2, 1), ((0, 3), 3, 2), ((0, 4), 4, 3), ((4, 0), 1, 0), ((4, 2), 2, 1), ((4, 3), 3, 2), ((4, 4), 4, 3)]
+fusion=1 first mismatch None

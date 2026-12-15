@@ -1,0 +1,79 @@
+\subsection{Reference placement policies}
+Let $N,M\ge1$, number workloads and hosts from zero, and fix a supplied
+permutation $\pi$ of the workloads. At step $p$ the current workload is
+$i=\pi_p$. The state consists of the assignment $a_i\in\{-1,0,\ldots,M-1\}$,
+the number $p$ of assignments committed, and a status $\sigma$ that is running, done, or dead end.
+For B and C it also includes residual capacities $B_{hr}$.
+Initially $a_i=-1$, $p=0$, $\sigma=\mathrm{running}$ and $B_{hr}=b_{hr}$.
+Define $S_h=\{j:a_j=h\}$, the resident set of host $h$, and
+\[
+ g_h(i)=\bigwedge_{j\in S_h}(G_{ij}=0),\qquad
+ f_h(i)=\bigwedge_{r=1}^{R}(d_{ir}\le B_{hr}).
+\]
+Here $G$ is symmetric and binary with zero diagonal, and the implemented
+resource policies use $R=2$ (CPU and memory). For C, let $K_{ijh}$ indicate
+availability of the observation with victim $i$, aggressor $j$, host $h$,
+and let $C_{ijh}$ be its cost when known. For diagnostic sums, extend $C$
+by zero on unknown entries, writing the extension as $\widetilde C$.
+\[
+\begin{gathered}
+ U_h=\sum_{j\in S_h}(2-K_{ijh}-K_{jih}),\qquad
+ V_h^+=\sum_{j\in S_h}\widetilde C_{ijh},\qquad
+ V_h^-=\sum_{j\in S_h}\widetilde C_{jih},\\[2pt]
+ s_h=V_h^+ + V_h^- + \lambda\mathbf 1[S_h=\varnothing].
+\end{gathered}
+\]
+Eligibility $e_{ih}$ is static and $\lambda$ is one scalar common to all hosts.
+A admits $g_h(i)$, B admits $g_h(i)\land f_h(i)$, and C admits
+$g_h(i)\land f_h(i)\land e_{ih}\land(U_h=0)$. A and B select the
+smallest admissible host index. C selects the lexicographic minimum
+$(s_h,h)$ among admissible hosts. Both directions must be known for every
+resident. A known zero is an observation. Equality in a resource comparison
+is feasible. No workload is moved after commitment.
+
+On success, set $a_i=h$, subtract $d_{ir}$ from $B_{hr}$ for B and C,
+and increment $p$. Set status to $\mathrm{done}$ on reaching $p=N$.
+On failure set status to $\mathrm{dead\_end}$ with balances, assignments
+and $p$ preserved. A dead end is a failure of this greedy trajectory.
+For C the one-step score on an admissible host is the incremental value of
+\[
+ J(a)=\lambda\,|\{h:S_h\ne\varnothing\}|+
+ \sum_{h=0}^{M-1}\sum_{j\in S_h}\sum_{k\in S_h\setminus\{j\}} C_{jkh}
+\]
+on known partial placements. The policy minimizes that increment at each step.
+
+\paragraph{Reproducible pseudocode.}
+The grouping below reproduces decisions and terminal states. To replicate the
+literal Python work of B, scan the entire assignment separately for each
+capacity-feasible host. The C reference also emits the diagnostics shown.
+\begin{verbatim}
+place(policy, G, d, b, e, C, activation, order):
+    a <- array(N, -1); p <- 0
+    B <- copy(b) if policy != A else absent
+    while p < N:
+        i <- order[p]
+        build resident lists S[0..M-1] from a, excluding -1
+        candidates <- empty
+        for h in 0..M-1:
+            legal <- no G[i,j] for j in S[h]
+            if policy != A:
+                legal <- legal and all(d[i,r] <= B[h,r] for r)
+            score <- 0
+            if policy == C:
+                Vout <- sum known C[i,j,h] for j in S[h]
+                Vin  <- sum known C[j,i,h] for j in S[h]
+                U <- count absent entries in both directions over S[h]
+                score <- Vout + Vin + activation * (S[h] is empty)
+                legal <- legal and e[i,h] and (U == 0)
+                diagnostic[h] <- (Vout, Vin, U, score, int(not legal))
+            if legal:
+                add (score,h) to candidates
+                if policy != C: break
+        if policy == C: emit diagnostic for this tick
+        if candidates is empty: return a, B, p, dead_end
+        (_,h) <- lexicographic minimum of candidates
+        a[i] <- h
+        if policy != A: B[h,:] <- B[h,:] - d[i,:]
+        p <- p + 1
+    return a, B, p, done
+\end{verbatim}

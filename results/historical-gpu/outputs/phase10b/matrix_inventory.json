@@ -1,0 +1,966 @@
+{
+  "4a/attention": {
+    "architecture": "attention",
+    "arrays": {
+      "clock.q": [
+        11,
+        1
+      ],
+      "clock.k": [
+        11,
+        1
+      ],
+      "clock.v": [
+        11,
+        1
+      ],
+      "peer.q": [
+        11,
+        2
+      ],
+      "peer.k": [
+        11,
+        2
+      ],
+      "peer.v": [
+        11,
+        2
+      ],
+      "edge.distance": [
+        6,
+        2
+      ],
+      "edge.hit": [
+        4,
+        1
+      ],
+      "blocker.q": [
+        11,
+        3
+      ],
+      "blocker.k": [
+        4,
+        3
+      ],
+      "blocker.v": [
+        4,
+        2
+      ],
+      "host.distance": [
+        3,
+        2
+      ],
+      "host.hit": [
+        4,
+        1
+      ],
+      "choice.q": [
+        11,
+        1
+      ],
+      "choice.k": [
+        4,
+        1
+      ],
+      "choice.v": [
+        4,
+        3
+      ],
+      "control.hidden": [
+        7,
+        2
+      ],
+      "dead": [
+        3,
+        1
+      ],
+      "commit.q": [
+        11,
+        1
+      ],
+      "commit.k": [
+        5,
+        1
+      ],
+      "commit.v": [
+        5,
+        4
+      ],
+      "work.distance": [
+        3,
+        2
+      ],
+      "write": [
+        4,
+        1
+      ],
+      "gate": [
+        6,
+        4
+      ],
+      "delta": [
+        5,
+        2
+      ],
+      "control.delta": [
+        4,
+        3
+      ]
+    },
+    "stored": 314,
+    "nonzero": 79,
+    "read_only": true
+  },
+  "4a/mlp": {
+    "architecture": "mlp",
+    "arrays": {
+      "sum32": [
+        33,
+        1
+      ],
+      "earlier_host_bias": [
+        33,
+        32
+      ],
+      "gate_bit": [
+        3,
+        1
+      ],
+      "gate_cost": [
+        3,
+        1
+      ],
+      "gate_resource": [
+        3,
+        1
+      ],
+      "step_relu": [
+        2,
+        2
+      ],
+      "step_difference": [
+        3,
+        1
+      ],
+      "operands": [
+        1,
+        2
+      ]
+    },
+    "stored": 1107,
+    "nonzero": 543,
+    "read_only": true
+  },
+  "4a/synthesized": {
+    "architecture": "prefix-v2",
+    "arrays": {
+      "conflict": [
+        3
+      ],
+      "deficit": [
+        3
+      ],
+      "missing": [
+        3
+      ],
+      "gate_cost": [
+        2
+      ],
+      "idle": [
+        2
+      ],
+      "gate_idle": [
+        2
+      ],
+      "legal": [
+        5
+      ],
+      "pick": [
+        3
+      ],
+      "write": [
+        3
+      ],
+      "subtract": [
+        3
+      ],
+      "retain": [
+        3
+      ],
+      "halt": [
+        3
+      ],
+      "complete": [
+        2
+      ],
+      "absorb": [
+        1
+      ]
+    },
+    "stored": 38,
+    "nonzero": 19,
+    "read_only": true
+  },
+  "4a/A-S1v2-3": {
+    "architecture": "pair-v2",
+    "arrays": {
+      "conflict": [
+        3
+      ],
+      "deficit": [
+        3
+      ],
+      "missing": [
+        3
+      ],
+      "gate_cost": [
+        2
+      ],
+      "idle": [
+        2
+      ],
+      "gate_idle": [
+        2
+      ],
+      "legal": [
+        5
+      ],
+      "rank": [
+        4
+      ],
+      "pick": [
+        3
+      ],
+      "write": [
+        3
+      ],
+      "subtract": [
+        3
+      ],
+      "retain": [
+        3
+      ],
+      "halt": [
+        3
+      ],
+      "complete": [
+        2
+      ],
+      "absorb": [
+        1
+      ]
+    },
+    "stored": 42,
+    "nonzero": 23,
+    "read_only": true
+  },
+  "4a/A-S2v2-3": {
+    "architecture": "pair-v2",
+    "arrays": {
+      "conflict": [
+        3
+      ],
+      "deficit": [
+        3
+      ],
+      "missing": [
+        3
+      ],
+      "gate_cost": [
+        2
+      ],
+      "idle": [
+        2
+      ],
+      "gate_idle": [
+        2
+      ],
+      "legal": [
+        5
+      ],
+      "rank": [
+        4
+      ],
+      "pick": [
+        3
+      ],
+      "write": [
+        3
+      ],
+      "subtract": [
+        3
+      ],
+      "retain": [
+        3
+      ],
+      "halt": [
+        3
+      ],
+      "complete": [
+        2
+      ],
+      "absorb": [
+        1
+      ]
+    },
+    "stored": 42,
+    "nonzero": 23,
+    "read_only": true
+  },
+  "4a/A-finalv2-2": {
+    "architecture": "pair-v2",
+    "arrays": {
+      "conflict": [
+        3
+      ],
+      "deficit": [
+        3
+      ],
+      "missing": [
+        3
+      ],
+      "gate_cost": [
+        2
+      ],
+      "idle": [
+        2
+      ],
+      "gate_idle": [
+        2
+      ],
+      "legal": [
+        5
+      ],
+      "rank": [
+        4
+      ],
+      "pick": [
+        3
+      ],
+      "write": [
+        3
+      ],
+      "subtract": [
+        3
+      ],
+      "retain": [
+        3
+      ],
+      "halt": [
+        3
+      ],
+      "complete": [
+        2
+      ],
+      "absorb": [
+        1
+      ]
+    },
+    "stored": 42,
+    "nonzero": 20,
+    "read_only": true
+  },
+  "4b/attention": {
+    "architecture": "attention",
+    "arrays": {
+      "clock.q": [
+        11,
+        1
+      ],
+      "clock.k": [
+        11,
+        1
+      ],
+      "clock.v": [
+        11,
+        1
+      ],
+      "peer.q": [
+        11,
+        2
+      ],
+      "peer.k": [
+        11,
+        2
+      ],
+      "peer.v": [
+        11,
+        2
+      ],
+      "edge.distance": [
+        6,
+        2
+      ],
+      "edge.hit": [
+        4,
+        1
+      ],
+      "blocker.q": [
+        11,
+        3
+      ],
+      "blocker.k": [
+        4,
+        3
+      ],
+      "blocker.v": [
+        4,
+        2
+      ],
+      "host.distance": [
+        3,
+        2
+      ],
+      "host.hit": [
+        4,
+        1
+      ],
+      "choice.q": [
+        11,
+        1
+      ],
+      "choice.k": [
+        4,
+        1
+      ],
+      "choice.v": [
+        4,
+        3
+      ],
+      "control.hidden": [
+        7,
+        2
+      ],
+      "dead": [
+        3,
+        1
+      ],
+      "commit.q": [
+        11,
+        1
+      ],
+      "commit.k": [
+        5,
+        1
+      ],
+      "commit.v": [
+        5,
+        4
+      ],
+      "work.distance": [
+        3,
+        2
+      ],
+      "write": [
+        4,
+        1
+      ],
+      "gate": [
+        6,
+        4
+      ],
+      "delta": [
+        5,
+        2
+      ],
+      "control.delta": [
+        4,
+        3
+      ],
+      "resource.read.q": [
+        11,
+        2
+      ],
+      "resource.read.k": [
+        11,
+        2
+      ],
+      "resource.read.v": [
+        11,
+        2
+      ],
+      "resource.compare": [
+        5,
+        4
+      ],
+      "resource.rejection": [
+        6,
+        2
+      ],
+      "resource.collapse": [
+        3,
+        1
+      ],
+      "resource.host_distance": [
+        3,
+        2
+      ],
+      "resource.host_write": [
+        4,
+        1
+      ],
+      "resource.amount": [
+        4,
+        2
+      ]
+    },
+    "stored": 433,
+    "nonzero": 121,
+    "read_only": true
+  },
+  "4b/mlp": {
+    "architecture": "mlp",
+    "arrays": {
+      "sum32": [
+        33,
+        1
+      ],
+      "earlier_host_bias": [
+        33,
+        32
+      ],
+      "gate_bit": [
+        3,
+        1
+      ],
+      "gate_cost": [
+        3,
+        1
+      ],
+      "gate_resource": [
+        3,
+        1
+      ],
+      "step_relu": [
+        2,
+        2
+      ],
+      "step_difference": [
+        3,
+        1
+      ],
+      "operands": [
+        1,
+        2
+      ]
+    },
+    "stored": 1107,
+    "nonzero": 543,
+    "read_only": true
+  },
+  "4b/synthesized": {
+    "architecture": "pair-v2",
+    "arrays": {
+      "conflict": [
+        3
+      ],
+      "deficit": [
+        3
+      ],
+      "missing": [
+        3
+      ],
+      "gate_cost": [
+        2
+      ],
+      "idle": [
+        2
+      ],
+      "gate_idle": [
+        2
+      ],
+      "legal": [
+        5
+      ],
+      "rank": [
+        4
+      ],
+      "pick": [
+        3
+      ],
+      "write": [
+        3
+      ],
+      "subtract": [
+        3
+      ],
+      "retain": [
+        3
+      ],
+      "halt": [
+        3
+      ],
+      "complete": [
+        2
+      ],
+      "absorb": [
+        1
+      ]
+    },
+    "stored": 42,
+    "nonzero": 29,
+    "read_only": true
+  },
+  "4c/attention": {
+    "architecture": "attention",
+    "arrays": {
+      "clock.q": [
+        11,
+        1
+      ],
+      "clock.k": [
+        11,
+        1
+      ],
+      "clock.v": [
+        11,
+        1
+      ],
+      "peer.q": [
+        11,
+        2
+      ],
+      "peer.k": [
+        11,
+        2
+      ],
+      "peer.v": [
+        11,
+        2
+      ],
+      "edge.distance": [
+        6,
+        2
+      ],
+      "edge.hit": [
+        4,
+        1
+      ],
+      "blocker.q": [
+        11,
+        3
+      ],
+      "blocker.k": [
+        4,
+        3
+      ],
+      "blocker.v": [
+        4,
+        2
+      ],
+      "host.distance": [
+        3,
+        2
+      ],
+      "host.hit": [
+        4,
+        1
+      ],
+      "choice.q": [
+        11,
+        1
+      ],
+      "choice.k": [
+        4,
+        1
+      ],
+      "choice.v": [
+        4,
+        3
+      ],
+      "control.hidden": [
+        7,
+        2
+      ],
+      "dead": [
+        3,
+        1
+      ],
+      "commit.q": [
+        11,
+        1
+      ],
+      "commit.k": [
+        5,
+        1
+      ],
+      "commit.v": [
+        5,
+        4
+      ],
+      "work.distance": [
+        3,
+        2
+      ],
+      "write": [
+        4,
+        1
+      ],
+      "gate": [
+        6,
+        4
+      ],
+      "delta": [
+        5,
+        2
+      ],
+      "control.delta": [
+        4,
+        3
+      ],
+      "resource.read.q": [
+        11,
+        2
+      ],
+      "resource.read.k": [
+        11,
+        2
+      ],
+      "resource.read.v": [
+        11,
+        2
+      ],
+      "resource.compare": [
+        5,
+        4
+      ],
+      "resource.rejection": [
+        6,
+        2
+      ],
+      "resource.collapse": [
+        3,
+        1
+      ],
+      "resource.host_distance": [
+        3,
+        2
+      ],
+      "resource.host_write": [
+        4,
+        1
+      ],
+      "resource.amount": [
+        4,
+        2
+      ],
+      "interference.distance": [
+        5,
+        4
+      ],
+      "interference.member": [
+        5,
+        1
+      ],
+      "interference.contributions": [
+        6,
+        5
+      ],
+      "interference.sum.q": [
+        11,
+        1
+      ],
+      "interference.sum.k": [
+        6,
+        1
+      ],
+      "interference.sum.v": [
+        6,
+        5
+      ],
+      "interference.inactive": [
+        2,
+        1
+      ],
+      "interference.activation": [
+        3,
+        1
+      ],
+      "interference.score": [
+        4,
+        1
+      ],
+      "interference.reject": [
+        5,
+        2
+      ],
+      "interference.reject_bit": [
+        3,
+        1
+      ],
+      "interference.eligibility.q": [
+        11,
+        2
+      ],
+      "interference.eligibility.k": [
+        4,
+        2
+      ],
+      "interference.eligibility.v": [
+        4,
+        1
+      ],
+      "interference.choice.q": [
+        11,
+        1
+      ],
+      "interference.choice.k": [
+        5,
+        1
+      ],
+      "interference.choice.v": [
+        5,
+        3
+      ]
+    },
+    "stored": 622,
+    "nonzero": 185,
+    "read_only": true
+  },
+  "4c/mlp": {
+    "architecture": "mlp",
+    "arrays": {
+      "sum32": [
+        33,
+        1
+      ],
+      "earlier_host_bias": [
+        33,
+        32
+      ],
+      "gate_bit": [
+        3,
+        1
+      ],
+      "gate_cost": [
+        3,
+        1
+      ],
+      "gate_resource": [
+        3,
+        1
+      ],
+      "step_relu": [
+        2,
+        2
+      ],
+      "step_difference": [
+        3,
+        1
+      ],
+      "operands": [
+        1,
+        2
+      ]
+    },
+    "stored": 1107,
+    "nonzero": 543,
+    "read_only": true
+  },
+  "4c/synthesized": {
+    "architecture": "pair-v2",
+    "arrays": {
+      "conflict": [
+        3
+      ],
+      "deficit": [
+        3
+      ],
+      "missing": [
+        3
+      ],
+      "gate_cost": [
+        2
+      ],
+      "idle": [
+        2
+      ],
+      "gate_idle": [
+        2
+      ],
+      "legal": [
+        5
+      ],
+      "rank": [
+        4
+      ],
+      "pick": [
+        3
+      ],
+      "write": [
+        3
+      ],
+      "subtract": [
+        3
+      ],
+      "retain": [
+        3
+      ],
+      "halt": [
+        3
+      ],
+      "complete": [
+        2
+      ],
+      "absorb": [
+        1
+      ]
+    },
+    "stored": 42,
+    "nonzero": 39,
+    "read_only": true
+  },
+  "4c/repaired": {
+    "architecture": "pair-v2",
+    "arrays": {
+      "conflict": [
+        3
+      ],
+      "deficit": [
+        3
+      ],
+      "missing": [
+        3
+      ],
+      "gate_cost": [
+        2
+      ],
+      "idle": [
+        2
+      ],
+      "gate_idle": [
+        2
+      ],
+      "legal": [
+        5
+      ],
+      "rank": [
+        4
+      ],
+      "pick": [
+        3
+      ],
+      "write": [
+        3
+      ],
+      "subtract": [
+        3
+      ],
+      "retain": [
+        3
+      ],
+      "halt": [
+        3
+      ],
+      "complete": [
+        2
+      ],
+      "absorb": [
+        1
+      ]
+    },
+    "stored": 42,
+    "nonzero": 39,
+    "read_only": true
+  }
+}

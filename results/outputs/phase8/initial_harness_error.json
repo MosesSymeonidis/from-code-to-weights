@@ -1,0 +1,24 @@
+{
+  "case": {
+    "name": "A-4-0",
+    "category": "A",
+    "seed": 880400,
+    "variant": 0,
+    "n": 4,
+    "m": 2,
+    "penalty": 0,
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "witness": null,
+    "known_directions": 24,
+    "conflict_edges": 0,
+    "input_sha256": "3f160fe59f143f782bf717ef8f773e9e47885f404350c0281131d20049096df8"
+  },
+  "arch": "4a",
+  "dtype": "float64",
+  "error": "invalid eligibility shape"
+}

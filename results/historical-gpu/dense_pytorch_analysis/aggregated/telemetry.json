@@ -1,0 +1,32 @@
+{
+  "pilot-performance": {
+    "quiet_samples": 30,
+    "gpu_memory_used_mib": [
+      2875
+    ],
+    "resident_context_samples": [
+      {
+        "pid": "2062684",
+        "sm": "-",
+        "memory_utilization": "-",
+        "framebuffer_mib": "2872",
+        "samples": 34
+      }
+    ]
+  },
+  "sweep-performance": {
+    "quiet_samples": 30,
+    "gpu_memory_used_mib": [
+      2875
+    ],
+    "resident_context_samples": [
+      {
+        "pid": "2062684",
+        "sm": "-",
+        "memory_utilization": "-",
+        "framebuffer_mib": "2872",
+        "samples": 921
+      }
+    ]
+  }
+}

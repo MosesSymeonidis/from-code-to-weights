@@ -1,0 +1,13 @@
+run,event,batch,peak_allocated_bytes,peak_reserved_bytes,gpu
+baseline,memory,8,260410880,281018368,"Tesla T4, 15360, 3211, 1, 68"
+prepared_crossover,memory,80,300012544,316669952,"Tesla T4, 15360, 3245, 15, 71"
+prepared_crossover,memory,96,308812800,576716800,"Tesla T4, 15360, 3493, 15, 71"
+prepared_crossover,memory,112,317613056,580911104,"Tesla T4, 15360, 3497, 14, 71"
+prepared_crossover,memory,120,322013184,580911104,"Tesla T4, 15360, 3497, 15, 71"
+prepared_crossover,memory,136,330816512,589299712,"Tesla T4, 15360, 3505, 15, 71"
+prepared_crossover,memory,160,344016896,589299712,"Tesla T4, 15360, 3505, 14, 71"
+prepared_crossover,memory,256,396818944,606076928,"Tesla T4, 15360, 3521, 13, 71"
+scalability,memory,16,264811008,283115520,"Tesla T4, 15360, 3213, 1, 69"
+scalability,memory,32,273611264,285212672,"Tesla T4, 15360, 3215, 2, 69"
+scalability,memory,64,291211776,549453824,"Tesla T4, 15360, 3467, 0, 69"
+scalability,memory,128,326413312,562036736,"Tesla T4, 15360, 3479, 0, 70"

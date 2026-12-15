@@ -1,0 +1,252 @@
+[
+  {
+    "engine": "A-finalv2-2",
+    "category": "numerical",
+    "context": "exhaustive",
+    "case": "exhaustive-2x2-(False,)-(0, 0)-(0, 0)-(0, 1)-()-0",
+    "n": 2,
+    "m": 2,
+    "step": 3,
+    "input": {
+      "policy": "4a",
+      "order": [
+        0,
+        1
+      ],
+      "penalty": 0,
+      "demands": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "capacities": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "graph": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "eligible": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "interference": []
+    },
+    "reference": [
+      [
+        [
+          0,
+          -1
+        ],
+        1,
+        "running",
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        2,
+        "done",
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        2,
+        "done",
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    ],
+    "actual": [
+      [
+        [
+          0,
+          -1
+        ],
+        1,
+        "running",
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        2,
+        "done",
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      null
+    ],
+    "absorbing": true
+  },
+  {
+    "engine": "A-finalv2-2",
+    "category": "terminal-drift",
+    "context": "all legal prefixes",
+    "case": "exhaustive-2x2-(False,)-(0, 0)-(0, 0)-(0, 1)-()-0",
+    "n": 2,
+    "m": 2,
+    "step": 3,
+    "input": {
+      "policy": "4a",
+      "order": [
+        0,
+        1
+      ],
+      "penalty": 0,
+      "demands": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "capacities": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "graph": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "eligible": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "interference": []
+    },
+    "initial": [
+      [
+        0,
+        0
+      ],
+      2,
+      "done",
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    ],
+    "reference": [
+      [
+        0,
+        0
+      ],
+      2,
+      "done",
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    ],
+    "actual": null,
+    "absorbing": true
+  }
+]

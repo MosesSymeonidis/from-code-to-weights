@@ -1,0 +1,35 @@
+model.py is a replay harness, and transition.pt2 is a torch.export archive (PyTorch 2.10, CPU). It holds a tiny, fixed-shape, stateless function that takes a recurrent state and returns the next state. verify() runs it for ticks steps, feeding the outputs back in as inputs at feedback_input_indices. Each tick's outputs must torch.equal the stored expected tensors, so the check is bit-exact.
+
+I couldn't run verify(), because verification.json, fixture_inputs.npz and expected_state_tensors.npz weren't uploaded.
+
+Interface
+
+The state is four float32 tables of entities, each with 10 feature columns:
+
+Input	Shape	Behavior
+arg1	64 × 10	Read-only, passed through unchanged
+arg2	8 × 10	Read-only, passed through unchanged
+arg0	8 × 10	Columns 3–4 are updated (residual +=)
+arg3	1 × 10	Columns 0–2 are updated (residual +=)
+
+The outputs are (new arg0, arg1, arg2, new arg3), so they line up with the inputs for feedback. Everything else is copied through (clone, then slice + add_ + copy_).
+
+Architecture
+
+I'll call the four tables B (64 rows), A (8), C (8, arg2) and D (1). It's a small hierarchical message-passing network with hard pointers:
+
+Parameters: 26 weight matrices of shape (in+1, out), with the bias stored as the last row. That's only about 314 parameters in total. They're stored as buffers (_tensor_constant0…25), not nn.Parameters.
+Hard attention: Each routing step computes a bilinear score, (X·Wq + b) · (Y·Wk + b)ᵀ, then takes an argmax and uses index_select to fetch a projected "value" row from the winner. There's no softmax, so the routing is discrete and non-differentiable.
+Small MLPs: After each fetch, features are concatenated and passed through 1–2 tiny Linear + ReLU layers.
+
+The data flows in five stages:
+
+D → B. Every B row looks up the single D row (the argmax over one key is trivially index 0).
+A → B. Each of the 64 B rows points at one of the 8 A rows and pulls 2 values. The pulled values are combined with B columns 0 and 2 and the D value, then pass through MLPs (5→2→1).
+B → C. The direction reverses: each of the 8 C rows picks one of the 64 B rows (argmax over 64) and pulls 2 values. These go through MLPs (2→2→1) and are concatenated with C columns 0–1.
+C → D. D picks one of the 8 C rows and pulls 3 values. These combine with D columns 0–2 through MLPs (6→2, 2→1).
+D → A, then updates.
+Each A row reads from D, and an MLP (5→4→2) produces a delta added to A columns 3–4.
+A final 3→3 MLP produces a delta added to D columns 0–2.
+
+So information moves up through B → C → D and back down through D → A, with B and C acting as fixed context.

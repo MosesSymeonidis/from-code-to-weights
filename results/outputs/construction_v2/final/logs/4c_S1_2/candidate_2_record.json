@@ -1,0 +1,33 @@
+{
+  "stage": "candidate_2",
+  "elapsed_s": 4.341,
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 19459,
+    "cached_input_tokens": 15232,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 24,
+    "reasoning_output_tokens": 0
+  },
+  "thread_id": "01a23081-0ea1-7290-8a0b-4564383b3959",
+  "start_epoch": 1796110093.634537,
+  "contract_submission": true,
+  "verification_s": 4.74369,
+  "lint_s": 0.05696,
+  "artifact_hash": "43637b62fbe07b4c20abda16a09db0aaf906406f21bb94a06b5cd6c9f108d4c7",
+  "graph_hash": "bb62f2ae2cb1f89d3db8ca82a2b37a4a8add50b68d7553916e9411bc6380b4cd",
+  "revision": "none",
+  "valid_graph": true,
+  "stored_coefficients": 4,
+  "phase": "numerical",
+  "development": {
+    "cases": 32,
+    "stored_coefficients": 4,
+    "ticks": 608,
+    "terminal_checks": 102,
+    "exact_ticks": 608,
+    "terminal_preserved": 102,
+    "exact_cases": 32,
+    "first_discrepancy": null
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "weights": {
+    "conflict": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "deficit": [
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "missing": [
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "gate_cost": [
+      0.0,
+      0.0
+    ],
+    "idle": [
+      -1.0,
+      1.0
+    ],
+    "gate_idle": [
+      0.0,
+      0.0
+    ],
+    "legal": [
+      1.0,
+      -1.0,
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "pick": [
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    "write": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "subtract": [
+      1.0,
+      16.0,
+      -16.0
+    ],
+    "retain": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "halt": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "complete": [
+      1.0,
+      1.0
+    ],
+    "absorb": [
+      -1.0
+    ]
+  },
+  "parent": 0,
+  "modified": 24,
+  "submitted": {
+    "conflict": [
+      1,
+      1,
+      -1
+    ],
+    "deficit": [
+      1,
+      -1,
+      0
+    ],
+    "missing": [
+      1,
+      -1,
+      0
+    ],
+    "gate_cost": [
+      0,
+      0
+    ],
+    "idle": [
+      -1,
+      1
+    ],
+    "gate_idle": [
+      0,
+      0
+    ],
+    "legal": [
+      1,
+      -1,
+      -1,
+      0,
+      0
+    ],
+    "pick": [
+      1,
+      -1,
+      -1
+    ],
+    "write": [
+      1,
+      1,
+      -1
+    ],
+    "subtract": [
+      1,
+      16,
+      -16
+    ],
+    "retain": [
+      1,
+      1,
+      -1
+    ],
+    "halt": [
+      0,
+      1,
+      -1
+    ],
+    "complete": [
+      1,
+      1
+    ],
+    "absorb": [
+      -1
+    ]
+  },
+  "feedback": {
+    "exact_assignments": 35,
+    "scenarios": 35,
+    "correct_transitions": 121,
+    "ticks": 121,
+    "absorbing_rate": 1.0,
+    "exact_finals": 35
+  },
+  "counterexamples": [],
+  "elapsed_s": 290.1236798763275
+}

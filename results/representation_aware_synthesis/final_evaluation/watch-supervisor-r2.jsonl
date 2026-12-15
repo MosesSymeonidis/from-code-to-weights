@@ -1,0 +1,18 @@
+{"type": "session", "host": "moses-ThinkPad-T490", "command": "watch_final_panel.py", "time": 1796244769.5034034}
+{"type": "snapshot", "path": "final_evaluation/nc16-watch.8not5956", "remote": [117, 0, "running"], "time": 1796244771.087772}
+{"type": "coverage", "covered": {"cpu": 169, "cuda": 117}, "pending": {"cpu": 681, "cuda": 493}, "local_done": false, "remote": [117, 0, "running"], "time": 1796244771.6363757}
+{"type": "coverage", "covered": {"cpu": 169, "cuda": 117}, "pending": {"cpu": 681, "cuda": 493}, "local_done": false, "remote": [119, 0, "running"], "time": 1796244832.590009}
+{"type": "coverage", "covered": {"cpu": 170, "cuda": 117}, "pending": {"cpu": 740, "cuda": 553}, "local_done": false, "remote": [121, 0, "running"], "time": 1796244893.559085}
+{"type": "coverage", "covered": {"cpu": 171, "cuda": 117}, "pending": {"cpu": 739, "cuda": 553}, "local_done": false, "remote": [122, 0, "running"], "time": 1796244954.5914824}
+{"type": "coverage", "covered": {"cpu": 175, "cuda": 117}, "pending": {"cpu": 735, "cuda": 553}, "local_done": false, "remote": [124, 0, "running"], "time": 1796245015.998674}
+{"type": "coverage", "covered": {"cpu": 176, "cuda": 117}, "pending": {"cpu": 734, "cuda": 553}, "local_done": false, "remote": [126, 0, "running"], "time": 1796245076.994506}
+{"type": "coverage", "covered": {"cpu": 177, "cuda": 117}, "pending": {"cpu": 733, "cuda": 553}, "local_done": false, "remote": [127, 0, "running"], "time": 1796245138.077244}
+{"type": "coverage", "covered": {"cpu": 177, "cuda": 117}, "pending": {"cpu": 733, "cuda": 553}, "local_done": false, "remote": [128, 0, "running"], "time": 1796245199.1291769}
+{"type": "coverage", "covered": {"cpu": 177, "cuda": 117}, "pending": {"cpu": 733, "cuda": 553}, "local_done": false, "remote": [130, 0, "running"], "time": 1796245260.4349942}
+{"type": "coverage", "covered": {"cpu": 177, "cuda": 117}, "pending": {"cpu": 733, "cuda": 553}, "local_done": false, "remote": [130, 0, "running"], "time": 1796245321.7071564}
+{"type": "coverage", "covered": {"cpu": 177, "cuda": 117}, "pending": {"cpu": 733, "cuda": 553}, "local_done": false, "remote": [132, 0, "running"], "time": 1796245382.9514809}
+{"type": "coverage", "covered": {"cpu": 178, "cuda": 117}, "pending": {"cpu": 732, "cuda": 553}, "local_done": false, "remote": [134, 0, "running"], "time": 1796245443.8968165}
+{"type": "coverage", "covered": {"cpu": 178, "cuda": 117}, "pending": {"cpu": 732, "cuda": 553}, "local_done": false, "remote": [135, 0, "running"], "time": 1796245504.8261747}
+{"type": "coverage", "covered": {"cpu": 178, "cuda": 117}, "pending": {"cpu": 732, "cuda": 553}, "local_done": false, "remote": [136, 0, "running"], "time": 1796245565.725977}
+{"type": "coverage", "covered": {"cpu": 179, "cuda": 117}, "pending": {"cpu": 731, "cuda": 553}, "local_done": false, "remote": [140, 0, "running"], "time": 1796245626.793475}
+{"type": "coverage", "covered": {"cpu": 179, "cuda": 117}, "pending": {"cpu": 731, "cuda": 553}, "local_done": false, "remote": [141, 0, "running"], "time": 1796245687.7135384}

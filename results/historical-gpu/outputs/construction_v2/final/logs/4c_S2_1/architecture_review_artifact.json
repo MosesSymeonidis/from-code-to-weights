@@ -1,0 +1,42 @@
+{
+  "params": {
+    "one": [],
+    "two": [],
+    "bound": []
+  },
+  "nodes": [
+    [
+      "cursorColumn",
+      "axis",
+      "Q",
+      1
+    ],
+    [
+      "cursorCube",
+      "axis",
+      "cursorColumn",
+      2
+    ],
+    [
+      "activeCursor",
+      "relu",
+      "activeCursorOffset"
+    ],
+    [
+      "currentActive",
+      "sum",
+      "activeCursor",
+      0
+    ]
+  ],
+  "out": {
+    "A": "A",
+    "R": "R",
+    "Q": "Q",
+    "run": "run",
+    "done": "done",
+    "dead": "dead"
+  },
+  "selector": "rivalry",
+  "selection_family": "pair"
+}

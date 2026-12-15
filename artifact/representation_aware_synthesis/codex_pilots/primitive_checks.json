@@ -1,0 +1,9 @@
+{
+  "scope": "primitive development checks",
+  "passed": {
+    "A": 546,
+    "B": 1254,
+    "C": 1296
+  },
+  "C_initial_witness_failed": true
+}

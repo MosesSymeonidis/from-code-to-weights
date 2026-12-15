@@ -1,0 +1,52 @@
+{
+  "id": "A-PM",
+  "variant": null,
+  "torch": "2.10.0+cpu",
+  "input_names": [
+    "state_graph",
+    "state_demand",
+    "state_remaining",
+    "state_allowed",
+    "state_costs",
+    "state_penalty",
+    "state_last",
+    "state_pointer",
+    "state_assignment",
+    "state_status",
+    "state_diagnostics"
+  ],
+  "state_outputs": [
+    "graph",
+    "demand",
+    "remaining",
+    "allowed",
+    "costs",
+    "penalty",
+    "last",
+    "pointer",
+    "assignment",
+    "status",
+    "diagnostics"
+  ],
+  "feedback_input_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "ticks": 9,
+  "terminal_observation_duplicated": false,
+  "states_exact": 9,
+  "raw_tensor_checks": 99,
+  "nodes": 236,
+  "fixture_workloads": 8,
+  "fixture_hosts": 8,
+  "note": "Derived fixed-shape one-tick graph; original sources remain authoritative. Arbitrary C uses explicit directional observations materialized from archived structured factors; this is a fixture check, not a new experiment."
+}

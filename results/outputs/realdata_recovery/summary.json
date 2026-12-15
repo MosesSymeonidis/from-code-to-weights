@@ -1,0 +1,65 @@
+{
+  "fingerprint_rows": 897,
+  "fingerprints_matched_to_original_export": 897,
+  "unique_fingerprint_metric_keys": 897,
+  "multi_application_two_workload": 48,
+  "group_types": {
+    "database+mlperf": 20,
+    "database+marketing-campaign": 4,
+    "marketing-campaign+mlperf": 24
+  },
+  "first_gen_unique_runs": 525,
+  "joint_raw_workload_configurations": 48,
+  "matched_cross_application_export_configurations": 0,
+  "first_generation_grades": {
+    "C": 120,
+    "B": 4
+  },
+  "second_generation_grades": {
+    "C": 8,
+    "B": 4
+  },
+  "first_generation_by_metric": {
+    "ml.csv": {
+      "C": 40,
+      "B": 4
+    },
+    "db.csv": {
+      "C": 24
+    },
+    "stm_latency.csv": {
+      "C": 28
+    },
+    "stm_tuples.csv": {
+      "C": 28
+    }
+  },
+  "independent_colocated_keys": 8,
+  "independent_isolated_keys": 6,
+  "isolate_reuse": {
+    "4ce8f7822f137975bd5441c7ca159f9812450e07d192680359a5cf488dd38fe2": 1,
+    "a3fabb715be496b038f9e9b8ea18461efb7f48f8904b242e8b6176c94f6a4540": 1,
+    "ed19bf6ab1bf8427877859ea4c6dda116cc32da8ba453b85eb6067dc65dc912d": 1,
+    "afb16acdb6f8408e76c847f42ea2c28914f39a2739bfd1bb00074752a2ea6382": 1,
+    "ff460c54315c5ec305fda4f1700afa280b32dd130e562ff3d127564d423a0e9f": 2,
+    "075125e55057547f5dd82d836e4cda1a0a7bbe9c667fb83931d63642cfe54950": 2
+  },
+  "sources": {
+    "datasets/open-dataset": {
+      "files": 649,
+      "exact_copies": 0
+    },
+    "datasets/second dataset": {
+      "files": 1411,
+      "exact_copies": 288
+    },
+    "external/claude/open-datasets-main": {
+      "files": 649,
+      "exact_copies": 649
+    },
+    "external/claude/Bachelor-Thesis-main": {
+      "files": 2091,
+      "exact_copies": 2058
+    }
+  }
+}

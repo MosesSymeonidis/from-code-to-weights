@@ -1,0 +1,86 @@
+{
+  "trial": "4c_S1_1",
+  "policy": "4c",
+  "method": "S1",
+  "replicate": 1,
+  "randomized_order": 3,
+  "rounds": [
+    {
+      "stage": "architecture_review",
+      "elapsed_s": 19.013,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 17855,
+        "cached_input_tokens": 13184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 674,
+        "reasoning_output_tokens": 163
+      },
+      "thread_id": "01a22c74-c357-7710-8f8e-d07b82fc685f",
+      "start_epoch": 1796042178.884947,
+      "contract_submission": false,
+      "verification_s": null,
+      "lint_s": 0.00127,
+      "artifact_hash": "293ca87f7d2f40df9f01d89ba08476487d56cddc0249493eb5ed80ac26eda3ed",
+      "graph_hash": "011955357bf171b46601ff42260c2ca313ab5425d486992bbdb4abd7290ec5b3",
+      "revision": null,
+      "valid_graph": false,
+      "stored_coefficients": null,
+      "phase": "architecture",
+      "error": "unknown graph dependency"
+    },
+    {
+      "stage": "candidate_1",
+      "elapsed_s": 44.697,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 18290,
+        "cached_input_tokens": 15232,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1995,
+        "reasoning_output_tokens": 222
+      },
+      "thread_id": "01a22c75-0ce0-7971-b96c-fdf4196f4238",
+      "start_epoch": 1796042197.9011898,
+      "contract_submission": true,
+      "verification_s": 1.43848,
+      "lint_s": 0.05963,
+      "artifact_hash": "e756c872d791158cace30ebc2a5233226a42aaa98e545e8181a60baf619efd64",
+      "graph_hash": "7b4ac3af32d303704324989fb88b67aab4a773cc283fb6750ae5baed4f24df91",
+      "revision": "graph_and_or_bank",
+      "valid_graph": true,
+      "stored_coefficients": 5,
+      "phase": "joint",
+      "development": {
+        "cases": 32,
+        "stored_coefficients": 5,
+        "ticks": 608,
+        "terminal_checks": 94,
+        "exact_ticks": 608,
+        "terminal_preserved": 94,
+        "exact_cases": 32,
+        "first_discrepancy": null
+      }
+    },
+    {
+      "stage": "candidate_2",
+      "elapsed_s": 3.47,
+      "exit_code": 1,
+      "usage": {},
+      "thread_id": "01a22c75-c0b8-73a1-82b9-2201bdcff6c0",
+      "start_epoch": 1796042244.0991323,
+      "contract_submission": true,
+      "verification_s": null,
+      "lint_s": null,
+      "artifact_hash": null,
+      "graph_hash": null,
+      "revision": null,
+      "valid_graph": false,
+      "stored_coefficients": null,
+      "phase": "numerical",
+      "error": "agent runtime failure"
+    }
+  ],
+  "selected": "candidate_1",
+  "construction_wall_s": 70.1023
+}

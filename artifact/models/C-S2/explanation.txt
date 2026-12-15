@@ -1,0 +1,56 @@
+I read model.py directly and unpacked transition.pt2 to dump its exported graph. Torch isn't installed here and verification.json and the fixture files weren't uploaded, so I couldn't run the model. Everything below comes from the graph structure and constants, and the names and meanings of the state tensors are my inference.
+
+What it is
+
+This is not a trained neural network. It is a small hand-built circuit, exported as a torch.export program, that computes one step of a recurrent state machine.
+
+The graph has 152 nodes and only basic ops: mul, add, relu, sum, select, index_select.
+There are no matmuls, convolutions, or normalization layers.
+It has 15 tiny constants (1 to 5 floats each) with values like 1, -1, 0, -7, -16, 16, 435.
+Each "neuron" has the form relu(w·x + b) with integer weights, which makes it behave as a boolean or arithmetic gate. For example, relu(a + b - 1) is AND, relu(a - b) is "a and not b", and relu(1 - Σx) is "no inputs active".
+
+The model is a compiled program written in neural-net primitives.
+
+Interface
+
+model.py loads the file with torch.export.load(...).module(). It then replays a fixture for N ticks, feeding some outputs back in as inputs and checking each tick bit-exactly with torch.equal.
+
+Tensor	Shape	Role
+arg0, arg2, arg7	8×8	Static per-tick tables, indexed by row k
+arg1	8×2	Static table, indexed by row k
+arg3, arg4	8×8×8×2	Static tables, indexed on dim 1 by k
+arg5	scalar	Static scalar parameter
+arg6	8×8	Tie-break matrix
+arg11	[1]	Index k, the "current item" being processed
+arg8	8×8	State: adjacency-like matrix, fed back
+arg9	8×2	State: two flags per node, fed back
+arg10	[1]	State: scalar flag, fed back
+
+Outputs are add_25 (8×8), add_26 (8×2) and relu_12 ([1]). Their shapes match arg8, arg9 and arg10, which are the feedback inputs, so the recurrence is state_t+1 = f(state_t, tick inputs).
+
+What one step computes
+
+The graph has four stages.
+
+Eligibility checks per node, as boolean gates. It computes counts of in-edges that match arg0[k], of channels required but missing (arg1[k] and not arg9), of edges not covered by arg4, and a gated arg3 term. The last few terms use big negative weights (-7, -16) to force a gate off. Node i is ready (relu_6) only when all of those counts are zero and arg2[k][i] = 1:
+
+relu_6 = relu(1 − sum_1 − sum_6 − sum_2 − (1 − arg2[k]))
+
+Scoring and ranking. Not-ready nodes get a 435 penalty so they can never win. The step then builds a pairwise matrix relu(score_i − score_j + arg6[i,j]) and sums over j. This gives each node a rank, with arg6 breaking ties. It is an argmin implemented without argmin.
+One-hot winner (relu_9):
+
+relu(ready − rank − (arg10 + saturated))
+
+Here saturated = relu(sum(arg8) − 7) flags the edge matrix as full. This yields exactly one winning node, or none if nothing is ready, the flag is set, or the matrix is full.
+
+State update.
+arg8' = arg8 + AND(arg7[k][i], winner[j]), an outer product that adds edges between the nodes in arg7[k] and the winner.
+arg9' = arg9 − AND(arg1[k], winner), which clears the winner's required flags.
+arg10' = relu(1 − Σwinner − saturated), which is 1 only when no winner was chosen and the matrix isn't full. This looks like an "idle/stuck" latch.
+
+Taken together, this looks like one tick of a scheduler or graph-construction process over 8 nodes with 2 resource channels. Each tick, it picks the single best eligible node for the current item k, wires it into the graph, and consumes its requirement flags. I can't confirm the domain, and it could equally be an arbiter, a dependency resolver, or a puzzle step.
+
+Why it's built this way
+Fixed shapes and all-ReLU logic make the replay deterministic. Integer-valued float32 arithmetic is exact, which is why the verifier can use torch.equal instead of a tolerance.
+index_select with arg11 is how the "current item" is chosen without Python control flow, so the whole step is one static graph.
+model.py is only a verifier. It doesn't define the architecture, which lives entirely in the .pt2 graph.

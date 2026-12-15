@@ -1,0 +1,11 @@
+codex_pilots/A/architecture_response.md: OK
+codex_pilots/B/architecture_response.md: OK
+codex_pilots/C/architecture_response.md: OK
+codex_pilots/A/coefficients_response.json: OK
+codex_pilots/B/coefficients_response.json: OK
+codex_pilots/C/coefficients_response.json: OK
+codex_pilots/C/refinement_patch.json: OK
+pilot_backend.py: OK
+Selected targeted method-group outcomes {'complete': 85, 'memory_admission': 5}
+1420 unique canonical sessions and 1687 complete configuration comparisons.
+The 197-comparison original figure population was independently reproduced.

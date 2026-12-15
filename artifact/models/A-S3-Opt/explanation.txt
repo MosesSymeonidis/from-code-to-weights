@@ -1,0 +1,46 @@
+What transition.pt2 and model.py are
+
+This is not a neural network. The exported graph has no weights, no constants, no matmuls and no activations. It is a small, deterministic state-transition function written entirely in integer and boolean tensor ops, wrapped in torch.export so it can be replayed exactly. I could not run it here because PyTorch isn't installed in my sandbox, so everything below comes from reading the exported graph (49 ATen nodes, exported with torch 2.10).
+
+model.py: the replay harness
+load_model() loads the exported program from transition.pt2 and calls .module() to get a callable.
+verify() runs a recurrent loop over meta['ticks'] steps:
+It builds the inputs for each tick from fixture_inputs.npz.
+After the first tick, it overwrites the inputs at feedback_input_indices with the previous tick's outputs. The model's outputs become its own next state.
+It compares every output against expected_state_tensors.npz using torch.equal, which requires bit-exact equality. That is reasonable because every tensor is an integer or bool, so there is no floating-point drift.
+verification.json, fixture_inputs.npz and expected_state_tensors.npz were not uploaded, so I can't run or confirm the harness.
+The signature
+
+The 9 inputs split into 5 recurrent state tensors (shapes match the 5 outputs one-to-one) and 4 per-tick inputs:
+
+Input	dtype / shape	Role
+arg0	int64 [1,4]	state: a 4-entry table
+arg1	int32 [1,3,2]	state: passed through unchanged
+arg2	int64 [1]	state: a counter
+arg3	bool [1]	state: a flag
+arg4	int32 [1,5,3]	state: a 5×3 occupancy-style table
+arg5	int64 [1]	per-tick: row index to read
+arg6	int64 [3]	per-tick: a value for each of the 3 columns
+arg7	int64 [8]	per-tick, but never used by the graph
+arg8	int64 [1,1]	per-tick: row index to write (4 means "don't write")
+
+The outputs are the new arg0, arg1, arg2, arg3 and arg4, in that order.
+
+What the graph computes
+Read a row. gather pulls row arg5 from the 5×3 table arg4, giving 3 values.
+Find free columns. max(1 - row, 0) is 1 wherever an entry is 0. A cumsum minus the original gives the count of earlier free columns, and clamp_max(.,1) turns that into a "something earlier is free" flag. Subtracting that flag leaves a one-hot mask on the first free column, or all zeros if none is free.
+Gate on the flag. The mask is cast to bool and ANDed with ~arg3. If the flag is set, nothing is allocated.
+Update the counter and flag.
+arg2 becomes arg2 + (1 if an allocation happened else 0).
+arg3 becomes arg3 | ~any(first-free mask). The flag latches on once a row has no free column.
+Record what was allocated. The mask is multiplied by arg6 + 1, summed, and decremented by 1. This yields arg6[chosen column] if an allocation happened, or -1 otherwise. The +1/-1 trick makes -1 the "nothing allocated" sentinel. scatter then writes that value into arg0[arg5].
+Mark the column as taken. scatter_add adds the mask into row arg8 of the 5×3 table, unless arg8 == 4, which acts as a "no target" sentinel. Row arg5 is read but row arg8 is written, so the read row and the claimed row can differ.
+Pass-through. arg1 is returned untouched.
+
+In plain terms, each tick is a "find the first free slot in a row, claim it, log the result, and raise an error flag if there are none left" step. That is a first-fit allocator over a 5×3 grid. I'm inferring that purpose from the shapes and ops. Nothing in the files names it, so treat the labels as my reading rather than documented fact.
+
+Notable details
+Fixed shapes: every dimension is static (batch of 1, 3 columns, 5 rows, and so on), hence the "fixed-shape" comment in model.py.
+Generated code: the graph is full of no-ops such as * 1, + 0, * -1 + 0, and add_8 - gather_1, which algebraically equals the mask. That pattern suggests it was machine-generated from a higher-level spec rather than hand-written.
+Dead input: arg7 (int64 [8]) feeds nothing. It may be reserved for another variant of the transition, since model.py refers to a variant field.
+Exactness: with no floats and no learned parameters, replay is fully deterministic. That is why the harness can demand bit-exact equality.

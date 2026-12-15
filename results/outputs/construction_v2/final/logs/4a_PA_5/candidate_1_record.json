@@ -1,0 +1,24 @@
+{
+  "stage": "candidate_1",
+  "elapsed_s": 38.467,
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 18831,
+    "cached_input_tokens": 13184,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1669,
+    "reasoning_output_tokens": 227
+  },
+  "thread_id": "01a2307d-35f5-77c3-ab3f-8776c31b2a73",
+  "start_epoch": 1796109841.6616654,
+  "contract_submission": true,
+  "verification_s": null,
+  "lint_s": 0.01765,
+  "artifact_hash": "ef2860f06e2a6c5904a2a593070174bb215bf5fd2a03c785386d56e3bdf15816",
+  "graph_hash": "22ef3a3190fb461ad9ceb4cd346d8de906bee690b975c230ae88ed8d378ab667",
+  "revision": "graph_and_or_bank",
+  "valid_graph": false,
+  "stored_coefficients": null,
+  "phase": "joint",
+  "error": "matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 16 is different from 4)"
+}

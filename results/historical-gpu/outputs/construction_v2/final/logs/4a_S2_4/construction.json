@@ -1,0 +1,101 @@
+{
+  "trial": "4a_S2_4",
+  "policy": "4a",
+  "method": "S2",
+  "replicate": 4,
+  "randomized_order": 34,
+  "rounds": [
+    {
+      "stage": "architecture_review",
+      "elapsed_s": 21.998,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 17762,
+        "cached_input_tokens": 15232,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 890,
+        "reasoning_output_tokens": 108
+      },
+      "thread_id": "01a2307e-ad60-76c2-abd2-1874e45f205e",
+      "start_epoch": 1796109937.756191,
+      "contract_submission": false,
+      "verification_s": null,
+      "lint_s": 0.00522,
+      "artifact_hash": "418738bf2446456019bfb8b1e73d1b5ffd9bcf385231ee8f971cb409f7fa650e",
+      "graph_hash": "23a419b11b761e5a8557059b549b07af0a039645afe0644fb9f4c47912cf1d30",
+      "revision": null,
+      "valid_graph": true,
+      "stored_coefficients": null,
+      "phase": "architecture",
+      "architecture_review": "Valid topology and tensor shapes. Graph can be corrected before Candidate 1 freeze."
+    },
+    {
+      "stage": "candidate_1",
+      "elapsed_s": 4.768,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 18346,
+        "cached_input_tokens": 13184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 33,
+        "reasoning_output_tokens": 20
+      },
+      "thread_id": "01a2307f-0382-78a0-af59-ad114b2365a7",
+      "start_epoch": 1796109959.7915378,
+      "contract_submission": true,
+      "verification_s": 0.70111,
+      "lint_s": 0.00415,
+      "artifact_hash": "08a9146e4f2f8b1b8f22f2bb9dc70907e4ebf2d9e6a0990be342b79af9524fcc",
+      "graph_hash": "23a419b11b761e5a8557059b549b07af0a039645afe0644fb9f4c47912cf1d30",
+      "revision": "bank",
+      "valid_graph": true,
+      "stored_coefficients": 1,
+      "phase": "numerical",
+      "development": {
+        "cases": 32,
+        "stored_coefficients": 1,
+        "ticks": 608,
+        "terminal_checks": 58,
+        "exact_ticks": 608,
+        "terminal_preserved": 58,
+        "exact_cases": 32,
+        "first_discrepancy": null
+      }
+    },
+    {
+      "stage": "candidate_2",
+      "elapsed_s": 4.982,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 18393,
+        "cached_input_tokens": 15232,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11,
+        "reasoning_output_tokens": 0
+      },
+      "thread_id": "01a2307f-18ef-7940-b835-39eb72c520b7",
+      "start_epoch": 1796109965.3002076,
+      "contract_submission": true,
+      "verification_s": 1.20708,
+      "lint_s": 0.00779,
+      "artifact_hash": "08a9146e4f2f8b1b8f22f2bb9dc70907e4ebf2d9e6a0990be342b79af9524fcc",
+      "graph_hash": "23a419b11b761e5a8557059b549b07af0a039645afe0644fb9f4c47912cf1d30",
+      "revision": "none",
+      "valid_graph": true,
+      "stored_coefficients": 1,
+      "phase": "numerical",
+      "development": {
+        "cases": 32,
+        "stored_coefficients": 1,
+        "ticks": 608,
+        "terminal_checks": 58,
+        "exact_ticks": 608,
+        "terminal_preserved": 58,
+        "exact_cases": 32,
+        "first_discrepancy": null
+      }
+    }
+  ],
+  "selected": "candidate_1",
+  "construction_wall_s": 33.8143
+}

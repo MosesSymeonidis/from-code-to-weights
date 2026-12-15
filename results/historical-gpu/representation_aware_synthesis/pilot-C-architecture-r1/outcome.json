@@ -1,0 +1,11 @@
+{
+  "algorithm": "C",
+  "host": "moses-ThinkPad-T490",
+  "pid": 2,
+  "status": "execution_failed",
+  "stage": "architecture",
+  "elapsed_s": 19.928,
+  "exit_code": 1,
+  "usage": {},
+  "thread_id": "01a237b9-7074-7e11-8600-79a5170e100b"
+}

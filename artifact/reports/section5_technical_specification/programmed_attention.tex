@@ -1,0 +1,158 @@
+% Fragment for \input. Requires amsmath and amssymb.
+\subsection{Programmed Attention}
+\label{sec:pa-implementation}
+
+The Programmed Attention (PA) block recurs over typed, width-ten token arrays.
+Let \(i,j\in\{1,\ldots,N\}\) denote workload identifiers,
+\(h\in\{1,\ldots,M\}\) denote a host identifier, and \(\rho_i\) denote the
+one-based rank of workload \(i\) in the supplied permutation. The four arrays
+contain workload tokens \(w_i\), ordered edge tokens \(e_{ij}\), host
+tokens \(x_h\), and a single controller \(c\). Their respective shapes
+are \(N\times10\), \(N^2\times10\), \(M\times10\), and \(1\times10\).
+Including all self-pairs, the row of \(e_{ij}\) is \((i-1)N+(j-1)\) in
+zero-based storage. Live and static channels, in source order, are
+\begin{align*}
+ w_i &= (i,i^2,\rho_i,a_i,a_i^2,d_{i1},d_{i2},\rho_i^2,0,0),\\
+ e_{ij} &= (\rho_i,j,g_{ij},0,0,0,0,0,0,0),\\
+ x_h &= (h,h^2,B_{h1},B_{h2},\lambda,D_{h1},\ldots,D_{h5}),\\
+ c &= (p,N,s,0,0,0,0,0,0,0).
+\end{align*}
+Here \(g_{ij}\) is the incompatibility bit, \(a_i\) is the one-based
+assigned host (zero when unassigned), \(d_i\) is demand, \(B_h\) is
+residual capacity, and \(s=0,1,2\) denotes running, done, or dead end.
+In A the demand, rank-square, and resource channels are zero. In A/B the
+activation and diagnostic channels are zero in the original layout.
+In C an additional \(M\times N^2\times4\) bank carries
+\((C_{hij1},C_{hij2},K_{hij1},K_{hij2})\) at each edge, where direction~1
+has key \((i,j,h)\), direction~2 has key \((j,i,h)\), and \(K\) records
+whether the corresponding key exists. An unknown direction is encoded
+with both cost and knownness zero. A separate \(M\times N\times3\)
+bank has row \((\rho_i,\rho_i^2,E_{ih})\) for each host and workload.
+
+For a row \(x\), every stored affine map is \(xW_{0:d,:}+W_{d,:}\),
+where \(d\) is its input width and row indices are zero-based with a half-open slice. Hard
+attention applies the following operation to each query row, using the
+first maximal source index:
+\[
+ \mathcal H(y,X)=V(X_{j^*}),\qquad
+ j^*=\operatorname*{arg\,max}_{j\ \mathrm{(first)}}Q(y)\,K(X_j)^\top.
+\]
+The following projections define the executed head families. Parenthesized
+source tuples are the exact routed inputs when a head does not receive an
+entire width-ten token. Head output width is the length of the value tuple.
+\begin{center}
+\small
+\begin{tabular}{lllll}
+Family & Query $Q$ & Source row & Key $K$ & Value $V$\\ \hline
+Clock & $1$ & $c$ & $1$ & $p$\\
+Peer & $(2j,-1)$ & $w_k$ & $(k,k^2)$ & $(a_k,a_k^2)$\\
+Blocker & $(2h,-1,1)$ & $(a_j,a_j^2,f_{ij})$
+ & $(a_j,a_j^2,f_{ij}/2)$ & $(a_j,f_{ij})$\\
+Demand & $(p,1)$ & $w_k$ & $(2\rho_k,-\rho_k^2)$ & $d_k$\\
+Eligibility & $(p,1)$ & $(\rho_k,\rho_k^2,E_{kh})$
+ & $(2\rho_k,-\rho_k^2)$ & $E_{kh}$\\
+Sum & $1$ & $L_{hij}$ & $1$ & $L_{hij}$\\
+Choice A/B & $1$ & $(h,h^2,b_h)$ & $-h-(H+1)b_h$ & $(h,h^2,b_h)$\\
+Choice C & $1$ & $(h,h^2,b_h,S_h)$ & $\kappa_h$ & $(h,h^2,b_h)$\\
+Commit & $1$ & $(p,v,h_*,h_*^2)$ & $1$ & $(p,v,h_*,h_*^2)$
+\end{tabular}
+\end{center}
+Clock queries are edge rows, peer queries are edge rows, and blocker and
+sum queries are host rows. Demand, eligibility and choice query the
+controller. The eligibility head is evaluated independently for each host
+bank. Commit queries workload rows. Sum evaluates the unnormalized
+matrix product \((QK^\top)V\) within each host bank. Every other family
+uses the hard selection above. Routing, concatenation, broadcasts,
+gather, and residual addition are fixed by the graph.
+
+Let \(\sigma(x)=\max(x,0)\), \(J(x)=\sigma(x)-\sigma(x-1)\), and
+\(G_L(x,b)=\sigma(x+Lb-L)\). Every absolute difference below
+represents two ReLU channels, \(\sigma(x-y)+\sigma(y-x)\). The standard
+coefficient bound is \(H=32\). The clock broadcasts \(p\) and the peer
+head retrieves \((a_j,a_j^2)\) using the logit \(2jk-k^2\).
+Edge and blocker calculations are
+\begin{align*}
+ f_{ij}&=\sigma(g_{ij}-|\rho_i-p|),\\
+ (u_h,f_h)&=\mathcal H_{\mathrm{blocker}}
+     (x_h,\{(a_j,a_j^2,f_{ij})\}_{ij}),&
+ b_h^A&=\sigma(f_h-|h-u_h|).
+\end{align*}
+The blocker dot product is \(2ha_j-a_j^2+f_{ij}/2\). Its selected
+value yields a block bit precisely when a conflicting peer is assigned
+to that host in a running state. A uses \(b_h=b_h^A\). B and C retrieve
+the current demand \(\widehat d\) with the demand head, then compute
+\[
+ b_h^B=J\left(b_h^A+\sum_{r=1}^2 J(\widehat d_r-B_{hr})\right).
+\]
+B uses \(b_h=b_h^B\). C additionally computes membership, the five
+projected sum values, the incremental score, and rejection.
+\begin{align*}
+ m_{hij}&=\sigma(1-|\rho_i-p|-|a_j-h|),\\
+ C^\circ_{hijt}&=\sigma(C_{hijt}+7m_{hij}+7K_{hijt}-14),\\
+ U^\circ_{hijt}&=\sigma(m_{hij}-K_{hijt}),\qquad t\in\{1,2\},\\
+ L_{hij}&=(C^\circ_{hij1},C^\circ_{hij2},U^\circ_{hij1},U^\circ_{hij2},m_{hij}),\\
+ (F_h,V_h,U_{h1},U_{h2},L_h)&=\sum_{i,j}L_{hij},\\
+ S_h&=F_h+V_h+G_{16}(\lambda,\sigma(1-L_h)),\\
+ b_h^C&=J(b_h^B+U_{h1}+U_{h2}+1-\widehat E_h),
+\end{align*}
+where \(\widehat E_h\) is the eligibility-head value selected by
+rank. C sets \(b_h=b_h^C\) and
+\[
+ \kappa_h=-h-(H+1)S_h-(H+1)\{2\cdot7(H-1)+16+1\}b_h .
+\]
+The coefficient of \(-b_h\) at \(H=32\) is \(14883\).
+On a legal running prefix, a vacant host has score at most 16 and an
+occupied host has score at most 434. This makes the code's conservative
+score limit 450 sufficient, including the host-ID tie-break. If every
+host is rejected, the chosen tuple still carries \(b_*=1\). The
+controller then suppresses the commit. For C the diagnostic channels
+are overwritten with \((F_h,V_h,U_{h1}+U_{h2},S_h,b_h)\).
+
+The choice returns \((h_*,h_*^2,b_*)\). The controller emits advance
+\(v\), completion \(q\), and dead-end trigger \(z\):
+\begin{align*}
+ v&=\sigma(1-s-b_*),&
+ q&=\sigma(p-N-Hs-Hb_*+1),&
+ z&=\sigma(b_*-s),\\
+ p'&=p+v,&
+ s'&=s+2z+q.
+\end{align*}
+The commit head sends the pre-update pointer and the other commit fields
+to all workload rows. With \(u_i=\sigma(v-|\rho_i-p|)\), the assignment
+channels update for \(\ell\in\{1,2\}\) by
+\[
+  (a_i^\ell)'=a_i^\ell+G_{H^2}(h_*^\ell,u_i)-G_{H^2}(a_i^\ell,u_i).
+\]
+B and C use \(u_h^{\rm host}=\sigma(v-|h-h_*|)\) and debit
+\(B_{hr}'=B_{hr}-G_{16}(\widehat d_r,u_h^{\rm host})\).
+The affine equations describe the implemented maps on each tick.
+The interpretations as bits and products use canonical integer state
+and the bound in \(G_L\). On terminal states the assignment, pointer,
+status and balances absorb. C's diagnostic channels can change on an
+extra tick.
+
+A uses five executed head families and nine ReLU calls. B adds demand
+reading, two ReLU calls for the resource rejection and three for debit.
+C adds eligibility reading, sum, and weighted choice, while bypassing
+the inherited simple choice. It executes eight head families and twenty
+ReLU calls. The calls include independent branches. With the stored
+bias row and all zero slots included, A contains 215 Q/K/V coefficients
+and 99 other affine coefficients. B adds 66 Q/K/V and 53 other
+coefficients. C adds 112 Q/K/V (including the sum projections) and 77
+other coefficients. Hence the numbers of stored matrices and numerical
+slots are respectively \((26,314)\), \((35,433)\), and \((52,622)\).
+C includes the dormant 27-slot simple choice. Weights are reused over
+positions, host banks, and ticks.
+
+The encoder creates identifiers, ranks and squares, converts observations
+to cost and knownness channels, initializes capacities, and starts the
+controller at \((p,s)=(1,0)\) for an empty placement. A also permits a
+valid preassigned prefix. The external driver invokes the block and stops
+on decoded terminal status or the prescribed tick cap. The graph
+maintains execution progress and selects and writes the host internally.
+The decoder returns \(a_i-1\), \(p-1\), and the status label, with
+balances for B/C. Supported original extents are \(1\le N,M\le32\).
+Resources in B/C are two integer components in \([0,16]\); C uses
+integer direction costs in \([0,7]\), binary observation and eligibility
+bits, and an integer activation charge in \([0,16]\).
+Float32 and float64 are the supported evaluation dtypes.

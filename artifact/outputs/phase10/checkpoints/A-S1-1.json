@@ -1,0 +1,270 @@
+{
+  "candidate": "A-S1-1",
+  "parent": "A-S1-0",
+  "policy": "4a",
+  "strategy": "S1",
+  "mode": "structured",
+  "iteration": 1,
+  "architecture": "pair",
+  "reason": "Probe first-host selection and persistent writes on empty resident sets. Legal activations should start at one on an empty host.",
+  "rules": {},
+  "patch": {
+    "legal": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rank": [
+      1,
+      1,
+      -1,
+      1
+    ],
+    "pick": [
+      1,
+      -1,
+      -1
+    ],
+    "write": [
+      1,
+      1,
+      -1
+    ],
+    "retain": [
+      1,
+      1,
+      -1
+    ],
+    "halt": [
+      0,
+      1,
+      -1
+    ]
+  },
+  "weights": {
+    "conflict": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "deficit": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "missing": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gate_cost": [
+      0.0,
+      0.0
+    ],
+    "idle": [
+      0.0,
+      0.0
+    ],
+    "gate_idle": [
+      0.0,
+      0.0
+    ],
+    "legal": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rank": [
+      1.0,
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "pick": [
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    "write": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "subtract": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "retain": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "halt": [
+      0.0,
+      1.0,
+      -1.0
+    ]
+  },
+  "changes": [
+    {
+      "layer": "legal",
+      "index": 0,
+      "before": 0.0,
+      "after": 1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "rank",
+      "index": 0,
+      "before": 0.0,
+      "after": 1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "rank",
+      "index": 1,
+      "before": 0.0,
+      "after": 1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "rank",
+      "index": 2,
+      "before": 0.0,
+      "after": -1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "rank",
+      "index": 3,
+      "before": 0.0,
+      "after": 1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "pick",
+      "index": 0,
+      "before": 0.0,
+      "after": 1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "pick",
+      "index": 1,
+      "before": 0.0,
+      "after": -1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "pick",
+      "index": 2,
+      "before": 0.0,
+      "after": -1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "write",
+      "index": 0,
+      "before": 0.0,
+      "after": 1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "write",
+      "index": 1,
+      "before": 0.0,
+      "after": 1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "write",
+      "index": 2,
+      "before": 0.0,
+      "after": -1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "retain",
+      "index": 0,
+      "before": 0.0,
+      "after": 1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "retain",
+      "index": 1,
+      "before": 0.0,
+      "after": 1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "retain",
+      "index": 2,
+      "before": 0.0,
+      "after": -1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "halt",
+      "index": 1,
+      "before": 0.0,
+      "after": 1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "halt",
+      "index": 2,
+      "before": 0.0,
+      "after": -1.0,
+      "mechanism": "direct"
+    }
+  ],
+  "coefficient_count": 39,
+  "dev": {
+    "scenarios": 35,
+    "decisions": 104,
+    "correct_decisions": 59,
+    "ticks": 105,
+    "correct_transitions": 54,
+    "exact_finals": 10,
+    "exact_assignments": 10,
+    "assignment_accuracy": 0.2857142857142857,
+    "violations": 51,
+    "decision_accuracy": 0.5673076923076923,
+    "transition_accuracy": 0.5142857142857142,
+    "final_accuracy": 0.2857142857142857,
+    "violation_rate": 0.4857142857142857,
+    "absorbing_rate": 0.0,
+    "evaluation_ns": 53142934,
+    "categories": {
+      "comparison": 47,
+      "selection": 45,
+      "state-divergence": 45,
+      "terminal-drift": 1,
+      "propagated-error": 3
+    }
+  },
+  "val": {
+    "scenarios": 42,
+    "decisions": 120,
+    "correct_decisions": 77,
+    "ticks": 122,
+    "correct_transitions": 74,
+    "exact_finals": 15,
+    "exact_assignments": 15,
+    "assignment_accuracy": 0.35714285714285715,
+    "violations": 48,
+    "decision_accuracy": 0.6416666666666667,
+    "transition_accuracy": 0.6065573770491803,
+    "final_accuracy": 0.35714285714285715,
+    "violation_rate": 0.39344262295081966,
+    "absorbing_rate": 0.0,
+    "evaluation_ns": 34420666,
+    "categories": {}
+  }
+}

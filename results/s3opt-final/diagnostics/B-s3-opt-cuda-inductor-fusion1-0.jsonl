@@ -1,0 +1,9 @@
+{"event": "session", "algorithm": "B", "mode": "s3-opt", "device": "cuda", "backend": "inductor-fusion1", "cohort": 0, "fixed": false, "suite": "azure", "n": 256, "m": 256, "batch": 32, "torch": "2.5.1+cu124", "gpu": "Tesla T4", "input_sha256": "3f00e00bf131bd7c63d1e54833a8bf95cef6cd6ef62484dd4942ea75432487c2", "trajectories_sha256": "7128e5a7f3a058aeed687200c73bb05c7cc7bae0ee0c693759238ec6cd72d805"}
+{"event": "tensors", "tensors": [{"dtype": "torch.int32", "shape": [32, 256, 2], "min": 0, "max": 16}, {"dtype": "torch.int64", "shape": [256, 32], "min": 0, "max": 255}, {"dtype": "torch.bool", "shape": [256, 32, 256], "min": false, "max": true}, {"dtype": "torch.int32", "shape": [256, 32, 2], "min": 1, "max": 16}]}
+{"event": "compiled_first_tick"}
+{"event": "exact", "state_checks": 8224}
+{"event": "timing", "round": 0, "pack_ns": 135061257, "transfer_ns": 659717, "compute_ns": 75822722, "readout_ns": 1749537, "end_to_end_ns": 213293233, "resident_ns": 75165423}
+{"event": "timing", "round": 1, "pack_ns": 138413618, "transfer_ns": 768332, "compute_ns": 75624908, "readout_ns": 2067186, "end_to_end_ns": 216874044, "resident_ns": 73848951}
+{"event": "timing", "round": 2, "pack_ns": 136328741, "transfer_ns": 765608, "compute_ns": 75160926, "readout_ns": 1845156, "end_to_end_ns": 214100431, "resident_ns": 74636986}
+{"event": "timing", "round": 3, "pack_ns": 139172052, "transfer_ns": 765660, "compute_ns": 79928645, "readout_ns": 1899747, "end_to_end_ns": 221766104, "resident_ns": 82925866}
+{"event": "timing", "round": 4, "pack_ns": 155467305, "transfer_ns": 763682, "compute_ns": 84993403, "readout_ns": 2285587, "end_to_end_ns": 243509977, "resident_ns": 82277300}

@@ -1,0 +1,2 @@
+Counter({('torch', 'pass'): 8, ('c', 'pass'): 8, ('python', 'pass'): 8, ('C3-1', 'pass'): 4, ('C2-1', 'pass'): 4, ('B2-1', 'pass'): 4, ('B3-1', 'pass'): 4})
+analysis/t4-azure-pilot/azure-packing-2020-r1-cuda-df429216e9: 100 gates, 500 timings, 20 performance groups

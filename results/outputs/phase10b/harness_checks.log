@@ -1,0 +1,9 @@
+test_compiled_matches_all_policies_from_empty_and_injected_prefix (test_phase10b.HarnessTests) ... ok
+test_pruned_neural_path_keeps_raw_state_contract (test_phase10b.HarnessTests) ... ok
+test_rank_repair_has_distinct_workload_boundary (test_phase10b.HarnessTests) ... ok
+test_terminal_decode_failure_cannot_be_counted_as_absorbing (test_phase10b.HarnessTests) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.402s
+
+OK

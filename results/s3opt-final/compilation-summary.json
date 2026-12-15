@@ -1,0 +1,218 @@
+{
+  "T4 / A / s3-opt-inductor": {
+    "end_to_end_ns": {
+      "n": 63,
+      "faster": 63,
+      "percent": 100.0,
+      "median": 2.1593650322980444,
+      "minimum": 1.0375640357268483,
+      "maximum": 3.067112457161313
+    },
+    "resident_ns": {
+      "n": 63,
+      "faster": 63,
+      "percent": 100.0,
+      "median": 3.1182875703942248,
+      "minimum": 2.467718888696008,
+      "maximum": 3.6531438156190705
+    }
+  },
+  "T4 / A / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 63,
+      "faster": 63,
+      "percent": 100.0,
+      "median": 4.275451548865398,
+      "minimum": 1.3586537620742702,
+      "maximum": 5.411722779374749
+    },
+    "resident_ns": {
+      "n": 63,
+      "faster": 63,
+      "percent": 100.0,
+      "median": 5.475935043091089,
+      "minimum": 4.761782391025148,
+      "maximum": 6.326597153948991
+    }
+  },
+  "T4 / B / s3-opt-inductor": {
+    "end_to_end_ns": {
+      "n": 52,
+      "faster": 52,
+      "percent": 100.0,
+      "median": 4.650777874191959,
+      "minimum": 1.4532658573682111,
+      "maximum": 5.9892797382250595
+    },
+    "resident_ns": {
+      "n": 52,
+      "faster": 52,
+      "percent": 100.0,
+      "median": 5.8651499011526935,
+      "minimum": 4.448403641481876,
+      "maximum": 7.412196171018003
+    }
+  },
+  "T4 / B / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 52,
+      "faster": 52,
+      "percent": 100.0,
+      "median": 4.480084514796303,
+      "minimum": 1.5298846505907282,
+      "maximum": 5.316661387401648
+    },
+    "resident_ns": {
+      "n": 52,
+      "faster": 52,
+      "percent": 100.0,
+      "median": 5.5241605685939374,
+      "minimum": 4.801658040216921,
+      "maximum": 6.486829893115236
+    }
+  },
+  "T4 / C / s3-opt-inductor": {
+    "end_to_end_ns": {
+      "n": 62,
+      "faster": 62,
+      "percent": 100.0,
+      "median": 2.6335927772620726,
+      "minimum": 1.0117986008776727,
+      "maximum": 5.665254825840423
+    },
+    "resident_ns": {
+      "n": 62,
+      "faster": 62,
+      "percent": 100.0,
+      "median": 5.280192257885213,
+      "minimum": 4.042619862483935,
+      "maximum": 8.218228156663544
+    }
+  },
+  "T4 / C / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 61,
+      "faster": 61,
+      "percent": 100.0,
+      "median": 2.7088535402746996,
+      "minimum": 1.0092659317492836,
+      "maximum": 5.636133734868023
+    },
+    "resident_ns": {
+      "n": 61,
+      "faster": 61,
+      "percent": 100.0,
+      "median": 6.831346010079972,
+      "minimum": 5.104650834310142,
+      "maximum": 8.593141819502451
+    }
+  },
+  "CPU / A / s3-opt-inductor": {
+    "end_to_end_ns": {
+      "n": 67,
+      "faster": 67,
+      "percent": 100.0,
+      "median": 1.3710255991241833,
+      "minimum": 1.0234728379757445,
+      "maximum": 1.626725841249851
+    },
+    "resident_ns": {
+      "n": 67,
+      "faster": 67,
+      "percent": 100.0,
+      "median": 1.6513424462244481,
+      "minimum": 1.0881336645844395,
+      "maximum": 3.069663341869678
+    }
+  },
+  "CPU / A / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 67,
+      "faster": 67,
+      "percent": 100.0,
+      "median": 5.436780044968134,
+      "minimum": 2.8944440392064115,
+      "maximum": 8.810152505366114
+    },
+    "resident_ns": {
+      "n": 67,
+      "faster": 67,
+      "percent": 100.0,
+      "median": 7.272665735457689,
+      "minimum": 6.422973508486692,
+      "maximum": 10.926281615851044
+    }
+  },
+  "CPU / B / s3-opt-inductor": {
+    "end_to_end_ns": {
+      "n": 58,
+      "faster": 47,
+      "percent": 81.03448275862068,
+      "median": 2.6755745637652626,
+      "minimum": 0.5580597300172052,
+      "maximum": 3.5779108390890872
+    },
+    "resident_ns": {
+      "n": 58,
+      "faster": 48,
+      "percent": 82.75862068965517,
+      "median": 3.3317720747427915,
+      "minimum": 0.5301064229131849,
+      "maximum": 3.9058605386345673
+    }
+  },
+  "CPU / B / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 58,
+      "faster": 58,
+      "percent": 100.0,
+      "median": 5.630846684873874,
+      "minimum": 2.8465051651011377,
+      "maximum": 8.482550305836421
+    },
+    "resident_ns": {
+      "n": 58,
+      "faster": 58,
+      "percent": 100.0,
+      "median": 7.320992091906432,
+      "minimum": 6.33960954296264,
+      "maximum": 10.989469502560894
+    }
+  },
+  "CPU / C / s3-opt-inductor": {
+    "end_to_end_ns": {
+      "n": 60,
+      "faster": 60,
+      "percent": 100.0,
+      "median": 1.8957366548961851,
+      "minimum": 1.009954998854011,
+      "maximum": 5.090131184517795
+    },
+    "resident_ns": {
+      "n": 60,
+      "faster": 60,
+      "percent": 100.0,
+      "median": 3.88952239051579,
+      "minimum": 1.267499301073675,
+      "maximum": 5.925045537390273
+    }
+  },
+  "CPU / C / frozen-inductor": {
+    "end_to_end_ns": {
+      "n": 57,
+      "faster": 57,
+      "percent": 100.0,
+      "median": 2.5681219079230417,
+      "minimum": 1.0503756993170734,
+      "maximum": 6.314020176857111
+    },
+    "resident_ns": {
+      "n": 57,
+      "faster": 57,
+      "percent": 100.0,
+      "median": 7.1083260290912245,
+      "minimum": 3.951984432453235,
+      "maximum": 10.359865107875855
+    }
+  }
+}

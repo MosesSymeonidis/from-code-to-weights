@@ -1,0 +1,282 @@
+{
+  "_tensor_constant0": {
+    "shape": [
+      11,
+      1
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "clock/query",
+      "clock/key",
+      "choice/query",
+      "commit/query"
+    ]
+  },
+  "_tensor_constant1": {
+    "shape": [
+      11,
+      1
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "clock/query",
+      "clock/key",
+      "choice/query",
+      "commit/query"
+    ]
+  },
+  "_tensor_constant2": {
+    "shape": [
+      11,
+      1
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "clock/value"
+    ]
+  },
+  "_tensor_constant3": {
+    "shape": [
+      11,
+      2
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "peer/query"
+    ]
+  },
+  "_tensor_constant4": {
+    "shape": [
+      11,
+      2
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "peer/key"
+    ]
+  },
+  "_tensor_constant5": {
+    "shape": [
+      11,
+      2
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "peer/value"
+    ]
+  },
+  "_tensor_constant6": {
+    "shape": [
+      6,
+      2
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "edge_distance"
+    ]
+  },
+  "_tensor_constant7": {
+    "shape": [
+      4,
+      1
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "edge_hit",
+      "host_hit",
+      "write"
+    ]
+  },
+  "_tensor_constant8": {
+    "shape": [
+      11,
+      3
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "blocker/query"
+    ]
+  },
+  "_tensor_constant9": {
+    "shape": [
+      4,
+      3
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "blocker/key"
+    ]
+  },
+  "_tensor_constant10": {
+    "shape": [
+      4,
+      2
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "blocker/value"
+    ]
+  },
+  "_tensor_constant11": {
+    "shape": [
+      3,
+      2
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "host_distance",
+      "work_distance"
+    ]
+  },
+  "_tensor_constant12": {
+    "shape": [
+      4,
+      1
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "edge_hit",
+      "host_hit",
+      "write"
+    ]
+  },
+  "_tensor_constant13": {
+    "shape": [
+      11,
+      1
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "clock/query",
+      "clock/key",
+      "choice/query",
+      "commit/query"
+    ]
+  },
+  "_tensor_constant14": {
+    "shape": [
+      4,
+      1
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "choice/key"
+    ]
+  },
+  "_tensor_constant15": {
+    "shape": [
+      4,
+      3
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "choice/value"
+    ]
+  },
+  "_tensor_constant16": {
+    "shape": [
+      7,
+      2
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "control_hidden"
+    ]
+  },
+  "_tensor_constant17": {
+    "shape": [
+      3,
+      1
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "dead"
+    ]
+  },
+  "_tensor_constant18": {
+    "shape": [
+      11,
+      1
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "clock/query",
+      "clock/key",
+      "choice/query",
+      "commit/query"
+    ]
+  },
+  "_tensor_constant19": {
+    "shape": [
+      5,
+      1
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "commit/key"
+    ]
+  },
+  "_tensor_constant20": {
+    "shape": [
+      5,
+      4
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "commit/value"
+    ]
+  },
+  "_tensor_constant21": {
+    "shape": [
+      3,
+      2
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "host_distance",
+      "work_distance"
+    ]
+  },
+  "_tensor_constant22": {
+    "shape": [
+      4,
+      1
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "edge_hit",
+      "host_hit",
+      "write"
+    ]
+  },
+  "_tensor_constant23": {
+    "shape": [
+      6,
+      4
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "gate"
+    ]
+  },
+  "_tensor_constant24": {
+    "shape": [
+      5,
+      2
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "delta"
+    ]
+  },
+  "_tensor_constant25": {
+    "shape": [
+      4,
+      3
+    ],
+    "dtype": "float32",
+    "matching_bank_entries": [
+      "control_delta"
+    ]
+  }
+}

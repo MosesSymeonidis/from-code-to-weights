@@ -1,0 +1,207 @@
+{
+  "trial": "4b_PA_2",
+  "policy": "4b",
+  "method": "PA",
+  "replicate": 2,
+  "randomized_order": 68,
+  "rounds": [
+    {
+      "stage": "architecture_review",
+      "elapsed_s": 48.436,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 17640,
+        "cached_input_tokens": 15232,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2176,
+        "reasoning_output_tokens": 688
+      },
+      "thread_id": "01a23083-26fd-7293-9619-94f01a35e110",
+      "start_epoch": 1796110230.994612,
+      "contract_submission": false,
+      "verification_s": null,
+      "lint_s": 0.00024,
+      "artifact_hash": "83624fa2f2d200e01db46d89b4cd5346dafcc2c13ee9845987e3618df477b4ac",
+      "graph_hash": "4801e2a11cf66384b1ec3e1c7b06c19baf1050d66393f7fc53274a4734852746",
+      "revision": null,
+      "valid_graph": false,
+      "stored_coefficients": null,
+      "phase": "joint",
+      "error": "operation outside methodology"
+    },
+    {
+      "stage": "candidate_1",
+      "elapsed_s": 46.242,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 18706,
+        "cached_input_tokens": 15232,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2135,
+        "reasoning_output_tokens": 47
+      },
+      "thread_id": "01a23083-e54b-7731-941a-8551d6a70150",
+      "start_epoch": 1796110279.5805428,
+      "contract_submission": true,
+      "verification_s": null,
+      "lint_s": 0.00393,
+      "artifact_hash": "c8791ad94186eaf435cab81951be563805963b827816082bf90ed7d22513a8b3",
+      "graph_hash": "2e2b9a57d072eb3c923f1a6c06db978e1d125c882ed674bdc5beeb9e21932f24",
+      "revision": "graph_and_or_bank",
+      "valid_graph": false,
+      "stored_coefficients": null,
+      "phase": "joint",
+      "error": "matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 1 is different from 8)"
+    },
+    {
+      "stage": "candidate_2",
+      "elapsed_s": 48.009,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 19217,
+        "cached_input_tokens": 15232,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2205,
+        "reasoning_output_tokens": 131
+      },
+      "thread_id": "01a23084-99a4-7eb1-b081-da85afb03fc2",
+      "start_epoch": 1796110325.8611825,
+      "contract_submission": true,
+      "verification_s": 2.21194,
+      "lint_s": 0.01891,
+      "artifact_hash": "8f0f355cba606004a84bd99656b61ac9e5352686fc342600bde3db75ad65c1b6",
+      "graph_hash": "bb2213f1fdd71d46e663902b5bad6ae40577bbb79d6220c8ab234231450724a2",
+      "revision": "graph_and_or_bank",
+      "valid_graph": true,
+      "stored_coefficients": 8,
+      "phase": "joint",
+      "development": {
+        "cases": 32,
+        "stored_coefficients": 8,
+        "ticks": 608,
+        "terminal_checks": 91,
+        "exact_ticks": 88,
+        "terminal_preserved": 91,
+        "exact_cases": 0,
+        "first_discrepancy": {
+          "case": "fcade33b378492cb14820f0516a07282d8d8eaefc17367cb4c4d06b351d315e7",
+          "tick": 3,
+          "wrong": [
+            "A",
+            "R"
+          ],
+          "expected": {
+            "placement": [
+              0,
+              1,
+              1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            "remaining": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                7.0,
+                3.0
+              ],
+              [
+                13.0,
+                12.0
+              ],
+              [
+                13.0,
+                8.0
+              ],
+              [
+                10.0,
+                10.0
+              ],
+              [
+                3.0,
+                14.0
+              ],
+              [
+                8.0,
+                9.0
+              ],
+              [
+                4.0,
+                7.0
+              ]
+            ],
+            "cursor": [
+              3
+            ],
+            "flags": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          "observed": {
+            "placement": [
+              0,
+              1,
+              2,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            "remaining": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                11.0,
+                4.0
+              ],
+              [
+                9.0,
+                11.0
+              ],
+              [
+                13.0,
+                8.0
+              ],
+              [
+                10.0,
+                10.0
+              ],
+              [
+                3.0,
+                14.0
+              ],
+              [
+                8.0,
+                9.0
+              ],
+              [
+                4.0,
+                7.0
+              ]
+            ],
+            "cursor": [
+              3
+            ],
+            "flags": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "selected": "candidate_2",
+  "construction_wall_s": 145.1853
+}

@@ -1,0 +1,28 @@
+{"type": "mismatch", "pid": 1605542, "torch": "2.5.1+cu124", "label": "A-256-density0-seed19866600", "device": "cuda", "tick": 0, "eager_exact": true}
+{"tensor": "legal", "mismatches": 0, "differences": []}
+{"tensor": "prefix", "mismatches": 0, "differences": []}
+{"tensor": "choice", "mismatches": 0, "differences": []}
+{"tensor": "assignment", "mismatches": 0, "differences": []}
+{"tensor": "balance", "mismatches": 0, "differences": []}
+{"tensor": "pointer", "mismatches": 1, "differences": [[[0], 1, 255]]}
+{"tensor": "dead", "mismatches": 0, "differences": []}
+{"tensor": "*aux", "mismatches": 0, "differences": []}
+{"label": "A-256-density0-seed19866600", "lowering": "max_fusion_size=1", "first_wrong_tick": null}
+{"label": "A-256-density0-seed19866600", "lowering": "hit.any(-1).long()", "first_wrong_tick": 0}
+{"label": "A-256-density0-seed19866600", "lowering": "hit.sum(-1, dtype=torch.int64).clamp_max(1)", "first_wrong_tick": null}
+{"lowering": "legal.cumsum(-1, dtype=torch.int32)", "first_wrong_tick": 0}
+{"lowering": "legal.cummax(-1).values", "first_wrong_tick": 0}
+{"type": "mismatch", "pid": 1605542, "torch": "2.5.1+cu124", "label": "azure-C-256-panel", "device": "cuda", "tick": 0, "eager_exact": true}
+{"tensor": "legal", "mismatches": 0, "differences": []}
+{"tensor": "score", "mismatches": 0, "differences": []}
+{"tensor": "rivals", "mismatches": 0, "differences": []}
+{"tensor": "count", "mismatches": 0, "differences": []}
+{"tensor": "choice", "mismatches": 0, "differences": []}
+{"tensor": "assignment", "mismatches": 0, "differences": []}
+{"tensor": "balance", "mismatches": 0, "differences": []}
+{"tensor": "pointer", "mismatches": 1, "differences": [[[0], 1, 255]]}
+{"tensor": "dead", "mismatches": 0, "differences": []}
+{"tensor": "*aux", "mismatches": 0, "differences": []}
+{"label": "azure-C-256-panel", "lowering": "max_fusion_size=1", "first_wrong_tick": null}
+{"label": "azure-C-256-panel", "lowering": "hit.any(-1).long()", "first_wrong_tick": 0}
+{"label": "azure-C-256-panel", "lowering": "hit.sum(-1, dtype=torch.int64).clamp_max(1)", "first_wrong_tick": null}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a23083-0e56-76c2-b37b-563387024fa0"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"bank\": {\n    \"one\": 1,\n    \"demandBound\": 16,\n    \"costBound\": 14,\n    \"penaltyBound\": 16,\n    \"priorityStride\": 32,\n    \"capacityMode\": 1,\n    \"costMode\": 0\n  }\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":19444,"cached_input_tokens":15232,"cache_write_input_tokens":0,"output_tokens":107,"reasoning_output_tokens":35}}

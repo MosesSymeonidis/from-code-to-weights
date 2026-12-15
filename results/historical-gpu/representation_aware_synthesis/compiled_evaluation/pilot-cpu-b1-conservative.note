@@ -1,0 +1,1 @@
+The command included --conservative-cpu, but the original benchmark dispatcher did not forward it. This raw run used default fusion, and its archived case passed. The separate qualification and compiler-phase probes forwarded the flag correctly. The corrected benchmark is pilot-cpu-b1-fusion-limited.

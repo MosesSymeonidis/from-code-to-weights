@@ -1,0 +1,24 @@
+{
+  "phase5_sha256": "9ee926a8d85ca2816b80b31740dcc3c7f568ed8d41aab559007ce6c543b8ecb4",
+  "cases": 1000,
+  "precisions": [
+    "float32",
+    "float64"
+  ],
+  "experimental_precision": "float16 on held-out A/E index 0\u20132",
+  "smoke_seed": 570000,
+  "timing": "first six each A/D \u00d7 size \u00d7 policy, 5 rotated warmed repeats",
+  "mlp_hashes": {
+    "4a/float32": "83ea28de6df458faba39bd66db6eba8ab7b9b9b3e9010a50fa706a89307030d2",
+    "4a/float64": "83ea28de6df458faba39bd66db6eba8ab7b9b9b3e9010a50fa706a89307030d2",
+    "4b/float32": "83ea28de6df458faba39bd66db6eba8ab7b9b9b3e9010a50fa706a89307030d2",
+    "4b/float64": "83ea28de6df458faba39bd66db6eba8ab7b9b9b3e9010a50fa706a89307030d2",
+    "4c/float32": "83ea28de6df458faba39bd66db6eba8ab7b9b9b3e9010a50fa706a89307030d2",
+    "4c/float64": "83ea28de6df458faba39bd66db6eba8ab7b9b9b3e9010a50fa706a89307030d2"
+  },
+  "attention_hashes": {
+    "4a": "0a4e01bb6996df449ff4d489d49e4d8096819da6e843767f377d4e29b8ec9c8f",
+    "4b": "7aab45fc9f3e791f671690671b222cc2ed3971df92037ac235487bf03bae7971",
+    "4c": "67f379bfb59507958ef920733a032900bc884b9d2c067907a72ca71ea2f06180"
+  }
+}

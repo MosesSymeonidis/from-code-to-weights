@@ -1,0 +1,21 @@
+{
+  "C-PA": {
+    "algorithm": "C",
+    "method": "PA",
+    "checkpoint": "attention",
+    "original_source": "InterferencePlacement",
+    "historical_digest": "67f379bfb59507958ef920733a032900bc884b9d2c067907a72ca71ea2f06180",
+    "digest_kind": "runtime circuit digest",
+    "architecture": "4c",
+    "implementation": "src/bp_wsp/wsp/interference.py",
+    "implementation_sha256": "600dbcbebf68f5e475a00115a2528ce4bf537a581d3281ab58f28e25fc27b26d",
+    "record_file": "outputs/phase13/models.json",
+    "record_sha256": "8a4daa0d3d6304b981de15410094b00f03e33dbbb0829795c49e56f861276e9f",
+    "record_index": 4,
+    "coefficient_pointer": "/4/weights",
+    "example": "circuits/example-C.json",
+    "domain_document": "CIRCUITS.md",
+    "architecture_export": "circuits/architecture/src_bp_wsp_wsp_interference.json",
+    "static_call_graph": "circuits/architecture/src_bp_wsp_wsp_interference.dot"
+  }
+}

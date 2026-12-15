@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/home/users/msymeo03/benchpilot-pilot-eval.L3zErW/representation_aware_synthesis/benchmark_final.py", line 20, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'

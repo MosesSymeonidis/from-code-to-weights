@@ -1,0 +1,213 @@
+{
+  "trial": "4a_PM_5",
+  "policy": "4a",
+  "method": "PM",
+  "replicate": 5,
+  "randomized_order": 19,
+  "rounds": [
+    {
+      "stage": "architecture_review",
+      "elapsed_s": 25.838,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 17638,
+        "cached_input_tokens": 13184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 353
+      },
+      "thread_id": "01a2307c-9a4a-77f1-b24a-80481891fb3c",
+      "start_epoch": 1796109801.8287926,
+      "contract_submission": false,
+      "verification_s": null,
+      "lint_s": 0.01721,
+      "artifact_hash": "e776a9713b74a459beaf4232e08540094f880c34a7ce759e7e51dabae860be7d",
+      "graph_hash": "a3d389536fa9a3cee21df7ab83b83944272f18d0833bd47f90650770fded2f94",
+      "revision": null,
+      "valid_graph": true,
+      "stored_coefficients": null,
+      "phase": "joint",
+      "architecture_review": "Valid topology and tensor shapes. Graph can be corrected before Candidate 1 freeze."
+    },
+    {
+      "stage": "candidate_1",
+      "elapsed_s": 18.328,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 18145,
+        "cached_input_tokens": 13184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 745,
+        "reasoning_output_tokens": 51
+      },
+      "thread_id": "01a2307c-ff7d-7ae0-be3b-36e8616b5b89",
+      "start_epoch": 1796109827.7207403,
+      "contract_submission": true,
+      "verification_s": 0.87217,
+      "lint_s": 0.00904,
+      "artifact_hash": "ec5b4583f780e499b7f62bd9cb501818bc11ff30a27edf2773568b5cae0405ab",
+      "graph_hash": "653249b8789323f81bb8ee34f33e0b33f5a1fab6af8e90981ddefd1f68b8b1b8",
+      "revision": "graph_and_or_bank",
+      "valid_graph": true,
+      "stored_coefficients": 1,
+      "phase": "joint",
+      "development": {
+        "cases": 32,
+        "stored_coefficients": 1,
+        "ticks": 608,
+        "terminal_checks": 58,
+        "exact_ticks": 572,
+        "terminal_preserved": 58,
+        "exact_cases": 14,
+        "first_discrepancy": {
+          "case": "15582972a364cf67e3b76fe1cb98356e1f93959224d9329616b0cd9b407c4653",
+          "tick": 8,
+          "wrong": [
+            "Q"
+          ],
+          "expected": {
+            "placement": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "remaining": [
+              [
+                16.0,
+                16.0
+              ],
+              [
+                16.0,
+                16.0
+              ],
+              [
+                16.0,
+                16.0
+              ],
+              [
+                16.0,
+                16.0
+              ],
+              [
+                16.0,
+                16.0
+              ],
+              [
+                16.0,
+                16.0
+              ],
+              [
+                16.0,
+                16.0
+              ],
+              [
+                16.0,
+                16.0
+              ]
+            ],
+            "cursor": [],
+            "flags": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          "observed": {
+            "placement": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "remaining": [
+              [
+                16.0,
+                16.0
+              ],
+              [
+                16.0,
+                16.0
+              ],
+              [
+                16.0,
+                16.0
+              ],
+              [
+                16.0,
+                16.0
+              ],
+              [
+                16.0,
+                16.0
+              ],
+              [
+                16.0,
+                16.0
+              ],
+              [
+                16.0,
+                16.0
+              ],
+              [
+                16.0,
+                16.0
+              ]
+            ],
+            "cursor": [
+              8
+            ],
+            "flags": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "stage": "candidate_2",
+      "elapsed_s": 17.798,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 18609,
+        "cached_input_tokens": 15232,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 702,
+        "reasoning_output_tokens": 0
+      },
+      "thread_id": "01a2307d-4a9a-7771-a5ea-6a673829004d",
+      "start_epoch": 1796109846.9645329,
+      "contract_submission": true,
+      "verification_s": 0.9897,
+      "lint_s": 0.0285,
+      "artifact_hash": "314ca401e41d4c8891c6b03d6b1325062d30c5ba797bd415701e19e1bf7e9493",
+      "graph_hash": "415e4d1988709c478e89299ad94e15a293cd46dc257af1b314a8d920bf6e7ef1",
+      "revision": "graph_and_or_bank",
+      "valid_graph": true,
+      "stored_coefficients": 1,
+      "phase": "joint",
+      "development": {
+        "cases": 32,
+        "stored_coefficients": 1,
+        "ticks": 608,
+        "terminal_checks": 58,
+        "exact_ticks": 608,
+        "terminal_preserved": 58,
+        "exact_cases": 32,
+        "first_discrepancy": null
+      }
+    }
+  ],
+  "selected": "candidate_2",
+  "construction_wall_s": 64.0456
+}

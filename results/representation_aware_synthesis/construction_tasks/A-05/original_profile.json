@@ -1,0 +1,326 @@
+[
+  {
+    "algorithm": "A",
+    "checkpoint": {
+      "path": "outputs/phase10/checkpoints/A-S3v2-3.json",
+      "sha256": "8c77beacb9b41b3b395aa9832d04975a93662c918dc18208a0e6602a8e057040",
+      "name": "A-S3v2-3",
+      "architecture": "prefix-v2"
+    },
+    "scenario": "60073a5431d7f271de7e30a738825c4b02e09a8780ec93ece4cda41b0c8b27d0",
+    "n": 8,
+    "m": 8,
+    "ticks": 9,
+    "exact_ticks": 9,
+    "absorbed": true,
+    "status": "qualified",
+    "input_arrays": {
+      "graph": {
+        "shape": [
+          8,
+          8
+        ],
+        "bytes": 512
+      },
+      "demand": {
+        "shape": [
+          8,
+          2
+        ],
+        "bytes": 128
+      },
+      "eligible": {
+        "shape": [
+          8,
+          8
+        ],
+        "bytes": 512
+      },
+      "cost": {
+        "shape": [
+          8,
+          8,
+          8,
+          2
+        ],
+        "bytes": 8192
+      },
+      "known": {
+        "shape": [
+          8,
+          8,
+          8,
+          2
+        ],
+        "bytes": 8192
+      },
+      "prior": {
+        "shape": [
+          8,
+          8
+        ],
+        "bytes": 512
+      }
+    },
+    "initial_state_bytes": 648,
+    "timings": [
+      {
+        "encode_ns": 201644,
+        "resident_loop_ns": 873693
+      },
+      {
+        "encode_ns": 56560,
+        "resident_loop_ns": 822958
+      },
+      {
+        "encode_ns": 48199,
+        "resident_loop_ns": 818801
+      },
+      {
+        "encode_ns": 46548,
+        "resident_loop_ns": 812651
+      },
+      {
+        "encode_ns": 46292,
+        "resident_loop_ns": 831508
+      },
+      {
+        "encode_ns": 47183,
+        "resident_loop_ns": 819332
+      },
+      {
+        "encode_ns": 46289,
+        "resident_loop_ns": 811297
+      },
+      {
+        "encode_ns": 46157,
+        "resident_loop_ns": 805551
+      },
+      {
+        "encode_ns": 52234,
+        "resident_loop_ns": 829317
+      },
+      {
+        "encode_ns": 46742,
+        "resident_loop_ns": 807735
+      }
+    ],
+    "prepared_loop_traced_peak_bytes": 12664
+  },
+  {
+    "algorithm": "A",
+    "checkpoint": {
+      "path": "outputs/phase10/checkpoints/A-S3v2-3.json",
+      "sha256": "8c77beacb9b41b3b395aa9832d04975a93662c918dc18208a0e6602a8e057040",
+      "name": "A-S3v2-3",
+      "architecture": "prefix-v2"
+    },
+    "scenario": "16cdaa5fd8b891874d98f8f046a0569e3abb51d6e37d13e5d4645d7e09dd1733",
+    "n": 16,
+    "m": 16,
+    "ticks": 17,
+    "exact_ticks": 17,
+    "absorbed": true,
+    "status": "qualified",
+    "input_arrays": {
+      "graph": {
+        "shape": [
+          16,
+          16
+        ],
+        "bytes": 2048
+      },
+      "demand": {
+        "shape": [
+          16,
+          2
+        ],
+        "bytes": 256
+      },
+      "eligible": {
+        "shape": [
+          16,
+          16
+        ],
+        "bytes": 2048
+      },
+      "cost": {
+        "shape": [
+          16,
+          16,
+          16,
+          2
+        ],
+        "bytes": 65536
+      },
+      "known": {
+        "shape": [
+          16,
+          16,
+          16,
+          2
+        ],
+        "bytes": 65536
+      },
+      "prior": {
+        "shape": [
+          16,
+          16
+        ],
+        "bytes": 2048
+      }
+    },
+    "initial_state_bytes": 2312,
+    "timings": [
+      {
+        "encode_ns": 91696,
+        "resident_loop_ns": 1898048
+      },
+      {
+        "encode_ns": 84970,
+        "resident_loop_ns": 1834864
+      },
+      {
+        "encode_ns": 71027,
+        "resident_loop_ns": 1877976
+      },
+      {
+        "encode_ns": 81888,
+        "resident_loop_ns": 1850599
+      },
+      {
+        "encode_ns": 72967,
+        "resident_loop_ns": 1869483
+      },
+      {
+        "encode_ns": 72300,
+        "resident_loop_ns": 1838325
+      },
+      {
+        "encode_ns": 71176,
+        "resident_loop_ns": 1877449
+      },
+      {
+        "encode_ns": 71476,
+        "resident_loop_ns": 1849214
+      },
+      {
+        "encode_ns": 73120,
+        "resident_loop_ns": 1895690
+      },
+      {
+        "encode_ns": 72258,
+        "resident_loop_ns": 1843775
+      }
+    ],
+    "prepared_loop_traced_peak_bytes": 25368
+  },
+  {
+    "algorithm": "A",
+    "checkpoint": {
+      "path": "outputs/phase10/checkpoints/A-S3v2-3.json",
+      "sha256": "8c77beacb9b41b3b395aa9832d04975a93662c918dc18208a0e6602a8e057040",
+      "name": "A-S3v2-3",
+      "architecture": "prefix-v2"
+    },
+    "scenario": "e54605c8cbd9d16407dfbe621b0cbe2a207a5f5e7f3b57bbe29b59d5a1959aaf",
+    "n": 32,
+    "m": 32,
+    "ticks": 33,
+    "exact_ticks": 33,
+    "absorbed": true,
+    "status": "qualified",
+    "input_arrays": {
+      "graph": {
+        "shape": [
+          32,
+          32
+        ],
+        "bytes": 8192
+      },
+      "demand": {
+        "shape": [
+          32,
+          2
+        ],
+        "bytes": 512
+      },
+      "eligible": {
+        "shape": [
+          32,
+          32
+        ],
+        "bytes": 8192
+      },
+      "cost": {
+        "shape": [
+          32,
+          32,
+          32,
+          2
+        ],
+        "bytes": 524288
+      },
+      "known": {
+        "shape": [
+          32,
+          32,
+          32,
+          2
+        ],
+        "bytes": 524288
+      },
+      "prior": {
+        "shape": [
+          32,
+          32
+        ],
+        "bytes": 8192
+      }
+    },
+    "initial_state_bytes": 8712,
+    "timings": [
+      {
+        "encode_ns": 330398,
+        "resident_loop_ns": 4904275
+      },
+      {
+        "encode_ns": 324395,
+        "resident_loop_ns": 4963879
+      },
+      {
+        "encode_ns": 379206,
+        "resident_loop_ns": 4915618
+      },
+      {
+        "encode_ns": 311157,
+        "resident_loop_ns": 4879614
+      },
+      {
+        "encode_ns": 175787,
+        "resident_loop_ns": 4986987
+      },
+      {
+        "encode_ns": 185395,
+        "resident_loop_ns": 4883794
+      },
+      {
+        "encode_ns": 174110,
+        "resident_loop_ns": 4818908
+      },
+      {
+        "encode_ns": 168204,
+        "resident_loop_ns": 4900429
+      },
+      {
+        "encode_ns": 173526,
+        "resident_loop_ns": 4821540
+      },
+      {
+        "encode_ns": 167783,
+        "resident_loop_ns": 4933153
+      }
+    ],
+    "prepared_loop_traced_peak_bytes": 82968
+  }
+]

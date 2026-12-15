@@ -1,0 +1,36 @@
+policy,n,m,engine,support,median_ns,scenarios,decisions,host_matches,transitions,state_matches,final_matches,terminal_matches,absorbing,violating_transitions,valid_complete,oracle_complete,numerical_cases,detail
+4b,32,32,native,A: accepted unchanged,521937.0,7,172,172,231,231,7,7,7,0,5,5,0,
+4b,32,32,compiled,A: accepted unchanged,5569131.0,7,172,172,231,231,7,7,7,0,5,5,0,
+4b,32,32,attention,A: accepted unchanged,96076200.0,7,172,172,231,231,7,7,7,0,5,5,0,
+4b,32,32,mlp,A: accepted unchanged,56033975.0,7,172,172,231,231,7,7,7,0,5,5,0,
+4b,32,32,synthesized,A: accepted unchanged,49336410.0,7,172,172,231,231,7,7,7,0,5,5,0,
+4b,33,32,native,A: accepted unchanged,515433.0,7,183,183,238,238,7,7,7,0,4,4,0,
+4b,33,32,compiled,A: accepted unchanged,5642103.0,7,183,183,238,238,7,7,7,0,4,4,0,
+4b,33,32,attention,B: existing encoder rejects,,,,,,,,,,,,,,invalid size or workload order
+4b,33,32,mlp,B: existing encoder rejects,,,,,,,,,,,,,,invalid padded domain or order
+4b,33,32,synthesized,A: accepted unchanged,48525954.0,7,183,183,238,238,7,7,7,0,4,4,0,
+4b,64,16,native,A: accepted unchanged,944294.0,7,220,220,455,455,7,7,7,0,1,1,0,
+4b,64,16,compiled,A: accepted unchanged,6288190.0,7,220,220,455,455,7,7,7,0,1,1,0,
+4b,64,16,attention,B: existing encoder rejects,,,,,,,,,,,,,,invalid size or workload order
+4b,64,16,mlp,B: existing encoder rejects,,,,,,,,,,,,,,invalid padded domain or order
+4b,64,16,synthesized,A: accepted unchanged,57299211.0,7,220,220,455,455,7,7,7,0,1,1,0,
+4b,64,32,native,A: accepted unchanged,1620662.0,7,326,326,455,455,7,7,7,0,3,3,0,
+4b,64,32,compiled,A: accepted unchanged,11533071.0,7,326,326,455,455,7,7,7,0,3,3,0,
+4b,64,32,attention,B: existing encoder rejects,,,,,,,,,,,,,,invalid size or workload order
+4b,64,32,mlp,B: existing encoder rejects,,,,,,,,,,,,,,invalid padded domain or order
+4b,64,32,synthesized,A: accepted unchanged,96351525.0,7,326,326,455,455,7,7,7,0,3,3,0,
+4b,64,64,native,A: accepted unchanged,4664519.0,7,368,368,455,455,7,7,7,0,4,4,0,
+4b,64,64,compiled,A: accepted unchanged,14759064.0,7,368,368,455,455,7,7,7,0,4,4,0,
+4b,64,64,attention,B: existing encoder rejects,,,,,,,,,,,,,,invalid size or workload order
+4b,64,64,mlp,B: existing encoder rejects,,,,,,,,,,,,,,invalid padded domain or order
+4b,64,64,synthesized,A: accepted unchanged,141816588.0,7,368,368,455,455,7,7,7,0,4,4,0,
+4b,128,32,native,A: accepted unchanged,6233925.0,7,464,464,903,903,7,7,7,0,1,1,0,
+4b,128,32,compiled,A: accepted unchanged,14123218.0,7,464,464,903,903,7,7,7,0,1,1,0,
+4b,128,32,attention,B: existing encoder rejects,,,,,,,,,,,,,,invalid size or workload order
+4b,128,32,mlp,B: existing encoder rejects,,,,,,,,,,,,,,invalid padded domain or order
+4b,128,32,synthesized,A: accepted unchanged,156844350.0,7,464,464,903,903,7,7,7,0,1,1,0,
+4b,128,128,native,A: accepted unchanged,7523143.0,7,704,704,903,903,7,7,7,0,4,4,0,
+4b,128,128,compiled,A: accepted unchanged,67425700.0,7,704,704,903,903,7,7,7,0,4,4,0,
+4b,128,128,attention,B: existing encoder rejects,,,,,,,,,,,,,,invalid size or workload order
+4b,128,128,mlp,B: existing encoder rejects,,,,,,,,,,,,,,invalid padded domain or order
+4b,128,128,synthesized,A: accepted unchanged,659117555.0,7,704,704,903,903,7,7,7,0,4,4,0,

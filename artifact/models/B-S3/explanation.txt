@@ -1,0 +1,38 @@
+model.py is only a verifier. The model itself is transition.pt2, and since torch isn't installed here, I unzipped the archive and read its exported graph (138 ops) and weights directly. I haven't run the model.
+
+Overview
+
+This isn't a trained neural network. It's a fixed-shape recurrent transition function: a step function that takes a state, applies one tick of logic, and returns the next state. It uses ReLU, scalar multiply and add, and a few sums and a matrix-vector product, but all weights are tiny hand-set constants such as 1, -1 and 16. There are no learned dense layers. ReLU is used to build logic gates, so the graph looks like compiled logic that was exported as a tensor program.
+
+Inputs, 12 per tick
+Arg	Shape	Role
+0, 1, 2, 7	[8,8], [8,2], [8,8], [8,8]	Per-tick lookup tables, indexed by arg11
+3, 4	[8,8,8,2] each	Larger per-tick tables, indexed on dim 1 by arg11
+5	scalar	Scalar parameter
+6	[8,8]	Fixed matrix W
+8	[8,8]	State A (fed back)
+9	[8,2]	State B (fed back)
+10	[1]	State s (fed back)
+11	[1], int64	Tick index i
+
+The outputs are the new A, new B and new s. This matches model.py, where feedback_input_indices are 8, 9 and 10, and the three outputs are written back into those slots each tick.
+
+What one tick computes
+
+I write X0[i] for row i of arg0, and likewise for the other tables. Every gate has the form relu(a + b − 1), which acts as AND on 0/1 values.
+
+Unblocked score per node (8 nodes).
+sum1 = Σ relu(Aᵀ + X0[i] − 1) counts, for each node, how many entries of its row in Aᵀ match X0[i].
+sum6 = Σ relu(X1[i] − B) counts, for each node, the channels where the tick demands more than B holds.
+r6 = relu(1 − sum1 − sum6) is 1 only if both counts are zero.
+Fixed-matrix filter. r8 = relu(r6 − W·r6 − (s + flag)), where flag = relu(ΣA − 7). A node fires only if it is unblocked, none of its W predecessors is unblocked, and neither the done flag s nor flag is set.
+State update.
+A' = A + relu(r8[col] + X7[i][row] − 1). This adds an outer-product AND of the firing nodes and X7[i].
+B' = B − relu(X1[i] + 16·r8 − 16). Each firing node subtracts X1[i] from B. The 16 turns it into a hard gate, so non-firing rows subtract 0.
+s' = relu(1 − Σr8 − flag). This is 1 when nothing fired, so it works as an idle or finished flag, which then suppresses firing on the next tick.
+Details in the graph
+Dead code. Several branches are multiplied by all-zero weights (constants 2, 3, 4, 5, and two coefficients of constant 6). They are always 0, and add_9 is never consumed. So arg2, arg3, arg4 and arg5 contribute nothing numerically. They are likely leftovers from a more general variant, which verification.json's variant field may hint at.
+Why exact equality works. All values stay small integers in float32, so torch.equal in verify() is a reasonable test.
+Interpretation
+
+My reading is that A is an 8×8 relation, such as assignments or precedences accumulated over time. B is an 8×2 remaining-resource or capacity table that is consumed. s is a termination flag, and the tables supply the demands or events for tick i. This reads like a small scheduler or constraint-propagation step. It's a guess from the structure alone, and it assumes the state values are 0/1, which I can't confirm without the fixtures.

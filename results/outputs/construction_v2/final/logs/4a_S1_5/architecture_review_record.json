@@ -1,0 +1,24 @@
+{
+  "stage": "architecture_review",
+  "elapsed_s": 20.899,
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 17639,
+    "cached_input_tokens": 6528,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 792,
+    "reasoning_output_tokens": 113
+  },
+  "thread_id": "01a2307b-bc61-74b2-b221-026470d964ef",
+  "start_epoch": 1796109744.837807,
+  "contract_submission": false,
+  "verification_s": null,
+  "lint_s": 0.00033,
+  "artifact_hash": "3c19bd3b8b8923dfae380bf8ace547628882d279f7171fa4c94aa80de3814159",
+  "graph_hash": "53c548e6ad0e49da65591ac36488583607dbae305453e1260423a4baaf95c21e",
+  "revision": null,
+  "valid_graph": false,
+  "stored_coefficients": null,
+  "phase": "architecture",
+  "error": "dynamic bilinear operation"
+}

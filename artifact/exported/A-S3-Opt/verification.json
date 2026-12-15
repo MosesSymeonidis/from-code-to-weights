@@ -1,0 +1,7 @@
+{
+  "id": "A-S3-Opt",
+  "exact": true,
+  "states": 5,
+  "python": "3.10.12",
+  "scope": "archived CPU fixture; not a new experiment"
+}

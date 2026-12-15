@@ -1,0 +1,131 @@
+{
+  "candidate": "B-S2-0",
+  "parent": "A-S2v2-3",
+  "policy": "4b",
+  "strategy": "S2",
+  "mode": "structured",
+  "iteration": 0,
+  "architecture": "pair-v2",
+  "reason": "Transfer the conflict circuit with resource channels inactive.",
+  "rules": {},
+  "patch": {},
+  "weights": {
+    "conflict": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "deficit": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "missing": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gate_cost": [
+      0.0,
+      0.0
+    ],
+    "idle": [
+      0.0,
+      0.0
+    ],
+    "gate_idle": [
+      0.0,
+      0.0
+    ],
+    "legal": [
+      1.0,
+      -1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rank": [
+      1.0,
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "pick": [
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    "write": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "subtract": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "retain": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "halt": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "complete": [
+      1.0,
+      1.0
+    ],
+    "absorb": [
+      -1.0
+    ]
+  },
+  "changes": [],
+  "coefficient_count": 42,
+  "dev": {
+    "scenarios": 35,
+    "decisions": 82,
+    "correct_decisions": 48,
+    "ticks": 105,
+    "correct_transitions": 0,
+    "exact_finals": 0,
+    "exact_assignments": 12,
+    "assignment_accuracy": 0.34285714285714286,
+    "violations": 57,
+    "decision_accuracy": 0.5853658536585366,
+    "transition_accuracy": 0.0,
+    "final_accuracy": 0.0,
+    "violation_rate": 0.5428571428571428,
+    "absorbing_rate": 1.0,
+    "evaluation_ns": 72011278,
+    "categories": {
+      "comparison": 57,
+      "state-update": 49,
+      "terminal-drift": 23,
+      "selection": 29,
+      "state-divergence": 29,
+      "propagated-error": 3
+    }
+  },
+  "val": {
+    "scenarios": 42,
+    "decisions": 103,
+    "correct_decisions": 54,
+    "ticks": 122,
+    "correct_transitions": 2,
+    "exact_finals": 0,
+    "exact_assignments": 10,
+    "assignment_accuracy": 0.23809523809523808,
+    "violations": 73,
+    "decision_accuracy": 0.5242718446601942,
+    "transition_accuracy": 0.01639344262295082,
+    "final_accuracy": 0.0,
+    "violation_rate": 0.5983606557377049,
+    "absorbing_rate": 1.0,
+    "evaluation_ns": 36343651,
+    "categories": {}
+  }
+}

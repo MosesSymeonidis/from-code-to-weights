@@ -1,0 +1,83 @@
+{"event": "environment", "device": "cpu", "numpy": "1.26.4"}
+{"event": "component", "rep": 0, "dense_allocation_ns": 828936, "python_coo_scatter_ns": 136529957, "other_raw_fields_ns": 1864293, "structural_prior_address_ns": 2007536, "initial_state_ns": 101040}
+{"event": "component", "rep": 1, "dense_allocation_ns": 238634, "python_coo_scatter_ns": 135364966, "other_raw_fields_ns": 1841394, "structural_prior_address_ns": 1996879, "initial_state_ns": 81431}
+{"event": "component", "rep": 2, "dense_allocation_ns": 249491, "python_coo_scatter_ns": 136234236, "other_raw_fields_ns": 1853257, "structural_prior_address_ns": 2022182, "initial_state_ns": 83760}
+{"event": "component", "rep": 3, "dense_allocation_ns": 236964, "python_coo_scatter_ns": 136260671, "other_raw_fields_ns": 1924692, "structural_prior_address_ns": 2061336, "initial_state_ns": 86653}
+{"event": "component", "rep": 4, "dense_allocation_ns": 460407, "python_coo_scatter_ns": 155337774, "other_raw_fields_ns": 1973791, "structural_prior_address_ns": 2107640, "initial_state_ns": 99152}
+{"event": "component", "rep": 5, "dense_allocation_ns": 259064, "python_coo_scatter_ns": 141475572, "other_raw_fields_ns": 2057055, "structural_prior_address_ns": 2152469, "initial_state_ns": 91192}
+{"event": "component", "rep": 6, "dense_allocation_ns": 283908, "python_coo_scatter_ns": 141795172, "other_raw_fields_ns": 1944717, "structural_prior_address_ns": 2064280, "initial_state_ns": 89774}
+{"event": "component", "rep": 7, "dense_allocation_ns": 262506, "python_coo_scatter_ns": 139570896, "other_raw_fields_ns": 1849829, "structural_prior_address_ns": 1973628, "initial_state_ns": 83939}
+{"event": "component", "rep": 8, "dense_allocation_ns": 247134, "python_coo_scatter_ns": 139992497, "other_raw_fields_ns": 1880071, "structural_prior_address_ns": 2043006, "initial_state_ns": 84975}
+{"event": "component", "rep": 9, "dense_allocation_ns": 274367, "python_coo_scatter_ns": 139961134, "other_raw_fields_ns": 1941522, "structural_prior_address_ns": 2078929, "initial_state_ns": 89622}
+{"event": "component", "rep": 10, "dense_allocation_ns": 248278, "python_coo_scatter_ns": 138889436, "other_raw_fields_ns": 1937657, "structural_prior_address_ns": 2139539, "initial_state_ns": 104277}
+{"event": "component", "rep": 11, "dense_allocation_ns": 254534, "python_coo_scatter_ns": 138835470, "other_raw_fields_ns": 1906334, "structural_prior_address_ns": 2090824, "initial_state_ns": 85114}
+{"event": "component", "rep": 12, "dense_allocation_ns": 246251, "python_coo_scatter_ns": 139295887, "other_raw_fields_ns": 1938720, "structural_prior_address_ns": 2081121, "initial_state_ns": 99830}
+{"event": "component", "rep": 13, "dense_allocation_ns": 275756, "python_coo_scatter_ns": 140119081, "other_raw_fields_ns": 1956129, "structural_prior_address_ns": 2085746, "initial_state_ns": 89652}
+{"event": "component", "rep": 14, "dense_allocation_ns": 243297, "python_coo_scatter_ns": 138769396, "other_raw_fields_ns": 1903928, "structural_prior_address_ns": 2076694, "initial_state_ns": 86575}
+{"event": "component", "rep": 15, "dense_allocation_ns": 245438, "python_coo_scatter_ns": 138539043, "other_raw_fields_ns": 1888145, "structural_prior_address_ns": 2108646, "initial_state_ns": 87739}
+{"event": "component", "rep": 16, "dense_allocation_ns": 286254, "python_coo_scatter_ns": 140604199, "other_raw_fields_ns": 1918468, "structural_prior_address_ns": 2033626, "initial_state_ns": 86414}
+{"event": "component", "rep": 17, "dense_allocation_ns": 243648, "python_coo_scatter_ns": 138891052, "other_raw_fields_ns": 1896988, "structural_prior_address_ns": 2031806, "initial_state_ns": 85158}
+{"event": "component", "rep": 18, "dense_allocation_ns": 243489, "python_coo_scatter_ns": 139299600, "other_raw_fields_ns": 1866453, "structural_prior_address_ns": 2019475, "initial_state_ns": 86901}
+{"event": "component", "rep": 19, "dense_allocation_ns": 269639, "python_coo_scatter_ns": 140064412, "other_raw_fields_ns": 1984743, "structural_prior_address_ns": 2073173, "initial_state_ns": 89540}
+{"event": "host_allocation", "model": "attention", "policy": "4a", "variant": "original", "peak_bytes": 786226}
+{"event": "host_allocation", "model": "attention", "policy": "4a", "variant": "optimized", "peak_bytes": 498756}
+{"event": "host_allocation", "model": "mlp", "policy": "4a", "variant": "original", "peak_bytes": 133919}
+{"event": "host_allocation", "model": "mlp", "policy": "4a", "variant": "optimized", "peak_bytes": 378024}
+{"event": "host_allocation", "model": "attention", "policy": "4b", "variant": "original", "peak_bytes": 442721}
+{"event": "host_allocation", "model": "attention", "policy": "4b", "variant": "optimized", "peak_bytes": 498756}
+{"event": "host_allocation", "model": "mlp", "policy": "4b", "variant": "original", "peak_bytes": 131516}
+{"event": "host_allocation", "model": "mlp", "policy": "4b", "variant": "optimized", "peak_bytes": 378024}
+{"event": "host_allocation", "model": "attention", "policy": "4c", "variant": "original", "peak_bytes": 16507712}
+{"event": "host_allocation", "model": "attention", "policy": "4c", "variant": "optimized", "peak_bytes": 14564656}
+{"event": "host_allocation", "model": "mlp", "policy": "4c", "variant": "original", "peak_bytes": 16162936}
+{"event": "host_allocation", "model": "mlp", "policy": "4c", "variant": "optimized", "peak_bytes": 17133800}
+{"event": "host_allocation", "model": "C3-1", "policy": "4c", "variant": "original", "peak_bytes": 4428201}
+{"event": "host_allocation", "model": "C3-1", "policy": "4c", "variant": "optimized", "peak_bytes": 13310080}
+{"event": "host_allocation", "model": "pruned-A", "policy": "4a", "variant": "original", "peak_bytes": 148762}
+{"event": "host_allocation", "model": "pruned-A", "policy": "4a", "variant": "optimized", "peak_bytes": 138368}
+{"event": "host_allocation", "model": "B-S2-1", "policy": "4b", "variant": "original", "peak_bytes": 9233638}
+{"event": "host_allocation", "model": "B-S2-1", "policy": "4b", "variant": "optimized", "peak_bytes": 4369056}
+{"event": "host_allocation", "model": "C-range-1", "policy": "4c", "variant": "original", "peak_bytes": 4427611}
+{"event": "host_allocation", "model": "C-range-1", "policy": "4c", "variant": "optimized", "peak_bytes": 13310080}
+{"event": "host_allocation", "model": "C1-3", "policy": "4c", "variant": "original", "peak_bytes": 4427670}
+{"event": "host_allocation", "model": "C1-3", "policy": "4c", "variant": "optimized", "peak_bytes": 13310080}
+{"event": "c_pack", "variant": "original", "rep": 0, "packing_ns": 46802494}
+{"event": "c_pack", "variant": "original", "rep": 1, "packing_ns": 45702316}
+{"event": "c_pack", "variant": "original", "rep": 2, "packing_ns": 48542735}
+{"event": "c_pack", "variant": "original", "rep": 3, "packing_ns": 48073812}
+{"event": "c_pack", "variant": "original", "rep": 4, "packing_ns": 46804023}
+{"event": "c_pack", "variant": "original", "rep": 5, "packing_ns": 45807051}
+{"event": "c_pack", "variant": "original", "rep": 6, "packing_ns": 45488162}
+{"event": "c_pack", "variant": "original", "rep": 7, "packing_ns": 46223856}
+{"event": "c_pack", "variant": "original", "rep": 8, "packing_ns": 46732457}
+{"event": "c_pack", "variant": "original", "rep": 9, "packing_ns": 47566015}
+{"event": "c_pack", "variant": "original", "rep": 10, "packing_ns": 46428436}
+{"event": "c_pack", "variant": "original", "rep": 11, "packing_ns": 49443737}
+{"event": "c_pack", "variant": "original", "rep": 12, "packing_ns": 46381270}
+{"event": "c_pack", "variant": "original", "rep": 13, "packing_ns": 46679966}
+{"event": "c_pack", "variant": "original", "rep": 14, "packing_ns": 46112992}
+{"event": "c_pack", "variant": "original", "rep": 15, "packing_ns": 46453291}
+{"event": "c_pack", "variant": "original", "rep": 16, "packing_ns": 46077828}
+{"event": "c_pack", "variant": "original", "rep": 17, "packing_ns": 46799820}
+{"event": "c_pack", "variant": "original", "rep": 18, "packing_ns": 45981649}
+{"event": "c_pack", "variant": "original", "rep": 19, "packing_ns": 46543321}
+{"event": "c_pack", "variant": "optimized", "rep": 0, "packing_ns": 67075047}
+{"event": "c_pack", "variant": "optimized", "rep": 1, "packing_ns": 68354840}
+{"event": "c_pack", "variant": "optimized", "rep": 2, "packing_ns": 70449244}
+{"event": "c_pack", "variant": "optimized", "rep": 3, "packing_ns": 69228219}
+{"event": "c_pack", "variant": "optimized", "rep": 4, "packing_ns": 68274590}
+{"event": "c_pack", "variant": "optimized", "rep": 5, "packing_ns": 68039725}
+{"event": "c_pack", "variant": "optimized", "rep": 6, "packing_ns": 67846965}
+{"event": "c_pack", "variant": "optimized", "rep": 7, "packing_ns": 69471487}
+{"event": "c_pack", "variant": "optimized", "rep": 8, "packing_ns": 69006057}
+{"event": "c_pack", "variant": "optimized", "rep": 9, "packing_ns": 67563351}
+{"event": "c_pack", "variant": "optimized", "rep": 10, "packing_ns": 68328132}
+{"event": "c_pack", "variant": "optimized", "rep": 11, "packing_ns": 68291732}
+{"event": "c_pack", "variant": "optimized", "rep": 12, "packing_ns": 67698291}
+{"event": "c_pack", "variant": "optimized", "rep": 13, "packing_ns": 68764558}
+{"event": "c_pack", "variant": "optimized", "rep": 14, "packing_ns": 68438083}
+{"event": "c_pack", "variant": "optimized", "rep": 15, "packing_ns": 67895001}
+{"event": "c_pack", "variant": "optimized", "rep": 16, "packing_ns": 69591892}
+{"event": "c_pack", "variant": "optimized", "rep": 17, "packing_ns": 71430103}
+{"event": "c_pack", "variant": "optimized", "rep": 18, "packing_ns": 69043299}
+{"event": "c_pack", "variant": "optimized", "rep": 19, "packing_ns": 67812869}

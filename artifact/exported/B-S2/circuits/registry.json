@@ -1,0 +1,21 @@
+{
+  "B-S2": {
+    "algorithm": "B",
+    "method": "S2",
+    "checkpoint": "B-S2-1",
+    "original_source": "outputs/phase10/checkpoints/B-S2-1.json",
+    "historical_digest": "07e4993c2f5d53b15330883850e26c649cb3a0215930e7872e14364f68e9d734",
+    "digest_kind": "file SHA-256",
+    "architecture": "pair-v2",
+    "implementation": "outputs/phase10/circuit.py",
+    "implementation_sha256": "0e387a604ffa1ecd986af5c331bd2967e6062c832b5f61c7d257ecb51b5e5306",
+    "record_file": "outputs/phase13/models.json",
+    "record_sha256": "8a4daa0d3d6304b981de15410094b00f03e33dbbb0829795c49e56f861276e9f",
+    "record_index": 8,
+    "coefficient_pointer": "/8/weights",
+    "example": "circuits/example-B.json",
+    "domain_document": "CIRCUITS.md",
+    "architecture_export": "circuits/architecture/outputs_phase10_circuit.json",
+    "static_call_graph": "circuits/architecture/outputs_phase10_circuit.dot"
+  }
+}

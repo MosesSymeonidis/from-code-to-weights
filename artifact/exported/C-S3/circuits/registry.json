@@ -1,0 +1,21 @@
+{
+  "C-S3": {
+    "algorithm": "C",
+    "method": "S3",
+    "checkpoint": "C3-1",
+    "original_source": "outputs/phase10b/replication/C3-1/candidate-1.json",
+    "historical_digest": "28974729dacf781d9827e06dd6ec53369b27ec2dd77f6bdd5c29b778dff059ab",
+    "digest_kind": "file SHA-256",
+    "architecture": "masked-rank-v2",
+    "implementation": "outputs/phase10b/replication/weighted_assisted_architecture.py",
+    "implementation_sha256": "219e42a4ec0db3839047ac105fc10ef3a66cfd3bbd78a8118372f59722ebb94a",
+    "record_file": "outputs/phase13/models.json",
+    "record_sha256": "8a4daa0d3d6304b981de15410094b00f03e33dbbb0829795c49e56f861276e9f",
+    "record_index": 6,
+    "coefficient_pointer": "/6/weights",
+    "example": "circuits/example-C.json",
+    "domain_document": "CIRCUITS.md",
+    "architecture_export": "circuits/architecture/outputs_phase10b_replication_weighted_assisted_architecture.json",
+    "static_call_graph": "circuits/architecture/outputs_phase10b_replication_weighted_assisted_architecture.dot"
+  }
+}

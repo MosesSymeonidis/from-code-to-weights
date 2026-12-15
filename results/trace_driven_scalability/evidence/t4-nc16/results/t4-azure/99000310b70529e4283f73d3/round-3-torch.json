@@ -1,0 +1,1 @@
+{"engine": "torch", "round": 3, "position": 0, "total_ns": 55300243, "prepared_ns": 42052310, "prepared_forward_ns": 31327171, "pack_ns": 14407808, "forward_ns": 30256076, "readout_ns": 10636359, "compile_first_tick_ns": null, "stream_ns": 30203872.680664062, "compiler_backend_ns": null, "peak_gpu_bytes": 24463872, "prepared_peak_gpu_bytes": 12276736, "input_bytes": 11863680}

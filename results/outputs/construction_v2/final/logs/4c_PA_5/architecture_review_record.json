@@ -1,0 +1,24 @@
+{
+  "stage": "architecture_review",
+  "elapsed_s": 43.561,
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 17848,
+    "cached_input_tokens": 13184,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1838,
+    "reasoning_output_tokens": 414
+  },
+  "thread_id": "01a2307b-84b2-7563-be41-c382a6e3b3c1",
+  "start_epoch": 1796109730.666125,
+  "contract_submission": false,
+  "verification_s": null,
+  "lint_s": 0.00105,
+  "artifact_hash": "891fe588d776234e4466727eaf91cf531b9409af07811a558a6906f8d8eafc04",
+  "graph_hash": "f2806b425045073b323bb1f8dc1d23e76eb42848ab9902eee827403619119bff",
+  "revision": null,
+  "valid_graph": false,
+  "stored_coefficients": null,
+  "phase": "joint",
+  "error": "scale requires a bank scalar"
+}

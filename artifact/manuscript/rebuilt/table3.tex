@@ -1,0 +1,21 @@
+\begin{table*}\centering
+\caption{Matched trace-driven performance}\label{tab:replay}
+\begin{tabular}{llrrrr}\toprule
+Algorithm & Method & E2E (ms) & Resident (ms) & MiB & E2E speedup [95\% CI] \\ \midrule
+A & Python & 12.45 & 10.47 & --- & 0.35$\times$ [0.35, 0.37] \\
+A & Optimized C & 37.63 & 2.33 & --- & 1.08$\times$ [1.03, 1.13] \\
+A & Direct & 26.38 & 7.92 & 0.22 & 0.76$\times$ [0.74, 0.77] \\
+A & S3 & 39.58 & 16.62 & 5.59 & 1.13$\times$ [1.10, 1.16] \\
+A & S3-Opt & 35.43 & 9.28 & 1.70 & --- \\
+B & Python & 23.54 & 11.15 & --- & 1.11$\times$ [1.01, 1.30] \\
+B & Optimized C & 20.37 & 0.34 & --- & 0.99$\times$ [0.89, 1.00] \\
+B & Direct & 28.13 & 9.37 & 0.26 & 1.35$\times$ [1.30, 1.36] \\
+B & S3 & 39.66 & 16.49 & 5.59 & 1.88$\times$ [1.83, 2.12] \\
+B & S3-Opt & 20.61 & 10.17 & 0.63 & --- \\
+C & Python & 225.74 & 213.30 & --- & 4.51$\times$ [3.89, 4.86] \\
+C & Optimized C & 21.63 & 0.81 & --- & 0.42$\times$ [0.40, 0.43] \\
+C & Direct compact & 47.76 & 10.50 & 2.38 & 0.91$\times$ [0.90, 0.95] \\
+C & Direct dense & 138.09 & 10.12 & 32.38 & 2.65$\times$ [2.37, 2.90] \\
+C & S3 & 244.54 & 14.07 & 131.59 & 4.73$\times$ [4.45, 4.89] \\
+C & S3-Opt & 51.25 & 14.85 & 2.13 & --- \\
+\bottomrule\end{tabular}\end{table*}

@@ -1,0 +1,86 @@
+{
+  "A-S1v2-3": {
+    "status": "completed",
+    "policy": "4a",
+    "strategy": "S1",
+    "backends": {
+      "numpy": {
+        "rows": 300,
+        "exact": 300,
+        "completed_at": "2026-12-01T09:18:24.944941+00:00",
+        "raw": "A-S1v2-3/numpy_balanced_raw.jsonl.gz",
+        "sha256": "aecac7fe0fab5d2c303a5ba9f5a8f89300254443d3d95d801c5312023346f5a0"
+      },
+      "cuda": {
+        "rows": 300,
+        "exact": 300,
+        "completed_at": "2026-12-01T09:19:42+00:00",
+        "raw": "A-S1v2-3/cuda_balanced_raw.jsonl.gz",
+        "sha256": "e14804c75bf0774f7c3b9431d2b63f4decf4703cafbbf6723bb09dd40c775bc5"
+      }
+    }
+  },
+  "A-S2v2-3": {
+    "status": "completed",
+    "policy": "4a",
+    "strategy": "S2",
+    "backends": {
+      "numpy": {
+        "rows": 300,
+        "exact": 300,
+        "completed_at": "2026-12-01T09:18:35.516946+00:00",
+        "raw": "A-S2v2-3/numpy_balanced_raw.jsonl.gz",
+        "sha256": "7a411f3c5dd5210a9db291ab2d65dc8084a6b98dfb7999915aa57f8b0a9d74ce"
+      },
+      "cuda": {
+        "rows": 300,
+        "exact": 300,
+        "completed_at": "2026-12-01T09:19:49+00:00",
+        "raw": "A-S2v2-3/cuda_balanced_raw.jsonl.gz",
+        "sha256": "23f3bce6c1b92e076952a7db6107dd2f46c1eedbf665e1b309ac40e081ea5e0f"
+      }
+    }
+  },
+  "B1-1": {
+    "status": "completed",
+    "policy": "4b",
+    "strategy": "S1",
+    "backends": {
+      "numpy": {
+        "rows": 300,
+        "exact": 300,
+        "completed_at": "2026-12-01T09:18:47.149953+00:00",
+        "raw": "B1-1/numpy_balanced_raw.jsonl.gz",
+        "sha256": "e8c745bbecd14042e37e6b050a2e8d2e626ae0514eddee065824286621ae842e"
+      },
+      "cuda": {
+        "rows": 300,
+        "exact": 300,
+        "completed_at": "2026-12-01T09:19:56+00:00",
+        "raw": "B1-1/cuda_balanced_raw.jsonl.gz",
+        "sha256": "6776b3c895550a6ee26be6eb9cf34cf8a78b0ff4f2a052f28a4c440d81c15633"
+      }
+    }
+  },
+  "B3-1": {
+    "status": "completed",
+    "policy": "4b",
+    "strategy": "S3",
+    "backends": {
+      "numpy": {
+        "rows": 300,
+        "exact": 300,
+        "completed_at": "2026-12-01T09:18:58.675960+00:00",
+        "raw": "B3-1/numpy_balanced_raw.jsonl.gz",
+        "sha256": "d6d20c33ead3261104a8e01472d857b8488fd3abb0b473c096fb35b9f735ee09"
+      },
+      "cuda": {
+        "rows": 300,
+        "exact": 300,
+        "completed_at": "2026-12-01T09:20:11+00:00",
+        "raw": "B3-1/cuda_balanced_raw.jsonl.gz",
+        "sha256": "028c48369f8526bf899c63c4ff12286be484de4de3ecd6f02f8cdcdeb53845aa"
+      }
+    }
+  }
+}

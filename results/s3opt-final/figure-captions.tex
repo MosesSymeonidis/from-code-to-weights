@@ -1,0 +1,20 @@
+\begin{figure}\centering
+\includegraphics[height=.82\textheight,width=\linewidth,keepaspectratio]{figure9.pdf}
+\caption{Matched synthetic end-to-end latency at $32\times32$. All batches use five distinct scenario groups, five randomized rounds, and the same lane prefixes within each algorithm and group. Algorithm C uses arbitrary directional interference.}\label{fig:final9}\end{figure}
+
+\begin{figure}\centering
+\includegraphics[height=.82\textheight,width=\linewidth,keepaspectratio]{figure11.pdf}
+\caption{Matched stage latency at $64\times64$ and batch size 32. Each algorithm uses five Azure groups and five rounds. Algorithm C includes both dense and compact Direct PyTorch. The compute bar is the end-to-end scheduling stage. Resident computation is timed independently.}\label{fig:final11}\end{figure}
+
+\begin{figure}\centering
+\includegraphics[height=.82\textheight,width=\linewidth,keepaspectratio]{figure12.pdf}
+\caption{Trace-driven end-to-end latency at batch size 32. Shading identifies the archived, revised, and targeted sources. The matrix records completeness and separately identifies memory-admission exclusions, observed OOMs, correctness failures, and compilation failures. Compiled timings use exact verification. An asterisk marks isolated timings, and a dagger marks an isolated single-copy qualification.}\label{fig:final12}\end{figure}
+
+\begin{figure}\centering
+\includegraphics[height=.82\textheight,width=\linewidth,keepaspectratio]{figure13.pdf}
+\caption{Trace-driven peak incremental GPU allocator use at batch size 32. Groups are selected as in Figure~\ref{fig:final12}. Memory is the end-to-end allocator peak less the live allocation at the start of the interval. The matrix displays failures and exclusions by shape and implementation.}\label{fig:final13}\end{figure}
+
+\begin{figure}\centering
+\includegraphics[height=.82\textheight,width=\linewidth,keepaspectratio]{figure14.pdf}
+\caption{T4 distribution of paired S3 end-to-end latency divided by S3-Opt latency. The 199 qualified comparisons comprise 71 A, 60 B, and 68 C configurations (15 structured and 53 arbitrary). Each configuration contributes its median of group medians. The distributions are descriptive.}\label{fig:final14}\end{figure}
+

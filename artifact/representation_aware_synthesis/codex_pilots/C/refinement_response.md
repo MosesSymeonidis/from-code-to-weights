@@ -1,0 +1,1 @@
+Use **+1** as the multiplier on \(d=\mathrm{score}_h-\mathrm{score}_g\). Set the rival bit to 1 if \(d>0\) and \(g\ne h\), or if \(d=0\) and \(g<h\). Otherwise set it to 0. The witness has \(d=-1\) and yields 0. Keep all other coefficients unchanged.

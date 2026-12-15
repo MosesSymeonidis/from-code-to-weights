@@ -1,0 +1,39 @@
+{
+  "policy": "4b",
+  "method": "S2",
+  "rounds": [
+    {
+      "stage": "round_1",
+      "elapsed_s": 28.013,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 32010,
+        "cached_input_tokens": 13184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1135,
+        "reasoning_output_tokens": 133
+      },
+      "thread_id": "01a22c65-ad45-7560-986d-63156802f2a3",
+      "construction_stage": "architecture",
+      "development": "Architecture received; numerical bank pending."
+    },
+    {
+      "stage": "round_2",
+      "elapsed_s": 5.651,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 32769,
+        "cached_input_tokens": 3968,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17,
+        "reasoning_output_tokens": 0
+      },
+      "thread_id": "01a22c66-1b7b-70d3-bfbf-05f026e03d68",
+      "construction_stage": "numerical",
+      "error": "no executed template"
+    }
+  ],
+  "selected_round": null,
+  "elapsed_s": 33.69,
+  "candidate_evaluations": 1
+}

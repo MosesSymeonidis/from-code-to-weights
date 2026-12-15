@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a22c64-444a-7183-bbbd-c122548d2c87"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"bank\":{\"one\":1,\"two\":2,\"sixteen\":16,\"invalidCost\":512,\"pairBound\":2048}}"}}
+{"type":"turn.completed","usage":{"input_tokens":165270,"cached_input_tokens":3968,"cache_write_input_tokens":0,"output_tokens":70,"reasoning_output_tokens":37}}

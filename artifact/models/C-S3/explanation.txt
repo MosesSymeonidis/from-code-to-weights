@@ -1,0 +1,42 @@
+This is not a neural network in the usual sense. It's a small, hand-built, fixed-shape state-transition function that has been written as a ReLU/arithmetic circuit and exported with torch.export. I read the graph directly from transition.pt2, since PyTorch isn't installed here and I couldn't run it. The semantic reading in the later sections is my inference from the graph.
+
+What the two files are
+transition.pt2 is an ExportedProgram with 156 ops and 15 tiny constants. It uses only elementwise ops, select/index_select, sum, permute and squeeze/unsqueeze. There are no matmuls, no learned weights and no normalization.
+model.py is a replay harness. It loads the program, runs a fixed number of ticks from fixture_inputs.npz, and feeds the three state outputs back in as the three state inputs (feedback_input_indices). After each tick it checks bit-exactness with torch.equal against expected_state_tensors.npz. Because every value is a small integer held in float32, exact equality is a meaningful test. verification.json and the .npz fixtures weren't uploaded, so I couldn't run it.
+Interface
+Input	Shape	Role
+arg8	8×8	State A, a binary relation between 8 nodes
+arg9	8×2	State B, per-node budget for 2 resource types
+arg10	1	State s, a halt/stall flag
+arg11	int64 [1]	Index used to select one slice of the tables below
+arg0, arg2, arg7	8×8	Tables read at row i: a node mask, an eligibility mask and a "Q" mask
+arg1	8×2	Table read at row i: the per-resource demand
+arg3, arg4	8×8×8×2	Tables read at slice i along dim 1: edge costs and edge-satisfied flags
+arg5, arg6	scalar, 8×8	A base cost and a tie-break matrix
+
+The outputs are (A', B', s'), matching the three state inputs. I'm certain of that mapping, because add_25 = A + …, add_26 = B − … and relu_14 is the new flag.
+
+The computation
+
+All the "weights" are 0, ±1, ±7 or ±16. They act as logic gates: relu(a + b − 1) is AND, relu(1 − x) is NOT, and relu(x) − relu(x − 1) clamps to [0,1]. The ±7 and ±16 values are big-M constants that switch a term off.
+
+Enabled mask. Node n is enabled only if all of these hold:
+It has no incoming edge in A from the arg0[i] set.
+Its budget covers the demand, meaning B[n,l] ≥ arg1[i,l] for both resource types.
+Every edge into it is marked satisfied in arg4.
+arg2[i,n] = 1.
+
+Each condition becomes a count that must equal 0, and the final relu(1 − counts − …) makes the combined result 0 or 1.
+
+Cost. For each node, sum the arg3 costs over its incoming edges. If the node has no incoming edges, use the base cost arg5 instead.
+Arbitration. For nodes n and m, compute the clamped value of cost[n] − cost[m] + P[n,m]. This is a "n ranks ahead of m" test with P as the tie-break. Count how many enabled nodes each node ranks ahead of. A node fires only if that count is 0 and it is itself enabled. In effect this is an argmin over enabled nodes, so at most one node fires per tick.
+Guard. Firing is also blocked if s + relu(sum(A) − 7) > 0. In other words, it's blocked when the stall flag is set or when A already has 8 or more entries.
+State update. Let f be the one-hot fired vector.
+A' = A + outer(arg7[i], f). This only ever adds entries.
+B' = B − f ⊗ arg1[i]. The fired node's budget is reduced by the demand.
+s' = relu(1 − sum(f) − overflow). The flag becomes 1 when nothing fired, and since s = 1 blocks firing, a stall is self-latching.
+What it likely is
+
+The structure looks like one step of a deterministic dependency-graph or event scheduler. It picks the cheapest ready node, consumes its resources, records the resulting edges, and halts when nothing can run. A Petri-net or task-scheduling simulator would behave this way. That reading is my guess, since the files don't name any of the fields.
+
+I also can't say what i (arg11) represents, such as a step type or event id, because verification.json with the input_names wasn't provided. If you upload it and the fixtures, I can map each field and trace a real tick through the logic.

@@ -1,0 +1,24 @@
+% Uses graphicx. Preserve numbering by placing these floats at their existing manuscript positions.
+\begin{figure}
+\centering\includegraphics[width=\linewidth]{figure9.pdf}
+\caption{Matched T4 end-to-end batch latency for Algorithms A, B and C at $32\times32$. Each batch contains a prefix of one of five disjoint groups of distinct scenarios. C uses arbitrary interference and dense Direct PyTorch. Each plotted batch has all five implementations, exact trajectory checks and five timing rounds per group. Gaps denote unavailable complete comparisons. Batch positions are categorical.}
+\label{fig:revised-synthetic-batches}
+\end{figure}
+
+\begin{figure}
+\centering\includegraphics[width=\linewidth]{figure11.pdf}
+\caption{Execution stages for matched Azure workloads at $64\times64$ and batch size 32 on the T4 host. Each bar is a median of five group medians from five rounds per group. Compute denotes the prepared interval of the end-to-end call. GPU intervals are synchronized. Python and optimized C execute on the host CPU and have no device-transfer bar. Resident computation is measured independently for Table~\ref{tab:revised-matched}. Stage medians can differ from the median of the full call.}
+\label{fig:revised-stages}
+\end{figure}
+
+\begin{figure}
+\centering\includegraphics[width=\linewidth]{figure12.pdf}
+\caption{End-to-end latency over Azure workload--host dimensions at batch size 32. Algorithm C uses structured synthetic interference. Each point has five exactness-qualified groups and five timing rounds per group. At each algorithm and shape, all displayed methods use the same set of archived or revised sessions.}
+\label{fig:revised-trace-latency}
+\end{figure}
+
+\begin{figure}
+\centering\includegraphics[width=\linewidth]{figure13.pdf}
+\caption{Peak incremental GPU allocator use during the end-to-end interval for the matched Azure groups in Figure~\ref{fig:revised-trace-latency}. Each point is a median of five group medians. Gaps denote unavailable complete measurements. Python and optimized C execute on the host CPU.}
+\label{fig:revised-trace-memory}
+\end{figure}

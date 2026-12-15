@@ -1,0 +1,144 @@
+{
+  "prior_graph_keys": 7914,
+  "canonical_graph_overlap": 0,
+  "groups": {
+    "development_4a.jsonl.gz": {
+      "rows": 32,
+      "per_shape": 8,
+      "shapes": [
+        [
+          8,
+          8
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          4
+        ]
+      ],
+      "sha256": "98421d3b0e2ac6111164cfa208af7b4254bd1bd6e51f8db309c05d609cb043b9"
+    },
+    "development_4b.jsonl.gz": {
+      "rows": 32,
+      "per_shape": 8,
+      "shapes": [
+        [
+          8,
+          8
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          4
+        ]
+      ],
+      "sha256": "77d0cb33727f44f6046dd01db8aa30e6e61c5e3b60314fc055504fc8758e0add"
+    },
+    "development_4c.jsonl.gz": {
+      "rows": 32,
+      "per_shape": 8,
+      "shapes": [
+        [
+          8,
+          8
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          4
+        ]
+      ],
+      "sha256": "7515c9cac3909f835357be5000b15a17a08fb071b5764d8aa38038b90d811dd4"
+    },
+    "holdout_4a.jsonl.gz": {
+      "rows": 160,
+      "per_shape": 40,
+      "shapes": [
+        [
+          8,
+          8
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          4
+        ]
+      ],
+      "sha256": "865e32e9bd7ccd8eeb88dbeb24be36b0a21a2f60b79b91d9b17ccb613eedb169"
+    },
+    "holdout_4b.jsonl.gz": {
+      "rows": 160,
+      "per_shape": 40,
+      "shapes": [
+        [
+          8,
+          8
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          4
+        ]
+      ],
+      "sha256": "3e43c6bd4bae11aa4203c2a997ae2be55a0a59d5d82fd7a9882006618c0d5afa"
+    },
+    "holdout_4c.jsonl.gz": {
+      "rows": 160,
+      "per_shape": 40,
+      "shapes": [
+        [
+          8,
+          8
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          4
+        ]
+      ],
+      "sha256": "d2d73b19b239b50ff35852704b97aa3a59e332645f8e681f0d56dc3d90bfb8a9"
+    }
+  }
+}

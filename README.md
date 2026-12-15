@@ -34,16 +34,16 @@ Three deterministic greedy workload-placement algorithms are considered:
 
 The neural circuits preserve the reference algorithms' placement decisions, recurrent state updates, termination behavior, and deterministic tie-breaking within the evaluated domain.
 
-## Neural circuit artifacts
+## Repository layout
 
-The model artifacts use the following file formats:
-
-| File | Description |
+| Path | Contents |
 | --- | --- |
-| `model.py` | Python implementation of a fixed-weight neural circuit. |
-| `transition.pt2` | Exported PyTorch representation of the circuit's recurrent state transition. |
-
-The exported transitions are designed to operate on encoded placement inputs and execution state. Input dimensions, supported configurations, and state representations depend on the specific algorithm and circuit variant.
+| [artifact/](artifact/) | Circuit source, frozen coefficient banks, reference implementations, test fixtures, experiment drivers, and analysis scripts. |
+| [artifact/circuits/](artifact/circuits/) | Circuit registry, example scenarios, and expected state trajectories. |
+| [artifact/models/](artifact/models/) | Serialized PyTorch transitions (`transition.pt2`) and their Python runners (`model.py`). |
+| [data/](data/) | Azure packing trace and BenchPilot source datasets. [Data inventory and attribution](data/README.md). |
+| [results/](results/) | Archived construction and synthesis trials, correctness records, and performance measurements. |
+| [manuscript/README.md](manuscript/README.md) | Map from the paper's sections, tables, and figures to the underlying code and data. |
 
 ## Experimental results
 
@@ -54,19 +54,46 @@ The accompanying paper evaluates the construction methodologies and generated ci
 | Weight-Space Synthesis construction success | 45/45 trials (100%) |
 | Explicit Algorithmic Construction success | 26/30 trials (86.7%) |
 | Independent construction trials | 75 |
-| Additional numerical synthesis trials | 45 |
-| Correctness evaluation | 900 scenarios and 88,500 state-transition checks |
+| Additional numerical synthesis trials | 45/45 succeeded |
+| Correctness evaluation | 900 scenarios and 88,500 state-transition checks per backend |
 | Median GPU-resident speedup, optimized conflict-aware circuit | 1.71× |
 | Median GPU-resident speedup, optimized capacity-aware circuit | 1.54× |
 | Median reduction in peak incremental GPU memory, structured interference | 56.60× |
 
-The performance improvements are relative to the original neural circuits, not to all conventional baselines. Optimized conventional implementations remain competitive, while neural circuits achieve end-to-end advantages in selected configurations.
+The speedups and memory reduction use the original S3 circuits as the baseline. The archived results also include separate comparisons against optimized conventional implementations.
 
-## Execution and reproducibility
+## Run the frozen circuits
 
-The study evaluates NumPy CPU, PyTorch CPU, eager CUDA, and compiled CUDA execution (`torch.compile`), as applicable to each circuit. Running the Python implementations or loading exported transitions requires Python and the relevant dependencies, including PyTorch. CUDA execution additionally requires a compatible NVIDIA GPU and CUDA-enabled PyTorch installation.
+With Python 3.10 or 3.11, run from the repository root:
 
-The exact input encoding, supported shapes, execution interface, and dependencies should be checked against the corresponding model implementation. No LLM or LLM API key is required to execute an already constructed circuit.
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+cd artifact
+python -m pip install -r requirements.txt
+python -m pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install --no-deps .
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+python -B artifact.py list
+python -B artifact.py run C-S3
+python -B artifact.py verify all
+```
+
+The circuit runner prints the decoded trajectory and its reference output. The verifier compares states and termination behavior for all 19 registered circuit fixtures. The frozen circuits run offline after dependency installation. See the [circuit guide](artifact/CIRCUITS.md) for scenario inputs and the [artifact README](artifact/README.md) for serialized-model instructions.
+
+## Replay archived results
+
+From the same `artifact/` directory, with the companion results present at `../results/`:
+
+```sh
+sha256sum --quiet -c SHA256SUMS
+(cd ../results && sha256sum --quiet -c SHA256SUMS)
+python -B artifact.py trials
+python -B artifact.py correctness-records ../results
+python -B artifact.py measurements ../results
+```
+
+These commands check the archived construction ledger, NumPy and CUDA correctness records, and GPU timing summaries. Use the [experiment catalog](artifact/EXPERIMENTS.md) for fresh benchmark runs, supported CUDA environments, trace preparation, and optional figure generation from the archived data.
 
 ## Paper and citation
 

@@ -1,0 +1,49 @@
+What this model is
+
+I couldn't run it. PyTorch isn't installed here, and the fixture files (verification.json, fixture_inputs.npz, expected_state_tensors.npz) weren't uploaded. Instead I unzipped transition.pt2 and read its exported graph directly: 152 ATen ops, 15 constants, 12 inputs, 3 outputs. The structure below comes from that graph. The meaning I assign to the tensors is my inference, since the file has no semantic names.
+
+The big picture
+
+This is not a neural network in the usual sense. It has no learned weights. All 15 constants are tiny vectors with values in {0, ±1, 16}, such as (1, 1, -1) or (1, -1, -1, 0, 0). Each is used as a set of scalar coefficients in a·x + b·y + c followed by a ReLU. That is the standard way to build threshold-logic gates out of ReLUs:
+
+relu(a + b − 1) is AND
+relu(1 − x) is NOT
+relu(1 − Σ…) is "all of these are zero"
+
+So the file is a hand-compiled boolean/integer circuit expressed as a ReLU network, with fixed shapes (8 nodes, 2 resource types). model.py loads it with torch.export.load(...).module() and replays it tick by tick. It feeds three outputs back in as three inputs and asserts bit-exact equality (torch.equal) with the expected tensors.
+
+Inputs, state and feedback
+
+model.py splits the 12 inputs into per-tick inputs and recurrent state, using feedback_input_indices from a file I don't have. From shape and dataflow, the state is clearly:
+
+Role	Input	Shape	Output it matches
+State S	arg8	[8,8]	add_25
+State A	arg9	[8,2]	add_26
+State flag c	arg10	[1]	relu_12
+
+The other inputs are fed in fresh each tick:
+
+arg11: an int64 index i ([1]) that selects a row, like an "event/rule type"
+arg0 [8,8], arg1 [8,2], arg7 [8,8]: lookup tables, each read at row i
+arg6 [8,8]: a matrix used in full
+arg2 [8,8], arg3 and arg4 [8,8,8,2], arg5 scalar: effectively dead inputs, as explained below
+What one tick computes
+
+Let i = arg11 and let P = Sᵀ. All values are intended to be 0/1 or small integers.
+
+Inhibitor overlap. sum_1[r] = Σ_c P[r,c]·arg0[i,c] counts how many marks node r has that are forbidden by rule i. It is computed as ReLU-AND followed by a sum.
+Missing resources. sum_6[r] = Σ_k relu(arg1[i,k] − A[r,k]) counts the resources rule i needs that node r lacks.
+Enabled. enabled[r] = relu(1 − sum_1 − sum_6) is 1 only when both counts are 0.
+Conflict count. Let b = 1 − enabled. Then sum_7[r] = Σ_c relu(b[r] − b[c] + arg6[r,c]).
+Saturation. relu_8 = relu(sum(S) − 7) becomes positive once S holds 8 or more ones.
+Fire. fire[r] = relu(enabled[r] − sum_7[r] − c − relu_8) is 1 only if the node is enabled, has no conflicts, the flag is 0, and S isn't saturated.
+Next S. S' = S + outer(arg7[i], fire). Firing node c adds the marks listed in arg7[i] to column c.
+Next A. A' = A − outer(fire, arg1[i]). This works through a big-M gate: relu(arg1 + 16·(fire−1)) passes the cost only for firing rows. Firing consumes the resources.
+Next flag. c' = relu(1 − Σ fire − relu_8). It is 1 when nothing fired and S isn't saturated. Because c = 1 blocks all firing next tick, it acts like a latch for "went idle."
+
+That pattern (preconditions, inhibitors, resource consumption, token production, conflict resolution, quiescence flag) closely resembles a Petri-net or rule-firing step. Treat that as an interpretation, not something the file states.
+
+Quirks worth knowing
+Disabled branches. Constants 2, 3, 4, 5 are all zeros, so their branches, which use arg3, arg4, arg5 and the transposed S, always evaluate to exactly 0. Likewise, arg2 is multiplied by a 0 coefficient. These inputs have no numerical effect unless they contain NaN or Inf. This looks like a variant with some features switched off (model.py reads a variant field), probably from a shared template.
+Op mix. There are 42 select ops, because every constant is unpacked scalar by scalar. There are also 33 mul, 30 add, 13 relu, 7 index_select and 7 sum ops, and no matmuls, convolutions or normalization.
+Exactness. The ops are only adds, multiplies, sums and ReLUs on small integers in float32, so exact torch.equal checks are realistic.

@@ -1,0 +1,13 @@
+idle_between_experiments: "2m"
+experiments:
+  - experiment:
+      record_name: "mdb_xavier"  # keep < 20 chars if that rule applies
+      repetition: 1
+      duration: "default"
+      workloads:
+        - name: "database"
+          duration: "20m"
+          cluster: ["xavier"]
+          parameters:
+            db: "mongodb"
+            threads: 4

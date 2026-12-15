@@ -1,0 +1,8 @@
+policy,n,m,engine,support,median_ns,scenarios,decisions,host_matches,transitions,state_matches,final_matches,terminal_matches,absorbing,violating_transitions,valid_complete,oracle_complete,numerical_cases
+4a,32,32,A-finalv2-2,A: accepted unchanged,,7,224,224,231,224,7,0,0,0,7,7,7
+4a,33,32,A-finalv2-2,A: accepted unchanged,,7,231,231,238,232,7,1,1,0,6,6,6
+4a,64,16,A-finalv2-2,A: accepted unchanged,,7,392,392,455,450,7,2,2,0,5,5,5
+4a,64,32,A-finalv2-2,A: accepted unchanged,,7,417,417,455,449,7,1,1,0,6,6,6
+4a,64,64,A-finalv2-2,A: accepted unchanged,,7,448,448,455,448,7,0,0,0,7,7,7
+4a,128,32,A-finalv2-2,A: accepted unchanged,,7,779,779,903,898,7,2,2,0,5,5,5
+4a,128,128,A-finalv2-2,A: accepted unchanged,,7,896,896,903,896,7,0,0,0,7,7,7

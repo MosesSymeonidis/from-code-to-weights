@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "criteria": [
+    "all pilot prompts returned telemetry and two complete-candidate opportunities",
+    "all five C cells selected artifacts and reached both dtypes",
+    "S2 C had two valid candidates with development feedback",
+    "S2 C accepted a primitive-only frozen graph"
+  ],
+  "selected_s2_c_was_primitive_only": false,
+  "primitive_check": "deterministic expansion of the unchanged selected agent circuit",
+  "supplemental": {
+    "status": "passed",
+    "source_sha256": "7e26c54d682736313c9486181dce8de33cac9bc1668cb5f0864385834cbc3963",
+    "primitive_sha256": "866729b5e0d14e6bbe17f55a36c531cd00f1c799df56714a6d5b4baacaf0823a",
+    "source_nodes": 75,
+    "primitive_nodes": 138,
+    "results": {
+      "dev_float64": {
+        "cases": 32,
+        "stored_coefficients": 4,
+        "ticks": 608,
+        "terminal_checks": 94,
+        "exact_ticks": 608,
+        "terminal_preserved": 94,
+        "exact_cases": 32,
+        "first_discrepancy": null
+      },
+      "dev_float32": {
+        "cases": 32,
+        "stored_coefficients": 4,
+        "ticks": 608,
+        "terminal_checks": 94,
+        "exact_ticks": 608,
+        "terminal_preserved": 94,
+        "exact_cases": 32,
+        "first_discrepancy": null
+      },
+      "holdout_float64": {
+        "cases": 160,
+        "stored_coefficients": 4,
+        "ticks": 3040,
+        "terminal_checks": 507,
+        "exact_ticks": 3040,
+        "terminal_preserved": 507,
+        "exact_cases": 160,
+        "first_discrepancy": null
+      },
+      "holdout_float32": {
+        "cases": 160,
+        "stored_coefficients": 4,
+        "ticks": 3040,
+        "terminal_checks": 507,
+        "exact_ticks": 3040,
+        "terminal_preserved": 507,
+        "exact_cases": 160,
+        "first_discrepancy": null
+      },
+      "stress_float64": {
+        "cases": 12,
+        "stored_coefficients": 4,
+        "ticks": 228,
+        "terminal_checks": 27,
+        "exact_ticks": 228,
+        "terminal_preserved": 27,
+        "exact_cases": 12,
+        "first_discrepancy": null
+      },
+      "stress_float32": {
+        "cases": 12,
+        "stored_coefficients": 4,
+        "ticks": 228,
+        "terminal_checks": 27,
+        "exact_ticks": 228,
+        "terminal_preserved": 27,
+        "exact_cases": 12,
+        "first_discrepancy": null
+      }
+    }
+  }
+}

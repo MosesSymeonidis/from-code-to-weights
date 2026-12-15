@@ -1,0 +1,235 @@
+{
+  "CapacitySlack": {
+    "input_order": [
+      "residual_1",
+      "residual_2",
+      "demand_1",
+      "demand_2"
+    ],
+    "weight_shape": [
+      2,
+      4
+    ],
+    "weights": [
+      [
+        1,
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        -1
+      ]
+    ],
+    "bias_shape": [
+      2
+    ],
+    "bias": [
+      0,
+      0
+    ]
+  },
+  "ThresholdStep": {
+    "input_order": [
+      "x"
+    ],
+    "hidden_weight_shape": [
+      2,
+      1
+    ],
+    "hidden_weights": [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "hidden_bias_shape": [
+      2
+    ],
+    "hidden_activation": "ReLU",
+    "readout_weight_shape": [
+      1,
+      2
+    ],
+    "readout_bias_shape": [
+      1
+    ],
+    "nonnegative": {
+      "hidden_bias": [
+        1,
+        0
+      ],
+      "readout_weights": [
+        [
+          1,
+          -1
+        ]
+      ],
+      "readout_bias": [
+        0
+      ]
+    },
+    "strictly_positive": {
+      "hidden_bias": [
+        0,
+        -1
+      ],
+      "readout_weights": [
+        [
+          1,
+          -1
+        ]
+      ],
+      "readout_bias": [
+        0
+      ]
+    },
+    "zero_on_nonnegative_counts": {
+      "hidden_bias": [
+        0,
+        -1
+      ],
+      "readout_weights": [
+        [
+          -1,
+          1
+        ]
+      ],
+      "readout_bias": [
+        1
+      ]
+    }
+  },
+  "BooleanMeet": {
+    "activation": "ReLU",
+    "host_legality": {
+      "input_order": [
+        "eligible",
+        "fit_1",
+        "fit_2",
+        "conflict_free",
+        "fully_observed"
+      ],
+      "weight_shape": [
+        1,
+        5
+      ],
+      "weights": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "bias_shape": [
+        1
+      ],
+      "bias": [
+        -4
+      ]
+    },
+    "legal_rival_mask": {
+      "input_order": [
+        "rival_legal",
+        "rival_outranks_host"
+      ],
+      "weight_shape": [
+        1,
+        2
+      ],
+      "weights": [
+        [
+          1,
+          1
+        ]
+      ],
+      "bias_shape": [
+        1
+      ],
+      "bias": [
+        -1
+      ]
+    }
+  },
+  "ScoreReadout": {
+    "input_order": [
+      "directional_tally_1",
+      "directional_tally_2",
+      "gated_empty_activation"
+    ],
+    "weight_shape": [
+      1,
+      3
+    ],
+    "weights": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "bias_shape": [
+      1
+    ],
+    "bias": [
+      0
+    ],
+    "assumption": "Inputs contribute additively in score units."
+  },
+  "RivalDifference": {
+    "input_order": [
+      "score_h",
+      "score_g"
+    ],
+    "weight_shape": [
+      1,
+      2
+    ],
+    "weights": [
+      [
+        1,
+        -1
+      ]
+    ],
+    "bias_shape": [
+      1
+    ],
+    "bias": [
+      0
+    ],
+    "threshold_input": "negative of the affine output",
+    "g_less_than_h": "ThresholdStep.nonnegative",
+    "g_greater_than_h": "ThresholdStep.strictly_positive"
+  },
+  "WinnerReadout": {
+    "input_order": [
+      "host_legal",
+      "zero_outranking_legal_rivals"
+    ],
+    "second_input": "ThresholdStep.zero_on_nonnegative_counts applied to the sum of legal rival mask bits",
+    "weight_shape": [
+      1,
+      2
+    ],
+    "weights": [
+      [
+        1,
+        1
+      ]
+    ],
+    "bias_shape": [
+      1
+    ],
+    "bias": [
+      -1
+    ],
+    "activation": "ReLU"
+  }
+}

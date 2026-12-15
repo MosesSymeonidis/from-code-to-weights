@@ -1,0 +1,647 @@
+{
+  "raw_counts": {
+    "session": 1885,
+    "scenarios": 1524,
+    "gate": 12283,
+    "timing": 61380,
+    "complete": 1517,
+    "exclusion": 1600,
+    "failure": 149,
+    "closed_without_completion": 366,
+    "timeout_or_killed_worker": 1,
+    "open_or_interrupted": 1,
+    "configuration_failure": 360,
+    "profile": 1141
+  },
+  "covered_by_device": {
+    "cuda": 670,
+    "cpu": 842
+  },
+  "pending_by_device": {
+    "cpu": 68
+  },
+  "pending": [
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 32,
+      "m": 32,
+      "batch": 512,
+      "cohort": 0
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 32,
+      "m": 32,
+      "batch": 512,
+      "cohort": 1
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 32,
+      "m": 32,
+      "batch": 512,
+      "cohort": 2
+    },
+    {
+      "device": "cpu",
+      "suite": "weighted",
+      "algorithm": "C",
+      "n": 32,
+      "m": 32,
+      "batch": 512,
+      "cohort": 0
+    },
+    {
+      "device": "cpu",
+      "suite": "weighted",
+      "algorithm": "C",
+      "n": 32,
+      "m": 32,
+      "batch": 512,
+      "cohort": 1
+    },
+    {
+      "device": "cpu",
+      "suite": "weighted",
+      "algorithm": "C",
+      "n": 32,
+      "m": 32,
+      "batch": 512,
+      "cohort": 2
+    },
+    {
+      "device": "cpu",
+      "suite": "weighted",
+      "algorithm": "C",
+      "n": 32,
+      "m": 32,
+      "batch": 512,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "weighted",
+      "algorithm": "C",
+      "n": 32,
+      "m": 32,
+      "batch": 512,
+      "cohort": 4
+    },
+    {
+      "device": "cpu",
+      "suite": "phase11",
+      "algorithm": "C",
+      "n": 5,
+      "m": 2,
+      "batch": 1,
+      "cohort": 1
+    },
+    {
+      "device": "cpu",
+      "suite": "phase11",
+      "algorithm": "C",
+      "n": 6,
+      "m": 2,
+      "batch": 1,
+      "cohort": 1
+    },
+    {
+      "device": "cpu",
+      "suite": "phase11",
+      "algorithm": "C",
+      "n": 11,
+      "m": 32,
+      "batch": 1,
+      "cohort": 1
+    },
+    {
+      "device": "cpu",
+      "suite": "phase11",
+      "algorithm": "C",
+      "n": 32,
+      "m": 2,
+      "batch": 1,
+      "cohort": 1
+    },
+    {
+      "device": "cpu",
+      "suite": "phase11",
+      "algorithm": "C",
+      "n": 33,
+      "m": 2,
+      "batch": 1,
+      "cohort": 1
+    },
+    {
+      "device": "cpu",
+      "suite": "phase11",
+      "algorithm": "C",
+      "n": 64,
+      "m": 2,
+      "batch": 1,
+      "cohort": 1
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "A",
+      "n": 16,
+      "m": 16,
+      "batch": 1,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "B",
+      "n": 16,
+      "m": 16,
+      "batch": 1,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 16,
+      "m": 16,
+      "batch": 1,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "A",
+      "n": 32,
+      "m": 32,
+      "batch": 1,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "B",
+      "n": 32,
+      "m": 32,
+      "batch": 1,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 32,
+      "m": 32,
+      "batch": 1,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "A",
+      "n": 16,
+      "m": 16,
+      "batch": 8,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "B",
+      "n": 16,
+      "m": 16,
+      "batch": 8,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 16,
+      "m": 16,
+      "batch": 8,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "A",
+      "n": 32,
+      "m": 32,
+      "batch": 8,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "B",
+      "n": 32,
+      "m": 32,
+      "batch": 8,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 32,
+      "m": 32,
+      "batch": 8,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "A",
+      "n": 16,
+      "m": 16,
+      "batch": 16,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "B",
+      "n": 16,
+      "m": 16,
+      "batch": 16,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 16,
+      "m": 16,
+      "batch": 16,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "A",
+      "n": 32,
+      "m": 32,
+      "batch": 16,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "B",
+      "n": 32,
+      "m": 32,
+      "batch": 16,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 32,
+      "m": 32,
+      "batch": 16,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "A",
+      "n": 16,
+      "m": 16,
+      "batch": 32,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "B",
+      "n": 16,
+      "m": 16,
+      "batch": 32,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 16,
+      "m": 16,
+      "batch": 32,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "A",
+      "n": 32,
+      "m": 32,
+      "batch": 32,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "B",
+      "n": 32,
+      "m": 32,
+      "batch": 32,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 32,
+      "m": 32,
+      "batch": 32,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "A",
+      "n": 16,
+      "m": 16,
+      "batch": 64,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "B",
+      "n": 16,
+      "m": 16,
+      "batch": 64,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 16,
+      "m": 16,
+      "batch": 64,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "A",
+      "n": 32,
+      "m": 32,
+      "batch": 64,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "B",
+      "n": 32,
+      "m": 32,
+      "batch": 64,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 32,
+      "m": 32,
+      "batch": 64,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "A",
+      "n": 16,
+      "m": 16,
+      "batch": 120,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "B",
+      "n": 16,
+      "m": 16,
+      "batch": 120,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 16,
+      "m": 16,
+      "batch": 120,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "A",
+      "n": 32,
+      "m": 32,
+      "batch": 120,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "B",
+      "n": 32,
+      "m": 32,
+      "batch": 120,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 32,
+      "m": 32,
+      "batch": 120,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "A",
+      "n": 16,
+      "m": 16,
+      "batch": 128,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "B",
+      "n": 16,
+      "m": 16,
+      "batch": 128,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 16,
+      "m": 16,
+      "batch": 128,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "A",
+      "n": 32,
+      "m": 32,
+      "batch": 128,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "B",
+      "n": 32,
+      "m": 32,
+      "batch": 128,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 32,
+      "m": 32,
+      "batch": 128,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "A",
+      "n": 16,
+      "m": 16,
+      "batch": 256,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "B",
+      "n": 16,
+      "m": 16,
+      "batch": 256,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 16,
+      "m": 16,
+      "batch": 256,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "A",
+      "n": 32,
+      "m": 32,
+      "batch": 256,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "B",
+      "n": 32,
+      "m": 32,
+      "batch": 256,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 32,
+      "m": 32,
+      "batch": 256,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "A",
+      "n": 16,
+      "m": 16,
+      "batch": 512,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "B",
+      "n": 16,
+      "m": 16,
+      "batch": 512,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 16,
+      "m": 16,
+      "batch": 512,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "A",
+      "n": 32,
+      "m": 32,
+      "batch": 512,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "B",
+      "n": 32,
+      "m": 32,
+      "batch": 512,
+      "cohort": 3
+    },
+    {
+      "device": "cpu",
+      "suite": "phase12a",
+      "algorithm": "C",
+      "n": 32,
+      "m": 32,
+      "batch": 512,
+      "cohort": 3
+    }
+  ],
+  "timing_gaps": [],
+  "diagnostic_timing_rows": {
+    "cpu": 210
+  },
+  "worker_exit_codes": {
+    "0": 1515,
+    "1": 806,
+    "-9": 6,
+    "124": 1
+  }
+}

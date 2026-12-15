@@ -1,0 +1,22 @@
+event,policy,model,n,m,batch,tested_precision,sha256,cases,failure,exact
+gate,4c,attention,11,32,1,float16,67f379bfb59507958ef920733a032900bc884b9d2c067907a72ca71ea2f06180,['packed-host-near-tie'],"{'case': 'packed-host-near-tie', 'tick': 10, 'observed': [[0, 0, 0, 0, 0, 31, 31, 31, 31, 31, 0], 11, 'done', [[0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0]]], 'expected': [[0, 0, 0, 0, 0, 31, 31, 31, 31, 31, 31], 11, 'done', [[0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0]]]}",False
+gate,4c,attention,11,32,1,float32,67f379bfb59507958ef920733a032900bc884b9d2c067907a72ca71ea2f06180,['packed-host-near-tie'],,True
+gate,4c,attention,11,32,1,float64,67f379bfb59507958ef920733a032900bc884b9d2c067907a72ca71ea2f06180,['packed-host-near-tie'],,True
+gate,4c,mlp,11,32,1,float16,83ea28de6df458faba39bd66db6eba8ab7b9b9b3e9010a50fa706a89307030d2,['packed-host-near-tie'],,True
+gate,4c,mlp,11,32,1,float32,83ea28de6df458faba39bd66db6eba8ab7b9b9b3e9010a50fa706a89307030d2,['packed-host-near-tie'],,True
+gate,4c,mlp,11,32,1,float64,83ea28de6df458faba39bd66db6eba8ab7b9b9b3e9010a50fa706a89307030d2,['packed-host-near-tie'],,True
+gate,4c,C1-1,11,32,1,float16,a48ee4aba316092b4d4bfcd1e421fa9ea0b76a566ae79c5f19d024e45154465d,['packed-host-near-tie'],,True
+gate,4c,C1-1,11,32,1,float32,a48ee4aba316092b4d4bfcd1e421fa9ea0b76a566ae79c5f19d024e45154465d,['packed-host-near-tie'],,True
+gate,4c,C1-1,11,32,1,float64,a48ee4aba316092b4d4bfcd1e421fa9ea0b76a566ae79c5f19d024e45154465d,['packed-host-near-tie'],,True
+gate,4c,C2-1,11,32,1,float16,93df4be649716aea97fedf19d2cdd25ef86e6194efcd48540414d74026d8e7dd,['packed-host-near-tie'],,True
+gate,4c,C2-1,11,32,1,float32,93df4be649716aea97fedf19d2cdd25ef86e6194efcd48540414d74026d8e7dd,['packed-host-near-tie'],,True
+gate,4c,C2-1,11,32,1,float64,93df4be649716aea97fedf19d2cdd25ef86e6194efcd48540414d74026d8e7dd,['packed-host-near-tie'],,True
+gate,4c,C3-1,11,32,1,float16,28974729dacf781d9827e06dd6ec53369b27ec2dd77f6bdd5c29b778dff059ab,['packed-host-near-tie'],,True
+gate,4c,C3-1,11,32,1,float32,28974729dacf781d9827e06dd6ec53369b27ec2dd77f6bdd5c29b778dff059ab,['packed-host-near-tie'],,True
+gate,4c,C3-1,11,32,1,float64,28974729dacf781d9827e06dd6ec53369b27ec2dd77f6bdd5c29b778dff059ab,['packed-host-near-tie'],,True
+gate,4c,C-range-1,11,32,1,float16,23e81281e0dacdf07a4ee65cf775b9fce05c7b4fc71b738a425315a279ff3820,['packed-host-near-tie'],,True
+gate,4c,C-range-1,11,32,1,float32,23e81281e0dacdf07a4ee65cf775b9fce05c7b4fc71b738a425315a279ff3820,['packed-host-near-tie'],,True
+gate,4c,C-range-1,11,32,1,float64,23e81281e0dacdf07a4ee65cf775b9fce05c7b4fc71b738a425315a279ff3820,['packed-host-near-tie'],,True
+gate,4c,C-S2-1,11,32,1,float16,4f52df805d96cbf4ec127643f00692b6feb17ee28fb54e872a759cd65dbdf7a4,['packed-host-near-tie'],,True
+gate,4c,C-S2-1,11,32,1,float32,4f52df805d96cbf4ec127643f00692b6feb17ee28fb54e872a759cd65dbdf7a4,['packed-host-near-tie'],,True
+gate,4c,C-S2-1,11,32,1,float64,4f52df805d96cbf4ec127643f00692b6feb17ee28fb54e872a759cd65dbdf7a4,['packed-host-near-tie'],,True

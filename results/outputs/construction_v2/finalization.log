@@ -1,0 +1,5 @@
+pilot 7 trials; 21 rounds; 21 unique fresh contexts; 28 private panel/dtype executions; {'success': 7}
+final 75 trials; 225 rounds; 225 unique fresh contexts; 300 private panel/dtype executions; {'success': 71, 'holdout_failed': 4}
+Dataset hashes and available trial traces verified.
+pilot 7 cells 7 trials
+final 15 cells 75 trials

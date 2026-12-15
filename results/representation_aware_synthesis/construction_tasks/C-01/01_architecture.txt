@@ -1,0 +1,9 @@
+Independent representation-aware architecture task, Algorithm C.
+Read reference.txt, original_circuit.txt, original_checkpoint.json, and original_profile.json.
+Investigate fully observed Azure tx and rx residue histograms with directional formula (tx[i,h]+rx[j,h]) mod 8. Preserve both directions and scalar empty-host activation. Support arbitrary directed observations through a separate exact fallback, or report its unqualified domain explicitly.
+Return an executable typed program with named unset coefficient slots, declared shapes/dtypes,
+initial state, single-tick update, canonical readout, and supported numeric/domain bounds.
+Include arbitrary order, rectangular axes, successful and failed placement, complete and failed absorption.
+Isolate affine/ReLU coefficient arithmetic from fixed routing, sparse operations, and exact fallback.
+Describe the complete preprocessing boundary and memory complexity. Return no coefficient values.
+Use only these packet files. The handoff to the next context will contain only your accepted architecture.

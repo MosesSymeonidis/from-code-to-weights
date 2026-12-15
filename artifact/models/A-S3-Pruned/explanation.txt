@@ -1,0 +1,49 @@
+What this model is
+
+transition.pt2 is not a trained neural network. It has no learned weights. It is a hand-built, fixed-shape recurrent transition function that uses ReLU arithmetic to do boolean logic. model.py is a harness that replays it tick by tick and checks that every output tensor matches a stored expected value bit for bit.
+
+I read the exported graph directly (61 ATen ops). I couldn't run it because torch isn't installed here, and verification.json, fixture_inputs.npz and expected_state_tensors.npz weren't uploaded.
+
+model.py: the replay harness
+load_model() loads the exported program with torch.export.load(...).module().
+verify() reads metadata, fixture inputs and expected outputs. For each tick it builds the input list from the fixtures. From tick 1 onward it overwrites the state inputs, at feedback_input_indices, with the previous tick's outputs. It runs the model and asserts torch.equal against the expected tensors. That is exact equality, not a tolerance, so the graph is fully deterministic.
+Interface
+
+The graph takes 7 inputs and returns 3 outputs. The outputs line up with inputs 3, 4 and 5, which is the recurrent state. That feedback mapping is my inference, since verification.json wasn't uploaded.
+
+Input	Shape	Role
+arg0, arg1, arg2	8×8	Fixed per-tick tensors (arg1 used as a matrix, arg0 and arg2 row-indexed)
+arg3	8×8	State: matrix W, updated each tick
+arg4	8×2	State: passed through unchanged
+arg5	[1]	State: scalar flag f
+arg6	[1] int64	Index k selecting a row of arg0 and arg2
+
+Outputs are (W', arg4, f').
+
+The weights
+
+The eight constants are tiny coefficient vectors such as (1, 1, -1), (1, -1), (0, 1, -1) and (-1,). They are used as a·x + b·y + c gates. Everything else is relu, sums, one matrix-vector product, and a row gather by k.
+
+The computation
+A[i,j] = relu( W[j,i] + arg0[k,j] - 1 )        # elementwise AND of W^T and row k of arg0
+s[i]   = sum_j A[i,j]
+h      = relu(1 - s)                           # 1 where nothing overlapped (NOT-any)
+m      = arg1 @ h                              # h pushed through the 8x8 matrix arg1
+r      = relu(sum(W) - 7)                      # 1 once W has 8+ ones ("full")
+g      = relu(h - m - (f + r))                 # candidate mask
+B[i,j] = relu( g[j] + arg2[k,i] - 1 )          # AND: outer product of arg2[k,:] and g
+W'     = W + B                                 # accumulate
+f'     = relu(1 - sum(g) - r)                  # 1 iff no candidate and not full
+
+For 0/1 values, relu(a+b-1) is AND, relu(1-x) is NOT, and relu(h-m-f-r) is "h and not m and not f and not r". So the network is a small boolean circuit written in ReLU form.
+
+What it seems to do
+
+This part is interpretation, not something the file states.
+
+Selection. For the item at index k, it finds columns i that conflict with nothing already placed in W (h). It then excludes columns that arg1 rules out (m).
+Gating. It selects nothing if the flag is already set or if W is full (g).
+Update. It writes the chosen columns into W, in the rows enabled by arg2[k,:] (W' = W + B).
+Stall latch. If nothing could be selected and W isn't full, f' becomes 1. This blocks all later updates, so f works as a sticky "stuck" flag.
+
+This looks like one step of a greedy constraint-satisfaction or assignment process: place items one at a time, check conflicts, and halt on failure. The 8×2 arg4 is carried along untouched, so it is probably an inert side channel or a placeholder.

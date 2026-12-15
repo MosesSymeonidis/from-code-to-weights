@@ -1,0 +1,1 @@
+{"type": "mismatch", "pid": 4, "torch": "2.9.1+cu128", "label": "A-256-density0-seed19866600", "device": "cpu", "tick": null, "eager_exact": true}

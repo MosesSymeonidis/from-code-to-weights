@@ -1,0 +1,62 @@
+I read model.py and unpacked transition.pt2 to inspect the exported graph (PyTorch isn't installed here, so I couldn't run it). The structure below comes straight from the graph. The names I give the tensors are my interpretation, flagged where I'm less sure.
+
+What it is
+
+This is not a trained neural network. It is a hand-wired ReLU circuit that executes one step of a greedy, sequential placement or assignment algorithm. model.py loads it as a recurrent transition: tick t's output state is fed back in as tick t+1's input. verify() replays the ticks and checks bit-exact equality against stored expected tensors.
+
+Evidence that it's hand-built:
+
+The graph has 325 ATen ops, and the only "weights" are 8 tiny constants. Their values are 0, 1, ±1, 7 and 16, so every value in the model is an exact small integer in float32.
+That is why torch.equal works for verification.
+The archive is about 790 KB, but 541 KB is stored sample inputs and 238 KB is graph JSON. The actual constants are about 4 KB.
+Building blocks
+
+Every operation is a ReLU unit built from a 3-element constant [w1, w2, bias], plus matrix-vector products with an all-ones vector (which just sum).
+
+Pattern	Formula	Meaning
+[1, 1, -1]	relu(a + b − 1)	AND of two 0/1 values
+[1, 16, -16] or [1, 7, -7]	relu(a + M·m − M)	pass a only where mask m = 1 (big-M gating)
+[1, -1, 0] with relu(x), relu(x−1)	relu(x) − relu(x−1)	clamp to [0,1], i.e. "is it positive?"
+mv(·, ones)	row or column sum	counts, degrees, reductions
+sub_7 + C7, then clamp	v[i] − v[j] + tiebreak	strict ranking with an index tie-break (C7 is a 0/1 matrix with zero diagonal)
+State: 11 tensors in, 11 out
+
+Static problem data, passed through unchanged:
+
+arg0 [32,32]: a pairwise relation between items, apparently conflicts. It is used as "items adjacent to the current one".
+arg1 [32,2]: two-channel demand per item.
+arg3 [32,32]: an allowed-pairs mask.
+arg4 [32,32,32,4]: triple tensor. Channels 0–1 hold costs, channels 2–3 hold validity flags.
+arg5 scalar: a fixed activation penalty.
+arg6 [32]: marks terminal items.
+
+Dynamic state:
+
+arg2 [32,2]: remaining capacity per node.
+arg7 [33]: a one-hot pointer to the current item. Slot 32 is a sentinel for "all done".
+arg8 [32,32]: the assignment matrix built so far.
+arg9 [3]: control flags [running, succeeded, dead-end].
+arg10 [32,5]: ignored on input and overwritten on output. It carries 5 per-node diagnostic features.
+One tick, step by step
+Current item. cur = arg7[:32] ∧ arg9[0], a one-hot vector that is all zeros once the run has halted.
+Feasibility of each target node k. It is excluded if any of these hold:
+arg3[cur,k] = 0.
+A conflicting item (per arg0) is already assigned to k, via a 2-hop product of arg0 and arg8.
+arg1[cur,c] > arg2[k,c] for either channel, meaning capacity is exceeded.
+Some already-assigned triple (cur, j, k) has a validity flag of 0. The count of these is add_24.
+Cost of each k. This is the sum of the valid arg4 costs over both channels, plus arg5 if k has no incoming assignment yet. That last term acts like an "opening" cost.
+Select. The circuit picks the feasible node with the lowest cost, breaking ties by index. It does this by computing a pairwise "outranks" matrix and keeping the one feasible node that outranks no other feasible node. The result is one-hot, or all zeros if nothing is feasible.
+Update.
+arg8 gains the edge cur → selected.
+arg2 loses the current item's demand at the selected node.
+arg7 shifts one slot right if a selection was made.
+arg9 becomes: running = found ∧ not terminal; success += found ∧ terminal; dead-end += running ∧ not found.
+Diagnostics [32,5]: the two cost channels, the violation count, the final score, and the feasibility bit.
+Interpretation
+
+Taken together, it looks like a constructive greedy heuristic for constrained placement. Items are assigned to nodes one at a time, subject to compatibility, anti-affinity, two capacity dimensions and pairwise-cost constraints. The run halts on success or a dead end. VNF/service-chain placement or a similar resource-allocation problem would fit, but that is my reading of the structure rather than something the files state.
+
+Caveats
+The files verification.json, fixture_inputs.npz and expected_state_tensors.npz weren't uploaded. verify() won't run without them, and they would confirm the exact problem semantics.
+The big-M constants assume costs ≤ 7 and demands or penalties ≤ 16. Values beyond that would silently break the masking.
+Because the logic is exact integer arithmetic on 0/1 values, it only behaves correctly for binary masks and one-hot pointers.

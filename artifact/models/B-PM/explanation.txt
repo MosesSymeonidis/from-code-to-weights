@@ -1,0 +1,55 @@
+I couldn't run it (no PyTorch in my sandbox, and verification.json and the fixture .npz files weren't uploaded). Instead I read the exported graph in transition.pt2 directly: all 264 operations, the shapes, and the 7 constant tensors. What follows is exactly what the graph computes. The names and the "what it's for" interpretation are my inference, since the file carries no semantic labels.
+
+What it is
+
+This is a hand-constructed recurrent state-transition function, not a trained network. It is a torch.export program (float32, fixed shape) with no learned weights. Every constant is a clean 0, 1, -1, 16 or -16, or a 0/1 matrix. Every non-linearity is a ReLU, used as a logic gate. model.py just loads it and replays it tick by tick, feeding each tick's 11 outputs back in as the next tick's 11 inputs, then checks the results bit for bit against recorded values.
+
+Interface
+
+N = 32 nodes. The model takes 11 state tensors and returns 11 updated ones.
+
+Input	Shape	Role
+arg0	32×32	Read-only adjacency matrix A0 (passed through unchanged)
+arg1	32×2	Read-only node→channel matrix A1 (unchanged)
+arg2	32×2	Per-node, per-channel offset (updated)
+arg3	32×32	Read-only matrix A3, which acts as the "inhibiting" edges (unchanged)
+arg4, arg5	[0], scalar	Empty or unused (unchanged)
+arg6	32	Read-only "goal" mask (unchanged)
+arg7	33	Active-set mask plus one overflow slot (updated)
+arg8	32×32	Mutable adjacency A8, which grows (updated)
+arg9	3	Three scalar registers r0, r1, r2 (updated)
+arg10	32×5	Output frame, which is never read and only overwritten
+
+Six of the 11 outputs are plain identity passthroughs, so those tensors are persistent read-only memory carried through the loop. Only arg2, arg7, arg8, arg9 and arg10 change.
+
+The ReLU gadgets
+
+The graph is built from a few repeating patterns:
+
+AND: relu(a + b − 1) for 0/1 inputs. This is the [1,1,−1] constant.
+Gate: relu(a + 16·g − 16) passes a if g=1 and gives 0 if g=0. This is the [1,16,−16] constant.
+Clip to [0,1]: relu(x) − relu(x−1). This is the [[1,1],[0,−1]] and [1,−1,0] constants.
+Sum / matrix-vector product: mv with the all-ones vector, or a gated sum.
+Ordering mask: a strictly lower-triangular 0/1 matrix, L[i,j]=1 iff i>j.
+One tick, step by step
+Active set. m = AND(arg7[:32], r0). The mask is live only if register r0 is 1.
+Propagation. q = clip01(mᵀ·A0·A8), a two-hop spread from the active nodes through the two adjacency matrices.
+Channel evidence. t_c = clip01(mᵀA1[:,c] − arg2[:,c]) for the 2 channels.
+Inhibition. Count mᵀ·A3, the number of active nodes pushing inhibitory edges onto each node.
+Enabled mask. e = clip01(1 + q + t0 + t1 − mᵀA3). A node is enabled when inhibition does not exceed support, and blocked = 1 − e.
+First blocked node. The triangular matrix counts blocked nodes with a lower index, and f is the one-hot of the lowest-index blocked node. In this fixture variant the position vectors are all zeros, so the "compare positions" gadget collapses to a pure index tie-break. found = Σf is 1 if anything is blocked.
+Goal check. hit = AND(Σ(arg6∧m), found).
+State updates
+A8 gains edges: A8 += outer(m, f). Every active node gets linked to the first blocked node. This is the "learning" step.
+Offsets: arg2 −= f ⊗ (mᵀA1). The blocked node's channel offsets are adjusted by the active evidence.
+Active mask: if found, the 33-vector is shifted right by one, so the pointer advances. Otherwise it is unchanged. The 33rd slot catches values that fall off the end.
+Registers:
+r0' = found − hit, so it stays 1 only if something was blocked and the goal wasn't hit.
+r1' = r1 + hit counts goal hits.
+r2' = r2 + (r0 − found) is a signed running tally.
+Output frame: [0,0,0,0,e], which puts the enabled mask in column 4.
+Reading of the whole thing
+
+It looks like a small compiled symbolic procedure (a marker-passing or constraint-propagation style loop) turned into tensor ops. It spreads activation through a graph, detects the first node that is blocked by inhibition, records a new edge to it, steps its pointer forward, and updates halt and counter registers. Implementing it as 0/1 matrices and ReLU gates is what makes the exported replay exactly reproducible (hence torch.equal rather than allclose).
+
+The specific meanings of r0, r1, r2 and the channels are my best guess from the arithmetic. Only the arithmetic itself is certain.

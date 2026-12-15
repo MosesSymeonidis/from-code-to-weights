@@ -1,0 +1,154 @@
+{
+  "candidate": "A-S1v2-3",
+  "parent": "A-S1v2-2",
+  "policy": "4a",
+  "strategy": "S1",
+  "mode": "structured",
+  "iteration": 3,
+  "architecture": "pair-v2",
+  "reason": "Activate the completion hinge and suppress dead-end on a completed schedule.",
+  "rules": {},
+  "patch": {
+    "complete": [
+      1,
+      1
+    ],
+    "absorb": [
+      -1
+    ]
+  },
+  "weights": {
+    "conflict": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "deficit": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "missing": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gate_cost": [
+      0.0,
+      0.0
+    ],
+    "idle": [
+      0.0,
+      0.0
+    ],
+    "gate_idle": [
+      0.0,
+      0.0
+    ],
+    "legal": [
+      1.0,
+      -1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rank": [
+      1.0,
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "pick": [
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    "write": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "subtract": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "retain": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "halt": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "complete": [
+      1.0,
+      1.0
+    ],
+    "absorb": [
+      -1.0
+    ]
+  },
+  "changes": [
+    {
+      "layer": "complete",
+      "index": 0,
+      "before": 0.0,
+      "after": 1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "complete",
+      "index": 1,
+      "before": 0.0,
+      "after": 1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "absorb",
+      "index": 0,
+      "before": 0.0,
+      "after": -1.0,
+      "mechanism": "direct"
+    }
+  ],
+  "coefficient_count": 42,
+  "dev": {
+    "scenarios": 35,
+    "decisions": 104,
+    "correct_decisions": 104,
+    "ticks": 105,
+    "correct_transitions": 105,
+    "exact_finals": 35,
+    "exact_assignments": 35,
+    "assignment_accuracy": 1.0,
+    "violations": 0,
+    "decision_accuracy": 1.0,
+    "transition_accuracy": 1.0,
+    "final_accuracy": 1.0,
+    "violation_rate": 0.0,
+    "absorbing_rate": 1.0,
+    "evaluation_ns": 47496585,
+    "categories": {}
+  },
+  "val": {
+    "scenarios": 42,
+    "decisions": 120,
+    "correct_decisions": 120,
+    "ticks": 122,
+    "correct_transitions": 122,
+    "exact_finals": 42,
+    "exact_assignments": 42,
+    "assignment_accuracy": 1.0,
+    "violations": 0,
+    "decision_accuracy": 1.0,
+    "transition_accuracy": 1.0,
+    "final_accuracy": 1.0,
+    "violation_rate": 0.0,
+    "absorbing_rate": 1.0,
+    "evaluation_ns": 48834200,
+    "categories": {}
+  }
+}

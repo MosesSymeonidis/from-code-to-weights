@@ -1,0 +1,328 @@
+{
+  "trial": "4c_PM_2",
+  "policy": "4c",
+  "method": "PM",
+  "replicate": 2,
+  "randomized_order": 17,
+  "rounds": [
+    {
+      "stage": "architecture_review",
+      "elapsed_s": 41.468,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 17847,
+        "cached_input_tokens": 13184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1873,
+        "reasoning_output_tokens": 247
+      },
+      "thread_id": "01a2307c-0167-7402-a40e-11adc99f6c9b",
+      "start_epoch": 1796109762.6552632,
+      "contract_submission": false,
+      "verification_s": null,
+      "lint_s": 0.06395,
+      "artifact_hash": "7d529906b93a225bdd980d587af18347a51c1e9018012d89888d57af98c866ac",
+      "graph_hash": "08c559a2fe156471b0f65674156c484cc30a570c0ecd5f1a6d15e73f1f5fa123",
+      "revision": null,
+      "valid_graph": true,
+      "stored_coefficients": null,
+      "phase": "joint",
+      "architecture_review": "Valid topology and tensor shapes. Graph can be corrected before Candidate 1 freeze."
+    },
+    {
+      "stage": "candidate_1",
+      "elapsed_s": 39.397,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 19353,
+        "cached_input_tokens": 15232,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1757,
+        "reasoning_output_tokens": 143
+      },
+      "thread_id": "01a2307c-a42c-7b61-bbe7-ba2c615cad03",
+      "start_epoch": 1796109804.227957,
+      "contract_submission": true,
+      "verification_s": 2.88304,
+      "lint_s": 0.05768,
+      "artifact_hash": "cafe9fe30944159f731423177a528fc6089ade9a20656c35bd1f5dadb442ecf2",
+      "graph_hash": "a20521fe216b79c2244a5df698db02d9f003616f6b3d4cc3ee79e714bd3b765a",
+      "revision": "graph_and_or_bank",
+      "valid_graph": true,
+      "stored_coefficients": 4,
+      "phase": "joint",
+      "development": {
+        "cases": 32,
+        "stored_coefficients": 4,
+        "ticks": 608,
+        "terminal_checks": 102,
+        "exact_ticks": 0,
+        "terminal_preserved": 0,
+        "exact_cases": 0,
+        "first_discrepancy": {
+          "case": "340b06a6004e56f409e5a7ac651362a35def625d20e0274b88a5967a83df0042",
+          "tick": 1,
+          "wrong": [
+            "A",
+            "R"
+          ],
+          "expected": {
+            "placement": [
+              0,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            "remaining": [
+              [
+                1.0,
+                1.0
+              ],
+              [
+                5.0,
+                4.0
+              ],
+              [
+                12.0,
+                8.0
+              ],
+              [
+                8.0,
+                11.0
+              ],
+              [
+                5.0,
+                14.0
+              ],
+              [
+                8.0,
+                14.0
+              ],
+              [
+                11.0,
+                13.0
+              ],
+              [
+                11.0,
+                11.0
+              ]
+            ],
+            "cursor": [
+              1
+            ],
+            "flags": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          "observed": {
+            "placement": [
+              6,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            "remaining": [
+              [
+                -14.0,
+                -14.0
+              ],
+              [
+                -11.0,
+                -12.0
+              ],
+              [
+                -4.0,
+                -8.0
+              ],
+              [
+                -8.0,
+                -5.0
+              ],
+              [
+                -11.0,
+                -2.0
+              ],
+              [
+                -8.0,
+                -2.0
+              ],
+              [
+                11.0,
+                13.0
+              ],
+              [
+                -5.0,
+                -5.0
+              ]
+            ],
+            "cursor": [
+              1
+            ],
+            "flags": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "stage": "candidate_2",
+      "elapsed_s": 35.278,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 20021,
+        "cached_input_tokens": 13184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1556,
+        "reasoning_output_tokens": 97
+      },
+      "thread_id": "01a2307d-492c-75d2-b1c0-5be6c24fdcce",
+      "start_epoch": 1796109846.6052766,
+      "contract_submission": true,
+      "verification_s": 1.96491,
+      "lint_s": 0.04371,
+      "artifact_hash": "fc6d468c981237161f419b7a1e31394b4b43cd6ef80916a5b96d3f9bfeec553e",
+      "graph_hash": "a4eb98832587bb0c4a222859a9e60b87776d6d2b5d74d8735013c00fe06e5410",
+      "revision": "graph_and_or_bank",
+      "valid_graph": true,
+      "stored_coefficients": 4,
+      "phase": "joint",
+      "development": {
+        "cases": 32,
+        "stored_coefficients": 4,
+        "ticks": 608,
+        "terminal_checks": 102,
+        "exact_ticks": 576,
+        "terminal_preserved": 102,
+        "exact_cases": 16,
+        "first_discrepancy": {
+          "case": "340b06a6004e56f409e5a7ac651362a35def625d20e0274b88a5967a83df0042",
+          "tick": 8,
+          "wrong": [
+            "Q"
+          ],
+          "expected": {
+            "placement": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              3,
+              2,
+              5
+            ],
+            "remaining": [
+              [
+                1.0,
+                1.0
+              ],
+              [
+                4.0,
+                3.0
+              ],
+              [
+                5.0,
+                1.0
+              ],
+              [
+                2.0,
+                4.0
+              ],
+              [
+                2.0,
+                12.0
+              ],
+              [
+                5.0,
+                12.0
+              ],
+              [
+                11.0,
+                13.0
+              ],
+              [
+                11.0,
+                11.0
+              ]
+            ],
+            "cursor": [],
+            "flags": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          "observed": {
+            "placement": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              3,
+              2,
+              5
+            ],
+            "remaining": [
+              [
+                1.0,
+                1.0
+              ],
+              [
+                4.0,
+                3.0
+              ],
+              [
+                5.0,
+                1.0
+              ],
+              [
+                2.0,
+                4.0
+              ],
+              [
+                2.0,
+                12.0
+              ],
+              [
+                5.0,
+                12.0
+              ],
+              [
+                11.0,
+                13.0
+              ],
+              [
+                11.0,
+                11.0
+              ]
+            ],
+            "cursor": [
+              8
+            ],
+            "flags": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "selected": "candidate_2",
+  "construction_wall_s": 121.5602
+}

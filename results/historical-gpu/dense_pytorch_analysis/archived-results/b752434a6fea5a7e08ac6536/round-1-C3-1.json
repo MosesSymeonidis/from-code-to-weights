@@ -1,0 +1,1 @@
+{"engine": "C3-1", "round": 1, "position": 0, "total_ns": 42241132, "prepared_ns": 39117426, "prepared_forward_ns": 38707061, "pack_ns": 4104172, "forward_ns": 37781913, "readout_ns": 355047, "compile_first_tick_ns": null, "stream_ns": 37734367.37060547, "compiler_backend_ns": null, "peak_gpu_bytes": 17261568, "prepared_peak_gpu_bytes": 17261568, "input_bytes": 17107980}

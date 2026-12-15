@@ -1,0 +1,54 @@
+This is not a conventional neural network. It is a tiny, hand-wired boolean-logic circuit written as ReLU arithmetic and run as a recurrent step function. I couldn't install PyTorch here, so I read the graph straight out of the .pt2 archive instead of running it. Everything below comes from the serialized graph (152 ATen ops) plus model.py.
+
+What the files are
+transition.pt2 is a torch.export archive (an ExportedProgram). It holds the graph (model.json), 15 weight tensors, and a sample input.
+model.py loads it with torch.export.load(...).module() and replays a recorded trajectory ("ticks"). On each tick it feeds the model's three outputs back in as three of its inputs, then checks every output with torch.equal, so the match must be bit-exact.
+verification.json, fixture_inputs.npz and expected_state_tensors.npz weren't uploaded, so verify() can't run from these files alone, and I haven't seen real input values.
+Interface
+
+The module takes 12 inputs, all fixed shape (N = 8), and returns 3 outputs. The 15 weights are baked in as constants.
+
+Input	Shape	Role
+arg0	8×8	table; row k is used as a mask
+arg6	8×8	static 8×8 matrix, used as a per-node requirement mask
+arg7	8×8	table; row k is used as a mask
+arg11	int64 [1]	index k that selects the row of the tables
+arg8	8×8	state S, fed back
+arg9	8×2	state T, fed back
+arg10	[1]	state c, fed back
+arg1, arg2, arg3, arg4, arg5	various	read, but multiplied by zero weights, so they have no effect
+
+The outputs are (S', T', c'), matching the shapes of arg8, arg9 and arg10. That is the recurrence: state = model(inputs, state).
+
+Weights
+
+All 15 weight vectors have length 5 or less, and every value is −1, 0 or +1. Each vector is the coefficients of one small "neuron" in the form relu(w0·a + w1·b + w2). With 0/1 inputs, these act as logic gates:
+
+relu(a + b − 1) is AND.
+relu(1 − n) is NOR / "none active".
+1 − x is NOT.
+What the circuit computes
+
+Let a = arg0[k] and b = arg7[k], both vectors of 8. I assume 0/1 values.
+
+Reached. y[i] = 1 if some j has S[j,i] ∧ a[j]. In words, node i has an incoming edge in S from an active node.
+Blocked. blocked[i] = Σⱼ relu(y[i] − y[j] + arg6[i,j]). For an unreached node, this counts the entries j where arg6[i,j] is set and y[j] = 0.
+Budget. exc = relu(sum(S) − 7). This is positive once S holds 8 or more ones.
+Fire. z[i] = relu((1 − y[i]) − blocked[i] − c − exc). Node i fires only if it is unreached, nothing it requires is missing, the halt flag c is clear, and the budget isn't exceeded.
+State update:
+S' = S + b ⊗ z. This adds an outer product, so rows picked by b get edges toward the firing columns z.
+c' = relu(1 − Σz − exc). This is 1 when nothing fired and the budget is fine. Because c blocks firing on the next tick, it works as a latching "converged" flag.
+T' = T, passed through unchanged.
+
+My reading, which is an interpretation, is a dependency-style graph update. S is an edge matrix that only grows, arg6 marks prerequisites, arg0 and arg7 are per-step schedules, and c signals "nothing changed, so stop." Without the verification fixtures I can't confirm the domain.
+
+Dead branches
+
+Several sub-networks are fully built but have all-zero weights, so they always output 0. That includes everything touching arg1–arg5, T, and the 3-D [8,8,8,2] tensors. This looks like one variant of a template shared across several models, where different variants switch different pathways on. That would also explain why meta has a variant field. It is also why exact equality checks work: every value stays a small integer in float32.
+
+Structure summary
+arg0[k], S ──AND──► y (reached) ─┐
+arg6 ────────────────────────────┼─► blocked ─┐
+S ──sum──► exc (budget) ─────────┼────────────┼─► z (fire) ──► S' = S + arg7[k] ⊗ z
+c ───────────────────────────────┴────────────┘            └─► c' = relu(1 − Σz − exc)
+T ───────────────────────────────────────────────────────────► T' = T

@@ -1,0 +1,18 @@
+{
+  "stage": "candidate_2",
+  "elapsed_s": 3.209,
+  "exit_code": 1,
+  "usage": {},
+  "thread_id": "01a22c75-89b3-77a1-93b8-8a07ef6ea33a",
+  "start_epoch": 1796042229.8844697,
+  "contract_submission": true,
+  "verification_s": null,
+  "lint_s": null,
+  "artifact_hash": null,
+  "graph_hash": null,
+  "revision": null,
+  "valid_graph": false,
+  "stored_coefficients": null,
+  "phase": "numerical",
+  "error": "agent runtime failure"
+}

@@ -1,0 +1,1 @@
+{"engine": "C3-1", "planned_input_bytes": 8806400, "budget_estimate_bytes": 13000704, "budget_limit_bytes": 8589934592, "host_staging_needed_bytes": 0, "host_staging_limit_bytes": 0, "compile_first_tick_ns": 374925031, "actual_input_bytes": 8806916, "compiler_backend_ns": 53905085, "status": "pass", "mismatch": null}

@@ -1,0 +1,17 @@
+{
+  "4a": {
+    "attention": "0a4e01bb6996df449ff4d489d49e4d8096819da6e843767f377d4e29b8ec9c8f",
+    "mlp": "83ea28de6df458faba39bd66db6eba8ab7b9b9b3e9010a50fa706a89307030d2",
+    "padded_attention": "c9a5f2dbc676886cf173e2e891778e52587b82c50cd0932800152030e2f5bd8f"
+  },
+  "4b": {
+    "attention": "7aab45fc9f3e791f671690671b222cc2ed3971df92037ac235487bf03bae7971",
+    "mlp": "83ea28de6df458faba39bd66db6eba8ab7b9b9b3e9010a50fa706a89307030d2",
+    "padded_attention": "38e9cf130b9605691bc556d1fc2f5d9b5203ca0e86871580f82fcd100255360d"
+  },
+  "4c": {
+    "attention": "67f379bfb59507958ef920733a032900bc884b9d2c067907a72ca71ea2f06180",
+    "mlp": "83ea28de6df458faba39bd66db6eba8ab7b9b9b3e9010a50fa706a89307030d2",
+    "padded_attention": "67f379bfb59507958ef920733a032900bc884b9d2c067907a72ca71ea2f06180"
+  }
+}

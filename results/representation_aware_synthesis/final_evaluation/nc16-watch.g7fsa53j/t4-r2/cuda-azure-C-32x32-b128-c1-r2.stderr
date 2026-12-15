@@ -1,0 +1,3 @@
+V1202 21:25:19.899000 2278016 torch/_dynamo/guards.py:2813] [2/1] [__recompiles] Recompiling function step in /home/users/msymeo03/benchpilot-pilot-eval.L3zErW/representation_aware_synthesis/benchmark_batched_pilots.py:26
+V1202 21:25:19.899000 2278016 torch/_dynamo/guards.py:2813] [2/1] [__recompiles]     triggered by the following guard failure(s):
+V1202 21:25:19.899000 2278016 torch/_dynamo/guards.py:2813] [2/1] [__recompiles]     - 2/0: L['mode'] == 'dense-gather'                                 

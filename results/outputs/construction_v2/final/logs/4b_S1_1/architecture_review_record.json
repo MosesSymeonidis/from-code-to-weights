@@ -1,0 +1,24 @@
+{
+  "stage": "architecture_review",
+  "elapsed_s": 29.625,
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 17640,
+    "cached_input_tokens": 13184,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1247,
+    "reasoning_output_tokens": 203
+  },
+  "thread_id": "01a2307a-d04f-7f32-a41a-aebdb279f1fd",
+  "start_epoch": 1796109684.2115467,
+  "contract_submission": false,
+  "verification_s": null,
+  "lint_s": 0.01002,
+  "artifact_hash": "34381f1d47c9adc811e990dc12d640a1efd2fe72937c3ee6efd3c8dbe51e7aee",
+  "graph_hash": "77f9d0573ef84fde5f9c641d6b0f6db032a4e8485255a1222806844249340ed1",
+  "revision": null,
+  "valid_graph": true,
+  "stored_coefficients": null,
+  "phase": "architecture",
+  "architecture_review": "Valid topology and tensor shapes. Graph can be corrected before Candidate 1 freeze."
+}

@@ -1,0 +1,328 @@
+[
+  {
+    "policy": "4a",
+    "strategy": "S1",
+    "name": "A-S1v2-3",
+    "arch": "pair-v2",
+    "family": "synth",
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    },
+    "source": "outputs/phase10/checkpoints/A-S1v2-3.json",
+    "sha256": "319708ab996115eb32383a63f97e6ee3958b41464faa216988a18ea75bc1cdd9"
+  },
+  {
+    "policy": "4a",
+    "strategy": "S2",
+    "name": "A-S2v2-3",
+    "arch": "pair-v2",
+    "family": "synth",
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    },
+    "source": "outputs/phase10/checkpoints/A-S2v2-3.json",
+    "sha256": "e40e0883544229bbc9ee780c5905b86fd182fab8b7f5d411d7c4b9dcae323c56"
+  },
+  {
+    "policy": "4b",
+    "strategy": "S1",
+    "name": "B1-1",
+    "arch": "pair-v2",
+    "family": "synth",
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    },
+    "source": "outputs/phase10b/replication/B1-1/candidate-1.json",
+    "sha256": "72c8586510bb21d75da08612360c6f5715edb7172dacc11957470ae7f6173eaa"
+  },
+  {
+    "policy": "4b",
+    "strategy": "S3",
+    "name": "B3-1",
+    "arch": "prefix-v2",
+    "family": "synth",
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    },
+    "source": "outputs/phase10b/replication/B3-1/candidate-1.json",
+    "sha256": "3cf16ead00eb29265027366b7f633d58c3c850659cf459afb337939782927290"
+  }
+]

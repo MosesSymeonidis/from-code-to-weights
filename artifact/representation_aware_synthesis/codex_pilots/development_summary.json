@@ -1,0 +1,14 @@
+{
+  "C_exact": 32,
+  "C_states": 304,
+  "C_dead_end": 16,
+  "C_done": 16,
+  "A_exact": 32,
+  "A_states": 304,
+  "A_dead_end": 9,
+  "A_done": 23,
+  "B_exact": 32,
+  "B_states": 304,
+  "B_dead_end": 15,
+  "B_done": 17
+}

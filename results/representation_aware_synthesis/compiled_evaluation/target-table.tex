@@ -1,0 +1,32 @@
+\begingroup\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{rrlrr}
+\toprule
+$N$ & Batch & Circuit & S3 (ms) & Direct (ms) \\
+\midrule
+32 & 32 & A & 5.48 & 4.69 \\
+32 & 32 & B & 6.12 & 5.56 \\
+32 & 32 & C structured & 8.94 & 6.37 \\
+32 & 32 & C arbitrary & 12.74 & 7.30 \\
+32 & 512 & A & 5.53 & 4.79 \\
+32 & 512 & B & 6.18 & 5.64 \\
+32 & 512 & C structured & 8.92 & 6.75 \\
+32 & 512 & C arbitrary & -- & 6.85 \\
+64 & 8 & A & 10.78 & 9.13 \\
+64 & 8 & B & 12.12 & 10.73 \\
+64 & 8 & C structured & 17.81 & 12.19 \\
+64 & 8 & C arbitrary & 24.83 & 12.02 \\
+128 & 1 & C arbitrary$^*$ & 58.22 & 28.51 \\
+128 & 1 & C arbitrary & -- & 28.86 \\
+128 & 128 & A & 21.74 & 18.14 \\
+128 & 128 & B & 29.13 & 25.95 \\
+128 & 128 & C structured & 36.07 & 24.97 \\
+256 & 1 & C arbitrary$^*$ & 105.64 & 71.21 \\
+256 & 1 & A$^*$ & 50.03 & 42.04 \\
+256 & 1 & C structured$^*$ & 81.73 & 300.59 \\
+256 & 1 & C arbitrary & -- & 87.46 \\
+256 & 1 & A & -- & 49.50 \\
+256 & 1 & B & 69.54 & 62.55 \\
+256 & 1 & C structured & -- & 84.20 \\
+\bottomrule
+\end{tabular}
+\endgroup

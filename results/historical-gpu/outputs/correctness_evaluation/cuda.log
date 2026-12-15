@@ -1,0 +1,23 @@
+8a4daa0d3d6304b981de15410094b00f03e33dbbb0829795c49e56f861276e9f  outputs/phase13/models.json
+a0132cd7ffec2315314d18776f67cecb9202656f0fdefe8b03f04626cd8de2f3  outputs/correctness_evaluation/balanced.jsonl.gz
+ed29c96df0add25ff9d9ef0bfa425ff0d6ed988604feebe08961090ffc2b5233  outputs/correctness_evaluation/legacy_square.jsonl.gz
+974907ffa323881a390774d064ff323acd33de613b9de33e5c5e83a3b09357e4  outputs/correctness_evaluation/rectangular.jsonl.gz
+cuda balanced 4a 8 8 100
+cuda balanced 4a 16 16 100
+cuda balanced 4a 32 32 100
+cuda balanced 4b 8 8 100
+cuda balanced 4b 16 16 100
+cuda balanced 4b 32 32 100
+cuda balanced 4c 8 8 100
+cuda balanced 4c 16 16 100
+cuda balanced 4c 32 32 100
+cuda rectangular 4a 8 3 60
+cuda rectangular 4a 16 4 60
+cuda legacy_square 4a 8 8 8
+cuda legacy_square 4a 32 32 8
+cuda legacy_square 4b 8 8 8
+cuda legacy_square 4b 16 16 8
+cuda legacy_square 4b 32 32 8
+cuda legacy_square 4c 8 8 8
+cuda legacy_square 4c 16 16 8
+cuda legacy_square 4c 32 32 8

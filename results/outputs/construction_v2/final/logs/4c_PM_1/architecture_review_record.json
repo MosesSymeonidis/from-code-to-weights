@@ -1,0 +1,24 @@
+{
+  "stage": "architecture_review",
+  "elapsed_s": 38.302,
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 17847,
+    "cached_input_tokens": 15232,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1724,
+    "reasoning_output_tokens": 206
+  },
+  "thread_id": "01a2307e-8bfb-7930-9c97-36a8e88b43bc",
+  "start_epoch": 1796109929.1661901,
+  "contract_submission": false,
+  "verification_s": null,
+  "lint_s": 0.00049,
+  "artifact_hash": "c943626b2d420a1cc25c7622fa9b476f9d80aa1473e0cb472bd75a984d42143a",
+  "graph_hash": "bb64b36907386ef9c895e9509579049d66bfaa56feaffb55558c4558fb98a85f",
+  "revision": null,
+  "valid_graph": false,
+  "stored_coefficients": null,
+  "phase": "joint",
+  "error": "unknown graph dependency"
+}

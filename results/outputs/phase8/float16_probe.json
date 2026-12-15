@@ -1,0 +1,13 @@
+{
+  "exact": [
+    -2113,
+    -2111
+  ],
+  "float16": [
+    -2112.0,
+    -2112.0
+  ],
+  "correct_host": 32,
+  "rounded_choice": 1,
+  "scope": "priority primitive only, not a full float16 recurrence"
+}

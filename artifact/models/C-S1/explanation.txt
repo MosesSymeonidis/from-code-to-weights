@@ -1,0 +1,57 @@
+I couldn't load the model in torch (not installed here), so I read the .pt2 archive directly and traced its exported graph. The interpretation of what it computes is my inference from that trace; the structure is exact.
+
+The two files
+
+model.py is a test harness, not a model definition. load_model() loads the exported program from transition.pt2. verify() replays a fixed number of ticks:
+
+Each tick feeds the model its input tensors from a fixture file.
+Some of the previous tick's outputs are fed back in place of the matching inputs (feedback_input_indices), which makes it a recurrent state machine.
+Every output tensor is compared with torch.equal against a stored expected value. This is exact equality, not a tolerance check, which only works because the graph is integer-valued arithmetic.
+
+The fixture files (verification.json, fixture_inputs.npz, expected_state_tensors.npz) weren't uploaded, so verify() can't be run here.
+
+What transition.pt2 contains
+
+This is not a neural network in the usual sense:
+
+There are no matrix multiplies, convolutions, or learned layers.
+It has 152 ops, with fixed shapes and no control flow.
+The only parameters are 15 tiny constant vectors (2 to 5 floats each) with values like 1, -1, 0, 7, 16, 512. They look hand-designed rather than trained.
+The only nonlinearity is ReLU, used as a logic gate:
+relu(a + b − 1) is AND.
+1 − x is NOT.
+relu(x − c) is a threshold.
+relu(s_i − s_j + tiebreak) is a comparison.
+The ops are select, index_select, mul, add, sum, rsub, unsqueeze and permute, which is lookups plus counting.
+
+So it is a program compiled into tensor ops, with ReLUs doing the boolean logic.
+
+Interface
+Tensor	Shape	Role (inferred)
+arg0, arg2, arg6, arg7	8×8	Static per-tick tables: masks, a one-hot target table, and a tie-break matrix
+arg1	8×2	Per-step demand over 2 channels
+arg3, arg4	8×8×8×2	Static pairwise relation tables, with 2 channels
+arg5	scalar	A penalty/priority constant
+arg11	[1], integer	The step index, used to look up a row from the tables
+arg8	8×8	State: an assignment matrix
+arg9	8×2	State: per-item, per-channel remaining quantity
+arg10	[1]	State: a stall/fail flag
+
+The three outputs have the same shapes as arg8, arg9 and arg10, so they are fed straight back into those inputs on the next tick (probably indices 8, 9, 10). The other inputs are supplied fresh each tick.
+
+Computation, step by step
+
+This is my reading of the graph.
+
+Gather. index_select with arg11 pulls out the row for the current step from the tables.
+Conflict checks. Four ReLU-AND blocks compare the current assignment state (arg8ᵀ) and the channel quantities (arg9) with the current step's rows. Each yields a violation count per item. The blocks use relu(x+y−1), relu(arg1[idx] − arg9), relu(arg8ᵀ − arg4[:,idx]) and relu(arg3[:,idx] − 7·(1−arg8ᵀ)).
+Eligibility. relu_6 = relu(1 − Σ(conflict counts) − (1 − arg2[idx])) is 1 only if every conflict count is zero and the item is allowed by arg2. This gives a binary eligible mask over the 8 items.
+Score. The score is a weighted count plus the penalty, plus 512 × (not eligible), so ineligible items are effectively never chosen.
+Argmin without argmin. relu(score_i − score_j + arg6[i,j]) is summed over j. The sum is zero only for the item that beats every other, with arg6 breaking ties. This gives a one-hot winner.
+Gating. The winner is zeroed if the stall flag is set or the "complete" condition is true. That condition is relu(sum(arg8) − 7), which is 1 once all 8 assignment entries are filled.
+State update.
+arg8_next = arg8 + relu(winner[j] + arg7[idx][i] − 1) adds the entry (slot i, winner j) to the assignment matrix.
+arg9_next = arg9 − relu(arg1[idx] + winner − 1) decrements the winner's channel quantities.
+arg10_next = relu(1 − Σwinner − done) is 1 if no item was eligible and the process isn't finished, so it raises the stall flag. The flag blocks later selections, so it stays set.
+
+In plain terms, each tick is one step of a deterministic greedy assignment or scheduling procedure over 8 items and 8 slots with 2 resource channels. It places the best eligible item, updates the resource counters, and sets a flag if it dead-ends. The exact domain (scheduling, constraint solving, or something else) can't be read from the graph alone, so treat that part as a best guess.

@@ -1,0 +1,27 @@
+idle_between_experiments: "2m"
+experiments:
+  - experiment:
+      record_name: "mlTFStr-mdb_xavier"  # keep < 20 chars if that rule applies
+      repetition: 1
+      duration: "default"
+      workloads:
+        - name: "mlperf"
+          duration: "20m"
+          cluster: [ "xavier" ] # workers' hostnames
+          orchestrator: "swarm"
+          parameters:
+            dataset_folder: "imagenet2012"
+            model_file: "resnet50_v1.pb"
+            profile: "resnet50-tf"
+            data_volume_path: "/mnt/testmount/mlperf/data"
+            model_volume_path: "/mnt/testmount/mlperf/model"
+            output_volume_path: "/mnt/testmount/mlperf/output"
+            benchmark_mode: "streaming"
+            worker_threads: 4
+
+        - name: "database"
+          duration: "20m"
+          cluster: ["xavier"]
+          parameters:
+            db: "mongodb"
+            threads: 4

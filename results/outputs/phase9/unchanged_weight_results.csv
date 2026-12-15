@@ -1,0 +1,435 @@
+case,n,m,category,arch,seed,type,dtype,witness_verified,reference_steps,reference_status,accepted,iterations,matches,violation_steps,final_match,terminal_stable,valid_complete,dead_end_agreement,status,error
+32x32-unconstrained-900000,32,32,unconstrained,4a,900000.0,A,float32,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-unconstrained-900000,32,32,unconstrained,4a,900000.0,A,float64,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-unconstrained-900000,32,32,unconstrained,4b,900000.0,A,float32,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-unconstrained-900000,32,32,unconstrained,4b,900000.0,A,float64,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-unconstrained-900000,32,32,unconstrained,4c,900000.0,A,float32,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-unconstrained-900000,32,32,unconstrained,4c,900000.0,A,float64,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-planted-900001,32,32,planted,4a,900001.0,A,float32,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-planted-900001,32,32,planted,4a,900001.0,A,float64,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-planted-900001,32,32,planted,4b,900001.0,A,float32,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-planted-900001,32,32,planted,4b,900001.0,A,float64,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-planted-900001,32,32,planted,4c,900001.0,A,float32,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-planted-900001,32,32,planted,4c,900001.0,A,float64,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-resource-900002,32,32,resource,4a,900002.0,A,float32,False,32,done,True,32,32,0,True,True,True,False,done,
+32x32-resource-900002,32,32,resource,4a,900002.0,A,float64,False,32,done,True,32,32,0,True,True,True,False,done,
+32x32-resource-900002,32,32,resource,4b,900002.0,A,float32,False,26,dead_end,True,26,26,0,True,True,False,True,dead_end,
+32x32-resource-900002,32,32,resource,4b,900002.0,A,float64,False,26,dead_end,True,26,26,0,True,True,False,True,dead_end,
+32x32-resource-900002,32,32,resource,4c,900002.0,A,float32,False,17,dead_end,True,17,17,0,True,True,False,True,dead_end,
+32x32-resource-900002,32,32,resource,4c,900002.0,A,float64,False,17,dead_end,True,17,17,0,True,True,False,True,dead_end,
+32x32-conflict-900003,32,32,conflict,4a,900003.0,A,float32,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-conflict-900003,32,32,conflict,4a,900003.0,A,float64,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-conflict-900003,32,32,conflict,4b,900003.0,A,float32,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-conflict-900003,32,32,conflict,4b,900003.0,A,float64,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-conflict-900003,32,32,conflict,4c,900003.0,A,float32,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-conflict-900003,32,32,conflict,4c,900003.0,A,float64,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-directional-900004,32,32,directional,4a,900004.0,A,float32,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-directional-900004,32,32,directional,4a,900004.0,A,float64,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-directional-900004,32,32,directional,4b,900004.0,A,float32,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-directional-900004,32,32,directional,4b,900004.0,A,float64,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-directional-900004,32,32,directional,4c,900004.0,A,float32,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-directional-900004,32,32,directional,4c,900004.0,A,float64,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-max_sum-900005,32,32,max_sum,4a,900005.0,A,float32,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-max_sum-900005,32,32,max_sum,4a,900005.0,A,float64,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-max_sum-900005,32,32,max_sum,4b,900005.0,A,float32,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-max_sum-900005,32,32,max_sum,4b,900005.0,A,float64,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-max_sum-900005,32,32,max_sum,4c,900005.0,A,float32,True,32,done,True,32,32,0,True,True,True,False,done,
+32x32-max_sum-900005,32,32,max_sum,4c,900005.0,A,float64,True,32,done,True,32,32,0,True,True,True,False,done,
+33x32-unconstrained-901000,33,32,unconstrained,4a,901000.0,A,float32,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-unconstrained-901000,33,32,unconstrained,4a,901000.0,B,float32,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-unconstrained-901000,33,32,unconstrained,4a,901000.0,A,float64,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-unconstrained-901000,33,32,unconstrained,4a,901000.0,B,float64,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-unconstrained-901000,33,32,unconstrained,4b,901000.0,A,float32,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-unconstrained-901000,33,32,unconstrained,4b,901000.0,B,float32,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-unconstrained-901000,33,32,unconstrained,4b,901000.0,A,float64,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-unconstrained-901000,33,32,unconstrained,4b,901000.0,B,float64,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-unconstrained-901000,33,32,unconstrained,4c,901000.0,A,float32,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-unconstrained-901000,33,32,unconstrained,4c,901000.0,B,float32,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-unconstrained-901000,33,32,unconstrained,4c,901000.0,A,float64,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-unconstrained-901000,33,32,unconstrained,4c,901000.0,B,float64,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-planted-901001,33,32,planted,4a,901001.0,A,float32,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-planted-901001,33,32,planted,4a,901001.0,B,float32,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-planted-901001,33,32,planted,4a,901001.0,A,float64,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-planted-901001,33,32,planted,4a,901001.0,B,float64,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-planted-901001,33,32,planted,4b,901001.0,A,float32,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-planted-901001,33,32,planted,4b,901001.0,B,float32,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-planted-901001,33,32,planted,4b,901001.0,A,float64,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-planted-901001,33,32,planted,4b,901001.0,B,float64,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-planted-901001,33,32,planted,4c,901001.0,A,float32,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-planted-901001,33,32,planted,4c,901001.0,B,float32,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-planted-901001,33,32,planted,4c,901001.0,A,float64,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-planted-901001,33,32,planted,4c,901001.0,B,float64,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-resource-901002,33,32,resource,4a,901002.0,A,float32,False,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-resource-901002,33,32,resource,4a,901002.0,B,float32,False,33,done,True,33,33,0,True,True,True,False,done,
+33x32-resource-901002,33,32,resource,4a,901002.0,A,float64,False,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-resource-901002,33,32,resource,4a,901002.0,B,float64,False,33,done,True,33,33,0,True,True,True,False,done,
+33x32-resource-901002,33,32,resource,4b,901002.0,A,float32,False,22,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-resource-901002,33,32,resource,4b,901002.0,B,float32,False,22,dead_end,True,22,22,0,True,True,False,True,dead_end,
+33x32-resource-901002,33,32,resource,4b,901002.0,A,float64,False,22,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-resource-901002,33,32,resource,4b,901002.0,B,float64,False,22,dead_end,True,22,22,0,True,True,False,True,dead_end,
+33x32-resource-901002,33,32,resource,4c,901002.0,A,float32,False,17,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-resource-901002,33,32,resource,4c,901002.0,B,float32,False,17,dead_end,True,17,17,0,True,True,False,True,dead_end,
+33x32-resource-901002,33,32,resource,4c,901002.0,A,float64,False,17,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-resource-901002,33,32,resource,4c,901002.0,B,float64,False,17,dead_end,True,17,17,0,True,True,False,True,dead_end,
+33x32-conflict-901003,33,32,conflict,4a,901003.0,A,float32,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-conflict-901003,33,32,conflict,4a,901003.0,B,float32,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-conflict-901003,33,32,conflict,4a,901003.0,A,float64,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-conflict-901003,33,32,conflict,4a,901003.0,B,float64,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-conflict-901003,33,32,conflict,4b,901003.0,A,float32,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-conflict-901003,33,32,conflict,4b,901003.0,B,float32,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-conflict-901003,33,32,conflict,4b,901003.0,A,float64,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-conflict-901003,33,32,conflict,4b,901003.0,B,float64,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-conflict-901003,33,32,conflict,4c,901003.0,A,float32,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-conflict-901003,33,32,conflict,4c,901003.0,B,float32,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-conflict-901003,33,32,conflict,4c,901003.0,A,float64,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-conflict-901003,33,32,conflict,4c,901003.0,B,float64,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-directional-901004,33,32,directional,4a,901004.0,A,float32,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-directional-901004,33,32,directional,4a,901004.0,B,float32,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-directional-901004,33,32,directional,4a,901004.0,A,float64,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-directional-901004,33,32,directional,4a,901004.0,B,float64,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-directional-901004,33,32,directional,4b,901004.0,A,float32,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-directional-901004,33,32,directional,4b,901004.0,B,float32,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-directional-901004,33,32,directional,4b,901004.0,A,float64,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-directional-901004,33,32,directional,4b,901004.0,B,float64,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-directional-901004,33,32,directional,4c,901004.0,A,float32,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-directional-901004,33,32,directional,4c,901004.0,B,float32,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-directional-901004,33,32,directional,4c,901004.0,A,float64,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-directional-901004,33,32,directional,4c,901004.0,B,float64,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-max_sum-901005,33,32,max_sum,4a,901005.0,A,float32,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-max_sum-901005,33,32,max_sum,4a,901005.0,B,float32,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-max_sum-901005,33,32,max_sum,4a,901005.0,A,float64,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-max_sum-901005,33,32,max_sum,4a,901005.0,B,float64,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-max_sum-901005,33,32,max_sum,4b,901005.0,A,float32,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-max_sum-901005,33,32,max_sum,4b,901005.0,B,float32,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-max_sum-901005,33,32,max_sum,4b,901005.0,A,float64,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-max_sum-901005,33,32,max_sum,4b,901005.0,B,float64,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-max_sum-901005,33,32,max_sum,4c,901005.0,A,float32,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-max_sum-901005,33,32,max_sum,4c,901005.0,B,float32,True,33,done,True,33,33,0,True,True,True,False,done,
+33x32-max_sum-901005,33,32,max_sum,4c,901005.0,A,float64,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x32-max_sum-901005,33,32,max_sum,4c,901005.0,B,float64,True,33,done,True,33,33,0,True,True,True,False,done,
+64x16-unconstrained-902000,64,16,unconstrained,4a,902000.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-unconstrained-902000,64,16,unconstrained,4a,902000.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-unconstrained-902000,64,16,unconstrained,4a,902000.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-unconstrained-902000,64,16,unconstrained,4a,902000.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-unconstrained-902000,64,16,unconstrained,4b,902000.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-unconstrained-902000,64,16,unconstrained,4b,902000.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-unconstrained-902000,64,16,unconstrained,4b,902000.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-unconstrained-902000,64,16,unconstrained,4b,902000.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-unconstrained-902000,64,16,unconstrained,4c,902000.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-unconstrained-902000,64,16,unconstrained,4c,902000.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-unconstrained-902000,64,16,unconstrained,4c,902000.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-unconstrained-902000,64,16,unconstrained,4c,902000.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-planted-902001,64,16,planted,4a,902001.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-planted-902001,64,16,planted,4a,902001.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-planted-902001,64,16,planted,4a,902001.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-planted-902001,64,16,planted,4a,902001.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-planted-902001,64,16,planted,4b,902001.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-planted-902001,64,16,planted,4b,902001.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-planted-902001,64,16,planted,4b,902001.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-planted-902001,64,16,planted,4b,902001.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-planted-902001,64,16,planted,4c,902001.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-planted-902001,64,16,planted,4c,902001.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-planted-902001,64,16,planted,4c,902001.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-planted-902001,64,16,planted,4c,902001.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-resource-902002,64,16,resource,4a,902002.0,A,float32,False,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-resource-902002,64,16,resource,4a,902002.0,B,float32,False,64,done,True,64,64,0,True,True,True,False,done,
+64x16-resource-902002,64,16,resource,4a,902002.0,A,float64,False,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-resource-902002,64,16,resource,4a,902002.0,B,float64,False,64,done,True,64,64,0,True,True,True,False,done,
+64x16-resource-902002,64,16,resource,4b,902002.0,A,float32,False,16,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-resource-902002,64,16,resource,4b,902002.0,B,float32,False,16,dead_end,True,16,16,0,True,True,False,True,dead_end,
+64x16-resource-902002,64,16,resource,4b,902002.0,A,float64,False,16,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-resource-902002,64,16,resource,4b,902002.0,B,float64,False,16,dead_end,True,16,16,0,True,True,False,True,dead_end,
+64x16-resource-902002,64,16,resource,4c,902002.0,A,float32,False,9,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-resource-902002,64,16,resource,4c,902002.0,B,float32,False,9,dead_end,True,9,9,0,True,True,False,True,dead_end,
+64x16-resource-902002,64,16,resource,4c,902002.0,A,float64,False,9,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-resource-902002,64,16,resource,4c,902002.0,B,float64,False,9,dead_end,True,9,9,0,True,True,False,True,dead_end,
+64x16-conflict-902003,64,16,conflict,4a,902003.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-conflict-902003,64,16,conflict,4a,902003.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-conflict-902003,64,16,conflict,4a,902003.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-conflict-902003,64,16,conflict,4a,902003.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-conflict-902003,64,16,conflict,4b,902003.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-conflict-902003,64,16,conflict,4b,902003.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-conflict-902003,64,16,conflict,4b,902003.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-conflict-902003,64,16,conflict,4b,902003.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-conflict-902003,64,16,conflict,4c,902003.0,A,float32,True,62,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-conflict-902003,64,16,conflict,4c,902003.0,B,float32,True,62,dead_end,True,62,62,0,True,True,False,True,dead_end,
+64x16-conflict-902003,64,16,conflict,4c,902003.0,A,float64,True,62,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-conflict-902003,64,16,conflict,4c,902003.0,B,float64,True,62,dead_end,True,62,62,0,True,True,False,True,dead_end,
+64x16-directional-902004,64,16,directional,4a,902004.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-directional-902004,64,16,directional,4a,902004.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-directional-902004,64,16,directional,4a,902004.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-directional-902004,64,16,directional,4a,902004.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-directional-902004,64,16,directional,4b,902004.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-directional-902004,64,16,directional,4b,902004.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-directional-902004,64,16,directional,4b,902004.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-directional-902004,64,16,directional,4b,902004.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-directional-902004,64,16,directional,4c,902004.0,A,float32,True,27,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-directional-902004,64,16,directional,4c,902004.0,B,float32,True,27,dead_end,True,27,27,0,True,True,False,True,dead_end,
+64x16-directional-902004,64,16,directional,4c,902004.0,A,float64,True,27,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-directional-902004,64,16,directional,4c,902004.0,B,float64,True,27,dead_end,True,27,27,0,True,True,False,True,dead_end,
+64x16-max_sum-902005,64,16,max_sum,4a,902005.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-max_sum-902005,64,16,max_sum,4a,902005.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-max_sum-902005,64,16,max_sum,4a,902005.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-max_sum-902005,64,16,max_sum,4a,902005.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-max_sum-902005,64,16,max_sum,4b,902005.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-max_sum-902005,64,16,max_sum,4b,902005.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-max_sum-902005,64,16,max_sum,4b,902005.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-max_sum-902005,64,16,max_sum,4b,902005.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x16-max_sum-902005,64,16,max_sum,4c,902005.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-max_sum-902005,64,16,max_sum,4c,902005.0,B,float32,True,64,done,True,64,63,0,False,True,False,False,dead_end,
+64x16-max_sum-902005,64,16,max_sum,4c,902005.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x16-max_sum-902005,64,16,max_sum,4c,902005.0,B,float64,True,64,done,True,64,63,0,False,True,False,False,dead_end,
+64x64-unconstrained-903000,64,64,unconstrained,4a,903000.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-unconstrained-903000,64,64,unconstrained,4a,903000.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-unconstrained-903000,64,64,unconstrained,4a,903000.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-unconstrained-903000,64,64,unconstrained,4a,903000.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-unconstrained-903000,64,64,unconstrained,4b,903000.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-unconstrained-903000,64,64,unconstrained,4b,903000.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-unconstrained-903000,64,64,unconstrained,4b,903000.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-unconstrained-903000,64,64,unconstrained,4b,903000.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-unconstrained-903000,64,64,unconstrained,4c,903000.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-unconstrained-903000,64,64,unconstrained,4c,903000.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-unconstrained-903000,64,64,unconstrained,4c,903000.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-unconstrained-903000,64,64,unconstrained,4c,903000.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-planted-903001,64,64,planted,4a,903001.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-planted-903001,64,64,planted,4a,903001.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-planted-903001,64,64,planted,4a,903001.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-planted-903001,64,64,planted,4a,903001.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-planted-903001,64,64,planted,4b,903001.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-planted-903001,64,64,planted,4b,903001.0,B,float32,True,64,done,True,34,32,0,False,True,False,False,dead_end,
+64x64-planted-903001,64,64,planted,4b,903001.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-planted-903001,64,64,planted,4b,903001.0,B,float64,True,64,done,True,34,32,0,False,True,False,False,dead_end,
+64x64-planted-903001,64,64,planted,4c,903001.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-planted-903001,64,64,planted,4c,903001.0,B,float32,True,64,done,True,64,2,0,True,False,True,False,done,
+64x64-planted-903001,64,64,planted,4c,903001.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-planted-903001,64,64,planted,4c,903001.0,B,float64,True,64,done,True,64,2,0,True,False,True,False,done,
+64x64-resource-903002,64,64,resource,4a,903002.0,A,float32,False,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-resource-903002,64,64,resource,4a,903002.0,B,float32,False,64,done,True,64,64,0,True,True,True,False,done,
+64x64-resource-903002,64,64,resource,4a,903002.0,A,float64,False,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-resource-903002,64,64,resource,4a,903002.0,B,float64,False,64,done,True,64,64,0,True,True,True,False,done,
+64x64-resource-903002,64,64,resource,4b,903002.0,A,float32,False,52,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-resource-903002,64,64,resource,4b,903002.0,B,float32,False,52,dead_end,True,52,52,0,True,True,False,True,dead_end,
+64x64-resource-903002,64,64,resource,4b,903002.0,A,float64,False,52,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-resource-903002,64,64,resource,4b,903002.0,B,float64,False,52,dead_end,True,52,52,0,True,True,False,True,dead_end,
+64x64-resource-903002,64,64,resource,4c,903002.0,A,float32,False,33,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-resource-903002,64,64,resource,4c,903002.0,B,float32,False,33,dead_end,True,33,33,0,True,True,False,True,dead_end,
+64x64-resource-903002,64,64,resource,4c,903002.0,A,float64,False,33,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-resource-903002,64,64,resource,4c,903002.0,B,float64,False,33,dead_end,True,33,33,0,True,True,False,True,dead_end,
+64x64-conflict-903003,64,64,conflict,4a,903003.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-conflict-903003,64,64,conflict,4a,903003.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-conflict-903003,64,64,conflict,4a,903003.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-conflict-903003,64,64,conflict,4a,903003.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-conflict-903003,64,64,conflict,4b,903003.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-conflict-903003,64,64,conflict,4b,903003.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-conflict-903003,64,64,conflict,4b,903003.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-conflict-903003,64,64,conflict,4b,903003.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-conflict-903003,64,64,conflict,4c,903003.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-conflict-903003,64,64,conflict,4c,903003.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-conflict-903003,64,64,conflict,4c,903003.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-conflict-903003,64,64,conflict,4c,903003.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-directional-903004,64,64,directional,4a,903004.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-directional-903004,64,64,directional,4a,903004.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-directional-903004,64,64,directional,4a,903004.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-directional-903004,64,64,directional,4a,903004.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-directional-903004,64,64,directional,4b,903004.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-directional-903004,64,64,directional,4b,903004.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-directional-903004,64,64,directional,4b,903004.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-directional-903004,64,64,directional,4b,903004.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-directional-903004,64,64,directional,4c,903004.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-directional-903004,64,64,directional,4c,903004.0,B,float32,True,64,done,True,64,42,0,False,False,True,False,done,
+64x64-directional-903004,64,64,directional,4c,903004.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-directional-903004,64,64,directional,4c,903004.0,B,float64,True,64,done,True,64,42,0,False,False,True,False,done,
+64x64-max_sum-903005,64,64,max_sum,4a,903005.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-max_sum-903005,64,64,max_sum,4a,903005.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-max_sum-903005,64,64,max_sum,4a,903005.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-max_sum-903005,64,64,max_sum,4a,903005.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-max_sum-903005,64,64,max_sum,4b,903005.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-max_sum-903005,64,64,max_sum,4b,903005.0,B,float32,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-max_sum-903005,64,64,max_sum,4b,903005.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-max_sum-903005,64,64,max_sum,4b,903005.0,B,float64,True,64,done,True,64,64,0,True,True,True,False,done,
+64x64-max_sum-903005,64,64,max_sum,4c,903005.0,A,float32,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-max_sum-903005,64,64,max_sum,4c,903005.0,B,float32,True,64,done,True,64,63,0,False,True,False,False,dead_end,
+64x64-max_sum-903005,64,64,max_sum,4c,903005.0,A,float64,True,64,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+64x64-max_sum-903005,64,64,max_sum,4c,903005.0,B,float64,True,64,done,True,64,63,0,False,True,False,False,dead_end,
+128x32-unconstrained-904000,128,32,unconstrained,4a,904000.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-unconstrained-904000,128,32,unconstrained,4a,904000.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-unconstrained-904000,128,32,unconstrained,4a,904000.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-unconstrained-904000,128,32,unconstrained,4a,904000.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-unconstrained-904000,128,32,unconstrained,4b,904000.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-unconstrained-904000,128,32,unconstrained,4b,904000.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-unconstrained-904000,128,32,unconstrained,4b,904000.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-unconstrained-904000,128,32,unconstrained,4b,904000.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-unconstrained-904000,128,32,unconstrained,4c,904000.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-unconstrained-904000,128,32,unconstrained,4c,904000.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-unconstrained-904000,128,32,unconstrained,4c,904000.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-unconstrained-904000,128,32,unconstrained,4c,904000.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-planted-904001,128,32,planted,4a,904001.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-planted-904001,128,32,planted,4a,904001.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-planted-904001,128,32,planted,4a,904001.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-planted-904001,128,32,planted,4a,904001.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-planted-904001,128,32,planted,4b,904001.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-planted-904001,128,32,planted,4b,904001.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-planted-904001,128,32,planted,4b,904001.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-planted-904001,128,32,planted,4b,904001.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-planted-904001,128,32,planted,4c,904001.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-planted-904001,128,32,planted,4c,904001.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-planted-904001,128,32,planted,4c,904001.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-planted-904001,128,32,planted,4c,904001.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-resource-904002,128,32,resource,4a,904002.0,A,float32,False,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-resource-904002,128,32,resource,4a,904002.0,B,float32,False,128,done,True,128,128,0,True,True,True,False,done,
+128x32-resource-904002,128,32,resource,4a,904002.0,A,float64,False,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-resource-904002,128,32,resource,4a,904002.0,B,float64,False,128,done,True,128,128,0,True,True,True,False,done,
+128x32-resource-904002,128,32,resource,4b,904002.0,A,float32,False,26,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-resource-904002,128,32,resource,4b,904002.0,B,float32,False,26,dead_end,True,26,26,0,True,True,False,True,dead_end,
+128x32-resource-904002,128,32,resource,4b,904002.0,A,float64,False,26,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-resource-904002,128,32,resource,4b,904002.0,B,float64,False,26,dead_end,True,26,26,0,True,True,False,True,dead_end,
+128x32-resource-904002,128,32,resource,4c,904002.0,A,float32,False,17,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-resource-904002,128,32,resource,4c,904002.0,B,float32,False,17,dead_end,True,17,17,0,True,True,False,True,dead_end,
+128x32-resource-904002,128,32,resource,4c,904002.0,A,float64,False,17,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-resource-904002,128,32,resource,4c,904002.0,B,float64,False,17,dead_end,True,17,17,0,True,True,False,True,dead_end,
+128x32-conflict-904003,128,32,conflict,4a,904003.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-conflict-904003,128,32,conflict,4a,904003.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-conflict-904003,128,32,conflict,4a,904003.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-conflict-904003,128,32,conflict,4a,904003.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-conflict-904003,128,32,conflict,4b,904003.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-conflict-904003,128,32,conflict,4b,904003.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-conflict-904003,128,32,conflict,4b,904003.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-conflict-904003,128,32,conflict,4b,904003.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-conflict-904003,128,32,conflict,4c,904003.0,A,float32,True,73,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-conflict-904003,128,32,conflict,4c,904003.0,B,float32,True,73,dead_end,True,73,73,0,True,True,False,True,dead_end,
+128x32-conflict-904003,128,32,conflict,4c,904003.0,A,float64,True,73,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-conflict-904003,128,32,conflict,4c,904003.0,B,float64,True,73,dead_end,True,73,73,0,True,True,False,True,dead_end,
+128x32-directional-904004,128,32,directional,4a,904004.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-directional-904004,128,32,directional,4a,904004.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-directional-904004,128,32,directional,4a,904004.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-directional-904004,128,32,directional,4a,904004.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-directional-904004,128,32,directional,4b,904004.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-directional-904004,128,32,directional,4b,904004.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-directional-904004,128,32,directional,4b,904004.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-directional-904004,128,32,directional,4b,904004.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-directional-904004,128,32,directional,4c,904004.0,A,float32,True,45,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-directional-904004,128,32,directional,4c,904004.0,B,float32,True,45,dead_end,True,45,45,0,True,True,False,True,dead_end,
+128x32-directional-904004,128,32,directional,4c,904004.0,A,float64,True,45,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-directional-904004,128,32,directional,4c,904004.0,B,float64,True,45,dead_end,True,45,45,0,True,True,False,True,dead_end,
+128x32-max_sum-904005,128,32,max_sum,4a,904005.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-max_sum-904005,128,32,max_sum,4a,904005.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-max_sum-904005,128,32,max_sum,4a,904005.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-max_sum-904005,128,32,max_sum,4a,904005.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-max_sum-904005,128,32,max_sum,4b,904005.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-max_sum-904005,128,32,max_sum,4b,904005.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-max_sum-904005,128,32,max_sum,4b,904005.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-max_sum-904005,128,32,max_sum,4b,904005.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x32-max_sum-904005,128,32,max_sum,4c,904005.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-max_sum-904005,128,32,max_sum,4c,904005.0,B,float32,True,128,done,True,128,127,0,False,True,False,False,dead_end,
+128x32-max_sum-904005,128,32,max_sum,4c,904005.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x32-max_sum-904005,128,32,max_sum,4c,904005.0,B,float64,True,128,done,True,128,127,0,False,True,False,False,dead_end,
+128x128-unconstrained-905000,128,128,unconstrained,4a,905000.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-unconstrained-905000,128,128,unconstrained,4a,905000.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x128-unconstrained-905000,128,128,unconstrained,4a,905000.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-unconstrained-905000,128,128,unconstrained,4a,905000.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x128-unconstrained-905000,128,128,unconstrained,4b,905000.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-unconstrained-905000,128,128,unconstrained,4b,905000.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x128-unconstrained-905000,128,128,unconstrained,4b,905000.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-unconstrained-905000,128,128,unconstrained,4b,905000.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x128-unconstrained-905000,128,128,unconstrained,4c,905000.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-unconstrained-905000,128,128,unconstrained,4c,905000.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x128-unconstrained-905000,128,128,unconstrained,4c,905000.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-unconstrained-905000,128,128,unconstrained,4c,905000.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x128-planted-905001,128,128,planted,4a,905001.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-planted-905001,128,128,planted,4a,905001.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x128-planted-905001,128,128,planted,4a,905001.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-planted-905001,128,128,planted,4a,905001.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x128-planted-905001,128,128,planted,4b,905001.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-planted-905001,128,128,planted,4b,905001.0,B,float32,True,128,done,True,34,32,0,False,True,False,False,dead_end,
+128x128-planted-905001,128,128,planted,4b,905001.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-planted-905001,128,128,planted,4b,905001.0,B,float64,True,128,done,True,34,32,0,False,True,False,False,dead_end,
+128x128-planted-905001,128,128,planted,4c,905001.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-planted-905001,128,128,planted,4c,905001.0,B,float32,True,128,done,True,128,0,0,True,False,True,False,done,
+128x128-planted-905001,128,128,planted,4c,905001.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-planted-905001,128,128,planted,4c,905001.0,B,float64,True,128,done,True,128,0,0,True,False,True,False,done,
+128x128-resource-905002,128,128,resource,4a,905002.0,A,float32,False,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-resource-905002,128,128,resource,4a,905002.0,B,float32,False,128,done,True,128,128,0,True,True,True,False,done,
+128x128-resource-905002,128,128,resource,4a,905002.0,A,float64,False,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-resource-905002,128,128,resource,4a,905002.0,B,float64,False,128,done,True,128,128,0,True,True,True,False,done,
+128x128-resource-905002,128,128,resource,4b,905002.0,A,float32,False,95,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-resource-905002,128,128,resource,4b,905002.0,B,float32,False,95,dead_end,True,52,49,0,False,True,False,False,dead_end,
+128x128-resource-905002,128,128,resource,4b,905002.0,A,float64,False,95,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-resource-905002,128,128,resource,4b,905002.0,B,float64,False,95,dead_end,True,52,49,0,False,True,False,False,dead_end,
+128x128-resource-905002,128,128,resource,4c,905002.0,A,float32,False,65,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-resource-905002,128,128,resource,4c,905002.0,B,float32,False,65,dead_end,True,65,32,0,True,True,False,True,dead_end,
+128x128-resource-905002,128,128,resource,4c,905002.0,A,float64,False,65,dead_end,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-resource-905002,128,128,resource,4c,905002.0,B,float64,False,65,dead_end,True,65,32,0,True,True,False,True,dead_end,
+128x128-conflict-905003,128,128,conflict,4a,905003.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-conflict-905003,128,128,conflict,4a,905003.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x128-conflict-905003,128,128,conflict,4a,905003.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-conflict-905003,128,128,conflict,4a,905003.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x128-conflict-905003,128,128,conflict,4b,905003.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-conflict-905003,128,128,conflict,4b,905003.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x128-conflict-905003,128,128,conflict,4b,905003.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-conflict-905003,128,128,conflict,4b,905003.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x128-conflict-905003,128,128,conflict,4c,905003.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-conflict-905003,128,128,conflict,4c,905003.0,B,float32,True,128,done,True,128,78,45,False,True,False,False,done,
+128x128-conflict-905003,128,128,conflict,4c,905003.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-conflict-905003,128,128,conflict,4c,905003.0,B,float64,True,128,done,True,128,78,45,False,True,False,False,done,
+128x128-directional-905004,128,128,directional,4a,905004.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-directional-905004,128,128,directional,4a,905004.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x128-directional-905004,128,128,directional,4a,905004.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-directional-905004,128,128,directional,4a,905004.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x128-directional-905004,128,128,directional,4b,905004.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-directional-905004,128,128,directional,4b,905004.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x128-directional-905004,128,128,directional,4b,905004.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-directional-905004,128,128,directional,4b,905004.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x128-directional-905004,128,128,directional,4c,905004.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-directional-905004,128,128,directional,4c,905004.0,B,float32,True,128,done,True,128,43,0,True,False,True,False,done,
+128x128-directional-905004,128,128,directional,4c,905004.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-directional-905004,128,128,directional,4c,905004.0,B,float64,True,128,done,True,128,43,0,True,False,True,False,done,
+128x128-max_sum-905005,128,128,max_sum,4a,905005.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-max_sum-905005,128,128,max_sum,4a,905005.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x128-max_sum-905005,128,128,max_sum,4a,905005.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-max_sum-905005,128,128,max_sum,4a,905005.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x128-max_sum-905005,128,128,max_sum,4b,905005.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-max_sum-905005,128,128,max_sum,4b,905005.0,B,float32,True,128,done,True,128,128,0,True,True,True,False,done,
+128x128-max_sum-905005,128,128,max_sum,4b,905005.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-max_sum-905005,128,128,max_sum,4b,905005.0,B,float64,True,128,done,True,128,128,0,True,True,True,False,done,
+128x128-max_sum-905005,128,128,max_sum,4c,905005.0,A,float32,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-max_sum-905005,128,128,max_sum,4c,905005.0,B,float32,True,128,done,True,128,127,0,False,True,False,False,dead_end,
+128x128-max_sum-905005,128,128,max_sum,4c,905005.0,A,float64,True,128,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+128x128-max_sum-905005,128,128,max_sum,4c,905005.0,B,float64,True,128,done,True,128,127,0,False,True,False,False,dead_end,
+33x33-host_square-4a,33,33,host_square,4a,,A,float32,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x33-host_square-4a,33,33,host_square,4a,,B,float32,True,33,done,True,33,32,0,True,False,True,False,done,
+33x33-host_square-4a,33,33,host_square,4a,,A,float64,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x33-host_square-4a,33,33,host_square,4a,,B,float64,True,33,done,True,33,32,0,True,False,True,False,done,
+34x34-priority_legal-4a,34,34,priority_legal,4a,,A,float32,True,34,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+34x34-priority_legal-4a,34,34,priority_legal,4a,,B,float32,True,34,done,True,34,32,1,False,True,False,False,done,
+34x34-priority_legal-4a,34,34,priority_legal,4a,,A,float64,True,34,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+34x34-priority_legal-4a,34,34,priority_legal,4a,,B,float64,True,34,done,True,34,32,1,False,True,False,False,done,
+2x2-greedy_dead_end-4a,2,2,greedy_dead_end,4a,,A,float32,True,2,done,True,2,2,0,True,True,True,False,done,
+2x2-greedy_dead_end-4a,2,2,greedy_dead_end,4a,,A,float64,True,2,done,True,2,2,0,True,True,True,False,done,
+33x33-host_square-4b,33,33,host_square,4b,,A,float32,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x33-host_square-4b,33,33,host_square,4b,,B,float32,True,33,done,True,33,32,0,True,False,True,False,done,
+33x33-host_square-4b,33,33,host_square,4b,,A,float64,True,33,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+33x33-host_square-4b,33,33,host_square,4b,,B,float64,True,33,done,True,33,32,0,True,False,True,False,done,
+1x34-priority_legal-4b,1,34,priority_legal,4b,,A,float32,True,1,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+1x34-priority_legal-4b,1,34,priority_legal,4b,,B,float32,True,1,done,True,1,0,0,False,True,False,False,dead_end,
+1x34-priority_legal-4b,1,34,priority_legal,4b,,A,float64,True,1,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+1x34-priority_legal-4b,1,34,priority_legal,4b,,B,float64,True,1,done,True,1,0,0,False,True,False,False,dead_end,
+2x2-greedy_dead_end-4b,2,2,greedy_dead_end,4b,,A,float32,True,2,dead_end,True,2,2,0,True,True,False,True,dead_end,
+2x2-greedy_dead_end-4b,2,2,greedy_dead_end,4b,,A,float64,True,2,dead_end,True,2,2,0,True,True,False,True,dead_end,
+1x34-priority_legal-4c,1,34,priority_legal,4c,,A,float32,True,1,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+1x34-priority_legal-4c,1,34,priority_legal,4c,,B,float32,True,1,done,True,1,1,0,True,False,True,False,done,
+1x34-priority_legal-4c,1,34,priority_legal,4c,,A,float64,True,1,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+1x34-priority_legal-4c,1,34,priority_legal,4c,,B,float64,True,1,done,True,1,1,0,True,False,True,False,done,
+2x34-legal_score_priority-4c,2,34,legal_score_priority,4c,,A,float32,True,2,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+2x34-legal_score_priority-4c,2,34,legal_score_priority,4c,,B,float32,True,2,done,True,2,1,0,False,True,True,False,done,
+2x34-legal_score_priority-4c,2,34,legal_score_priority,4c,,A,float64,True,2,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+2x34-legal_score_priority-4c,2,34,legal_score_priority,4c,,B,float64,True,2,done,True,2,1,0,False,True,True,False,done,
+2x2-greedy_dead_end-4c,2,2,greedy_dead_end,4c,,A,float32,True,2,dead_end,True,2,2,0,True,True,False,True,dead_end,
+2x2-greedy_dead_end-4c,2,2,greedy_dead_end,4c,,A,float64,True,2,dead_end,True,2,2,0,True,True,False,True,dead_end,
+2x33-host_square-4c,2,33,host_square,4c,,A,float32,True,2,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+2x33-host_square-4c,2,33,host_square,4c,,B,float32,True,2,done,True,2,0,0,True,True,True,False,done,
+2x33-host_square-4c,2,33,host_square,4c,,A,float64,True,2,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+2x33-host_square-4c,2,33,host_square,4c,,B,float64,True,2,done,True,2,0,0,True,True,True,False,done,
+34x2-sum_priority-4c,34,2,sum_priority,4c,,A,float32,True,34,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+34x2-sum_priority-4c,34,2,sum_priority,4c,,B,float32,True,34,done,True,34,33,0,False,True,False,False,dead_end,
+34x2-sum_priority-4c,34,2,sum_priority,4c,,A,float64,True,34,done,False,0,0,0,False,False,False,False,rejected,invalid size or workload order
+34x2-sum_priority-4c,34,2,sum_priority,4c,,B,float64,True,34,done,True,34,33,0,False,True,False,False,dead_end,

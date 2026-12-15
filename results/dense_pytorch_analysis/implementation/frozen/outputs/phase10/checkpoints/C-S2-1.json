@@ -1,0 +1,232 @@
+{
+  "candidate": "C-S2-1",
+  "parent": "C-S2-0",
+  "policy": "4c",
+  "strategy": "S2",
+  "mode": "structured",
+  "iteration": 1,
+  "architecture": "pair-v2",
+  "reason": "Enable both directional sums and missing-direction veto, add idle-host activation. Initially size penalty for up to four workloads.",
+  "rules": {
+    "missing": [
+      "at_least"
+    ],
+    "gate_cost": [
+      "masked",
+      7
+    ],
+    "gate_idle": [
+      "masked",
+      16
+    ]
+  },
+  "patch": {
+    "legal": [
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "rank": [
+      59,
+      1,
+      -1,
+      1
+    ],
+    "idle": [
+      -1,
+      1
+    ]
+  },
+  "weights": {
+    "conflict": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "deficit": [
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "missing": [
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "gate_cost": [
+      1.0,
+      -7.0
+    ],
+    "idle": [
+      -1.0,
+      1.0
+    ],
+    "gate_idle": [
+      1.0,
+      -16.0
+    ],
+    "legal": [
+      1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "rank": [
+      59.0,
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "pick": [
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    "write": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "subtract": [
+      1.0,
+      16.0,
+      -16.0
+    ],
+    "retain": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "halt": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "complete": [
+      1.0,
+      1.0
+    ],
+    "absorb": [
+      -1.0
+    ]
+  },
+  "changes": [
+    {
+      "layer": "missing",
+      "index": 0,
+      "before": 0.0,
+      "after": 1.0,
+      "mechanism": "template"
+    },
+    {
+      "layer": "missing",
+      "index": 1,
+      "before": 0.0,
+      "after": -1.0,
+      "mechanism": "template"
+    },
+    {
+      "layer": "gate_cost",
+      "index": 0,
+      "before": 0.0,
+      "after": 1.0,
+      "mechanism": "template"
+    },
+    {
+      "layer": "gate_cost",
+      "index": 1,
+      "before": 0.0,
+      "after": -7.0,
+      "mechanism": "template"
+    },
+    {
+      "layer": "idle",
+      "index": 0,
+      "before": 0.0,
+      "after": -1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "idle",
+      "index": 1,
+      "before": 0.0,
+      "after": 1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "gate_idle",
+      "index": 0,
+      "before": 0.0,
+      "after": 1.0,
+      "mechanism": "template"
+    },
+    {
+      "layer": "gate_idle",
+      "index": 1,
+      "before": 0.0,
+      "after": -16.0,
+      "mechanism": "template"
+    },
+    {
+      "layer": "legal",
+      "index": 3,
+      "before": 0.0,
+      "after": -1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "legal",
+      "index": 4,
+      "before": 0.0,
+      "after": -1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "rank",
+      "index": 0,
+      "before": 1.0,
+      "after": 59.0,
+      "mechanism": "direct"
+    }
+  ],
+  "coefficient_count": 42,
+  "dev": {
+    "scenarios": 35,
+    "decisions": 82,
+    "correct_decisions": 82,
+    "ticks": 105,
+    "correct_transitions": 105,
+    "exact_finals": 35,
+    "exact_assignments": 35,
+    "assignment_accuracy": 1.0,
+    "violations": 0,
+    "decision_accuracy": 1.0,
+    "transition_accuracy": 1.0,
+    "final_accuracy": 1.0,
+    "violation_rate": 0.0,
+    "absorbing_rate": 1.0,
+    "evaluation_ns": 34325352,
+    "categories": {}
+  },
+  "val": {
+    "scenarios": 42,
+    "decisions": 102,
+    "correct_decisions": 102,
+    "ticks": 122,
+    "correct_transitions": 122,
+    "exact_finals": 42,
+    "exact_assignments": 42,
+    "assignment_accuracy": 1.0,
+    "violations": 0,
+    "decision_accuracy": 1.0,
+    "transition_accuracy": 1.0,
+    "final_accuracy": 1.0,
+    "violation_rate": 0.0,
+    "absorbing_rate": 1.0,
+    "evaluation_ns": 41145672,
+    "categories": {}
+  }
+}

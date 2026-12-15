@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "original_checkpoints": {
+    "A": {
+      "path": "outputs/phase10/checkpoints/A-S3v2-3.json",
+      "sha256": "8c77beacb9b41b3b395aa9832d04975a93662c918dc18208a0e6602a8e057040",
+      "name": "A-S3v2-3",
+      "architecture": "prefix-v2"
+    },
+    "B": {
+      "path": "outputs/phase10b/replication/B3-1/candidate-1.json",
+      "sha256": "3cf16ead00eb29265027366b7f633d58c3c850659cf459afb337939782927290",
+      "name": "B3-1",
+      "architecture": "prefix-v2"
+    },
+    "C": {
+      "path": "outputs/phase10b/replication/C3-1/candidate-1.json",
+      "sha256": "28974729dacf781d9827e06dd6ec53369b27ec2dd77f6bdd5c29b778dff059ab",
+      "name": "C3-1",
+      "architecture": "masked-rank-v2"
+    },
+    "A-pruned": {
+      "path": "outputs/phase10b/pruned_A_checkpoint.json",
+      "sha256": "c356bb99c1adffa73feb176abaa97c7e57cb0ece45fbe5c53ca821d4a31c3e9a",
+      "name": "pruned-A",
+      "architecture": "pruned"
+    }
+  },
+  "historical_sources": [
+    {
+      "path": "outputs/construction_v2/final/trials.csv",
+      "sha256": "96e79e479d01706c71a923e5e74545b5155f1b3c99cd21834d3771d805ea2d61"
+    },
+    {
+      "path": "outputs/construction_v2/design.json",
+      "sha256": "c67a3f15bf40171b74427465c260d551978982dfa92c79f588d3fd0ef789ec4a"
+    },
+    {
+      "path": "outputs/phase10b/synthesis_replications.csv",
+      "sha256": "e7c063ceca6cf72a0ce239257d291b8cdaedfb2b5a8bab82e9079af8abab3eba"
+    },
+    {
+      "path": "outputs/correctness_evaluation/manifest.json",
+      "sha256": "7d1443dbeb03e2b16ca6dad3ff6ad2dafc056e2a0ce688a5fde36c8f2f9cb881"
+    },
+    {
+      "path": "outputs/correctness_evaluation/extension/checkpoints.json",
+      "sha256": "163ac3a390c7c83b68456269e866b2cd82f7a33e185d281839982c84ae0135c3"
+    },
+    {
+      "path": "outputs/correctness_evaluation/batch_provenance.csv",
+      "sha256": "431e476f1a5d19d30ee5b56b02ed872ef6adc90b87b1d6bc6ef87013bc20d6dd"
+    },
+    {
+      "path": "outputs/phase13/models.json",
+      "sha256": "8a4daa0d3d6304b981de15410094b00f03e33dbbb0829795c49e56f861276e9f"
+    },
+    {
+      "path": "trace_driven_scalability/EXPERIMENT_MANIFEST.json",
+      "sha256": "0aec178f8d59d87986424a9e9ff73bd6eb412e541573062195393a582cae8781"
+    },
+    {
+      "path": "dense_pytorch_analysis/azure-input.json",
+      "sha256": "72963d9802889eebdd07b48c850c0ee629f50754319bfdf8be797dab73f08f2b"
+    },
+    {
+      "path": "dense_pytorch_analysis/archived-reference.json",
+      "sha256": "c81d131ce68a753ca1456abe6a4a217a9eaa2ad0299eb1481d716f35ad744e03"
+    }
+  ],
+  "comparison_ids": [
+    "construction-75",
+    "numerical-45",
+    "correctness-900",
+    "rectangular-legacy",
+    "witnesses",
+    "cpu-10b",
+    "compiled-11",
+    "controlled-12",
+    "specialized-a",
+    "vector-encoder-c",
+    "phase13-512",
+    "weighted-scaling",
+    "azure-b",
+    "azure-c",
+    "dense-compact-c",
+    "synthetic-grid",
+    "codex-exploratory-r1",
+    "codex-exploratory-eval-r1"
+  ],
+  "dimensions": [
+    [
+      16,
+      16
+    ],
+    [
+      32,
+      32
+    ],
+    [
+      64,
+      32
+    ],
+    [
+      64,
+      64
+    ],
+    [
+      128,
+      64
+    ],
+    [
+      128,
+      128
+    ],
+    [
+      256,
+      128
+    ],
+    [
+      256,
+      256
+    ]
+  ],
+  "batches": [
+    1,
+    32,
+    128
+  ],
+  "azure": {
+    "seed": 20201201,
+    "cohorts": 5,
+    "rounds": 5,
+    "warmups": 3,
+    "dtype": "float32",
+    "device": "NVIDIA T4"
+  },
+  "new_runs": [
+    {
+      "id": "original-profile-r1",
+      "status": "failed",
+      "reason": "architecture metadata absent from Phase 10B numerical checkpoint file",
+      "output": "original-profile-r1/"
+    },
+    {
+      "id": "original-profile-r2",
+      "status": "complete",
+      "pid": 5,
+      "host": "moses-ThinkPad-T490",
+      "completion": "original-profile-r2/profile.json",
+      "log": "logs/original-profile-r2.log"
+    },
+    {
+      "id": "pilot-C-architecture-r1",
+      "status": "failed",
+      "pid": 2,
+      "host": "moses-ThinkPad-T490",
+      "completion": "pilot-C-architecture-r1/outcome.json",
+      "log": "pilot-C-architecture-r1/architecture_events.jsonl"
+    },
+    {
+      "id": "azure-identity-r1",
+      "status": "complete",
+      "completion": "logs/azure-identity-r1.json"
+    },
+    {
+      "id": "codex-exploratory-r1",
+      "status": "development_only",
+      "stages": "codex_pilots/stages.json",
+      "raw": "codex_pilots/development_traces.jsonl",
+      "completion": "codex_pilots/development_summary.json"
+    }
+  ],
+  "construction_inputs": "local only",
+  "construction_executor": "first-party Codex",
+  "independent_trial_plan": {
+    "replicates_per_algorithm": 5,
+    "dispatch_seed": 2026120201,
+    "protocol": "CONSTRUCTION_PROTOCOL.md",
+    "queue": "construction_tasks/order.csv",
+    "dispatched": 0,
+    "prepared_artifact_sha256": {
+      "CONSTRUCTION_PROTOCOL.md": "bb91e27ef77cbd70e6115484c4a3a56fdcb497b14c4c7f71df714e2d51772dc5",
+      "development_feedback.py": "7102e38f83dc630d100aaeefaae72b022b9470b56a2b8163f34a758bf9a2e79c",
+      "replay_codex_pilots.py": "1a1f31aec4e2b71c6cfbf6e05e41277cb2becd5ccecff3192f8ddc6633941fbb",
+      "prepare_construction_tasks.py": "ce91156f08ccdfe6ebe2ae636bdd3c2fc1fe2406a0f6798ce1b13507ff0b25a8",
+      "construction_tasks/order.csv": "a385346fd1d2a83a229e3ee5c3cca5978cf7742bb1f28fa7c7e66634124e5676"
+    }
+  },
+  "pilot_evaluation": {
+    "status": "complete",
+    "cases_per_device": 87,
+    "exact_states_per_device": 1859,
+    "timing_rows_per_device": 567,
+    "freeze": "pilot_evaluation/design.sha256",
+    "source_and_corpus_hashes": "pilot_evaluation/evaluation.sha256",
+    "report": "pilot_evaluation/REPORT.md",
+    "isolation": "pilot_evaluation/isolation/REPORT.md",
+    "independent_trials_dispatched": 0
+  },
+  "compiled_exploratory": {
+    "design": "pilot_evaluation/design.sha256",
+    "evaluation": "compiled_evaluation",
+    "qual_seed_base": 9281634,
+    "timing_random_seed": 678961,
+    "batch_dimensions": [
+      [
+        64,
+        8
+      ],
+      [
+        32,
+        32
+      ],
+      [
+        256,
+        1
+      ],
+      [
+        128,
+        128
+      ],
+      [
+        32,
+        512
+      ]
+    ],
+    "status": "bounded panel, supplements and qualified retries complete",
+    "formal_trials_dispatched": 0,
+    "timing_rows": 1595,
+    "exact_gates": 672,
+    "failed_gates": 15,
+    "exclusions": 46,
+    "successful_compiled_gates": 202,
+    "archive": "../representation_aware_synthesis_compiled_batched.zip"
+  },
+  "final_evaluation": {
+    "status": "running",
+    "harness_revision": 2,
+    "expected_primary_configurations_per_device": 446,
+    "schedule": "run_final_panel.py",
+    "worker": "benchmark_final.py",
+    "coverage": "final_evaluation/coverage.json",
+    "qualification": "qualify_integer_commit.py",
+    "qualification_configurations_per_device": 12,
+    "qualification_scenarios_per_device": 164,
+    "host": "nc16",
+    "remote_supervisor_pid": 2123981,
+    "remote_directory": "~/benchpilot-pilot-eval.L3zErW/representation_aware_synthesis/final_evaluation/t4-r2",
+    "protocol": {
+      "rounds": 5,
+      "warmups": 3,
+      "azure_cohorts": 5,
+      "phase13_principal_cohorts": 10
+    },
+    "formal_trials_dispatched": 0,
+    "supplemental_configurations_per_device": 224,
+    "phase10b_cpu_configurations": 240,
+    "supplemental_tasks": "final_evaluation/supplemental-tasks.jsonl",
+    "phase10b_tasks": "final_evaluation/phase10b-tasks.jsonl",
+    "remote_supplemental_supervisor_pid": 2139797,
+    "archive_builder": "package_final.py",
+    "checkpoint": {
+      "path": "../representation_aware_synthesis_final_evaluation_checkpoint.zip",
+      "complete": false,
+      "verified_files": 21329,
+      "snapshot_coverage": {
+        "cpu": 164,
+        "cuda": 106
+      }
+    },
+    "watcher": "watch_final_panel.py",
+    "watcher_log": "final_evaluation/watch-supervisor-r3.jsonl",
+    "remote_aggregate_gpu_telemetry": "final_evaluation/t4-gpu-telemetry.csv",
+    "remote_telemetry_pid": 2157752,
+    "watcher_pid": 156582,
+    "latest_verified_status": {
+      "at": "2026-12-03 10:46 EET",
+      "covered": {
+        "cuda": 670,
+        "cpu": 826
+      },
+      "planned": {
+        "cpu": 910,
+        "cuda": 670
+      },
+      "timing_rows": 60713,
+      "t4_snapshot": "final_evaluation/nc16-watch.965lahaj",
+      "cpu_active_supervisor_pid": 6364,
+      "watcher_pid": 156582,
+      "archive": "pending",
+      "gpu_archive": "../representation_aware_synthesis_gpu_evaluation.zip"
+    },
+    "operational_status": "2026-12-03 11:22 EET. Stopped the laptop CPU supplemental supervisor and active weighted C 32x32 batch 512 cohort 4 worker at the user's request due to memory pressure. CPU lock is free. Preserve partial records and retry only incomplete configurations if the user requests resumption. Audit coverage: {'cuda': 670, 'cpu': 842}; pending: {'cpu': 68}. T4 is complete. Watcher remains active; final combined ZIP is pending.",
+    "stopped_run_export": {
+      "archive": "../representation_aware_synthesis_final_evaluation.zip",
+      "bytes": 119659257,
+      "timing_rows": 61380,
+      "processed_cpu": 842,
+      "processed_t4": 670,
+      "incomplete_cpu": 68
+    }
+  }
+}

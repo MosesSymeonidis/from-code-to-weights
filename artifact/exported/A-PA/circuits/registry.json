@@ -1,0 +1,21 @@
+{
+  "A-PA": {
+    "algorithm": "A",
+    "method": "PA",
+    "checkpoint": "attention",
+    "original_source": "LoopedPlacement",
+    "historical_digest": "0a4e01bb6996df449ff4d489d49e4d8096819da6e843767f377d4e29b8ec9c8f",
+    "digest_kind": "runtime circuit digest",
+    "architecture": "4a",
+    "implementation": "src/bp_wsp/wsp/model.py",
+    "implementation_sha256": "87148293f17b1ed148fa437f1b394a7721ae1f45390612fe6d699596142b1ea7",
+    "record_file": "outputs/phase13/models.json",
+    "record_sha256": "8a4daa0d3d6304b981de15410094b00f03e33dbbb0829795c49e56f861276e9f",
+    "record_index": 0,
+    "coefficient_pointer": "/0/weights",
+    "example": "circuits/example-A.json",
+    "domain_document": "CIRCUITS.md",
+    "architecture_export": "circuits/architecture/src_bp_wsp_wsp_model.json",
+    "static_call_graph": "circuits/architecture/src_bp_wsp_wsp_model.dot"
+  }
+}

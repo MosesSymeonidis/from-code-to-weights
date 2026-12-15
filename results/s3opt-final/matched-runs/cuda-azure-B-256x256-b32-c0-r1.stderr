@@ -1,0 +1,21 @@
+/usr/local/lib/python3.10/dist-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+E1208 12:05:17.610000 2747681 torch/_guards.py:283] [0/0] Error while creating guard:
+E1208 12:05:17.610000 2747681 torch/_guards.py:283] [0/0] Name: "G['__import___main__'].old"
+E1208 12:05:17.610000 2747681 torch/_guards.py:283] [0/0]     Source: global
+E1208 12:05:17.610000 2747681 torch/_guards.py:283] [0/0]     Create Function: FUNCTION_MATCH
+E1208 12:05:17.610000 2747681 torch/_guards.py:283] [0/0]     Guard Types: None
+E1208 12:05:17.610000 2747681 torch/_guards.py:283] [0/0]     Code List: None
+E1208 12:05:17.610000 2747681 torch/_guards.py:283] [0/0]     Object Weakref: None
+E1208 12:05:17.610000 2747681 torch/_guards.py:283] [0/0]     Guarded Class Weakref: None
+E1208 12:05:17.610000 2747681 torch/_guards.py:283] [0/0] Traceback (most recent call last):
+E1208 12:05:17.610000 2747681 torch/_guards.py:283] [0/0]   File "/usr/local/lib/python3.10/dist-packages/torch/_guards.py", line 281, in create
+E1208 12:05:17.610000 2747681 torch/_guards.py:283] [0/0]     return self.create_fn(builder, self)
+E1208 12:05:17.610000 2747681 torch/_guards.py:283] [0/0]   File "/usr/local/lib/python3.10/dist-packages/torch/_dynamo/guards.py", line 1593, in FUNCTION_MATCH
+E1208 12:05:17.610000 2747681 torch/_guards.py:283] [0/0]     return self.ID_MATCH(guard)
+E1208 12:05:17.610000 2747681 torch/_guards.py:283] [0/0]   File "/usr/local/lib/python3.10/dist-packages/torch/_dynamo/guards.py", line 1312, in ID_MATCH
+E1208 12:05:17.610000 2747681 torch/_guards.py:283] [0/0]     val = self.get(guard.name)
+E1208 12:05:17.610000 2747681 torch/_guards.py:283] [0/0]   File "/usr/local/lib/python3.10/dist-packages/torch/_dynamo/guards.py", line 1148, in get
+E1208 12:05:17.610000 2747681 torch/_guards.py:283] [0/0]     return eval(name, self.scope, CLOSURE_VARS)
+E1208 12:05:17.610000 2747681 torch/_guards.py:283] [0/0]   File "<string>", line 1, in <module>
+E1208 12:05:17.610000 2747681 torch/_guards.py:283] [0/0] AttributeError: module '__main__' has no attribute 'old'

@@ -1,0 +1,3386 @@
+{
+  "weights": {
+    "conflict": [
+      1.0,
+      1.0,
+      0.0
+    ],
+    "deficit": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "missing": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "gate_cost": [
+      1.0,
+      0.0
+    ],
+    "idle": [
+      1.0,
+      1.0
+    ],
+    "gate_idle": [
+      -1.0,
+      -1.0
+    ],
+    "legal": [
+      -1.0,
+      -1.0,
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "rank": [
+      0.0,
+      -1.0,
+      1.0,
+      1.0
+    ],
+    "pick": [
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    "write": [
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    "subtract": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "retain": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "halt": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "complete": [
+      1.0,
+      -1.0
+    ],
+    "absorb": [
+      1.0
+    ]
+  },
+  "parent": null,
+  "modified": 0,
+  "feedback": {
+    "exact_assignments": 0,
+    "scenarios": 35
+  },
+  "counterexamples": [
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          1,
+          0
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            10,
+            12
+          ],
+          [
+            9,
+            5
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            9,
+            7
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            3,
+            9
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            7,
+            8
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          2,
+          4,
+          0,
+          3,
+          1
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            10,
+            5
+          ],
+          [
+            1,
+            13
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        -1,
+        -1,
+        0,
+        -1,
+        1
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          1,
+          0
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            1,
+            9
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            9,
+            3
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1
+      ],
+      "expected": [
+        1,
+        0
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            4,
+            7
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            2,
+            1
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            false,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            true,
+            false
+          ],
+          [
+            true,
+            true,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            12,
+            12
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            9,
+            3
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          [
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            true,
+            false,
+            false
+          ],
+          [
+            true,
+            true,
+            true,
+            false,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          0,
+          1
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            3,
+            8
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            2,
+            11
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        1
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            0,
+            5
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            true
+          ],
+          [
+            false,
+            true,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            5,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            false,
+            true,
+            false
+          ],
+          [
+            false,
+            false,
+            true,
+            false
+          ],
+          [
+            true,
+            true,
+            false,
+            true
+          ],
+          [
+            false,
+            false,
+            true,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          1,
+          4,
+          0,
+          3,
+          2
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            true,
+            true,
+            true,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false,
+            true
+          ],
+          [
+            true,
+            false,
+            false,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            true,
+            false,
+            true
+          ],
+          [
+            false,
+            true,
+            true,
+            true,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          1,
+          0
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            2,
+            2
+          ],
+          [
+            8,
+            12
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            5,
+            11
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            1,
+            12
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            7,
+            3
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          3,
+          2,
+          4,
+          0,
+          1
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            11,
+            11
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        -1,
+        -1,
+        1,
+        0,
+        -1
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          1,
+          0
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            8,
+            6
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            4,
+            14
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1
+      ],
+      "expected": [
+        1,
+        0
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            3,
+            14
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            11,
+            3
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            12,
+            10
+          ],
+          [
+            3,
+            14
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            true
+          ],
+          [
+            false,
+            false,
+            true,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          0,
+          2,
+          4,
+          3,
+          1
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            1,
+            7
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            6,
+            4
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          0,
+          1
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            2,
+            10
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            1,
+            14
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        1
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            true,
+            false
+          ],
+          [
+            true,
+            false,
+            true
+          ],
+          [
+            false,
+            true,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            4,
+            7
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            true,
+            true,
+            false
+          ],
+          [
+            true,
+            false,
+            true,
+            false
+          ],
+          [
+            true,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          2,
+          4,
+          0,
+          3,
+          1
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            5,
+            5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            true,
+            false,
+            true,
+            false
+          ],
+          [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            true,
+            false,
+            true
+          ],
+          [
+            false,
+            false,
+            true,
+            true,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        1,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          0,
+          1
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            10,
+            1
+          ],
+          [
+            3,
+            9
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            10,
+            14
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            11,
+            8
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          4,
+          2,
+          3,
+          1,
+          0
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            1,
+            12
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        -1,
+        -1,
+        1,
+        -1,
+        0
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          0,
+          1
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            4,
+            7
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            6,
+            10
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        1
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            2,
+            6
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            10,
+            9
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            10,
+            13
+          ],
+          [
+            10,
+            5
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            true,
+            true,
+            false
+          ],
+          [
+            true,
+            false,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            false,
+            true
+          ],
+          [
+            false,
+            true,
+            true,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        1,
+        -1,
+        0
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          3,
+          1,
+          0,
+          4,
+          2
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            10,
+            6
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            3,
+            11
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          0,
+          1
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            5,
+            6
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            3,
+            10
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        1
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            5,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            true,
+            false
+          ],
+          [
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "input": {
+        "policy": "4a",
+        "order": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "penalty": 0,
+        "demands": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "capacities": [
+          [
+            5,
+            8
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "graph": [
+          [
+            false,
+            true,
+            true,
+            false
+          ],
+          [
+            true,
+            false,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            false,
+            true
+          ],
+          [
+            false,
+            true,
+            true,
+            false
+          ]
+        ],
+        "eligible": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        "interference": []
+      },
+      "actual": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "expected": [
+        2,
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "elapsed_s": 0.1483912467956543
+}

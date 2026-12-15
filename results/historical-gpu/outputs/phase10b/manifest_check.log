@@ -1,0 +1,8 @@
+4a transfer 32 32
+4a transfer 33 32
+4a transfer 64 16
+4a transfer 64 32
+4a transfer 64 64
+4a transfer 128 32
+4a transfer 128 128
+Timing cases 240

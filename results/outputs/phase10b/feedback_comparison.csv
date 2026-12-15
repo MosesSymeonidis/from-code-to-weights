@@ -1,0 +1,4 @@
+arm,policy,strategy,target_runs,completed,successes,median_proposals,median_absorption
+F1,4a,S1,5,5,5,1,1.0
+F2,4a,S1,5,5,5,1,1.0
+F3,4a,S1,5,5,5,1,1.0

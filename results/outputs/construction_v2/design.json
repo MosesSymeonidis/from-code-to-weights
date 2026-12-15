@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low",
+  "concurrency": 8,
+  "randomization_seed": 2026113062,
+  "round_seconds": 125,
+  "input_tokens_per_round": 48000,
+  "output_tokens_per_round": 6000,
+  "rounds": ["architecture_review", "candidate_1", "candidate_2"],
+  "development_cases_per_policy": 32,
+  "holdout_cases_per_policy": 160,
+  "stress_cases_per_policy": 12,
+  "pilot_cells": [["4c","PA"],["4c","PM"],["4c","S1"],["4c","S2"],["4c","S3"],["4a","S2"],["4b","S2"]],
+  "final_trials_per_cell": 5
+}

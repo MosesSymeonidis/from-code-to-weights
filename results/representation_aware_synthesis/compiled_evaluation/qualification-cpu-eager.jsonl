@@ -1,0 +1,9 @@
+{"type": "session", "pid": 4, "argv": ["check_batched_pilots.py", "cpu"], "torch": "2.9.1+cu128"}
+{"algorithm": "A", "structured": false, "n": 9, "m": 5, "cases": 8, "states": 80, "exact": true}
+{"algorithm": "A", "structured": false, "n": 6, "m": 11, "cases": 8, "states": 56, "exact": true}
+{"algorithm": "B", "structured": false, "n": 9, "m": 5, "cases": 8, "states": 80, "exact": true}
+{"algorithm": "B", "structured": false, "n": 6, "m": 11, "cases": 8, "states": 56, "exact": true}
+{"algorithm": "C", "structured": true, "n": 9, "m": 5, "cases": 8, "states": 80, "exact": true}
+{"algorithm": "C", "structured": true, "n": 6, "m": 11, "cases": 8, "states": 56, "exact": true}
+{"algorithm": "C", "structured": false, "n": 9, "m": 5, "cases": 8, "states": 80, "exact": true}
+{"algorithm": "C", "structured": false, "n": 6, "m": 11, "cases": 8, "states": 56, "exact": true}

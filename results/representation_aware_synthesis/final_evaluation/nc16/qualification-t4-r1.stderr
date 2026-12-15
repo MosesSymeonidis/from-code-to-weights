@@ -1,0 +1,22 @@
+/usr/local/lib/python3.10/dist-packages/torch/_subclasses/functional_tensor.py:295: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+W1202 19:13:58.047000 1808520 torch/_dynamo/convert_frame.py:844] [0/8] torch._dynamo hit config.cache_size_limit (8)
+W1202 19:13:58.047000 1808520 torch/_dynamo/convert_frame.py:844] [0/8]    function: 'step' (/home/users/msymeo03/benchpilot-pilot-eval.L3zErW/representation_aware_synthesis/batched_pilots.py:42)
+W1202 19:13:58.047000 1808520 torch/_dynamo/convert_frame.py:844] [0/8]    last reason: 0/0: tensor 'L['i']' size mismatch at index 0. expected 1, actual 32
+W1202 19:13:58.047000 1808520 torch/_dynamo/convert_frame.py:844] [0/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1202 19:13:58.047000 1808520 torch/_dynamo/convert_frame.py:844] [0/8] To diagnose recompilation issues, see https://pytorch.org/docs/main/torch.compiler_troubleshooting.html.
+W1202 19:13:58.050000 1808520 torch/_dynamo/convert_frame.py:844] [0/9] torch._dynamo hit config.cache_size_limit (8)
+W1202 19:13:58.050000 1808520 torch/_dynamo/convert_frame.py:844] [0/9]    function: 'step' (/home/users/msymeo03/benchpilot-pilot-eval.L3zErW/representation_aware_synthesis/batched_pilots.py:42)
+W1202 19:13:58.050000 1808520 torch/_dynamo/convert_frame.py:844] [0/9]    last reason: 0/0: len(L['bank']) == 5                                         
+W1202 19:13:58.050000 1808520 torch/_dynamo/convert_frame.py:844] [0/9] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1202 19:13:58.050000 1808520 torch/_dynamo/convert_frame.py:844] [0/9] To diagnose recompilation issues, see https://pytorch.org/docs/main/torch.compiler_troubleshooting.html.
+W1202 19:13:58.073000 1808520 torch/_dynamo/convert_frame.py:844] [0/10] torch._dynamo hit config.cache_size_limit (8)
+W1202 19:13:58.073000 1808520 torch/_dynamo/convert_frame.py:844] [0/10]    function: 'step' (/home/users/msymeo03/benchpilot-pilot-eval.L3zErW/representation_aware_synthesis/batched_pilots.py:42)
+W1202 19:13:58.073000 1808520 torch/_dynamo/convert_frame.py:844] [0/10]    last reason: 0/0: tensor 'L['i']' size mismatch at index 0. expected 1, actual 8
+W1202 19:13:58.073000 1808520 torch/_dynamo/convert_frame.py:844] [0/10] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1202 19:13:58.073000 1808520 torch/_dynamo/convert_frame.py:844] [0/10] To diagnose recompilation issues, see https://pytorch.org/docs/main/torch.compiler_troubleshooting.html.
+W1202 19:13:58.404000 1808520 torch/_dynamo/convert_frame.py:844] [0/11] torch._dynamo hit config.cache_size_limit (8)
+W1202 19:13:58.404000 1808520 torch/_dynamo/convert_frame.py:844] [0/11]    function: 'step' (/home/users/msymeo03/benchpilot-pilot-eval.L3zErW/representation_aware_synthesis/batched_pilots.py:42)
+W1202 19:13:58.404000 1808520 torch/_dynamo/convert_frame.py:844] [0/11]    last reason: 0/0: tensor 'L['i']' size mismatch at index 0. expected 1, actual 32
+W1202 19:13:58.404000 1808520 torch/_dynamo/convert_frame.py:844] [0/11] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1202 19:13:58.404000 1808520 torch/_dynamo/convert_frame.py:844] [0/11] To diagnose recompilation issues, see https://pytorch.org/docs/main/torch.compiler_troubleshooting.html.

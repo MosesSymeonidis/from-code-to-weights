@@ -1,0 +1,206 @@
+{
+  "id": "A-S3-Opt",
+  "registry": {
+    "algorithm": "A",
+    "method": "S3-Opt",
+    "checkpoint": "codex_pilots/A",
+    "architecture": "batched transition with integer commit",
+    "implementation": "representation_aware_synthesis/batched_pilots.py",
+    "implementation_sha256": "ca39a6539a2dbb17d31b26e7ab439c70a2a892c6b53a7efa9e72851b14e9da4f",
+    "record_file": "representation_aware_synthesis/codex_pilots/A/coefficients_response.json",
+    "record_sha256": "3db9edd547110b52a020cd78f7b1007ee4ab4c13388a6d238bb87c2c8f45b99f",
+    "original_source": "representation_aware_synthesis/codex_pilots/A/coefficients_response.json",
+    "architecture_response": "representation_aware_synthesis/codex_pilots/A/architecture_response.md",
+    "coefficient_pointer": "",
+    "refinement": null,
+    "example": "circuits/example-opt-A.json",
+    "domain_document": "CIRCUITS.md",
+    "architecture_export": "circuits/architecture/representation_aware_synthesis_batched_pilots.json",
+    "static_call_graph": "circuits/architecture/representation_aware_synthesis_batched_pilots.dot"
+  },
+  "copied_files": {
+    "CIRCUITS.md": {
+      "source": "CIRCUITS.md",
+      "sha256": "29be65766751b4c34820aa4885fc6e987a7436d52ca9a9ea2e53b538c0dd0778"
+    },
+    "artifact.py": {
+      "source": "artifact.py",
+      "sha256": "816c9c955c6f7b26c5f9fb927dc375e890ad3b269ef5987e56e2426766b3b1c3"
+    },
+    "circuits/architecture/representation_aware_synthesis_batched_pilots.dot": {
+      "source": "circuits/architecture/representation_aware_synthesis_batched_pilots.dot",
+      "sha256": "e22701cf6c6e8d73760ca186d67a6bf87c0e35f5f23681e740cfc9772a239737"
+    },
+    "circuits/architecture/representation_aware_synthesis_batched_pilots.json": {
+      "source": "circuits/architecture/representation_aware_synthesis_batched_pilots.json",
+      "sha256": "12ea7b2ee0b5a7153e5bfc65677275ae6832e5b39add1ca14ccac637074c495c"
+    },
+    "circuits/example-opt-A.json": {
+      "source": "circuits/example-opt-A.json",
+      "sha256": "2c1aae5b66b2c52c71f3428c0b58585349fd4b1d618371ed2bf352539150e522"
+    },
+    "circuits/export.py": {
+      "source": "circuits/export.py",
+      "sha256": "47c5e8a324660b29394add4ee7ae63e2bd768872c6b01f7039d369e6a4b7dddf"
+    },
+    "circuits/package.py": {
+      "source": "circuits/package.py",
+      "sha256": "f0d9f13752388099b56eb601081f394c08976468f94e45d43a50d45525c4b419"
+    },
+    "outputs/phase11/equations.py": {
+      "source": "outputs/phase11/equations.py",
+      "sha256": "d175dd736ff4f9bbc9b1804b2d83440375e1df583db3884a350c25ec2231b54f"
+    },
+    "outputs/phase11/tensor_ops.py": {
+      "source": "outputs/phase11/tensor_ops.py",
+      "sha256": "a4cd0910e7551bffcfb8321449607de4278d6dc17fa61824b7f946fdd3641937"
+    },
+    "pyproject.toml": {
+      "source": "pyproject.toml",
+      "sha256": "04666dd1e7a159ec629ec82a4fbde7dbcf2f563e7dd98a9f9d6e3ed6cd7df50d"
+    },
+    "representation_aware_synthesis/batched_pilots.py": {
+      "source": "representation_aware_synthesis/batched_pilots.py",
+      "sha256": "ca39a6539a2dbb17d31b26e7ab439c70a2a892c6b53a7efa9e72851b14e9da4f"
+    },
+    "representation_aware_synthesis/check_batched_pilots.py": {
+      "source": "representation_aware_synthesis/check_batched_pilots.py",
+      "sha256": "45e626d1462cb3c11201f7400c620eb6b804fb828085d52f1a109661a891cfe6"
+    },
+    "representation_aware_synthesis/codex_pilots/A/architecture_response.md": {
+      "source": "representation_aware_synthesis/codex_pilots/A/architecture_response.md",
+      "sha256": "70c976c23c05e9d3289623aa35b11acc996de25eb0e31b2c1d18dfddd69cf743"
+    },
+    "representation_aware_synthesis/codex_pilots/A/coefficients_response.json": {
+      "source": "representation_aware_synthesis/codex_pilots/A/coefficients_response.json",
+      "sha256": "3db9edd547110b52a020cd78f7b1007ee4ab4c13388a6d238bb87c2c8f45b99f"
+    },
+    "representation_aware_synthesis/codex_pilots/C/refinement_patch.json": {
+      "source": "representation_aware_synthesis/codex_pilots/C/refinement_patch.json",
+      "sha256": "d4c423375c1c4735843e2f18f684ec536084a397dfc8486bb598ecd483e36bad"
+    },
+    "representation_aware_synthesis/evaluate_pilots.py": {
+      "source": "representation_aware_synthesis/evaluate_pilots.py",
+      "sha256": "29136bf4066eaab356c7860df4e71f1827e7aa23a073d7481ccdd595c0c88371"
+    },
+    "representation_aware_synthesis/pilot_backend.py": {
+      "source": "representation_aware_synthesis/pilot_backend.py",
+      "sha256": "032a3f11b9adf3fe8fbff7d17306e71563dc366b51a0cd0cd04c07c28b336933"
+    },
+    "requirements.txt": {
+      "source": "requirements.txt",
+      "sha256": "8aaf24e8d553eb41d9e027f90ce7352917e94b65f408d07c38347e9d43dfa07f"
+    },
+    "architecture.py": {
+      "source": "representation_aware_synthesis/batched_pilots.py",
+      "sha256": "ca39a6539a2dbb17d31b26e7ab439c70a2a892c6b53a7efa9e72851b14e9da4f"
+    },
+    "architecture.json": {
+      "source": "circuits/architecture/representation_aware_synthesis_batched_pilots.json",
+      "sha256": "12ea7b2ee0b5a7153e5bfc65677275ae6832e5b39add1ca14ccac637074c495c"
+    },
+    "architecture.dot": {
+      "source": "circuits/architecture/representation_aware_synthesis_batched_pilots.dot",
+      "sha256": "e22701cf6c6e8d73760ca186d67a6bf87c0e35f5f23681e740cfc9772a239737"
+    },
+    "example.json": {
+      "source": "circuits/example-opt-A.json",
+      "sha256": "2c1aae5b66b2c52c71f3428c0b58585349fd4b1d618371ed2bf352539150e522"
+    },
+    "refinement_patch.json": {
+      "source": "representation_aware_synthesis/codex_pilots/C/refinement_patch.json",
+      "sha256": "d4c423375c1c4735843e2f18f684ec536084a397dfc8486bb598ecd483e36bad"
+    },
+    "network/SHA256SUMS": {
+      "source": "circuits/networks/A-S3-Opt/SHA256SUMS",
+      "sha256": "26125ee42afaf2a64503b67b02b279cd8c2d5fb5b49528a8ec753e58aa6231cc"
+    },
+    "network/coefficient_bank.json": {
+      "source": "circuits/networks/A-S3-Opt/coefficient_bank.json",
+      "sha256": "23e7e7b270957723e1502474d1419601d209cd206b8fce8fcb405698dfaadbee"
+    },
+    "network/computational_graph.dot": {
+      "source": "circuits/networks/A-S3-Opt/computational_graph.dot",
+      "sha256": "f53a8d342f8a3c5fc08ef5bb92048118b6f0e8b45d7059356d03b221e7b4d26e"
+    },
+    "network/computational_graph.json": {
+      "source": "circuits/networks/A-S3-Opt/computational_graph.json",
+      "sha256": "597ea3b9cb5bd6bbca22992a6a15ffeed53a82889027121145c497e99b5eccd0"
+    },
+    "network/computational_graph.svg": {
+      "source": "circuits/networks/A-S3-Opt/computational_graph.svg",
+      "sha256": "480909e58b8b455e06c10c1343bd74690fc48617f0c724874acd5e93220bae54"
+    },
+    "network/expected_state_tensors.npz": {
+      "source": "circuits/networks/A-S3-Opt/expected_state_tensors.npz",
+      "sha256": "c1a1de63f5fd158dacc3a25750792c12b7a1edd48f2d2af62b816cb0a160c771"
+    },
+    "network/expected_trajectory.json": {
+      "source": "circuits/networks/A-S3-Opt/expected_trajectory.json",
+      "sha256": "0035580904de1534d79af6b5fd78a30e551f26f750513375b6bef0a6b840c108"
+    },
+    "network/fixture_inputs.npz": {
+      "source": "circuits/networks/A-S3-Opt/fixture_inputs.npz",
+      "sha256": "a27442037fb0e7e1ead9d674edf64ee143955c476f2b7fd6a8a38e0cc8820cd1"
+    },
+    "network/graph_constants.json": {
+      "source": "circuits/networks/A-S3-Opt/graph_constants.json",
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "network/graph_constants.npz": {
+      "source": "circuits/networks/A-S3-Opt/graph_constants.npz",
+      "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85"
+    },
+    "network/model.py": {
+      "source": "circuits/networks/A-S3-Opt/model.py",
+      "sha256": "23f8d041bb297c0a576027faefeb384b3bfbe20780b246f4e07e69b460f7d240"
+    },
+    "network/requirements.txt": {
+      "source": "circuits/networks/A-S3-Opt/requirements.txt",
+      "sha256": "5ccf8113539c75f93465f8765044fac98807f6cf7561dcc680cc91c0b7c40658"
+    },
+    "network/source_provenance.json": {
+      "source": "circuits/networks/A-S3-Opt/source_provenance.json",
+      "sha256": "99fd06b7ad7649907f85cb3a9ff4845d510991c332376f4b2e9e2f2e27bd2761"
+    },
+    "network/specification.md": {
+      "source": "circuits/networks/A-S3-Opt/specification.md",
+      "sha256": "c9c3475420e3f101a77d10add411df4ff4e8c9b9763cb088c5e796c6c1558c59"
+    },
+    "network/transition.pt2": {
+      "source": "circuits/networks/A-S3-Opt/transition.pt2",
+      "sha256": "dda097ae3618ee1f89a80c6e6417db2e56d1f4e09dfa3545f3fa9d3a3a654019"
+    },
+    "network/transition_graph.py": {
+      "source": "circuits/networks/A-S3-Opt/transition_graph.py",
+      "sha256": "6187627c5ecec95f182963024ca3ea1369a2ebe2f3a01af690bf44f989c58682"
+    },
+    "network/verification.json": {
+      "source": "circuits/networks/A-S3-Opt/verification.json",
+      "sha256": "e1b682fa2eda1d9404188a6cf10777fde01bc3c4dc6feebd63793ff58a4bd11c"
+    },
+    "network/weights.npz": {
+      "source": "circuits/networks/A-S3-Opt/weights.npz",
+      "sha256": "6cc17f3e3027523c5124ff750b810065ba511cc9a4f8ee3b47440e1523924bbf"
+    }
+  },
+  "derived_files": {
+    "coefficients.json": {
+      "source": "representation_aware_synthesis/codex_pilots/A/coefficients_response.json",
+      "pointer": ""
+    },
+    "expected_trajectory.json": {
+      "source": "circuits/expected-trajectories.json",
+      "key": "A-S3-Opt"
+    },
+    "circuits/registry.json": {
+      "source": "circuits/registry.json",
+      "key": "A-S3-Opt"
+    },
+    "circuits/expected-trajectories.json": {
+      "source": "circuits/expected-trajectories.json",
+      "key": "A-S3-Opt"
+    }
+  },
+  "note": "Original implementations and frozen source files are unmodified. Shared dependencies and original record bundles may contain other circuits."
+}

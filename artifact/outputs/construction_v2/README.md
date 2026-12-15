@@ -1,0 +1,22 @@
+# Revised end-to-end construction experiment
+
+- `PROTOCOL.md` records the methodological treatments, trial budgets, architecture freeze rules, selection criterion, precision checks and common infrastructure.
+- `design.json` records the model, reasoning level, cohort sizes, ordering seed and budgets. `pilot_gate.json` records the launch gate when the pilot reaches evaluation. A passing gate produces `frozen_protocol.json`, with SHA-256 hashes of the design, runner and sealed manifest.
+- `progress.json` records all seven revised pilot trials and all 75 planned final trials. IDs are cohort-qualified. The seed field records the cohort's schedule seed. The Codex service does not expose a per-generation sampling seed in this runner.
+- `dataset_manifest.json` records sealed bundle sizes and hashes. `dataset_audit.csv` lists individual case IDs and graph keys. `sealed/` contains the separate pilot and final inputs, including development, main holdout and targeted stress panels.
+- Each cohort's `randomized_order.csv` records launch order. `trials.csv` gives one row per trial. `stages.csv` contains per-round timing, token, revision, verifier and invalid-submission fields. `verification.csv` contains one row per selected circuit, split and dtype. `cell_summary.csv` aggregates the trial-level counts and medians and gives descriptive Wilson intervals.
+- Each trial's `logs/` directory contains the exact prompts, model event stream, stderr, submitted artifacts, per-round checkpoints, selected circuit and compressed tick traces. `interrupted_attempts/` preserves superseded service-call attempts. `interrupted_results/` and `pilot/pre_recovery/` preserve provisional exports from the original runner invocation. These are provenance records.
+- `run_progress.log` records runner activity and gate or service interruptions. `audit.py` checks the dataset seals and canonical cohort traces. `summarize.py` regenerates cell summaries from the canonical CSVs and ledger.
+- The original pilot remains in `../construction_pilot/`. The historical numerical synthesis and performance experiments remain in their original directories.
+
+Run `python -B run.py reconcile` to rebuild statuses from durable records without making service calls. Invoke `python -B run.py pilot_then_final` to continue the active cohort. The runner exits with status 75 on an infrastructure interruption after draining active calls. Reinvocation resumes the interrupted round and skips durable completed rounds. An exclusive local runner lock prevents concurrent invocations, and private verification starts only after all construction in the cohort ends. The final cohort requires a passing revised pilot gate.
+
+`pilot/primitive_validation/` contains the separate S2 Algorithm C harness check. It includes a primitive-only expansion of the unchanged selected agent circuit, its input and result hashes, exact counts, and per-tick traces. The supplement is outside the trial ledger and all effectiveness denominators. `pilot/pre_recovery/pilot_gate_after_resumption.json` preserves the first adjudication of the resumed pilot.
+
+`export_details.py` generates `attempts.csv` with both canonical and archived round attempts and `first_discrepancies.csv` with the first failed tick for each affected private panel. Full sequences remain in the compressed traces. `audit_oracle.py` checks the harness reference against the independent archived reference implementations. Invoke it from the workspace with `PYTHONPATH=outputs/construction_v2:src python -B outputs/construction_v2/audit_oracle.py`.
+
+For unattended retries, run `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B resume.py`. The supervisor restarts only after a transient interruption exit and backs off after an explicit service limit. Its next retry is recorded in `resumption.json`. A failed pilot gate or unexpected runner error exits for inspection.
+
+`export_cases.py` rolls up the tick traces to `case_results.csv`, with one row per trial, case, panel and dtype. It includes dimensions, targeted-case label, exactness, tick and terminal counts, and the first mismatching tick.
+
+`RECOVERY.md` records the initial reconciliation counts and the exact restart rounds. `circuits.csv` indexes each selected graph, stored coefficient count, operation counts, hashes and artifact. `oracle_verification.log` records the independent reference agreement check. `historical_preservation.log` records the verification of the original preservation manifest.

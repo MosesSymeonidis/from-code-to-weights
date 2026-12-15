@@ -1,0 +1,23 @@
+# Reference implementation and numerical domain
+
+The [reference equations and pseudocode](reference_algorithms.tex) describe the three Phase 4 transition oracles selected by the Phase 13 manifest, from an empty assignment. The order is exogenous. Phase 4A's encoder defaults to increasing workload ID when none is given and accepts a compatible assigned prefix as a warm start. The Python oracles receive the permutation and current state directly. A and B return a terminal state unchanged if called again. C's raw function is an active-step routine with no terminal guard. Calling it on completion indexes past the order; callers must stop on terminal status, and a dead state has no API promise of absorption. Its five per-host diagnostics are emitted even for illegal hosts. A failed tick makes no commitment. There are at most $N$ active calls from empty state, including the failed call if one occurs.
+
+| Policy | Reference arguments and intended paper domain | Manual public encoder restrictions |
+|---|---|---|
+| A | A symmetric binary $N\times N$ clear-diagonal graph, positive host count, workload permutation. No resource arithmetic, eligibility, costs, or activation. | $1\le N,M\le32$. If passed to the low-level token encoder, a warm start must be an assigned prefix within host range and conflict-free. |
+| B | A conflict graph plus two nonnegative finite demands and capacities. Componentwise fit and direct subtraction, in host-index order. Eligibility is unused by the step. | $1\le N,M\le32$, exact Python integers in $[0,16]$ for each resource entry; all hosts allowed, with no interference, energy or latency fields. |
+| C | B's resource domain plus an eligibility predicate for every workload–host pair, a directional observation mapping and one scalar empty-host charge. The Python step consumes finite signed values accepted by `Cost` and directly uses the supplied penalty. The intended bounded case uses integers. | $1\le N,M\le32$; resource entries and penalty are Python integers in $[0,16]$; all supplied cost values are Python integers in $[0,7]$; a mapping is required, with individual observations optional. Energy and latency fields are rejected. |
+
+The raw Python oracles have no hard-coded 32-axis ceiling. `Problem` validates two-component nonnegative finite resource rows, positive axes and consistent shapes, and a symmetric conflict relation with clear diagonal. It permits signed finite observed costs and does not itself enforce binary eligibility cells. The circuit specifications use canonical bits. Treat the paper domain as the intersection of each compared implementation's input contract and the bank's justified arithmetic envelope. Shapes accepted by a backend, numeric representability, and replay coverage are distinct.
+
+`baselines.py` implements separate general solvers. Its demand-normalized sort, oracle mask, global objective and optional latency/energy checks do not enter A/B/C. The Phase 10B C routine `advance` is another implementation of the bounded decisions with caller-supplied addresses, integer packed arrays, negative costs as missing sentinels and strict-less-than incumbent replacement in ascending host order. It short-circuits invalid candidates and does not produce Python C's diagnostics. `advance` returns `-1` without changing the assignment or balance if no host qualifies.
+
+| Claim | Source and lines |
+|---|---|
+| A scans conflict-bearing assignments, then host IDs; terminal check and update | [verification.py:22–32](../../src/bp_wsp/wsp/verification.py#L22) |
+| B uses two-resource residual capacity, conflict and first feasible host | [capacity_verification.py:21–41](../../src/bp_wsp/wsp/capacity_verification.py#L21) |
+| C uses both observations, unknown veto, eligibility, activation, and score/index ordering | [interference_verification.py:22–50](../../src/bp_wsp/wsp/interference_verification.py#L22) |
+| C driver guards the call, objective is interference plus scalar activation times host count | [interference_verification.py:53–86](../../src/bp_wsp/wsp/interference_verification.py#L53) |
+| Model-level numeric validation differs from the oracle API | [problem.py:6–41](../../src/bp_wsp/problem.py#L6), [encoding.py:17–32](../../src/bp_wsp/wsp/encoding.py#L17), [capacity.py:55–69](../../src/bp_wsp/wsp/capacity.py#L55), [interference.py:79–100](../../src/bp_wsp/wsp/interference.py#L79) |
+| General baselines use a different order, transition mask and objective | [baselines.py:12–28](../../src/bp_wsp/baselines.py#L12), [problem.py:43–91](../../src/bp_wsp/problem.py#L43) |
+| Compiled integer transition uses short circuits and negative missing sentinel | [conventional.c:4–35](../../outputs/phase10b/conventional.c#L4) |

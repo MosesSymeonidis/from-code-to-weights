@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a23083-901e-76a0-a453-c16cb16c20a8"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"bank\": {\n    \"one\": 1,\n    \"negative\": -1,\n    \"bound\": 16,\n    \"cost_bound\": 14,\n    \"priority_stride\": 32,\n    \"illegal_offset\": 16384\n  }\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":19137,"cached_input_tokens":15232,"cache_write_input_tokens":0,"output_tokens":59,"reasoning_output_tokens":0}}

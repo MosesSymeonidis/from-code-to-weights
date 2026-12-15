@@ -1,0 +1,17 @@
+{
+  "conflict": [1, 1, -1],
+  "deficit": [0, -1, -1],
+  "missing": [0, 0, 0],
+  "gate_cost": [0, 0],
+  "idle": [0, 0],
+  "gate_idle": [0, 0],
+  "legal": [1, -1, 0, 0, 0],
+  "rank": [1, 1, -1, 1],
+  "pick": [1, -1, -1],
+  "write": [1, 1, -1],
+  "subtract": [0, 0, 0],
+  "retain": [1, 1, 0],
+  "halt": [0, 1, -1],
+  "complete": [1, 1],
+  "absorb": [-1]
+}

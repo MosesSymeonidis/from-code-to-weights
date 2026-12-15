@@ -1,0 +1,25 @@
+# Codex-only construction protocol
+
+## Exploratory stage
+
+C, A and B have separate architecture and numerical Codex contexts. The C feedback example exposed a sign inversion in the numerical response. A and B illustrate alternatives in incremental conflict state. Record executable development checks separately from symbolic pilot artifacts.
+
+## Independent treatment
+
+Run the 15 packets in the seeded order in `construction_tasks/order.csv`, using Codex gpt-6.2-sol at low reasoning effort. These model settings were accepted for the exploratory subagents. A qualifying independent executor must start each round with empty chat history and a filesystem containing only the packet and the current trial’s allowed handoffs. It must have no other trial directories, conversation retrieval, or holdout mounts. Exclude live shared-workspace subagents from the independent ledger. The subagent API supports fresh chat context but exposes a shared workspace and supplies no per-agent file visibility controls. The historical external CLI route is excluded by the current Codex-only instruction.
+
+Each packet permits one architecture response, one numerical proposal and one numerical feedback response. Enforce 125 seconds per round in the runner. Historical per-round limits were 48,000 input and 6,000 output tokens. Enforce those values using service counts if the executor exposes them. Record the counting method and changed protocol if only a local token counter is available. If no token counts can be enforced, register a revised budget with the same wall and round limits before the first independent dispatch. Reject over-limit rounds consistently. Preserve failures and incomplete rounds.
+
+Architecture returns an executable typed graph and separates fixed representation/routing from parameterized nodes. Run structure-only validation and seal the architecture before numeric synthesis. Numerical stages may edit only the bank. Use one fixed development corpus and one deterministic validator per policy. The first numerical response gets the lexicographically first counterexample by scenario ID and transition index, or the single message `DEVELOPMENT_EXACT`. The final numeric response gets no further feedback. Use complete developer traces to score coverage. Select development-qualified trials by coverage, then median development prepared CPU latency, then trial ID. Complete and freeze the development harness, corpus and scoring rules before dispatching independent trials.
+
+Record model and reasoning settings, stage prompts, responses, dispatch and completion timestamps, turn duration from executor if available, token usage if exposed, architecture and bank hashes, refinement and gate results. Maintain a distinct status for session or environment failures. Publish a candidate only after sealing all executable code and coefficients. Generate the fresh independent corpus and expose its results only after all selection and freezing are complete. Preserve the historical correctness replay and full performance stages from the experiment plan.
+
+## Development scoring interface
+
+Run `python representation_aware_synthesis/development_feedback.py export <algorithm> <new-inputs.jsonl>` from the repository root for the fixed 32 inputs per algorithm. For structured C it exports only factors. Candidate runner output is JSONL with one object per input containing `id` and `trace`. Each trace row has placement in original workload ID order, pointer, status, and two residuals per host. Produce exactly N+1 rows, including replay after terminal state. The independent coordinator scores candidate output using `development_feedback.py score <algorithm> <candidate-output.jsonl>` outside the construction context and forwards only the one feedback record. The enclosing runner must execute the submitted candidate itself, capture time, enforce output and resource limits, and supply the bank separately. Prepared latency measurement uses that same candidate entry point.
+
+## Local execution and isolation investigation
+
+The coordinator now has a canary-verified candidate runner, `run_candidate.py`, for a standalone Python candidate and separately mounted JSON bank. The common packet contains the candidate interface and three already-exported corpora. An actual session gets only the corpus for its policy at the permitted stage. The coordinator hashes the architecture, bank and test input, and keeps expected outputs outside the candidate mount. A mount and syscall canary verified filesystem confinement and socket denial for executable candidates. This does not isolate a live Codex session.
+
+An executor for the registered formal treatment remains unavailable. Fresh shared-workspace subagents offer procedural isolation only, and the CLI in the local enclosure cannot connect to Codex. The study keeps the formal protocol and trial ledger intact. Check `pilot_evaluation/isolation/REPORT.md` before proposing a different executor or recording a procedural rehearsal. Automatic architecture-slot validation and warm prepared-latency selection remain to be integrated before the first formal dispatch.

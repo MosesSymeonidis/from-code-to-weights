@@ -1,0 +1,11 @@
+{
+  "arm": "F3",
+  "trial": 5,
+  "seed": 23050680,
+  "start": 1795469508.9613385,
+  "budget": 3,
+  "policy": "4b",
+  "strategy": "S2",
+  "architecture": "pair-v2",
+  "group": "B2"
+}

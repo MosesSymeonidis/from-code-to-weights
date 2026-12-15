@@ -1,0 +1,50 @@
+I couldn't run it (no PyTorch in my sandbox, and verification.json, fixture_inputs.npz and expected_state_tensors.npz weren't uploaded). But a .pt2 file is a zip containing the exported graph as JSON, so I read the whole graph (152 ops) and its constants directly. The names below (A, B, C, S, q, g) are mine, and the interpretation of what it computes is my inference from the math.
+
+What it is
+
+It is not a conventional neural network. It's a tiny, fixed-shape, hand-sized transition function, one step of a recurrent loop over 8 nodes, exported with torch.export (PyTorch 2.10). It contains no matmuls, convolutions or learned dense layers. The only ops are select, mul, add, relu, sum, index_select and a few reshapes. It looks like a small symbolic program written with differentiable primitives.
+
+model.py
+
+model.py is a replay and verification harness:
+
+It loads the exported program with torch.export.load(...).module().
+For each tick, it feeds recorded fixture inputs.
+After the first tick, it overwrites the inputs listed in feedback_input_indices with the previous tick's outputs. This is what makes it recurrent.
+It asserts torch.equal (bit-exact) against the expected state tensors.
+Interface
+Input	Shape	Role
+arg0	8×8	static matrix A (live)
+arg6	8×8	static matrix B (live)
+arg7	8×8	static matrix C (live)
+arg11	[1] int64	index i, selects a row of A, C (and unused rows) each tick
+arg8	8×8	state S, fed back
+arg9	8×2	state, fed back, passes through unchanged
+arg10	[1]	state q, fed back (a flag)
+arg1–5	various	accepted but numerically dead
+
+Outputs are (S', P', q') with shapes 8×8, 8×2 and [1], matching arg8, arg9 and arg10. That's the feedback loop.
+
+The 15 "weights"
+
+They are small constant vectors (2–5 numbers each). Every value is exactly 1, −1 or 0, so the "weights" are discrete coefficients rather than trained floats. The zero vectors (constants 1–5 and 11) switch off whole branches. That's why arg1–arg5 don't affect the result and arg9 is simply copied through. These branches look like leftovers from a more general template, pruned down to this variant.
+
+What one tick computes
+
+With the dead branches removed, the cell is:
+
+Reach. sum1[r] = Σ_c relu(Sᵀ[r,c] + A[i,c] − 1). For 0/1 values the relu(a+b−1) is a soft AND, so this counts nodes c that are neighbors of i in A and have an S-edge into r.
+Reached flag. h = 1 − relu(1 − sum1), which is 1 where sum1 > 0.
+Consistency. sum7[r] = Σ_c relu(h[r] − h[c] + B[r,c]).
+Saturation. sat = relu(sum(S) − 7), which turns on once S has 8 or more edges.
+Candidate selector. g = relu( (1 − h) − sum7 − q − sat ). For 0/1 values, g[r]=1 only when r is not reached, all of r's B-successors are reached, q=0, and S isn't saturated. This resembles a "ready to process" rule, like a topological ordering step.
+State update.
+S' = S + outer(C[i,:], g), so S'[r,c] = S[r,c] + C[i,r]·g[c]. It adds edges from nodes selected by row i of C to the candidate nodes.
+P' = P (identity).
+q' = relu(1 − Σg − sat). q becomes 1 when nothing was selected and S isn't full.
+
+Since g requires q=0, once q hits 1 nothing is selected again. Σg stays 0 and q stays 1, so q=1 is an absorbing "stalled" flag. If S saturates, g is forced to 0 and q' becomes 0, which reads as "complete".
+
+Caveats
+The graph-algorithm reading (edges, reachability, topological readiness) is my interpretation. The exact math above comes straight from the graph, but I can't confirm the author's intent.
+I haven't confirmed which inputs feedback_input_indices points to. The matching shapes make arg8, arg9, arg10 the natural guess.

@@ -1,0 +1,12 @@
+4a attention 4 1 Dynamo full-graph trace passed
+4a attention 32 8 Dynamo full-graph trace passed
+4a mlp 4 1 Dynamo full-graph trace passed
+4a mlp 32 8 Dynamo full-graph trace passed
+4b attention 4 1 Dynamo full-graph trace passed
+4b attention 32 8 Dynamo full-graph trace passed
+4b mlp 4 1 Dynamo full-graph trace passed
+4b mlp 32 8 Dynamo full-graph trace passed
+4c attention 4 1 Dynamo full-graph trace passed
+4c attention 32 8 Dynamo full-graph trace passed
+4c mlp 4 1 Dynamo full-graph trace passed
+4c mlp 32 8 Dynamo full-graph trace passed

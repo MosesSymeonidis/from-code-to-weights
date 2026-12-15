@@ -1,0 +1,21 @@
+{
+  "C-PM": {
+    "algorithm": "C",
+    "method": "PM",
+    "checkpoint": "mlp",
+    "original_source": "PlacementMLP",
+    "historical_digest": "83ea28de6df458faba39bd66db6eba8ab7b9b9b3e9010a50fa706a89307030d2",
+    "digest_kind": "runtime circuit digest",
+    "architecture": "4c",
+    "implementation": "src/bp_wsp/wsp/mlp.py",
+    "implementation_sha256": "2e2b2e5a49103e812c16d3c57e1dc96a2afd77b1c4c75f279dbf859726f49f4b",
+    "record_file": "outputs/phase13/models.json",
+    "record_sha256": "8a4daa0d3d6304b981de15410094b00f03e33dbbb0829795c49e56f861276e9f",
+    "record_index": 5,
+    "coefficient_pointer": "/5/weights",
+    "example": "circuits/example-C.json",
+    "domain_document": "CIRCUITS.md",
+    "architecture_export": "circuits/architecture/src_bp_wsp_wsp_mlp.json",
+    "static_call_graph": "circuits/architecture/src_bp_wsp_wsp_mlp.dot"
+  }
+}

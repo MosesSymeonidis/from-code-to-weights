@@ -1,0 +1,62 @@
+This is not a neural network. It's a small deterministic state-transition function with no learned weights, exported with torch.export. I read the .pt2 archive's graph directly, because PyTorch isn't installed here and I couldn't run it. The weight and constant configs are empty ({"config": {}}), and the graph has 109 operations, all basic tensor ops: add/mul, clamp, cumsum, gather, scatter, where and boolean logic. There are no matmuls, convolutions or activations.
+
+What model.py does
+
+It replays a fixed-shape recurrent loop and checks it against recorded results:
+
+Load transition.pt2 and call .module() to get a callable.
+For each tick, load the inputs from fixture_inputs.npz.
+From tick 1 onward, overwrite some inputs (feedback_input_indices) with the previous tick's outputs.
+Compare every output against expected_state_tensors.npz using torch.equal, which is bit-exact and has no tolerance.
+
+So the model is a step function state' = f(state, tick_inputs). verification.json and the two .npz files weren't uploaded, so I'm inferring the feedback mapping. The five outputs match the five state inputs in dtype and shape, so I'm fairly confident it is inputs 0–4.
+
+Inputs and outputs
+
+dtype codes in the export are 4 = int32, 5 = int64, 12 = bool.
+
+Input	Type / shape	Role (my interpretation)
+arg0	int64 [1,4]	State: per-slot assigned value, -1 means unassigned
+arg1	int32 [1,3,2]	State: remaining capacity of 3 lanes in 2 dimensions
+arg2	int64 [1]	State: counter of successful assignments
+arg3	bool [1]	State: "done/halted" flag
+arg4	bool [1,4,3]	State: slot × lane "blocked/used" matrix
+arg5	int64 [1]	Per tick: which slot to process now
+arg6	int64 [3]	Per-lane label or ID
+arg7	int64 [8]	Not used by the graph, so it's a dead input
+arg8	bool [1,4]	Per tick: mask of slots affected by this assignment
+arg9	int32 [1,2]	Per tick: cost vector (2 dimensions)
+
+The five outputs are the new arg0, arg1, arg2, arg3 and arg4, in that order.
+
+The logic of one tick
+Look up the slot. Gather row arg4[idx], which says which lanes are blocked for slot idx.
+Check affordability. Compute capacity − cost per lane and dimension. A lane is affordable if both dimensions stay ≥ 0.
+Find candidate lanes. A lane is a candidate if it is not blocked for this slot and is affordable.
+Pick the first candidate. An exclusive cumsum marks any lane that has an earlier candidate, and those are removed. This leaves a one-hot over the lowest-index feasible lane.
+Gate on done. If arg3 is already true, nothing is chosen.
+Update the state:
+Subtract the cost from the chosen lane's capacity (arg1).
+Add 1 to the counter if a lane was chosen (arg2).
+Write arg6[chosen lane] into arg0[idx], or -1 if nothing was chosen (scatter).
+In the chosen lane's column of arg4, set the bit for every slot in arg8. This blocks that lane for those slots.
+New done flag = old done OR "no candidate existed" (arg3).
+
+Put together, this is a greedy sequential allocator, similar to graph coloring or channel/register assignment with capacity limits. Slots are items, lanes are resources, arg8 acts like a neighbor/conflict mask, and the process halts once an item can't be placed. That domain reading is my guess from the structure. The graph itself only confirms the mechanics.
+
+Why the graph looks odd
+
+About 70 of the 109 nodes are ×1, +0 or repeated clamps. Logic is encoded as integer arithmetic over 0/1 values:
+
+NOT x = 1 − x
+AND(a,b) = relu(a + b − 1)
+OR(a,b) = relu(a + b) − relu(a + b − 1)
+"x ≥ 0" for integers = relu(x + 1) − relu(x)
+
+This looks like the output of a rule or logic compiler that emits fixed-shape, branch-free tensor code. That makes the function easy to export, trace and verify bit-for-bit. The [1,…] leading dimension is a batch of 1, and all shapes are static.
+
+Things to watch
+Out-of-range idx: arg5 must be in 0–3, or the gather will error.
+Writes after done: once arg3 is true, nothing is allocated, but arg0[idx] is still overwritten with -1 on later ticks.
+Negative costs: the affordability check assumes costs are non-negative.
+Unused arg7: it is carried in the fixture but never read. Check whether it was meant to be used.

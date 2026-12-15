@@ -1,0 +1,71 @@
+This is a small, fixed-shape, stateful transition function. It has no learned weights. It is a deterministic arbiter that picks at most one of 3 entities per tick and updates the state accordingly. I read this from the exported graph in transition.pt2 (185 ops, no parameters) rather than running it, because PyTorch isn't installed here and the fixture files model.py expects weren't uploaded. The names below are my own labels for what the tensors do, since the graph only has arg0_1 … arg14_1.
+
+How the files fit together
+
+transition.pt2 is a torch.export archive. model.py loads it with torch.export.load(...).module() and replays it for a number of ticks. At each tick it feeds the model's 6 outputs back in as the first 6 inputs, and the other 9 inputs come from fixture data for that tick. It then checks that every output matches the stored result exactly with torch.equal. Exact equality is possible because the graph is all integer and boolean arithmetic. The 6 outputs are the recurrent state, and the 9 other inputs change each tick.
+
+In the graph, dtype 4 is int32, 5 is int64 and 12 is bool.
+
+Signature
+Input	Shape / dtype	Role (inferred)
+arg0	[1,4] int64	State: a 4-slot queue of entity ids (-1 means empty)
+arg1	[1,3,2] int32	State: a 2-component resource vector per entity
+arg2	[1] int64	State: event counter
+arg3	[1] bool	State: halted flag
+arg4, arg5	[1,3,8] int32	State: two 8-bin histograms per entity
+arg6	[1] int64	Per tick: write position in the queue
+arg7	[3] int64	Entity ids (also used for tie-breaking)
+arg8	[8] int64	Constant 0..7
+arg9	[1,1] int64	Gate scalar for a score term
+arg10	[1,4] bool	Which queue slots are valid
+arg11	[1,2] int32	Cost vector
+arg12	[1,3] int32	Per-entity readiness flag
+arg13, arg14	[1,3] int32	Per-entity bin indices into the two histograms
+
+The outputs are the updated arg0–arg5, in the same order.
+
+What one tick does
+Eligibility. An entity is eligible only if all four of these hold:
+its readiness flag arg12 is 1;
+its first resource component is at least cost[0];
+its second resource component is at least cost[1];
+it does not appear in a valid queue slot.
+Priority score. For each entity the score is the sum of three terms:
+Σ_k arg5[k] · ((arg13 + k) mod 8);
+Σ_k arg4[k] · ((arg14 + k) mod 8);
+a gated "absent from the queue" flag, where the gate is arg9 and absence is checked over all slots, including invalid ones.
+Selection. Each entity is compared with every other eligible entity by (score, id). The winner is the eligible entity that outranks no other eligible entity, so it has the lowest score and the lowest id on ties. That gives at most one winner. The winner is then masked out if the halted flag is already set.
+State update.
+The queue gets the winner's id written at slot arg6, or -1 if there is no winner.
+The winner's resources are reduced by cost.
+The counter increases by 1 if there is a winner.
+The halted flag is set if no entity was eligible at all.
+The winner's arg4 bin at arg13 and arg5 bin at arg14 are each incremented.
+
+In pseudocode:
+
+python
+elig  = ready & (res >= cost).all(-1) & ~in_queue
+score = hist5·rot(arg13) + hist4·rot(arg14) + gate*not_in_any_slot
+win   = elig & argmin_by(score, id)
+win  &= ~halted
+queue[arg6] = id_of(win) or -1
+res  -= win * cost
+count += win.any()
+halted |= ~elig.any()
+hist4[win, arg13] += 1;  hist5[win, arg14] += 1
+Why the graph looks odd
+
+The graph is full of mul x 1, add x 0 and clamp_min. It was produced by lowering logic into a ReLU-style network, using affine operations plus clamp_min(·, 0). All 15 clamp_min ops are ReLUs, and every constant is a literal baked into the graph. For example:
+
+[d ≥ 0] = relu(d+1) − relu(d) gives the affordability checks.
+relu(a + b − 1) gives a logical AND.
+Summing pairwise "i outranks j" indicators gives the argmin.
+
+The few real tensor ops (eq, bitwise_and, remainder, scatter) handle the queue lookup, the ring-style offsets and the queue write.
+
+Caveats
+The roles above (queue, resources, scheduler) are inferred from the arithmetic. The exact numerical behaviour is solid, but the original intent could differ, for example a different domain-specific meaning for the 2-D vector.
+arg6, the queue write pointer, is not part of the state and is not advanced by this model. It must be supplied from outside each tick.
+
+If you upload verification.json and the .npz fixtures, I can check the input names and feedback indices and confirm this reading against the expected outputs. If you install PyTorch locally, python model.py will run the full replay.

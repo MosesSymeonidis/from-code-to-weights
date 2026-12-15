@@ -1,0 +1,183 @@
+{
+  "candidate": "B-S2-1",
+  "parent": "B-S2-0",
+  "policy": "4b",
+  "strategy": "S2",
+  "mode": "structured",
+  "iteration": 1,
+  "architecture": "pair-v2",
+  "reason": "Add a residual deficit hinge and veto. Gate subtraction by the awarded host.",
+  "rules": {
+    "deficit": [
+      "at_least"
+    ],
+    "subtract": [
+      "subtract_if",
+      16
+    ]
+  },
+  "patch": {
+    "legal": [
+      1,
+      -1,
+      -1,
+      0,
+      0
+    ]
+  },
+  "weights": {
+    "conflict": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "deficit": [
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "missing": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gate_cost": [
+      0.0,
+      0.0
+    ],
+    "idle": [
+      0.0,
+      0.0
+    ],
+    "gate_idle": [
+      0.0,
+      0.0
+    ],
+    "legal": [
+      1.0,
+      -1.0,
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "rank": [
+      1.0,
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "pick": [
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    "write": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "subtract": [
+      1.0,
+      16.0,
+      -16.0
+    ],
+    "retain": [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "halt": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "complete": [
+      1.0,
+      1.0
+    ],
+    "absorb": [
+      -1.0
+    ]
+  },
+  "changes": [
+    {
+      "layer": "deficit",
+      "index": 0,
+      "before": 0.0,
+      "after": 1.0,
+      "mechanism": "template"
+    },
+    {
+      "layer": "deficit",
+      "index": 1,
+      "before": 0.0,
+      "after": -1.0,
+      "mechanism": "template"
+    },
+    {
+      "layer": "legal",
+      "index": 2,
+      "before": 0.0,
+      "after": -1.0,
+      "mechanism": "direct"
+    },
+    {
+      "layer": "subtract",
+      "index": 0,
+      "before": 0.0,
+      "after": 1.0,
+      "mechanism": "template"
+    },
+    {
+      "layer": "subtract",
+      "index": 1,
+      "before": 0.0,
+      "after": 16.0,
+      "mechanism": "template"
+    },
+    {
+      "layer": "subtract",
+      "index": 2,
+      "before": 0.0,
+      "after": -16.0,
+      "mechanism": "template"
+    }
+  ],
+  "coefficient_count": 42,
+  "dev": {
+    "scenarios": 35,
+    "decisions": 82,
+    "correct_decisions": 82,
+    "ticks": 105,
+    "correct_transitions": 105,
+    "exact_finals": 35,
+    "exact_assignments": 35,
+    "assignment_accuracy": 1.0,
+    "violations": 0,
+    "decision_accuracy": 1.0,
+    "transition_accuracy": 1.0,
+    "final_accuracy": 1.0,
+    "violation_rate": 0.0,
+    "absorbing_rate": 1.0,
+    "evaluation_ns": 35003982,
+    "categories": {}
+  },
+  "val": {
+    "scenarios": 42,
+    "decisions": 103,
+    "correct_decisions": 103,
+    "ticks": 122,
+    "correct_transitions": 122,
+    "exact_finals": 42,
+    "exact_assignments": 42,
+    "assignment_accuracy": 1.0,
+    "violations": 0,
+    "decision_accuracy": 1.0,
+    "transition_accuracy": 1.0,
+    "final_accuracy": 1.0,
+    "violation_rate": 0.0,
+    "absorbing_rate": 1.0,
+    "evaluation_ns": 39689519,
+    "categories": {}
+  }
+}

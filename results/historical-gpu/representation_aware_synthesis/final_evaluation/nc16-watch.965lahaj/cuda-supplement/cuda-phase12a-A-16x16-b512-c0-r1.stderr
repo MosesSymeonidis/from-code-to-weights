@@ -1,0 +1,3 @@
+V1203 00:54:02.782000 2986259 torch/_dynamo/guards.py:2813] [0/1] [__recompiles] Recompiling function wrapped in /usr/local/lib/python3.10/dist-packages/torch/_functorch/apis.py:202
+V1203 00:54:02.782000 2986259 torch/_dynamo/guards.py:2813] [0/1] [__recompiles]     triggered by the following guard failure(s):
+V1203 00:54:02.782000 2986259 torch/_dynamo/guards.py:2813] [0/1] [__recompiles]     - 0/0: L['func'].__closure__[0].cell_contents.arch == 'prefix-v2'  

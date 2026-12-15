@@ -1,0 +1,28 @@
+idle_between_experiments: "2m"
+experiments:
+  - experiment:
+      record_name: "mlN-svm_js1"  # keep < 20 chars if that rule applies
+      repetition: 1
+      duration: "default"
+      workloads:
+        - name: "mlperf"
+          cluster: ["jetson1"] # workers' hostnames
+          orchestrator: "swarm"
+          duration: "20m"
+          parameters:
+            dataset_folder: "imagenet2012"
+            model_file: "resnet50_v1"
+            profile: "resnet50-ncnn"
+            data_volume_path: "/mnt/sdcard/mlperf/data"
+            model_volume_path: "/mnt/sdcard/mlperf/model"
+            output_volume_path: "/mnt/sdcard/mlperf/output"
+            worker_threads: 4
+
+        - name: "simple"
+          duration: "20m"
+          cluster: ["jetson1"]
+          parameters:
+            service: "stress"
+            options:
+             -  "--vm": "4"
+             -  "--vm-bytes": "1024M"

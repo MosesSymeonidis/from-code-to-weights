@@ -1,0 +1,162 @@
+{
+  "bank": {
+    "convention": "Each affine form is weights dot inputs plus bias. ReLU(x) = max(0, x). Each form marked relu is rectified before applying output_weights.",
+    "slack": {
+      "input_order": [
+        "host_residual",
+        "workload_demand"
+      ],
+      "weights": [
+        1,
+        -1
+      ],
+      "bias": 0,
+      "application": "Apply separately to both resource dimensions."
+    },
+    "subtract": {
+      "input_order": [
+        "chosen_host_residual",
+        "workload_demand"
+      ],
+      "weights": [
+        1,
+        -1
+      ],
+      "bias": 0,
+      "application": "Use the existing placement routing to commit this result to the chosen host in each resource dimension."
+    },
+    "nonnegative_step": {
+      "input_order": [
+        "integer_slack"
+      ],
+      "relu": [
+        {
+          "weights": [
+            1
+          ],
+          "bias": 1
+        },
+        {
+          "weights": [
+            1
+          ],
+          "bias": 0
+        }
+      ],
+      "output_weights": [
+        1,
+        -1
+      ],
+      "output_bias": 0
+    },
+    "unblocked": {
+      "input_order": [
+        "blocked_bit"
+      ],
+      "relu": [
+        {
+          "weights": [
+            -1
+          ],
+          "bias": 1
+        }
+      ],
+      "output_weights": [
+        1
+      ],
+      "output_bias": 0
+    },
+    "boolean_or": {
+      "input_order": [
+        "bit_1",
+        "bit_2"
+      ],
+      "relu": [
+        {
+          "weights": [
+            1,
+            1
+          ],
+          "bias": 0
+        },
+        {
+          "weights": [
+            1,
+            1
+          ],
+          "bias": -1
+        }
+      ],
+      "output_weights": [
+        1,
+        -1
+      ],
+      "output_bias": 0,
+      "application": "For a blocked-column update, bit_1 is the existing blocked bit and bit_2 is the current workload's conflict bit. For the exclusive prefix, start at 0 and combine the current prefix with each preceding host's legality bit."
+    },
+    "three_way_legality": {
+      "input_order": [
+        "unblocked_bit",
+        "resource_1_nonnegative_bit",
+        "resource_2_nonnegative_bit"
+      ],
+      "relu": [
+        {
+          "weights": [
+            1,
+            1,
+            1
+          ],
+          "bias": -2
+        }
+      ],
+      "output_weights": [
+        1
+      ],
+      "output_bias": 0
+    },
+    "first_host": {
+      "input_order": [
+        "host_legality_bit",
+        "exclusive_prefix_or_bit"
+      ],
+      "relu": [
+        {
+          "weights": [
+            1,
+            -1
+          ],
+          "bias": 0
+        }
+      ],
+      "output_weights": [
+        1
+      ],
+      "output_bias": 0
+    },
+    "cursor_increment": {
+      "input_order": [
+        "cursor",
+        "placement_bit"
+      ],
+      "weights": [
+        1,
+        1
+      ],
+      "bias": 0,
+      "application": "The placement bit is 1 on a committed placement and 0 otherwise. Existing status routing preserves failed and completed states."
+    },
+    "arithmetic_bounds": {
+      "assumptions": "In resource dimension j, residuals are integers in [0, C_j] and demands are integers in [0, D_j]. Conflict, blocked, prefix and placement inputs are in {0, 1}. The zero-based cursor lies in [0, N], where N is the workload count and placement is disabled at N.",
+      "slack_and_subtraction_candidate": "[-D_j, C_j]. Committed residuals lie in [0, C_j].",
+      "step_preactivations": "[-D_j + 1, C_j + 1] and [-D_j, C_j]. Step output lies in {0, 1}.",
+      "unblocked_preactivation": "[0, 1].",
+      "or_preactivations": "[0, 2] and [-1, 1].",
+      "legality_preactivation": "[-2, 1].",
+      "first_host_preactivation": "[-1, 1]. At most one host is selected.",
+      "cursor_result": "[0, N].",
+      "all_preactivations_and_outputs": "A sufficient absolute bound is max(2, N, max_j(C_j + 1), max_j(D_j))."
+    }
+  },
+  "rival_delta_multiplier": 1
+}

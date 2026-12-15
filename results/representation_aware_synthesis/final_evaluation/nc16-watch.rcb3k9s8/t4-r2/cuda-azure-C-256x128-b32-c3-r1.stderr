@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/users/msymeo03/benchpilot-pilot-eval.L3zErW/representation_aware_synthesis/benchmark_final.py", line 430, in <module>
+    main()
+  File "/home/users/msymeo03/benchpilot-pilot-eval.L3zErW/representation_aware_synthesis/benchmark_final.py", line 423, in main
+    measure(args, log, config)
+  File "/home/users/msymeo03/benchpilot-pilot-eval.L3zErW/representation_aware_synthesis/benchmark_final.py", line 254, in measure
+    items = panel(args.suite, a, n, m, b, args.cohort)
+  File "/home/users/msymeo03/benchpilot-pilot-eval.L3zErW/representation_aware_synthesis/benchmark_final.py", line 47, in panel
+    fixture = json.loads((TRACE / "azure-input.json").read_text())
+  File "/usr/lib/python3.10/pathlib.py", line 1134, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/usr/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: '/home/users/msymeo03/benchpilot-pilot-eval.L3zErW/dense_pytorch_analysis/azure-input.json'

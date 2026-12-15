@@ -1,0 +1,21 @@
+{
+  "B-S1": {
+    "algorithm": "B",
+    "method": "S1",
+    "checkpoint": "B1-1",
+    "original_source": "outputs/phase10b/replication/B1-1/candidate-1.json",
+    "historical_digest": "72c8586510bb21d75da08612360c6f5715edb7172dacc11957470ae7f6173eaa",
+    "digest_kind": "file SHA-256",
+    "architecture": "pair-v2",
+    "implementation": "outputs/phase10/circuit.py",
+    "implementation_sha256": "0e387a604ffa1ecd986af5c331bd2967e6062c832b5f61c7d257ecb51b5e5306",
+    "record_file": "outputs/correctness_evaluation/extension/checkpoints.json",
+    "record_sha256": "163ac3a390c7c83b68456269e866b2cd82f7a33e185d281839982c84ae0135c3",
+    "record_index": 2,
+    "coefficient_pointer": "/2/weights",
+    "example": "circuits/example-B.json",
+    "domain_document": "CIRCUITS.md",
+    "architecture_export": "circuits/architecture/outputs_phase10_circuit.json",
+    "static_call_graph": "circuits/architecture/outputs_phase10_circuit.dot"
+  }
+}

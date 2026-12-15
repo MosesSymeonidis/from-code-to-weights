@@ -1,0 +1,50 @@
+{
+  "balanced": {
+    "count": 900,
+    "groups": {
+      "4a/8x8/mixed": 100,
+      "4a/16x16/mixed": 100,
+      "4a/32x32/mixed": 100,
+      "4b/8x8/mixed": 100,
+      "4b/16x16/mixed": 100,
+      "4b/32x32/mixed": 100,
+      "4c/8x8/mixed": 100,
+      "4c/16x16/mixed": 100,
+      "4c/32x32/mixed": 100
+    },
+    "sha256": "a0132cd7ffec2315314d18776f67cecb9202656f0fdefe8b03f04626cd8de2f3"
+  },
+  "rectangular": {
+    "count": 120,
+    "groups": {
+      "4a/8x3/sparse": 20,
+      "4a/8x3/dense": 20,
+      "4a/8x3/trap": 20,
+      "4a/16x4/sparse": 20,
+      "4a/16x4/dense": 20,
+      "4a/16x4/trap": 20
+    },
+    "sha256": "974907ffa323881a390774d064ff323acd33de613b9de33e5c5e83a3b09357e4"
+  },
+  "legacy_square": {
+    "count": 64,
+    "groups": {
+      "4a/8x8/mixed": 8,
+      "4a/32x32/mixed": 8,
+      "4b/8x8/mixed": 8,
+      "4b/16x16/mixed": 8,
+      "4b/32x32/mixed": 8,
+      "4c/8x8/mixed": 8,
+      "4c/16x16/mixed": 8,
+      "4c/32x32/mixed": 8
+    },
+    "sha256": "ed29c96df0add25ff9d9ef0bfa425ff0d6ed988604feebe08961090ffc2b5233"
+  },
+  "excluded_graphs": 7014,
+  "archive_intersection": 0,
+  "excluded_index_sha256": "3a9a9aaa9fdcf686d39a9348d49ecd3661b67448365d07a18b421f921938b546",
+  "rejected": {
+    "archive": 6
+  },
+  "models_sha256": "8a4daa0d3d6304b981de15410094b00f03e33dbbb0829795c49e56f861276e9f"
+}

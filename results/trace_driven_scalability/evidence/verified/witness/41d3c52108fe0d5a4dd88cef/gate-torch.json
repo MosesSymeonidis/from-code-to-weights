@@ -1,0 +1,1 @@
+{"engine": "torch", "planned_input_bytes": 5728, "budget_estimate_bytes": 22912, "budget_limit_bytes": 8589934592, "compile_first_tick_ns": null, "actual_input_bytes": 2605, "status": "pass", "mismatch": null}

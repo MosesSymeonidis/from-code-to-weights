@@ -1,0 +1,40 @@
+transition.pt2 is a tiny, fixed-shape recurrent transition network, and model.py is only a loader and bit-exact checker for it. I couldn't run it, because torch isn't installed in my sandbox and the fixture files model.py expects weren't uploaded. Everything below comes from reading the exported graph (494 ATen ops, PyTorch 2.10) directly, so the structure is solid, but the semantic labels are my inference.
+
+What model.py does
+load_model() loads the archive with torch.export.load(...).module(), giving a plain callable.
+verify() replays a recorded trajectory, one call per tick:
+It builds the inputs from fixture_inputs.npz for that tick.
+From tick 1 on, it overwrites the inputs listed in feedback_input_indices with the previous tick's outputs. This is what makes it recurrent.
+It asserts torch.equal (bit-exact, no tolerance) against expected_state_tensors.npz.
+
+The check needs verification.json, fixture_inputs.npz and expected_state_tensors.npz next to the script. None of them were uploaded.
+
+The archive
+The 49 weights are stored as _tensor_constant0..48, all float32, about 595 floats in total (2,380 bytes). Most of the 433 KB is the graph JSON.
+Every layer uses the same layout: a constant of shape [in+1, out], where rows [:-1] are the weight and the last row is the bias.
+Hidden widths are tiny, between 1 and 5.
+Shapes are fixed throughout, with no dynamic dimensions.
+Interface: six state tensors in, six out
+Input	Shape	Output
+arg0	8×10	Updated: columns 3:5 get a residual add
+arg1	64×10	Passed through unchanged
+arg2	8×10	Updated: columns 5:10 overwritten, columns 2:4 reduced
+arg3	1×10	Updated: columns 0:3 get a residual add
+arg4	8×64×4	Passed through unchanged
+arg5	8×8×3	Passed through unchanged
+
+I read these as three entity groups of 8, 64 and 8 rows, plus one global row, with two pairwise relation tensors (8×64 and 8×8). The relation tensors are read-only inputs to this step.
+
+How it computes
+Hard-attention lookups (ops 0–119). Several small blocks compute a query and a key with linear layers, take a dot product, then argmax and index_select. That makes a non-differentiable pointer into another table. The 64 rows look up the global row and the arg0 rows, and the arg2 rows look up the 64. The global row also looks up arg0. Small ReLU MLPs combine the results into per-entity scalars. A few of these argmaxes run over a single row, so they always pick index 0.
+Pairwise edge model (120–202). For all 8×64 pairs it builds a 4-feature vector, runs a small MLP, concatenates arg4 (the relation state) and runs another MLP, giving 8×64×5. It then aggregates over the 64 with an unnormalized bilinear attention: bmm(q·k, V) with no softmax. In effect this is a weighted sum pooling.
+Per-slice pointer loop (203–331). arg5 is unbound into 8 slices of 8×3. For each slice, the global row hard-attends over the 8 entities. The same weights (constants 28–30) are reused 8 times, so this is an unrolled loop. The 8 scalars are concatenated.
+Selection (332–362). The global row hard-attends over 8 candidate vectors built from the earlier stages and picks one (index_select_12, 1×3). It looks like a chosen target or action.
+State writes (363–493). These are the only places the state changes:
+arg2 gets five new columns, with columns 5:10 overwritten by freshly computed features.
+arg2 columns 2:4 are decremented (sub_) by an MLP output.
+arg0 columns 3:5 get a residual MLP update, using features from the pointer into the global row.
+arg3 columns 0:3 get a residual update from the selection MLPs.
+What it is
+
+It is a small relational network over a fixed set of entities (8, 64, 8 and 1), with shared tiny MLPs, pairwise features, hard argmax pointers and a few residual in-place column updates. Because it is exported with static shapes and checked bit-exactly, it looks like a deterministic simulator or controller step, or a compiled or hand-built network, rather than a trained general-purpose model. The tiny widths point the same way. I can't tell from the file what the entities or columns mean.

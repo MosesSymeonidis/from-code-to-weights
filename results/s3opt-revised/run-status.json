@@ -1,0 +1,23 @@
+{
+  "queues": {
+    "azure": {
+      "qualified_method_group": 135,
+      "correctness_failure": 20,
+      "compilation_failure": 5,
+      "admission_exclusion": 10,
+      "workers_closed": 30,
+      "workers_in_progress": 0,
+      "workers_failed": 0,
+      "workers_unstarted": 0
+    },
+    "synthetic-distinct": {
+      "qualified_method_group": 525,
+      "workers_closed": 105,
+      "workers_in_progress": 0,
+      "workers_failed": 0,
+      "workers_unstarted": 0
+    }
+  },
+  "revised_gpu_method_groups_checked_against_estimates": 390,
+  "revised_gpu_estimate_underestimates": []
+}

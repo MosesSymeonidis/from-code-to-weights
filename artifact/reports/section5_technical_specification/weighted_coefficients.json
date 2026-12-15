@@ -1,0 +1,5576 @@
+[
+  {
+    "name": "F3-1",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "Phase 11",
+      "outputs/phase10b/replication/F3-1/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/F3-1/candidate-1.json",
+    "source_sha256": "722124d4b4d49b1776395d70cc3fd5a9df248832a67bfb96d7546786c6598121",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "S2-1",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "Phase 11",
+      "outputs/phase10b/replication/S2-1/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/S2-1/candidate-1.json",
+    "source_sha256": "63acd68b4b3d33d28b82e2ef5f838218c2522232d205c96dbdb44c84801e084f",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        1.0,
+        -1.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        1.0,
+        -1.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "S3-1",
+    "policy": "4a",
+    "architecture": "prefix-v2",
+    "selection": [
+      "Phase 11",
+      "outputs/phase10b/replication/S3-1/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/S3-1/candidate-1.json",
+    "source_sha256": "4793efb7dd8f0170498e5e73552b7abebce753c5b40cf57b616cfaef79ceec5c",
+    "coefficient_count": 38,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "B1-1",
+    "policy": "4b",
+    "architecture": "pair-v2",
+    "selection": [
+      "Phase 11",
+      "outputs/phase10b/replication/B1-1/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/B1-1/candidate-1.json",
+    "source_sha256": "72c8586510bb21d75da08612360c6f5715edb7172dacc11957470ae7f6173eaa",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "B2-1",
+    "policy": "4b",
+    "architecture": "pair-v2",
+    "selection": [
+      "Phase 11",
+      "outputs/phase10b/replication/B2-1/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/B2-1/candidate-1.json",
+    "source_sha256": "ad71d70927dbed561c92a0d5e22d291fa109f654137cdf30f2b6eabcb42ab73b",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        2.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "B3-1",
+    "policy": "4b",
+    "architecture": "prefix-v2",
+    "selection": [
+      "Phase 11",
+      "outputs/phase10b/replication/B3-1/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/B3-1/candidate-1.json",
+    "source_sha256": "3cf16ead00eb29265027366b7f633d58c3c850659cf459afb337939782927290",
+    "coefficient_count": 38,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "C1-1",
+    "policy": "4c",
+    "architecture": "pair-v2",
+    "selection": [
+      "Phase 11",
+      "outputs/phase10b/replication/C1-1/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/C1-1/candidate-1.json",
+    "source_sha256": "a48ee4aba316092b4d4bfcd1e421fa9ea0b76a566ae79c5f19d024e45154465d",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        1.0,
+        -7.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        1.0,
+        -16.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "rank": [
+        449.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "C2-1",
+    "policy": "4c",
+    "architecture": "pair-v2",
+    "selection": [
+      "Phase 11",
+      "outputs/phase10b/replication/C2-1/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/C2-1/candidate-1.json",
+    "source_sha256": "93df4be649716aea97fedf19d2cdd25ef86e6194efcd48540414d74026d8e7dd",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        1.0,
+        -7.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        1.0,
+        -16.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "rank": [
+        449.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "C3-1",
+    "policy": "4c",
+    "architecture": "masked-rank-v2",
+    "selection": [
+      "Phase 11",
+      "Phase 13",
+      "outputs/phase10b/replication/C3-1/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/C3-1/candidate-1.json",
+    "source_sha256": "28974729dacf781d9827e06dd6ec53369b27ec2dd77f6bdd5c29b778dff059ab",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        1.0,
+        -7.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        1.0,
+        -16.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "A-S3v2-3",
+    "policy": "4a",
+    "architecture": "prefix-v2",
+    "selection": [
+      "Phase 11",
+      "outputs/phase10/checkpoints/A-S3v2.best"
+    ],
+    "source": "outputs/phase10/checkpoints/A-S3v2-3.json",
+    "source_sha256": "8c77beacb9b41b3b395aa9832d04975a93662c918dc18208a0e6602a8e057040",
+    "coefficient_count": 38,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "pruned-A",
+    "policy": "4a",
+    "architecture": "pruned",
+    "selection": [
+      "Phase 11",
+      "Phase 13"
+    ],
+    "source": "outputs/phase10b/pruned_A_checkpoint.json",
+    "source_sha256": "c356bb99c1adffa73feb176abaa97c7e57cb0ece45fbe5c53ca821d4a31c3e9a",
+    "coefficient_count": 18,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ],
+      "legal": [
+        1.0,
+        -1.0
+      ],
+      "retain": [
+        1.0
+      ]
+    }
+  },
+  {
+    "name": "B-S2-1",
+    "policy": "4b",
+    "architecture": "pair-v2",
+    "selection": [
+      "Phase 11",
+      "Phase 13",
+      "outputs/phase10/checkpoints/B-S2.best"
+    ],
+    "source": "outputs/phase10/checkpoints/B-S2-1.json",
+    "source_sha256": "07e4993c2f5d53b15330883850e26c649cb3a0215930e7872e14364f68e9d734",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "C-range-1",
+    "policy": "4c",
+    "architecture": "pair-v2",
+    "selection": [
+      "Phase 11",
+      "Phase 13"
+    ],
+    "source": "outputs/phase10/checkpoints/C-range-1.range.json",
+    "source_sha256": "23e81281e0dacdf07a4ee65cf775b9fce05c7b4fc71b738a425315a279ff3820",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        1.0,
+        -7.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        1.0,
+        -16.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "rank": [
+        435.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "C-S2-1",
+    "policy": "4c",
+    "architecture": "pair-v2",
+    "selection": [
+      "Phase 11",
+      "outputs/phase10/checkpoints/C-S2.best"
+    ],
+    "source": "outputs/phase10/checkpoints/C-S2-1.json",
+    "source_sha256": "4f52df805d96cbf4ec127643f00692b6feb17ee28fb54e872a759cd65dbdf7a4",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        1.0,
+        -7.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        1.0,
+        -16.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "rank": [
+        59.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "C1-3",
+    "policy": "4c",
+    "architecture": "pair-v2",
+    "selection": [
+      "Phase 13",
+      "outputs/phase10b/replication/C1-3/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/C1-3/candidate-2.json",
+    "source_sha256": "a6d5a40c96cb08d6bf21ac25d878226c52498cda8ad33cbf8bd5c68d0311779b",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        1.0,
+        -7.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        1.0,
+        -16.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "rank": [
+        512.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "A-S1-2",
+    "policy": "4a",
+    "architecture": "pair",
+    "selection": [
+      "outputs/phase10/checkpoints/A-S1.best"
+    ],
+    "source": "outputs/phase10/checkpoints/A-S1-2.json",
+    "source_sha256": "1c51a2dba01e50eab45689301d652a466298071470e85a8221806c6f67e1eb97",
+    "coefficient_count": 39,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "A-S1v2-3",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10/checkpoints/A-S1v2.best"
+    ],
+    "source": "outputs/phase10/checkpoints/A-S1v2-3.json",
+    "source_sha256": "319708ab996115eb32383a63f97e6ee3958b41464faa216988a18ea75bc1cdd9",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "A-S2-2",
+    "policy": "4a",
+    "architecture": "pair",
+    "selection": [
+      "outputs/phase10/checkpoints/A-S2.best"
+    ],
+    "source": "outputs/phase10/checkpoints/A-S2-2.json",
+    "source_sha256": "d43e2e890b26829831989de93114bac24d3ca730466fe830cb3cb10dbc0ba5d9",
+    "coefficient_count": 39,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "A-S2v2-3",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10/checkpoints/A-S2v2.best"
+    ],
+    "source": "outputs/phase10/checkpoints/A-S2v2-3.json",
+    "source_sha256": "e40e0883544229bbc9ee780c5905b86fd182fab8b7f5d411d7c4b9dcae323c56",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "A-S3-2",
+    "policy": "4a",
+    "architecture": "prefix",
+    "selection": [
+      "outputs/phase10/checkpoints/A-S3.best"
+    ],
+    "source": "outputs/phase10/checkpoints/A-S3-2.json",
+    "source_sha256": "b6de53fa666cc854c9a6011ff65f53a65d2fe400f98358104646c7647d1fb136",
+    "coefficient_count": 35,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "A-final-2",
+    "policy": "4a",
+    "architecture": "pair",
+    "selection": [
+      "outputs/phase10/checkpoints/A-final.best"
+    ],
+    "source": "outputs/phase10/checkpoints/A-final-2.json",
+    "source_sha256": "246d3e1121a6c714ef409f9440daf58c4f2518cbb9fa04ac1fb106dc3a19ddfe",
+    "coefficient_count": 39,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "A-finalv2-2",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10/checkpoints/A-finalv2.best"
+    ],
+    "source": "outputs/phase10/checkpoints/A-finalv2-2.json",
+    "source_sha256": "9ba7e9b80db5c3715827a5de33f3463af0f0d68538bab7e7c252a6478ced7daa",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        0.0,
+        0.0
+      ],
+      "absorb": [
+        0.0
+      ]
+    }
+  },
+  {
+    "name": "B1-2",
+    "policy": "4b",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/B1-2/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/B1-2/candidate-1.json",
+    "source_sha256": "e018b75eac71eb14707ed77e9dbc3977b9c61f5f8ab24ff3f72fda3308f0d5fc",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        2.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "B1-3",
+    "policy": "4b",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/B1-3/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/B1-3/candidate-1.json",
+    "source_sha256": "d5b4993b0f25a4558e198ea5e5cfeeaed8e50926d6a448b43f3288a2d508401c",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "B1-4",
+    "policy": "4b",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/B1-4/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/B1-4/candidate-1.json",
+    "source_sha256": "68df57f6d6d96ca75ca178c95560e0df858dbfd6e8b1cb6e7bddd7ddf9cd5ba2",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      "rank": [
+        1.0,
+        0.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "B1-5",
+    "policy": "4b",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/B1-5/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/B1-5/candidate-1.json",
+    "source_sha256": "3db503b78b982c10338ebbd7535f7129d2102d7f6c7dbf3c844fe46bb4ccef3e",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "B2-2",
+    "policy": "4b",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/B2-2/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/B2-2/candidate-1.json",
+    "source_sha256": "70e7111f0bc6df1e28098cdea54a16fee1c151be5a6c4b865d2fc120d36909cb",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "B2-3",
+    "policy": "4b",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/B2-3/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/B2-3/candidate-1.json",
+    "source_sha256": "d65edd94c0a880a7e5d42d2789f7aeb368d38b30a7b0fe8d0fd3eb0bf7b5658f",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        1.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "B2-4",
+    "policy": "4b",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/B2-4/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/B2-4/candidate-1.json",
+    "source_sha256": "425983820fcf8210043fe6248626d5785157b55b854b178e45319e082521ea66",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        2.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "B2-5",
+    "policy": "4b",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/B2-5/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/B2-5/candidate-1.json",
+    "source_sha256": "7086fea29efb9bfc114dc5a590d0f6e1f62c3ddb9500aa97d9d31b6bc3710e8c",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "B3-2",
+    "policy": "4b",
+    "architecture": "prefix-v2",
+    "selection": [
+      "outputs/phase10b/replication/B3-2/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/B3-2/candidate-1.json",
+    "source_sha256": "ea55eb833b91738b7d05845c844352872fb4587c7a5b5ab29219a8f304755d22",
+    "coefficient_count": 38,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "B3-3",
+    "policy": "4b",
+    "architecture": "prefix-v2",
+    "selection": [
+      "outputs/phase10b/replication/B3-3/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/B3-3/candidate-1.json",
+    "source_sha256": "f7cfb582071eef87d189e5377b9ff1507ac71eb5b9f016c9e885a746f22c25c0",
+    "coefficient_count": 38,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "B3-4",
+    "policy": "4b",
+    "architecture": "prefix-v2",
+    "selection": [
+      "outputs/phase10b/replication/B3-4/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/B3-4/candidate-1.json",
+    "source_sha256": "5c7b11fa65b6579019cc0e64e74ca35a667a1eebff7bcff5c64c970d3b513d30",
+    "coefficient_count": 38,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "B3-5",
+    "policy": "4b",
+    "architecture": "prefix-v2",
+    "selection": [
+      "outputs/phase10b/replication/B3-5/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/B3-5/candidate-1.json",
+    "source_sha256": "fe1fbceb388566948e74ec951e5cb0ed575bcae3ad2585bba8d1f0ac4a3193c4",
+    "coefficient_count": 38,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "C1-2",
+    "policy": "4c",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/C1-2/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/C1-2/candidate-1.json",
+    "source_sha256": "ed665af9f72ece4b26512eeff04f3bde6bc67d6cea19d49356c9a88e7806d710",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        1.0,
+        -7.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        1.0,
+        -16.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "rank": [
+        449.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "C1-4",
+    "policy": "4c",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/C1-4/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/C1-4/candidate-2.json",
+    "source_sha256": "34ffb619f233c97d68575e24eecc0d3374d5ed0a42ef2f66f2f9b0234a6b0804",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        1.0,
+        -7.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        1.0,
+        -16.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "rank": [
+        449.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "C1-5",
+    "policy": "4c",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/C1-5/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/C1-5/candidate-1.json",
+    "source_sha256": "2fa45bd9aef1b810e9bafd75b4dadc14c068b1dacdf3f95c31e50854787d34f6",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        1.0,
+        -7.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        1.0,
+        -16.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "rank": [
+        449.0,
+        2.0,
+        -2.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "C2-2",
+    "policy": "4c",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/C2-2/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/C2-2/candidate-1.json",
+    "source_sha256": "3cba82608e8bc98442b2dcff2148fe396c971d36f7d3db5ba5d90a303a56e6cb",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        1.0,
+        -7.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        1.0,
+        -16.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "rank": [
+        512.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "C2-3",
+    "policy": "4c",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/C2-3/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/C2-3/candidate-2.json",
+    "source_sha256": "a3278b00ccf0b151ea444feba0d272254c62699ad11df82f62c3da007927a161",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        1.0,
+        -7.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        1.0,
+        -16.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "rank": [
+        449.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "C2-4",
+    "policy": "4c",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/C2-4/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/C2-4/candidate-1.json",
+    "source_sha256": "c4e3c60588d87a622ab41f4558e5f5e59d5a7948750f4d1b7b035e8f51fa41ed",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        1.0,
+        -7.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        1.0,
+        -16.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "rank": [
+        449.0,
+        2.0,
+        -2.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "C2-5",
+    "policy": "4c",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/C2-5/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/C2-5/candidate-1.json",
+    "source_sha256": "80c94a35fd3d5bc29551ed1d31fabe0187f6317cbaf67d2caf3086e5254938a1",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        1.0,
+        -7.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        1.0,
+        -16.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "rank": [
+        449.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "C3-2",
+    "policy": "4c",
+    "architecture": "masked-rank-v2",
+    "selection": [
+      "outputs/phase10b/replication/C3-2/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/C3-2/candidate-1.json",
+    "source_sha256": "cb108d101e8a71962bde54842905ccb33f22d44cac8e50dd61557498b53061a1",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        1.0,
+        -7.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        1.0,
+        -16.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "rank": [
+        1.0,
+        2.0,
+        -2.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "C3-3",
+    "policy": "4c",
+    "architecture": "masked-rank-v2",
+    "selection": [
+      "outputs/phase10b/replication/C3-3/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/C3-3/candidate-1.json",
+    "source_sha256": "fc93cdba3d573bf266483a58cb8dbdc44723a481d8e12d8fa1deb9cd05004dd7",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        1.0,
+        -7.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        1.0,
+        -16.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "C3-4",
+    "policy": "4c",
+    "architecture": "masked-rank-v2",
+    "selection": [
+      "outputs/phase10b/replication/C3-4/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/C3-4/candidate-1.json",
+    "source_sha256": "32e356ac93e1ab63ba2786753bb57dbb38a53fc2fc01c431afd0b2e9a06ed4c4",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        1.0,
+        -7.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        1.0,
+        -16.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "C3-5",
+    "policy": "4c",
+    "architecture": "masked-rank-v2",
+    "selection": [
+      "outputs/phase10b/replication/C3-5/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/C3-5/candidate-1.json",
+    "source_sha256": "c316484375b152cfa624614ed02855d2565e035c0579d7d5fad3fb8b561c65a8",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        1.0,
+        -7.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        1.0,
+        -16.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "rank": [
+        1.0,
+        2.0,
+        -2.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        16.0,
+        -16.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "F1-1",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/F1-1/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/F1-1/candidate-1.json",
+    "source_sha256": "db99d8642ddff6faa32c78929797b5e9c4338027546b61652cabcf22919dd901",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        0.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "F1-2",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/F1-2/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/F1-2/candidate-1.json",
+    "source_sha256": "813e5a974a46c99abcd1d78aad5732bd38a24b296d3d3a7a54e86ccf12e7326d",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "F1-3",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/F1-3/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/F1-3/candidate-1.json",
+    "source_sha256": "7dad40d03e9ff0b8077f47e54b2a44cec6f009060824a9ccf58bf0a8f0be3d26",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        1.0,
+        1.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        -1.0,
+        -1.0,
+        1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "F1-4",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/F1-4/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/F1-4/candidate-1.json",
+    "source_sha256": "8a710eb3096c80d9caf511ff56db4bd0bc79c11620fa32a6ce70ef7de62f9ac3",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "F1-5",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/F1-5/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/F1-5/candidate-1.json",
+    "source_sha256": "00deeaf614439d1e739308ed322e4c9024f87abe5f3d16aed07295546c21ab53",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        0.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "F2-1",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/F2-1/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/F2-1/candidate-1.json",
+    "source_sha256": "59883f3e2ab058fa65a20696724c4291b7d543df4222fa924934d88619b72608",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        0.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "F2-2",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/F2-2/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/F2-2/candidate-1.json",
+    "source_sha256": "d889c9bdd61b6d650bd12c20f296dd5fbb0b7e14806201ca2d35b29851a46e79",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "F2-3",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/F2-3/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/F2-3/candidate-1.json",
+    "source_sha256": "22969c2a9023510f3d0873f56374aab49caa7148c7463e355bfd992bcfa0658c",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        0.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "F2-4",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/F2-4/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/F2-4/candidate-1.json",
+    "source_sha256": "49f914992660502d99504682a3830190b02555a6ef537346c1b4f6a02b716eee",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        0.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "F2-5",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/F2-5/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/F2-5/candidate-1.json",
+    "source_sha256": "3796d26a306c6f19dbbe1fc2b99fad4ce5e9c4c5eb11ad9552ddfd43707c2c64",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        2.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "F3-2",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/F3-2/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/F3-2/candidate-1.json",
+    "source_sha256": "176652a05ccaa77144b311f5205636655ad937519483d7670b7fe52fe7ad67d5",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "F3-3",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/F3-3/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/F3-3/candidate-1.json",
+    "source_sha256": "83ba19c96e6f07a1e0751dffe33cc85ec3175ed3a70d5cf911a80253e0571366",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        0.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "F3-4",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/F3-4/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/F3-4/candidate-1.json",
+    "source_sha256": "8c965b5cc7528d913864ce58d7e532776f4a9b80b75b83f7ee6480226de604f9",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        0.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "F3-5",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/F3-5/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/F3-5/candidate-1.json",
+    "source_sha256": "7e52ab8e7f8cc76c1dc8b0fecbffe29bdc734a7c87e40445d128c46e5f5177d3",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        0.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "S2-2",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/S2-2/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/S2-2/candidate-1.json",
+    "source_sha256": "99cba63bc3617ea81848daafba257bd12c83677852ceaa0edc8a4e5c5b1e6bd5",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        -1.0,
+        -1.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "S2-3",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/S2-3/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/S2-3/candidate-1.json",
+    "source_sha256": "a41fc724515c6c9ee183fe601540ee590b261851851c7988a7dc5e08ad9102d6",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        1.0,
+        1.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rank": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "S2-4",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/S2-4/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/S2-4/candidate-1.json",
+    "source_sha256": "af86370a100caae3ced9788b4c7ce1e73090522d6d77770d40289001e9fcde0f",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "rank": [
+        1.0,
+        0.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "S2-5",
+    "policy": "4a",
+    "architecture": "pair-v2",
+    "selection": [
+      "outputs/phase10b/replication/S2-5/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/S2-5/candidate-1.json",
+    "source_sha256": "c1320fc7d3d71893da49305258abf4977942d3ab8fc2ba18913e90660a12bd98",
+    "coefficient_count": 42,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        -1.0,
+        -1.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "rank": [
+        1.0,
+        0.0,
+        -1.0,
+        1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "S3-2",
+    "policy": "4a",
+    "architecture": "prefix-v2",
+    "selection": [
+      "outputs/phase10b/replication/S3-2/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/S3-2/candidate-1.json",
+    "source_sha256": "5376db503b6b18ee7143731093329aad5a4c8fadc4207d4d2aa316bec584f841",
+    "coefficient_count": 38,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "S3-3",
+    "policy": "4a",
+    "architecture": "prefix-v2",
+    "selection": [
+      "outputs/phase10b/replication/S3-3/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/S3-3/candidate-1.json",
+    "source_sha256": "caa3f018bd4d79323dfc89737516bc659ca990d7b5f9e7de872ef937057c7152",
+    "coefficient_count": 38,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "S3-4",
+    "policy": "4a",
+    "architecture": "prefix-v2",
+    "selection": [
+      "outputs/phase10b/replication/S3-4/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/S3-4/candidate-1.json",
+    "source_sha256": "c01a82fde3c863cd943197154c4087fc08dcf5e292e2debb50c1c11b11fe559e",
+    "coefficient_count": 38,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "missing": [
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        -1.0,
+        1.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  },
+  {
+    "name": "S3-5",
+    "policy": "4a",
+    "architecture": "prefix-v2",
+    "selection": [
+      "outputs/phase10b/replication/S3-5/selected.json"
+    ],
+    "source": "outputs/phase10b/replication/S3-5/candidate-1.json",
+    "source_sha256": "2d876fcdc066c1395bbf78fd5aaf209b5bdc3d01fac610e4228a49befb3b88a1",
+    "coefficient_count": 38,
+    "weights": {
+      "conflict": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "deficit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "missing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_cost": [
+        0.0,
+        0.0
+      ],
+      "idle": [
+        0.0,
+        0.0
+      ],
+      "gate_idle": [
+        0.0,
+        0.0
+      ],
+      "legal": [
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pick": [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "write": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "subtract": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retain": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "halt": [
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "complete": [
+        1.0,
+        1.0
+      ],
+      "absorb": [
+        -1.0
+      ]
+    }
+  }
+]

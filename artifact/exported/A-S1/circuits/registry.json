@@ -1,0 +1,21 @@
+{
+  "A-S1": {
+    "algorithm": "A",
+    "method": "S1",
+    "checkpoint": "A-S1v2-3",
+    "original_source": "outputs/phase10/checkpoints/A-S1v2-3.json",
+    "historical_digest": "319708ab996115eb32383a63f97e6ee3958b41464faa216988a18ea75bc1cdd9",
+    "digest_kind": "file SHA-256",
+    "architecture": "pair-v2",
+    "implementation": "outputs/phase10/circuit.py",
+    "implementation_sha256": "0e387a604ffa1ecd986af5c331bd2967e6062c832b5f61c7d257ecb51b5e5306",
+    "record_file": "outputs/correctness_evaluation/extension/checkpoints.json",
+    "record_sha256": "163ac3a390c7c83b68456269e866b2cd82f7a33e185d281839982c84ae0135c3",
+    "record_index": 0,
+    "coefficient_pointer": "/0/weights",
+    "example": "circuits/example-A.json",
+    "domain_document": "CIRCUITS.md",
+    "architecture_export": "circuits/architecture/outputs_phase10_circuit.json",
+    "static_call_graph": "circuits/architecture/outputs_phase10_circuit.dot"
+  }
+}

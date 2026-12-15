@@ -1,0 +1,9 @@
+{
+  "input_length": 33,
+  "sum_length": 32,
+  "rival_shape": [
+    32,
+    32
+  ],
+  "reason": "matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 32 is different from 33)"
+}

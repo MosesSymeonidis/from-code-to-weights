@@ -1,0 +1,27 @@
+idle_between_experiments: "2m"
+experiments:
+  - experiment:
+      record_name: "mlNStr-mdb_orin"  # keep < 20 chars if that rule applies
+      repetition: 1
+      duration: "default"
+      workloads:
+        - name: "mlperf"
+          cluster: ["orin"] # workers' hostnames
+          orchestrator: "swarm"
+          duration: "20m"
+          parameters:
+            dataset_folder: "imagenet2012"
+            model_file: "resnet50_v1"
+            profile: "resnet50-ncnn"
+            data_volume_path: "/mnt/sdcard/mlperf/data"
+            model_volume_path: "/mnt/sdcard/mlperf/model"
+            output_volume_path: "/mnt/sdcard/mlperf/output"
+            benchmark_mode: "streaming"
+            worker_threads: 8
+
+        - name: "database"
+          duration: "20m"
+          cluster: ["orin"]
+          parameters:
+            db: "mongodb"
+            threads: 8

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2307b-daee-7943-95f3-1231e8b14d78"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"bank\":{\"one\":1}}"}}
+{"type":"turn.completed","usage":{"input_tokens":18236,"cached_input_tokens":17536,"cache_write_input_tokens":0,"output_tokens":11,"reasoning_output_tokens":0}}

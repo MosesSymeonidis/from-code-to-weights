@@ -1,0 +1,22 @@
+{
+  "params": {
+    "one": [],
+    "two": [],
+    "cost_bound": [],
+    "demand_bound": []
+  },
+  "nodes": [
+    [
+      "cursor",
+      "relu",
+      "cursor_raw"
+    ],
+    [
+      "cursor_raw",
+      "sub",
+      "cursor_sum",
+      "one"
+    ]
+  ],
+  "out": {}
+}

@@ -1,0 +1,8 @@
+policy,n,m,batch,cohort,config_id,lane,stratum,weighted,success,steps
+C,5,2,1,0,2e696e6d1cf0a0fed8bde309,0,penalty-bound-witness,True,True,5
+C,34,2,1,0,41d3c52108fe0d5a4dd88cef,0,penalty-bound-witness,True,True,34
+C,128,128,1,0,601355ccf4c632b12eace4af,0,penalty-bound-witness,True,True,128
+C,256,256,1,0,71b4fca44517e2a9aa20f113,0,penalty-bound-witness,True,True,256
+C,33,2,1,0,7e63dce3a290985f957e7f1a,0,penalty-bound-witness,True,True,33
+C,6,2,1,0,adc3697f1067aaf5778486ab,0,penalty-bound-witness,True,True,6
+C,64,32,1,0,d7b2a254ba4f4d82f883d3a0,0,penalty-bound-witness,True,True,64

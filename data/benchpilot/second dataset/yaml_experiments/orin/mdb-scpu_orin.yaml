@@ -1,0 +1,21 @@
+idle_between_experiments: "2m"
+experiments:
+  - experiment:
+      record_name: "mdb-scpu_orin"  # keep < 20 chars if that rule applies
+      repetition: 1
+      duration: "default"
+      workloads:
+        - name: "database"
+          duration: "20m"
+          cluster: ["orin"]
+          parameters:
+            db: "mongodb"
+            threads: 8
+
+        - name: "simple"
+          duration: "20m"
+          cluster: ["orin"]
+          parameters:
+            service: "stress"
+            options:
+              - "--cpu": "12"

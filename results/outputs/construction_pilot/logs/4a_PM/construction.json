@@ -1,0 +1,69 @@
+{
+  "policy": "4a",
+  "method": "PM",
+  "rounds": [
+    {
+      "stage": "round_1",
+      "elapsed_s": 19.862,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 32005,
+        "cached_input_tokens": 13184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 783,
+        "reasoning_output_tokens": 162
+      },
+      "thread_id": "01a22c63-ec38-70d1-b164-be709dafcdfa",
+      "construction_stage": "joint",
+      "development": {
+        "cases": 32,
+        "stored_coefficients": 2,
+        "ticks": 608,
+        "terminal_checks": 50,
+        "exact_ticks": 566,
+        "terminal_preserved": 50,
+        "exact_cases": 11,
+        "first_discrepancy": {
+          "case": "8eda363a8425",
+          "tick": 8,
+          "wrong": [
+            "Q"
+          ],
+          "expected_host": [
+            1
+          ],
+          "observed_host": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "stage": "round_2",
+      "elapsed_s": 20.345,
+      "exit_code": 0,
+      "usage": {
+        "input_tokens": 32568,
+        "cached_input_tokens": 13184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 724,
+        "reasoning_output_tokens": 57
+      },
+      "thread_id": "01a22c64-3b84-7b23-87d4-32765a5820ca",
+      "construction_stage": "joint",
+      "development": {
+        "cases": 32,
+        "stored_coefficients": 2,
+        "ticks": 608,
+        "terminal_checks": 50,
+        "exact_ticks": 608,
+        "terminal_preserved": 50,
+        "exact_cases": 32,
+        "first_discrepancy": null
+      }
+    }
+  ],
+  "selected_round": 2,
+  "elapsed_s": 40.917,
+  "candidate_evaluations": 2
+}

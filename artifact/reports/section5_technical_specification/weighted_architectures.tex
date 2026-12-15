@@ -1,0 +1,94 @@
+% Requires amsmath and amssymb. Include with \input{weighted_architectures}.
+\subsection{Weight-space-synthesized recurrent circuits}
+\label{sec:weighted-circuits}
+
+\paragraph{Representation and clock.}
+Let $\rho(x)=\max(0,x)$ and index workloads $i,j$, hosts $h,k$ and resources $r$ from zero. Each tick receives the next workload index $i$ in a prescribed permutation and forms $u_j=\mathbf 1[j=i]$. Static arrays contain the conflict graph $G\in\{0,1\}^{N\times N}$, demand $d\in\mathbb R^{N\times R}$, eligibility $e\in\{0,1\}^{N\times M}$, cost $C$ and knownness $K$ of shape $M\times N\times N\times2$, the scalar activation price $\lambda$, and $P\in\{0,1\}^{M\times M}$ with $P_{hk}=\mathbf 1[k<h]$. The resource axis is $R=2$ in the placement implementation. An observation $(i,j,h,v)$ writes $C_{hij0}=C_{hji1}=v$ and sets both corresponding knownness entries. Thus $C_{hij0}$ represents the cost to victim $i$ from resident $j$ and $C_{hij1}$ the cost to victim $j$ from aggressor $i$. Missing observations have zero value and a clear knownness bit in policy C. A/B initialize knownness to one and the cost array to zero, then copy any supplied observations. The original NumPy encoder zeros demand for A. All these arrays retain their full extents in the generic topology even when the configured bank disables the corresponding features.
+
+The recurrent state is $(A,B,z)$ with assignment $A\in\mathbb R^{N\times M}$, remaining capacity $B\in\mathbb R^{M\times R}$, and the one-entry dead register $z$. The initial registers are $(0,\mathrm{capacity},0)$. Under the selected banks on their placement domain, assigned rows of $A$ are one-hot and unassigned rows are zero. The clock, feature packing, direction permutation and positional matrices are supplied by the driver and encoder. The state has no explicit address or advancing program counter. A decoder can recover the progress count $\sum_{jh}A_{jh}$ from the state independently of the next externally scheduled index.
+
+\paragraph{Shared feature computation.}
+Write $w_{g,s}$ for slot $s$ of named group $g$, with slot numbers starting at zero and inputs to $\rho$ broadcast over the displayed indices. For the addressed workload $i$, the complete feature computation in all three full v2 circuits is
+\begin{align}
+F_h &= \sum_j \rho(w_{\mathrm{conflict},0} A_{jh}
+                   + w_{\mathrm{conflict},1}G_{ij}+w_{\mathrm{conflict},2}),\\
+D_{hr} &= \rho(w_{\mathrm{deficit},0}d_{ir}
+                   + w_{\mathrm{deficit},1}B_{hr}+w_{\mathrm{deficit},2}),\\
+U_h &= \sum_{j,t} \rho(w_{\mathrm{missing},0} A_{jh}
+                   + w_{\mathrm{missing},1}K_{hijt}+w_{\mathrm{missing},2}),\\
+V_{ht} &= \sum_j \rho(w_{\mathrm{gate\_cost},0} C_{hijt}
+                   + w_{\mathrm{gate\_cost},1}(1-A_{jh})),\\
+I_h &= \rho(w_{\mathrm{idle},0}\textstyle\sum_j A_{jh}+w_{\mathrm{idle},1}),\\
+S_h &= \sum_{t=0}^1 V_{ht}
+     + \rho(w_{\mathrm{gate\_idle},0}\lambda
+                  + w_{\mathrm{gate\_idle},1}(1-I_h)),\\
+L_h &= \rho(w_{\mathrm{legal},0}+w_{\mathrm{legal},1}F_h
+       +w_{\mathrm{legal},2}\textstyle\sum_r D_{hr}
+       +w_{\mathrm{legal},3}U_h+w_{\mathrm{legal},4}(1-e_{ih})).
+\end{align}
+The shapes of $F,U,I,S,L$ are $M$, with $D$ of shape $M\times R$ and $V$ of shape $M\times2$. The unreduced conflict, missingness and directional gate arrays have shapes $M\times N$, $M\times N\times2$ and $M\times N\times2$, respectively. $K_{hijt}$ and $C_{hijt}$ read one victim-address slice of each static bank. The capacity and knownness reductions, complements, axes, resident transpose, and connections in these expressions are fixed. Only the named scalar slots vary across checkpoints.
+
+\paragraph{Three rival operators.}
+In \texttt{pair-v2}, define
+\begin{align}
+E_h &= S_h + w_{\mathrm{rank},0}(1-L_h),\\
+H_{hk} &= \rho(w_{\mathrm{rank},1}E_h+w_{\mathrm{rank},2}E_k
+                       + w_{\mathrm{rank},3}P_{hk}),\\
+Q_h &=\sum_k H_{hk}.
+\end{align}
+$E,Q$ are length $M$, and $H$ is $M\times M$. With bank $[\beta,1,-1,1]$ and integer energies, $H_{hk}>0$ when $k$ has lower energy or ties and precedes $h$. The numerical barrier $\beta$ raises illegal energy, so illegal rivals remain present in the comparison. For nonnegative bounded costs in C, $\beta>\max(16,14(N-1))$ suffices to keep illegal rivals from suppressing a legal winner. With first-fit banks $S=0$ and $\beta=1$ suffice.
+
+In \texttt{prefix-v2}, $Q_h=(PL)_h=\sum_k P_{hk}L_k$. This fixed matvec counts earlier legal hosts when $L$ is binary. It has no rank coefficients or energy input. The common feature code still evaluates $S$, which the selector does not use. Its precedence mask is dense in the executed NumPy matvec.
+
+In \texttt{masked-rank-v2}, define
+\begin{align}
+Z_{hk} &= w_{\mathrm{rank},1}S_h+w_{\mathrm{rank},2}S_k
+                       +w_{\mathrm{rank},3}P_{hk},\\
+J_{hk} &= \rho(Z_{hk})-\rho(Z_{hk}-w_{\mathrm{rank},0}),\\
+Q_h &= \sum_k\rho(J_{hk}+L_k-1).
+\end{align}
+Here $Z,J$ and the masked hinge array are $M\times M$, while $Q$ is length $M$. The first rank slot now sets the width of the difference of ReLUs. For the selected $[1,1,-1,1]$ and integer scores, $J$ is the bit for a strictly better score/index pair, and the hard-wired final affine/ReLU gate removes rivals with $L_k=0$. The mask affects the rival axis $k$, and the candidate's own legality enters the subsequent pick. This comparison removes the need for a penalty large enough to dominate the total score. The integer unit-margin requirement, bounded feature gates, representation costs and numerical precision still apply.
+
+\paragraph{Shared transition.}
+For all three full v2 circuits the terminal guard, selection and state update are
+\begin{align}
+c &= \rho(w_{\mathrm{complete},0}(\textstyle\sum_{jh}A_{jh}-N)
+            +w_{\mathrm{complete},1}),\\
+Y_h &= \rho(w_{\mathrm{pick},0}L_h+w_{\mathrm{pick},1}Q_h
+                 +w_{\mathrm{pick},2}(z+c)),\\
+W_{jh} &= \rho(w_{\mathrm{write},0}Y_h+w_{\mathrm{write},1}u_j
+                 +w_{\mathrm{write},2}),\\
+\Delta_{hr} &= \rho(w_{\mathrm{subtract},0}d_{ir}
+                   +w_{\mathrm{subtract},1}Y_h+w_{\mathrm{subtract},2}),\\
+A'_{jh} &= w_{\mathrm{retain},0}A_{jh}+W_{jh},\\
+B'_{hr} &= w_{\mathrm{retain},1}B_{hr}+w_{\mathrm{retain},2}\Delta_{hr},\\
+z' &= \rho(w_{\mathrm{halt},0}z+w_{\mathrm{halt},1}
+              +w_{\mathrm{halt},2}\textstyle\sum_hY_h+w_{\mathrm{absorb},0}c).
+\end{align}
+Here $c$ is scalar, $Y$ is length $M$, $W$ is $N\times M$ and $\Delta$ is $M\times R$. The NumPy step also returns $(F,D,U,V,S,L,Q,Y,W,\Delta,c)$ for inspection. Under the selected weights, a successful tick has exactly one unit in $Y$ and changes only the addressed row and, in B/C, the selected host's balance. A tick with no legal host sets $z$ and leaves assignment and balances unchanged. The v2 completion guard becomes one after $N$ assigned rows, suppresses a subsequent pick, and cancels the dead signal on an already completed state. The earlier \texttt{pair} and \texttt{prefix} omit the two \texttt{complete} slots and the one \texttt{absorb} slot and use $c=0$ with no absorption term.
+
+\paragraph{Stored coefficients.}
+The ordered width inventory below includes zeros and biases. Shared scalar slots apply across all positions and ticks. The $P$ and identity matrices, shape-derived $N$, scalar constants in complements and masks, reductions and addressing are fixed operations or encoded data.
+\[
+\begin{array}{l|r@{\qquad}l|r@{\qquad}l|r}
+\text{group}&\text{slots}&\text{group}&\text{slots}&\text{group}&\text{slots}\\\hline
+\mathrm{conflict}&3&\mathrm{deficit}&3&\mathrm{missing}&3\\
+\mathrm{gate\_cost}&2&\mathrm{idle}&2&\mathrm{gate\_idle}&2\\
+\mathrm{legal}&5&\mathrm{rank}&4&\mathrm{pick}&3\\
+\mathrm{write}&3&\mathrm{subtract}&3&\mathrm{retain}&3\\
+\mathrm{halt}&3&\mathrm{complete}&2&\mathrm{absorb}&1
+\end{array}
+\]
+The table gives 15 groups and 42 slots for \texttt{pair-v2} and \texttt{masked-rank-v2}. \texttt{prefix-v2} omits \texttt{rank}, leaving 14 groups and 38 slots. The corresponding earlier \texttt{pair} and \texttt{prefix} inventories contain 39 and 35 slots.
+
+\paragraph{Pruned conflict prefix.}
+The specialized A checkpoint retains the same conflict equation, first-fit prefix $Q=PL$, completion gate, pick, write, and halt gate with absorption. Its shorter legality and retention equations are
+\begin{align*}
+L_h &=\rho(w_{\mathrm{legal},0}+w_{\mathrm{legal},1}F_h),\\
+A'_{jh} &=w_{\mathrm{retain},0}A_{jh}+W_{jh},\\
+B' &= B .
+\end{align*}
+Its NumPy input contains $G$, $P$, and an $N\times N$ identity $I_N$, whose $i$th row is $u$. The encoder requires policy A, zero demands and universal eligibility. The full-graph parent has zeroed deficit, missingness, directional, idle, activation and resource-debit groups, with fixed legality and retention vectors. The pruning copies \texttt{conflict}, \texttt{pick}, \texttt{write}, \texttt{halt}, \texttt{complete}, and \texttt{absorb} unchanged, uses the first two slots of \texttt{legal}, and uses only the first slot of \texttt{retain}. These eight groups contain $3+3+3+3+2+1+2+1=18$ stored coefficients. It returns the unchanged balance register and an empty diagnostics dictionary.
+
+\paragraph{External execution and readout.}
+The original NumPy \texttt{Network.run} decodes each supplied workload tick. The Phase 10B driver also offers terminal-aware early stopping and a full replay that supplies an extra last address. Later tensor backends reuse an encoded identity, perform indexed reads, and can submit the full fixed clock to each lane of a batch. In the strict NumPy readout, assign workload $j$ to $\sum_h(h+1) A_{jh}-1$. A zero row decodes to $-1$. The decoder checks binary entries and at most one unit per assignment row, finite nonnegative integral balances, and binary dead state. Status is dead if $z=1$, otherwise complete if the count of assigned workloads equals $N$, and otherwise running. Host choice, capacity debit, conflict logic and the weighted decision occur in the recurrent graph. The external driver supplies an order chosen before the recurrence and the encoder packs the policy's inputs.

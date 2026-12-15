@@ -1,0 +1,11 @@
+{
+  "cases": 12,
+  "stored_coefficients": 2,
+  "ticks": 228,
+  "terminal_checks": 154,
+  "exact_ticks": 228,
+  "terminal_preserved": 154,
+  "exact_cases": 12,
+  "first_discrepancy": null,
+  "verification_s": 0.50346
+}

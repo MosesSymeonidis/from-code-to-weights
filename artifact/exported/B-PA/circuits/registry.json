@@ -1,0 +1,21 @@
+{
+  "B-PA": {
+    "algorithm": "B",
+    "method": "PA",
+    "checkpoint": "attention",
+    "original_source": "CapacityPlacement",
+    "historical_digest": "7aab45fc9f3e791f671690671b222cc2ed3971df92037ac235487bf03bae7971",
+    "digest_kind": "runtime circuit digest",
+    "architecture": "4b",
+    "implementation": "src/bp_wsp/wsp/capacity.py",
+    "implementation_sha256": "50f8002060e406e18c9074bf0fc2516dccea0c4bb780404d7bea9d1f18b84a5a",
+    "record_file": "outputs/phase13/models.json",
+    "record_sha256": "8a4daa0d3d6304b981de15410094b00f03e33dbbb0829795c49e56f861276e9f",
+    "record_index": 2,
+    "coefficient_pointer": "/2/weights",
+    "example": "circuits/example-B.json",
+    "domain_document": "CIRCUITS.md",
+    "architecture_export": "circuits/architecture/src_bp_wsp_wsp_capacity.json",
+    "static_call_graph": "circuits/architecture/src_bp_wsp_wsp_capacity.dot"
+  }
+}

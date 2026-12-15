@@ -1,0 +1,13 @@
+/usr/local/lib/python3.10/dist-packages/torch/_subclasses/functional_tensor.py:295: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+V1202 18:07:24.860000 1598803 torch/_dynamo/guards.py:2813] [0/1] [__recompiles] Recompiling function step in /home/users/msymeo03/benchpilot-pilot-eval.L3zErW/representation_aware_synthesis/batched_pilots.py:42
+V1202 18:07:24.860000 1598803 torch/_dynamo/guards.py:2813] [0/1] [__recompiles]     triggered by the following guard failure(s):
+V1202 18:07:24.860000 1598803 torch/_dynamo/guards.py:2813] [0/1] [__recompiles]     - 0/0: 
+Traceback (most recent call last):
+  File "/home/users/msymeo03/benchpilot-pilot-eval.L3zErW/representation_aware_synthesis/diagnose_large_a.py", line 83, in <module>
+    main()
+  File "/home/users/msymeo03/benchpilot-pilot-eval.L3zErW/representation_aware_synthesis/diagnose_large_a.py", line 32, in main
+    diagnose(args.device, label, a, structured, items)
+  File "/home/users/msymeo03/benchpilot-pilot-eval.L3zErW/representation_aware_synthesis/diagnose_large_a.py", line 39, in diagnose
+    expected = reference_a(items[0]) if a == "A" else old.reference(items[0], a, items[0]["factors"])
+UnboundLocalError: local variable 'old' referenced before assignment

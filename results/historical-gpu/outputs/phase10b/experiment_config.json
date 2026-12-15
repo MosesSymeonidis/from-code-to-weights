@@ -1,0 +1,88 @@
+{
+  "dtype": "float64",
+  "timing_repetitions_per_case": 30,
+  "timing_warmup_invocations": 1,
+  "timing_shapes": [
+    [
+      4,
+      4
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      32,
+      32
+    ],
+    [
+      4,
+      32
+    ],
+    [
+      8,
+      16
+    ],
+    [
+      16,
+      8
+    ],
+    [
+      32,
+      4
+    ],
+    [
+      32,
+      8
+    ],
+    [
+      8,
+      32
+    ],
+    [
+      16,
+      32
+    ],
+    [
+      32,
+      16
+    ]
+  ],
+  "timing_seeds": "8910000 + 10000*N + 100*M + category index",
+  "timing_engine_order_seed": 101011,
+  "sampled_scenarios_per_principal_cell": 1000,
+  "sampled_scenarios_at_8x4": 130,
+  "sample_seed": "8600000 + 10000*N + 100*M + case index; collision skips by cell count",
+  "logical_cpu_by_policy": {
+    "timing": {
+      "4a": 3,
+      "4b": 4,
+      "4c": 3
+    },
+    "sample_nominal": {
+      "4a": 3,
+      "4b": 4,
+      "4c": 6
+    }
+  },
+  "numeric_threads": 1,
+  "bootstrap_seed": 527123,
+  "bootstrap_resamples": 10000,
+  "replication_target": "Five fresh contexts per policy and strategy under F3, plus five conflict-aware S1 contexts each for F1 and F2",
+  "replication_max_scored_proposals": 3,
+  "replication_dev_scenarios": 35,
+  "replication_heldout_scenarios_per_trial": "160 plus two stress fixtures in weighted policy",
+  "gradient_free_proposals": {
+    "S1-4a": 3,
+    "S2-4a": 3,
+    "S3-4a": 3,
+    "S2-4b": 1,
+    "S2-4c": 1
+  },
+  "gradient_free_trials_per_historical_chain": 20,
+  "weighted_sample_fallback": "1,000 per principal size for frozen synthesized and compiled, two manual networks capped at 130 per principal size if full trace run exceeds the study window"
+}

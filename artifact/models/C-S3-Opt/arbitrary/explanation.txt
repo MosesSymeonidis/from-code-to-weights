@@ -1,0 +1,55 @@
+transition.pt2 is not a neural network. It has no learned weights and is a deterministic integer/boolean rule engine, compiled into 190 tensor ops (all integer or boolean, no floats). model.py is a harness that replays it tick by tick and checks every output for exact equality.
+
+I read the graph straight from the archive, since torch isn't installed here, so I haven't run anything. The mechanics below come from decoding the ops. The domain meaning of each input is my inference.
+
+What model.py does
+It loads transition.pt2 with torch.export.load(...).module() and gets a callable, fixed-shape function.
+For each tick it builds the 12 inputs from fixture_inputs.npz.
+From tick 1 onward it overwrites the "feedback" inputs with the previous tick's outputs. That makes it a recurrent state machine.
+It then asserts torch.equal against expected_state_tensors.npz.
+verification.json, fixture_inputs.npz and expected_state_tensors.npz weren't uploaded, so verify() can't be run from what I have.
+State and inputs
+
+The four outputs match the types of the first four inputs, so those are the recurrent state.
+
+Input	Shape / dtype	Role (inferred)
+arg0	[1,4] int64	State: 4 slots, each holding a candidate id or -1 for empty
+arg1	[1,3,2] int32	State: two resource counters for each of 3 candidates
+arg2	[1] int64	State: running count of selections made
+arg3	[1] bool	State: "done" latch
+arg4	[1] int64	Which slot to write this tick
+arg5	[3] int64	Candidate ids, [0,1,2]
+arg6	[8] int64	Unused (an arange(8) that never feeds the graph)
+arg7	[1,1] int64	Scalar weight for a bonus term
+arg8	[1,4] bool	Which slots are valid
+arg9	[1,2] int32	Cost vector to pay (3,1 in the sample)
+arg10	[1,3] int32	Per-candidate 0/1 availability flag
+arg11	[1,24,5] int64	Rule table with 24 rows of (slot, candidate, wA, wB, enabled)
+The computation
+
+Each tick picks at most one candidate and updates the state.
+
+Occupancy. For each candidate, count how many valid slots hold it. The graph also counts all slots, ignoring the validity mask. A candidate counts as "free" if no valid slot holds it.
+Affordability. A candidate passes if stock[c,0] >= cost[0] and stock[c,1] >= cost[1].
+Rule scoring. For each rule row, it gathers state[slot] and checks whether it equals the row's candidate. It then multiplies by the enabled flag and scatter-adds wA, wB and the match count into each candidate. Each candidate's score is its total wA + wB, plus arg7 times an "absent from every slot" indicator.
+Completeness check. A candidate passes if 2*occupancy == matched_rule_rows. In other words, every slot holding it has its full set of two rule rows.
+Eligibility. A candidate is eligible only if all five conditions hold: the arg10 flag, both affordability checks, free, and complete. The graph does this by summing five 0/1 terms, subtracting 4 and clamping at 0.
+Selection. A 3×3 pairwise comparison implements an argmin over eligible candidates. The lowest score wins and ties go to the lowest index. The result is a one-hot vector, which is then gated off if done is already set.
+State update.
+slots[arg4] = selected_id, or -1 if nothing was selected.
+stock[selected] -= cost, applied only to the selected row via a one-hot mask.
+count += 1 if something was selected.
+done |= no eligible candidate. Once set, it stays set.
+
+This looks like one step of a greedy allocator or scheduler: assign the cheapest feasible option to a slot, pay its cost, and halt when nothing is feasible. That reading is a guess from the structure.
+
+How the graph is built
+About 120 of the 190 ops are padding such as mul(x,1) and add(x,0). These look like leftovers from an expression builder.
+The pairs clamp_min(x,0) − clamp_min(x−1,0) are just min(max(x,0),1). They are 0/1 indicators for conditions like x>=1, x==0 and a>=0. Branching is done arithmetically so everything stays tensor math with fixed shapes.
+The only data-dependent ops are gather, scatter_add, scatter and unbind. There is no control flow and no dynamic shapes. This is why an exact bit-for-bit replay is possible.
+Worked example from the bundled sample inputs
+All slots are -1, only slot 0 is valid, and the cost is (3,1).
+The stocks are [[1,8],[2,2],[1,0]], so no candidate has at least 3 in the first counter.
+Nothing is eligible, so done becomes True, slot 1 (arg4) is written with -1, and the count and stock are unchanged.
+
+I can turn this into a cleaned-up NumPy reimplementation, or draw the data flow as a diagram, if either would help.

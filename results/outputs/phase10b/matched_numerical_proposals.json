@@ -1,0 +1,8952 @@
+[
+  {
+    "policy": "4a",
+    "trial": 1,
+    "seed": 20298218,
+    "proposal": 1,
+    "patch": [
+      [
+        "pick",
+        1,
+        1
+      ],
+      [
+        "legal",
+        1,
+        2
+      ],
+      [
+        "deficit",
+        2,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 1,
+    "seed": 20298219,
+    "proposal": 1,
+    "patch": [
+      [
+        "retain",
+        2,
+        -2
+      ],
+      [
+        "missing",
+        1,
+        -2
+      ],
+      [
+        "absorb",
+        0,
+        -7
+      ],
+      [
+        "subtract",
+        1,
+        -16
+      ],
+      [
+        "complete",
+        0,
+        16
+      ],
+      [
+        "subtract",
+        0,
+        7
+      ],
+      [
+        "gate_idle",
+        1,
+        -1
+      ],
+      [
+        "legal",
+        4,
+        -16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 1,
+    "seed": 20298220,
+    "proposal": 1,
+    "patch": [
+      [
+        "deficit",
+        2,
+        -2
+      ],
+      [
+        "idle",
+        0,
+        7
+      ],
+      [
+        "subtract",
+        2,
+        64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 1,
+    "seed": 20298221,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        2,
+        -2
+      ],
+      [
+        "rank",
+        2,
+        -64
+      ],
+      [
+        "missing",
+        2,
+        -2
+      ],
+      [
+        "halt",
+        1,
+        -1
+      ],
+      [
+        "write",
+        0,
+        1
+      ],
+      [
+        "gate_cost",
+        0,
+        -64
+      ],
+      [
+        "rank",
+        1,
+        -7
+      ],
+      [
+        "deficit",
+        1,
+        -1
+      ],
+      [
+        "subtract",
+        2,
+        7
+      ],
+      [
+        "conflict",
+        1,
+        -64
+      ],
+      [
+        "retain",
+        1,
+        -16
+      ],
+      [
+        "deficit",
+        0,
+        16
+      ],
+      [
+        "conflict",
+        2,
+        1
+      ],
+      [
+        "legal",
+        1,
+        7
+      ],
+      [
+        "halt",
+        2,
+        -1
+      ],
+      [
+        "rank",
+        0,
+        -2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 1,
+    "seed": 20298222,
+    "proposal": 1,
+    "patch": [
+      [
+        "complete",
+        1,
+        1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 1,
+    "seed": 20298223,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        2,
+        2
+      ],
+      [
+        "subtract",
+        0,
+        -2
+      ],
+      [
+        "retain",
+        1,
+        16
+      ],
+      [
+        "deficit",
+        0,
+        -2
+      ],
+      [
+        "rank",
+        0,
+        64
+      ],
+      [
+        "pick",
+        0,
+        -7
+      ],
+      [
+        "write",
+        2,
+        64
+      ],
+      [
+        "rank",
+        1,
+        -2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 1,
+    "seed": 20298224,
+    "proposal": 1,
+    "patch": [
+      [
+        "halt",
+        1,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 1,
+    "seed": 20298225,
+    "proposal": 1,
+    "patch": [
+      [
+        "write",
+        1,
+        16
+      ],
+      [
+        "conflict",
+        2,
+        16
+      ],
+      [
+        "retain",
+        2,
+        64
+      ],
+      [
+        "missing",
+        0,
+        -2
+      ],
+      [
+        "pick",
+        1,
+        64
+      ],
+      [
+        "legal",
+        1,
+        7
+      ],
+      [
+        "missing",
+        1,
+        -2
+      ],
+      [
+        "halt",
+        1,
+        64
+      ],
+      [
+        "retain",
+        1,
+        -7
+      ],
+      [
+        "absorb",
+        0,
+        -64
+      ],
+      [
+        "rank",
+        3,
+        -16
+      ],
+      [
+        "halt",
+        2,
+        2
+      ],
+      [
+        "halt",
+        0,
+        -1
+      ],
+      [
+        "idle",
+        0,
+        7
+      ],
+      [
+        "subtract",
+        0,
+        1
+      ],
+      [
+        "retain",
+        0,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 1,
+    "seed": 20298226,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        1,
+        -16
+      ],
+      [
+        "deficit",
+        0,
+        -16
+      ],
+      [
+        "write",
+        1,
+        64
+      ],
+      [
+        "halt",
+        1,
+        -16
+      ],
+      [
+        "write",
+        2,
+        -1
+      ],
+      [
+        "conflict",
+        1,
+        16
+      ],
+      [
+        "rank",
+        1,
+        1
+      ],
+      [
+        "pick",
+        0,
+        1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 1,
+    "seed": 20298227,
+    "proposal": 1,
+    "patch": [
+      [
+        "idle",
+        1,
+        1
+      ],
+      [
+        "legal",
+        1,
+        2
+      ],
+      [
+        "legal",
+        2,
+        -64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 2,
+    "seed": 20298318,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        4,
+        -1
+      ],
+      [
+        "write",
+        2,
+        -64
+      ],
+      [
+        "missing",
+        1,
+        -2
+      ],
+      [
+        "complete",
+        1,
+        -7
+      ],
+      [
+        "idle",
+        0,
+        1
+      ],
+      [
+        "legal",
+        1,
+        1
+      ],
+      [
+        "deficit",
+        2,
+        -16
+      ],
+      [
+        "missing",
+        0,
+        1
+      ],
+      [
+        "gate_idle",
+        0,
+        -1
+      ],
+      [
+        "idle",
+        1,
+        -64
+      ],
+      [
+        "retain",
+        2,
+        -16
+      ],
+      [
+        "rank",
+        1,
+        -16
+      ],
+      [
+        "retain",
+        1,
+        -1
+      ],
+      [
+        "halt",
+        2,
+        1
+      ],
+      [
+        "gate_cost",
+        1,
+        -1
+      ],
+      [
+        "write",
+        0,
+        64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 2,
+    "seed": 20298319,
+    "proposal": 1,
+    "patch": [
+      [
+        "missing",
+        2,
+        -7
+      ],
+      [
+        "pick",
+        2,
+        2
+      ],
+      [
+        "write",
+        2,
+        -64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 2,
+    "seed": 20298320,
+    "proposal": 1,
+    "patch": [
+      [
+        "write",
+        2,
+        2
+      ],
+      [
+        "rank",
+        0,
+        -2
+      ],
+      [
+        "missing",
+        2,
+        1
+      ],
+      [
+        "idle",
+        0,
+        -64
+      ],
+      [
+        "gate_cost",
+        1,
+        -16
+      ],
+      [
+        "rank",
+        2,
+        7
+      ],
+      [
+        "legal",
+        0,
+        16
+      ],
+      [
+        "subtract",
+        2,
+        -16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.7428571428571429
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 2,
+    "seed": 20298321,
+    "proposal": 1,
+    "patch": [
+      [
+        "conflict",
+        1,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 2,
+    "seed": 20298322,
+    "proposal": 1,
+    "patch": [
+      [
+        "retain",
+        0,
+        16
+      ],
+      [
+        "subtract",
+        2,
+        -1
+      ],
+      [
+        "pick",
+        1,
+        -2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 2,
+    "seed": 20298323,
+    "proposal": 1,
+    "patch": [
+      [
+        "idle",
+        0,
+        2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 2,
+    "seed": 20298324,
+    "proposal": 1,
+    "patch": [
+      [
+        "idle",
+        0,
+        -16
+      ],
+      [
+        "legal",
+        0,
+        2
+      ],
+      [
+        "conflict",
+        1,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 2,
+    "seed": 20298325,
+    "proposal": 1,
+    "patch": [
+      [
+        "idle",
+        0,
+        7
+      ],
+      [
+        "rank",
+        2,
+        -7
+      ],
+      [
+        "retain",
+        2,
+        -2
+      ],
+      [
+        "write",
+        0,
+        1
+      ],
+      [
+        "missing",
+        1,
+        -7
+      ],
+      [
+        "rank",
+        0,
+        -2
+      ],
+      [
+        "halt",
+        1,
+        -7
+      ],
+      [
+        "legal",
+        4,
+        64
+      ],
+      [
+        "complete",
+        0,
+        7
+      ],
+      [
+        "conflict",
+        1,
+        -1
+      ],
+      [
+        "complete",
+        1,
+        -7
+      ],
+      [
+        "write",
+        2,
+        -1
+      ],
+      [
+        "rank",
+        3,
+        -2
+      ],
+      [
+        "legal",
+        0,
+        7
+      ],
+      [
+        "pick",
+        0,
+        2
+      ],
+      [
+        "conflict",
+        0,
+        -64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 2,
+    "seed": 20298326,
+    "proposal": 1,
+    "patch": [
+      [
+        "gate_cost",
+        1,
+        -2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 2,
+    "seed": 20298327,
+    "proposal": 1,
+    "patch": [
+      [
+        "missing",
+        2,
+        -1
+      ],
+      [
+        "idle",
+        0,
+        7
+      ],
+      [
+        "gate_idle",
+        0,
+        1
+      ],
+      [
+        "gate_cost",
+        1,
+        -1
+      ],
+      [
+        "legal",
+        1,
+        -16
+      ],
+      [
+        "pick",
+        1,
+        64
+      ],
+      [
+        "write",
+        1,
+        -64
+      ],
+      [
+        "pick",
+        0,
+        1
+      ],
+      [
+        "complete",
+        0,
+        1
+      ],
+      [
+        "retain",
+        1,
+        1
+      ],
+      [
+        "subtract",
+        1,
+        -1
+      ],
+      [
+        "pick",
+        2,
+        -1
+      ],
+      [
+        "retain",
+        0,
+        2
+      ],
+      [
+        "rank",
+        1,
+        64
+      ],
+      [
+        "rank",
+        2,
+        7
+      ],
+      [
+        "complete",
+        1,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 3,
+    "seed": 20298418,
+    "proposal": 1,
+    "patch": [
+      [
+        "missing",
+        0,
+        7
+      ],
+      [
+        "retain",
+        1,
+        -16
+      ],
+      [
+        "rank",
+        1,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 3,
+    "seed": 20298419,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        0,
+        1
+      ],
+      [
+        "idle",
+        1,
+        -16
+      ],
+      [
+        "rank",
+        0,
+        -64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 3,
+    "seed": 20298420,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        4,
+        -16
+      ],
+      [
+        "legal",
+        3,
+        -16
+      ],
+      [
+        "missing",
+        0,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 3,
+    "seed": 20298421,
+    "proposal": 1,
+    "patch": [
+      [
+        "missing",
+        1,
+        7
+      ],
+      [
+        "gate_cost",
+        0,
+        2
+      ],
+      [
+        "pick",
+        1,
+        -1
+      ],
+      [
+        "pick",
+        0,
+        -64
+      ],
+      [
+        "write",
+        0,
+        2
+      ],
+      [
+        "legal",
+        0,
+        16
+      ],
+      [
+        "legal",
+        3,
+        -1
+      ],
+      [
+        "write",
+        1,
+        -16
+      ],
+      [
+        "idle",
+        0,
+        7
+      ],
+      [
+        "missing",
+        0,
+        -64
+      ],
+      [
+        "complete",
+        1,
+        7
+      ],
+      [
+        "halt",
+        0,
+        -7
+      ],
+      [
+        "subtract",
+        0,
+        2
+      ],
+      [
+        "idle",
+        1,
+        -2
+      ],
+      [
+        "halt",
+        1,
+        -2
+      ],
+      [
+        "deficit",
+        1,
+        7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.22857142857142856
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 3,
+    "seed": 20298422,
+    "proposal": 1,
+    "patch": [
+      [
+        "missing",
+        0,
+        16
+      ],
+      [
+        "subtract",
+        1,
+        -16
+      ],
+      [
+        "deficit",
+        2,
+        -64
+      ],
+      [
+        "conflict",
+        1,
+        -2
+      ],
+      [
+        "halt",
+        0,
+        16
+      ],
+      [
+        "legal",
+        4,
+        2
+      ],
+      [
+        "conflict",
+        0,
+        -64
+      ],
+      [
+        "retain",
+        0,
+        2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 3,
+    "seed": 20298423,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        2,
+        -1
+      ],
+      [
+        "deficit",
+        2,
+        16
+      ],
+      [
+        "gate_cost",
+        1,
+        16
+      ],
+      [
+        "legal",
+        1,
+        7
+      ],
+      [
+        "pick",
+        2,
+        -2
+      ],
+      [
+        "rank",
+        2,
+        7
+      ],
+      [
+        "rank",
+        3,
+        -7
+      ],
+      [
+        "idle",
+        0,
+        -7
+      ],
+      [
+        "write",
+        1,
+        2
+      ],
+      [
+        "missing",
+        2,
+        -7
+      ],
+      [
+        "legal",
+        0,
+        1
+      ],
+      [
+        "gate_idle",
+        0,
+        -2
+      ],
+      [
+        "complete",
+        0,
+        1
+      ],
+      [
+        "legal",
+        4,
+        64
+      ],
+      [
+        "subtract",
+        1,
+        -7
+      ],
+      [
+        "conflict",
+        2,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 3,
+    "seed": 20298424,
+    "proposal": 1,
+    "patch": [
+      [
+        "subtract",
+        0,
+        16
+      ],
+      [
+        "retain",
+        0,
+        64
+      ],
+      [
+        "rank",
+        0,
+        -16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 3,
+    "seed": 20298425,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        1,
+        -2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 3,
+    "seed": 20298426,
+    "proposal": 1,
+    "patch": [
+      [
+        "halt",
+        0,
+        -7
+      ],
+      [
+        "legal",
+        2,
+        -2
+      ],
+      [
+        "gate_idle",
+        0,
+        7
+      ],
+      [
+        "halt",
+        2,
+        64
+      ],
+      [
+        "halt",
+        1,
+        64
+      ],
+      [
+        "rank",
+        1,
+        -64
+      ],
+      [
+        "rank",
+        2,
+        2
+      ],
+      [
+        "complete",
+        1,
+        1
+      ],
+      [
+        "complete",
+        0,
+        -7
+      ],
+      [
+        "write",
+        2,
+        7
+      ],
+      [
+        "conflict",
+        0,
+        -64
+      ],
+      [
+        "conflict",
+        2,
+        -2
+      ],
+      [
+        "subtract",
+        2,
+        64
+      ],
+      [
+        "subtract",
+        1,
+        7
+      ],
+      [
+        "conflict",
+        1,
+        -1
+      ],
+      [
+        "deficit",
+        1,
+        -7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 3,
+    "seed": 20298427,
+    "proposal": 1,
+    "patch": [
+      [
+        "retain",
+        0,
+        -2
+      ],
+      [
+        "conflict",
+        2,
+        1
+      ],
+      [
+        "pick",
+        1,
+        64
+      ],
+      [
+        "legal",
+        3,
+        -1
+      ],
+      [
+        "idle",
+        0,
+        -64
+      ],
+      [
+        "deficit",
+        0,
+        -64
+      ],
+      [
+        "legal",
+        2,
+        -1
+      ],
+      [
+        "missing",
+        0,
+        1
+      ],
+      [
+        "idle",
+        1,
+        64
+      ],
+      [
+        "subtract",
+        0,
+        -2
+      ],
+      [
+        "complete",
+        0,
+        16
+      ],
+      [
+        "halt",
+        2,
+        1
+      ],
+      [
+        "missing",
+        2,
+        7
+      ],
+      [
+        "gate_idle",
+        0,
+        -7
+      ],
+      [
+        "halt",
+        0,
+        -2
+      ],
+      [
+        "legal",
+        1,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 4,
+    "seed": 20298518,
+    "proposal": 1,
+    "patch": [
+      [
+        "pick",
+        0,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.6857142857142857
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 4,
+    "seed": 20298519,
+    "proposal": 1,
+    "patch": [
+      [
+        "idle",
+        1,
+        16
+      ],
+      [
+        "subtract",
+        2,
+        64
+      ],
+      [
+        "pick",
+        2,
+        1
+      ],
+      [
+        "conflict",
+        2,
+        -2
+      ],
+      [
+        "retain",
+        0,
+        -64
+      ],
+      [
+        "missing",
+        1,
+        -1
+      ],
+      [
+        "pick",
+        0,
+        -16
+      ],
+      [
+        "deficit",
+        1,
+        -7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 4,
+    "seed": 20298520,
+    "proposal": 1,
+    "patch": [
+      [
+        "missing",
+        1,
+        2
+      ],
+      [
+        "idle",
+        1,
+        -2
+      ],
+      [
+        "subtract",
+        1,
+        1
+      ],
+      [
+        "gate_idle",
+        1,
+        -16
+      ],
+      [
+        "subtract",
+        0,
+        -1
+      ],
+      [
+        "pick",
+        2,
+        1
+      ],
+      [
+        "write",
+        2,
+        16
+      ],
+      [
+        "legal",
+        3,
+        -2
+      ],
+      [
+        "retain",
+        1,
+        16
+      ],
+      [
+        "conflict",
+        0,
+        64
+      ],
+      [
+        "deficit",
+        2,
+        -16
+      ],
+      [
+        "gate_cost",
+        1,
+        64
+      ],
+      [
+        "conflict",
+        1,
+        1
+      ],
+      [
+        "subtract",
+        2,
+        16
+      ],
+      [
+        "halt",
+        1,
+        64
+      ],
+      [
+        "missing",
+        0,
+        64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 4,
+    "seed": 20298521,
+    "proposal": 1,
+    "patch": [
+      [
+        "retain",
+        1,
+        7
+      ],
+      [
+        "halt",
+        0,
+        -2
+      ],
+      [
+        "retain",
+        2,
+        -1
+      ],
+      [
+        "missing",
+        0,
+        1
+      ],
+      [
+        "conflict",
+        2,
+        1
+      ],
+      [
+        "write",
+        1,
+        -64
+      ],
+      [
+        "legal",
+        0,
+        1
+      ],
+      [
+        "absorb",
+        0,
+        -2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 4,
+    "seed": 20298522,
+    "proposal": 1,
+    "patch": [
+      [
+        "pick",
+        1,
+        2
+      ],
+      [
+        "rank",
+        1,
+        7
+      ],
+      [
+        "absorb",
+        0,
+        2
+      ],
+      [
+        "deficit",
+        2,
+        2
+      ],
+      [
+        "legal",
+        3,
+        -2
+      ],
+      [
+        "pick",
+        0,
+        7
+      ],
+      [
+        "conflict",
+        2,
+        2
+      ],
+      [
+        "deficit",
+        0,
+        1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 4,
+    "seed": 20298523,
+    "proposal": 1,
+    "patch": [
+      [
+        "conflict",
+        0,
+        -7
+      ],
+      [
+        "legal",
+        3,
+        1
+      ],
+      [
+        "write",
+        0,
+        1
+      ],
+      [
+        "absorb",
+        0,
+        2
+      ],
+      [
+        "pick",
+        0,
+        1
+      ],
+      [
+        "deficit",
+        2,
+        -16
+      ],
+      [
+        "write",
+        2,
+        -1
+      ],
+      [
+        "legal",
+        4,
+        -16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.6857142857142857
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 4,
+    "seed": 20298524,
+    "proposal": 1,
+    "patch": [
+      [
+        "write",
+        1,
+        -2
+      ],
+      [
+        "gate_cost",
+        0,
+        -64
+      ],
+      [
+        "pick",
+        0,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 4,
+    "seed": 20298525,
+    "proposal": 1,
+    "patch": [
+      [
+        "halt",
+        1,
+        -1
+      ],
+      [
+        "retain",
+        1,
+        -2
+      ],
+      [
+        "halt",
+        2,
+        64
+      ],
+      [
+        "halt",
+        0,
+        16
+      ],
+      [
+        "gate_cost",
+        0,
+        -64
+      ],
+      [
+        "rank",
+        1,
+        -2
+      ],
+      [
+        "idle",
+        0,
+        -7
+      ],
+      [
+        "missing",
+        1,
+        -64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 4,
+    "seed": 20298526,
+    "proposal": 1,
+    "patch": [
+      [
+        "deficit",
+        2,
+        1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 4,
+    "seed": 20298527,
+    "proposal": 1,
+    "patch": [
+      [
+        "conflict",
+        2,
+        -16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 5,
+    "seed": 20298618,
+    "proposal": 1,
+    "patch": [
+      [
+        "pick",
+        2,
+        16
+      ],
+      [
+        "legal",
+        4,
+        16
+      ],
+      [
+        "pick",
+        0,
+        2
+      ],
+      [
+        "write",
+        1,
+        16
+      ],
+      [
+        "idle",
+        1,
+        16
+      ],
+      [
+        "legal",
+        1,
+        64
+      ],
+      [
+        "missing",
+        1,
+        7
+      ],
+      [
+        "conflict",
+        1,
+        2
+      ],
+      [
+        "gate_idle",
+        0,
+        -64
+      ],
+      [
+        "conflict",
+        0,
+        -1
+      ],
+      [
+        "legal",
+        3,
+        -1
+      ],
+      [
+        "halt",
+        2,
+        -2
+      ],
+      [
+        "pick",
+        1,
+        -16
+      ],
+      [
+        "retain",
+        1,
+        1
+      ],
+      [
+        "rank",
+        3,
+        2
+      ],
+      [
+        "subtract",
+        0,
+        64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 5,
+    "seed": 20298619,
+    "proposal": 1,
+    "patch": [
+      [
+        "gate_cost",
+        0,
+        16
+      ],
+      [
+        "legal",
+        2,
+        -64
+      ],
+      [
+        "subtract",
+        0,
+        -1
+      ],
+      [
+        "gate_cost",
+        1,
+        -7
+      ],
+      [
+        "conflict",
+        2,
+        7
+      ],
+      [
+        "legal",
+        4,
+        -7
+      ],
+      [
+        "gate_idle",
+        0,
+        2
+      ],
+      [
+        "deficit",
+        1,
+        1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 5,
+    "seed": 20298620,
+    "proposal": 1,
+    "patch": [
+      [
+        "missing",
+        1,
+        64
+      ],
+      [
+        "legal",
+        4,
+        -7
+      ],
+      [
+        "rank",
+        2,
+        64
+      ],
+      [
+        "gate_idle",
+        0,
+        -1
+      ],
+      [
+        "rank",
+        3,
+        -7
+      ],
+      [
+        "subtract",
+        1,
+        -64
+      ],
+      [
+        "conflict",
+        0,
+        64
+      ],
+      [
+        "complete",
+        1,
+        -2
+      ],
+      [
+        "rank",
+        0,
+        -1
+      ],
+      [
+        "absorb",
+        0,
+        1
+      ],
+      [
+        "gate_idle",
+        1,
+        16
+      ],
+      [
+        "conflict",
+        2,
+        -16
+      ],
+      [
+        "gate_cost",
+        0,
+        -2
+      ],
+      [
+        "subtract",
+        0,
+        -64
+      ],
+      [
+        "deficit",
+        2,
+        -64
+      ],
+      [
+        "gate_cost",
+        1,
+        7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.08571428571428572
+    ],
+    "accepted": true
+  },
+  {
+    "policy": "4a",
+    "trial": 5,
+    "seed": 20298621,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        4,
+        -64
+      ],
+      [
+        "legal",
+        2,
+        2
+      ],
+      [
+        "pick",
+        0,
+        -16
+      ],
+      [
+        "conflict",
+        2,
+        -16
+      ],
+      [
+        "conflict",
+        1,
+        -1
+      ],
+      [
+        "deficit",
+        2,
+        2
+      ],
+      [
+        "idle",
+        0,
+        1
+      ],
+      [
+        "gate_idle",
+        1,
+        -16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 5,
+    "seed": 20298622,
+    "proposal": 1,
+    "patch": [
+      [
+        "conflict",
+        1,
+        64
+      ],
+      [
+        "deficit",
+        2,
+        16
+      ],
+      [
+        "deficit",
+        0,
+        -2
+      ],
+      [
+        "halt",
+        2,
+        2
+      ],
+      [
+        "rank",
+        2,
+        -1
+      ],
+      [
+        "complete",
+        0,
+        -64
+      ],
+      [
+        "halt",
+        0,
+        -7
+      ],
+      [
+        "pick",
+        1,
+        -1
+      ],
+      [
+        "write",
+        1,
+        64
+      ],
+      [
+        "deficit",
+        1,
+        -16
+      ],
+      [
+        "legal",
+        3,
+        -1
+      ],
+      [
+        "absorb",
+        0,
+        -7
+      ],
+      [
+        "retain",
+        2,
+        64
+      ],
+      [
+        "write",
+        0,
+        16
+      ],
+      [
+        "legal",
+        4,
+        2
+      ],
+      [
+        "subtract",
+        2,
+        64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 5,
+    "seed": 20298623,
+    "proposal": 1,
+    "patch": [
+      [
+        "subtract",
+        1,
+        7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 5,
+    "seed": 20298624,
+    "proposal": 1,
+    "patch": [
+      [
+        "idle",
+        0,
+        -64
+      ],
+      [
+        "subtract",
+        2,
+        -64
+      ],
+      [
+        "gate_idle",
+        1,
+        -7
+      ],
+      [
+        "deficit",
+        2,
+        64
+      ],
+      [
+        "legal",
+        1,
+        -7
+      ],
+      [
+        "write",
+        1,
+        2
+      ],
+      [
+        "retain",
+        1,
+        -64
+      ],
+      [
+        "missing",
+        0,
+        -2
+      ],
+      [
+        "halt",
+        1,
+        7
+      ],
+      [
+        "rank",
+        0,
+        1
+      ],
+      [
+        "deficit",
+        1,
+        -2
+      ],
+      [
+        "rank",
+        1,
+        16
+      ],
+      [
+        "legal",
+        3,
+        1
+      ],
+      [
+        "complete",
+        0,
+        16
+      ],
+      [
+        "pick",
+        1,
+        1
+      ],
+      [
+        "rank",
+        2,
+        -7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 5,
+    "seed": 20298625,
+    "proposal": 1,
+    "patch": [
+      [
+        "deficit",
+        1,
+        7
+      ],
+      [
+        "conflict",
+        0,
+        -64
+      ],
+      [
+        "idle",
+        0,
+        2
+      ],
+      [
+        "halt",
+        1,
+        16
+      ],
+      [
+        "deficit",
+        0,
+        16
+      ],
+      [
+        "halt",
+        0,
+        -1
+      ],
+      [
+        "rank",
+        3,
+        16
+      ],
+      [
+        "missing",
+        2,
+        16
+      ],
+      [
+        "subtract",
+        0,
+        2
+      ],
+      [
+        "conflict",
+        1,
+        -64
+      ],
+      [
+        "legal",
+        2,
+        -16
+      ],
+      [
+        "write",
+        1,
+        -16
+      ],
+      [
+        "legal",
+        0,
+        -16
+      ],
+      [
+        "gate_cost",
+        0,
+        -7
+      ],
+      [
+        "pick",
+        1,
+        64
+      ],
+      [
+        "retain",
+        0,
+        2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 5,
+    "seed": 20298626,
+    "proposal": 1,
+    "patch": [
+      [
+        "rank",
+        2,
+        2
+      ],
+      [
+        "conflict",
+        1,
+        64
+      ],
+      [
+        "deficit",
+        0,
+        7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4a",
+    "trial": 5,
+    "seed": 20298627,
+    "proposal": 1,
+    "patch": [
+      [
+        "absorb",
+        0,
+        64
+      ],
+      [
+        "complete",
+        1,
+        7
+      ],
+      [
+        "gate_cost",
+        0,
+        2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 1,
+    "seed": 20299218,
+    "proposal": 1,
+    "patch": [
+      [
+        "idle",
+        1,
+        1
+      ],
+      [
+        "gate_cost",
+        1,
+        -64
+      ],
+      [
+        "subtract",
+        1,
+        -2
+      ],
+      [
+        "halt",
+        0,
+        -16
+      ],
+      [
+        "conflict",
+        2,
+        -16
+      ],
+      [
+        "missing",
+        1,
+        64
+      ],
+      [
+        "halt",
+        1,
+        -1
+      ],
+      [
+        "pick",
+        0,
+        -16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 1,
+    "seed": 20299219,
+    "proposal": 1,
+    "patch": [
+      [
+        "deficit",
+        2,
+        -7
+      ],
+      [
+        "legal",
+        0,
+        7
+      ],
+      [
+        "retain",
+        0,
+        -16
+      ],
+      [
+        "pick",
+        1,
+        16
+      ],
+      [
+        "pick",
+        2,
+        -1
+      ],
+      [
+        "write",
+        1,
+        -64
+      ],
+      [
+        "write",
+        2,
+        7
+      ],
+      [
+        "retain",
+        2,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 1,
+    "seed": 20299220,
+    "proposal": 1,
+    "patch": [
+      [
+        "conflict",
+        0,
+        -64
+      ],
+      [
+        "idle",
+        1,
+        2
+      ],
+      [
+        "retain",
+        1,
+        64
+      ],
+      [
+        "deficit",
+        2,
+        1
+      ],
+      [
+        "write",
+        1,
+        2
+      ],
+      [
+        "conflict",
+        2,
+        -2
+      ],
+      [
+        "write",
+        2,
+        16
+      ],
+      [
+        "missing",
+        1,
+        2
+      ],
+      [
+        "complete",
+        0,
+        -1
+      ],
+      [
+        "rank",
+        0,
+        64
+      ],
+      [
+        "conflict",
+        1,
+        64
+      ],
+      [
+        "rank",
+        1,
+        7
+      ],
+      [
+        "subtract",
+        0,
+        -2
+      ],
+      [
+        "gate_cost",
+        0,
+        16
+      ],
+      [
+        "pick",
+        0,
+        -7
+      ],
+      [
+        "missing",
+        0,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 1,
+    "seed": 20299221,
+    "proposal": 1,
+    "patch": [
+      [
+        "deficit",
+        0,
+        -2
+      ],
+      [
+        "write",
+        0,
+        16
+      ],
+      [
+        "rank",
+        2,
+        -16
+      ],
+      [
+        "gate_cost",
+        0,
+        -1
+      ],
+      [
+        "deficit",
+        2,
+        2
+      ],
+      [
+        "conflict",
+        1,
+        -16
+      ],
+      [
+        "pick",
+        1,
+        -1
+      ],
+      [
+        "rank",
+        0,
+        16
+      ],
+      [
+        "legal",
+        1,
+        2
+      ],
+      [
+        "write",
+        2,
+        -64
+      ],
+      [
+        "missing",
+        1,
+        -7
+      ],
+      [
+        "legal",
+        4,
+        -7
+      ],
+      [
+        "absorb",
+        0,
+        7
+      ],
+      [
+        "idle",
+        1,
+        -1
+      ],
+      [
+        "complete",
+        0,
+        -2
+      ],
+      [
+        "halt",
+        0,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 1,
+    "seed": 20299222,
+    "proposal": 1,
+    "patch": [
+      [
+        "idle",
+        1,
+        -1
+      ],
+      [
+        "rank",
+        2,
+        7
+      ],
+      [
+        "gate_idle",
+        1,
+        64
+      ],
+      [
+        "subtract",
+        0,
+        -64
+      ],
+      [
+        "pick",
+        2,
+        -64
+      ],
+      [
+        "subtract",
+        1,
+        7
+      ],
+      [
+        "rank",
+        1,
+        -16
+      ],
+      [
+        "halt",
+        0,
+        -16
+      ],
+      [
+        "rank",
+        3,
+        -16
+      ],
+      [
+        "gate_cost",
+        0,
+        -2
+      ],
+      [
+        "missing",
+        1,
+        -2
+      ],
+      [
+        "conflict",
+        0,
+        -64
+      ],
+      [
+        "deficit",
+        0,
+        -2
+      ],
+      [
+        "complete",
+        0,
+        2
+      ],
+      [
+        "gate_cost",
+        1,
+        -16
+      ],
+      [
+        "write",
+        0,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.05714285714285714
+    ],
+    "accepted": true
+  },
+  {
+    "policy": "4b",
+    "trial": 1,
+    "seed": 20299223,
+    "proposal": 1,
+    "patch": [
+      [
+        "subtract",
+        0,
+        16
+      ],
+      [
+        "rank",
+        3,
+        7
+      ],
+      [
+        "halt",
+        1,
+        -7
+      ],
+      [
+        "legal",
+        0,
+        -16
+      ],
+      [
+        "idle",
+        0,
+        -7
+      ],
+      [
+        "halt",
+        2,
+        -16
+      ],
+      [
+        "pick",
+        0,
+        7
+      ],
+      [
+        "write",
+        1,
+        64
+      ],
+      [
+        "retain",
+        0,
+        -7
+      ],
+      [
+        "subtract",
+        2,
+        -64
+      ],
+      [
+        "deficit",
+        2,
+        1
+      ],
+      [
+        "deficit",
+        1,
+        16
+      ],
+      [
+        "idle",
+        1,
+        -64
+      ],
+      [
+        "complete",
+        0,
+        -16
+      ],
+      [
+        "legal",
+        2,
+        1
+      ],
+      [
+        "pick",
+        2,
+        -7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 1,
+    "seed": 20299224,
+    "proposal": 1,
+    "patch": [
+      [
+        "conflict",
+        2,
+        -7
+      ],
+      [
+        "subtract",
+        2,
+        -64
+      ],
+      [
+        "gate_cost",
+        1,
+        -16
+      ],
+      [
+        "legal",
+        0,
+        2
+      ],
+      [
+        "gate_idle",
+        1,
+        -64
+      ],
+      [
+        "legal",
+        4,
+        7
+      ],
+      [
+        "idle",
+        1,
+        64
+      ],
+      [
+        "write",
+        1,
+        -16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": true
+  },
+  {
+    "policy": "4b",
+    "trial": 1,
+    "seed": 20299225,
+    "proposal": 1,
+    "patch": [
+      [
+        "subtract",
+        0,
+        64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 1,
+    "seed": 20299226,
+    "proposal": 1,
+    "patch": [
+      [
+        "halt",
+        1,
+        -16
+      ],
+      [
+        "deficit",
+        1,
+        1
+      ],
+      [
+        "complete",
+        0,
+        -64
+      ],
+      [
+        "pick",
+        0,
+        -16
+      ],
+      [
+        "absorb",
+        0,
+        -1
+      ],
+      [
+        "legal",
+        4,
+        16
+      ],
+      [
+        "retain",
+        0,
+        -1
+      ],
+      [
+        "subtract",
+        1,
+        -7
+      ],
+      [
+        "pick",
+        1,
+        64
+      ],
+      [
+        "idle",
+        1,
+        -2
+      ],
+      [
+        "missing",
+        2,
+        2
+      ],
+      [
+        "legal",
+        1,
+        -7
+      ],
+      [
+        "retain",
+        2,
+        -16
+      ],
+      [
+        "conflict",
+        2,
+        -2
+      ],
+      [
+        "write",
+        2,
+        7
+      ],
+      [
+        "halt",
+        0,
+        64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 1,
+    "seed": 20299227,
+    "proposal": 1,
+    "patch": [
+      [
+        "complete",
+        1,
+        -1
+      ],
+      [
+        "gate_idle",
+        0,
+        2
+      ],
+      [
+        "write",
+        0,
+        -64
+      ],
+      [
+        "deficit",
+        2,
+        64
+      ],
+      [
+        "retain",
+        2,
+        16
+      ],
+      [
+        "legal",
+        2,
+        -1
+      ],
+      [
+        "legal",
+        3,
+        1
+      ],
+      [
+        "deficit",
+        0,
+        -7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 2,
+    "seed": 20299318,
+    "proposal": 1,
+    "patch": [
+      [
+        "idle",
+        0,
+        7
+      ],
+      [
+        "missing",
+        1,
+        7
+      ],
+      [
+        "pick",
+        1,
+        1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 2,
+    "seed": 20299319,
+    "proposal": 1,
+    "patch": [
+      [
+        "conflict",
+        2,
+        -1
+      ],
+      [
+        "pick",
+        1,
+        -2
+      ],
+      [
+        "write",
+        2,
+        -7
+      ],
+      [
+        "rank",
+        2,
+        1
+      ],
+      [
+        "complete",
+        0,
+        -2
+      ],
+      [
+        "gate_idle",
+        1,
+        2
+      ],
+      [
+        "legal",
+        1,
+        2
+      ],
+      [
+        "deficit",
+        2,
+        64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 2,
+    "seed": 20299320,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        2,
+        -64
+      ],
+      [
+        "missing",
+        1,
+        2
+      ],
+      [
+        "retain",
+        2,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 2,
+    "seed": 20299321,
+    "proposal": 1,
+    "patch": [
+      [
+        "retain",
+        0,
+        16
+      ],
+      [
+        "write",
+        0,
+        -2
+      ],
+      [
+        "write",
+        1,
+        -16
+      ],
+      [
+        "deficit",
+        1,
+        1
+      ],
+      [
+        "deficit",
+        0,
+        -16
+      ],
+      [
+        "legal",
+        0,
+        -1
+      ],
+      [
+        "legal",
+        2,
+        -7
+      ],
+      [
+        "rank",
+        0,
+        7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 2,
+    "seed": 20299322,
+    "proposal": 1,
+    "patch": [
+      [
+        "absorb",
+        0,
+        16
+      ],
+      [
+        "retain",
+        1,
+        2
+      ],
+      [
+        "write",
+        0,
+        64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 2,
+    "seed": 20299323,
+    "proposal": 1,
+    "patch": [
+      [
+        "complete",
+        0,
+        -1
+      ],
+      [
+        "deficit",
+        2,
+        -64
+      ],
+      [
+        "write",
+        2,
+        -7
+      ],
+      [
+        "missing",
+        2,
+        7
+      ],
+      [
+        "halt",
+        0,
+        -1
+      ],
+      [
+        "halt",
+        1,
+        -1
+      ],
+      [
+        "legal",
+        4,
+        1
+      ],
+      [
+        "legal",
+        2,
+        1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 2,
+    "seed": 20299324,
+    "proposal": 1,
+    "patch": [
+      [
+        "subtract",
+        1,
+        7
+      ],
+      [
+        "deficit",
+        0,
+        -64
+      ],
+      [
+        "deficit",
+        1,
+        64
+      ],
+      [
+        "gate_idle",
+        0,
+        -7
+      ],
+      [
+        "legal",
+        4,
+        -64
+      ],
+      [
+        "halt",
+        0,
+        -16
+      ],
+      [
+        "pick",
+        0,
+        -16
+      ],
+      [
+        "conflict",
+        1,
+        2
+      ],
+      [
+        "halt",
+        2,
+        -64
+      ],
+      [
+        "retain",
+        0,
+        -7
+      ],
+      [
+        "rank",
+        3,
+        1
+      ],
+      [
+        "pick",
+        2,
+        -1
+      ],
+      [
+        "write",
+        2,
+        -16
+      ],
+      [
+        "write",
+        1,
+        -16
+      ],
+      [
+        "pick",
+        1,
+        -2
+      ],
+      [
+        "gate_cost",
+        1,
+        -64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 2,
+    "seed": 20299325,
+    "proposal": 1,
+    "patch": [
+      [
+        "gate_cost",
+        1,
+        16
+      ],
+      [
+        "subtract",
+        0,
+        1
+      ],
+      [
+        "complete",
+        0,
+        7
+      ],
+      [
+        "idle",
+        0,
+        7
+      ],
+      [
+        "write",
+        1,
+        -1
+      ],
+      [
+        "subtract",
+        2,
+        16
+      ],
+      [
+        "rank",
+        3,
+        2
+      ],
+      [
+        "deficit",
+        2,
+        1
+      ],
+      [
+        "rank",
+        0,
+        -7
+      ],
+      [
+        "gate_cost",
+        0,
+        -2
+      ],
+      [
+        "legal",
+        2,
+        16
+      ],
+      [
+        "pick",
+        1,
+        -2
+      ],
+      [
+        "legal",
+        4,
+        -16
+      ],
+      [
+        "conflict",
+        0,
+        16
+      ],
+      [
+        "deficit",
+        1,
+        -16
+      ],
+      [
+        "gate_idle",
+        1,
+        -16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 2,
+    "seed": 20299326,
+    "proposal": 1,
+    "patch": [
+      [
+        "complete",
+        1,
+        -1
+      ],
+      [
+        "rank",
+        3,
+        -16
+      ],
+      [
+        "absorb",
+        0,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 2,
+    "seed": 20299327,
+    "proposal": 1,
+    "patch": [
+      [
+        "deficit",
+        0,
+        16
+      ],
+      [
+        "deficit",
+        1,
+        -1
+      ],
+      [
+        "retain",
+        2,
+        -7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 3,
+    "seed": 20299418,
+    "proposal": 1,
+    "patch": [
+      [
+        "missing",
+        1,
+        16
+      ],
+      [
+        "legal",
+        3,
+        64
+      ],
+      [
+        "gate_cost",
+        0,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 3,
+    "seed": 20299419,
+    "proposal": 1,
+    "patch": [
+      [
+        "gate_idle",
+        1,
+        -7
+      ],
+      [
+        "rank",
+        2,
+        -64
+      ],
+      [
+        "absorb",
+        0,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 3,
+    "seed": 20299420,
+    "proposal": 1,
+    "patch": [
+      [
+        "write",
+        1,
+        7
+      ],
+      [
+        "deficit",
+        2,
+        7
+      ],
+      [
+        "legal",
+        0,
+        -2
+      ],
+      [
+        "absorb",
+        0,
+        64
+      ],
+      [
+        "conflict",
+        1,
+        -16
+      ],
+      [
+        "pick",
+        0,
+        7
+      ],
+      [
+        "missing",
+        2,
+        2
+      ],
+      [
+        "idle",
+        1,
+        16
+      ],
+      [
+        "halt",
+        1,
+        1
+      ],
+      [
+        "halt",
+        2,
+        1
+      ],
+      [
+        "gate_cost",
+        1,
+        7
+      ],
+      [
+        "deficit",
+        0,
+        -2
+      ],
+      [
+        "missing",
+        0,
+        -64
+      ],
+      [
+        "missing",
+        1,
+        -1
+      ],
+      [
+        "legal",
+        2,
+        16
+      ],
+      [
+        "legal",
+        3,
+        -64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 3,
+    "seed": 20299421,
+    "proposal": 1,
+    "patch": [
+      [
+        "rank",
+        0,
+        2
+      ],
+      [
+        "pick",
+        0,
+        64
+      ],
+      [
+        "absorb",
+        0,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 3,
+    "seed": 20299422,
+    "proposal": 1,
+    "patch": [
+      [
+        "pick",
+        0,
+        -16
+      ],
+      [
+        "write",
+        0,
+        64
+      ],
+      [
+        "deficit",
+        1,
+        2
+      ],
+      [
+        "legal",
+        0,
+        64
+      ],
+      [
+        "complete",
+        0,
+        -64
+      ],
+      [
+        "gate_idle",
+        1,
+        2
+      ],
+      [
+        "legal",
+        1,
+        -2
+      ],
+      [
+        "retain",
+        1,
+        -2
+      ],
+      [
+        "idle",
+        1,
+        7
+      ],
+      [
+        "pick",
+        1,
+        1
+      ],
+      [
+        "missing",
+        2,
+        -2
+      ],
+      [
+        "rank",
+        1,
+        2
+      ],
+      [
+        "missing",
+        0,
+        16
+      ],
+      [
+        "rank",
+        0,
+        7
+      ],
+      [
+        "legal",
+        4,
+        -2
+      ],
+      [
+        "conflict",
+        0,
+        64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 3,
+    "seed": 20299423,
+    "proposal": 1,
+    "patch": [
+      [
+        "pick",
+        2,
+        -7
+      ],
+      [
+        "deficit",
+        0,
+        64
+      ],
+      [
+        "rank",
+        0,
+        16
+      ],
+      [
+        "retain",
+        2,
+        -16
+      ],
+      [
+        "legal",
+        2,
+        16
+      ],
+      [
+        "conflict",
+        2,
+        16
+      ],
+      [
+        "halt",
+        2,
+        7
+      ],
+      [
+        "halt",
+        1,
+        -7
+      ],
+      [
+        "idle",
+        0,
+        2
+      ],
+      [
+        "deficit",
+        2,
+        7
+      ],
+      [
+        "gate_cost",
+        1,
+        -1
+      ],
+      [
+        "legal",
+        4,
+        1
+      ],
+      [
+        "retain",
+        0,
+        -7
+      ],
+      [
+        "missing",
+        2,
+        -7
+      ],
+      [
+        "gate_cost",
+        0,
+        7
+      ],
+      [
+        "pick",
+        1,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 3,
+    "seed": 20299424,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        4,
+        1
+      ],
+      [
+        "retain",
+        2,
+        64
+      ],
+      [
+        "conflict",
+        2,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 3,
+    "seed": 20299425,
+    "proposal": 1,
+    "patch": [
+      [
+        "gate_idle",
+        0,
+        -7
+      ],
+      [
+        "rank",
+        1,
+        2
+      ],
+      [
+        "halt",
+        1,
+        7
+      ],
+      [
+        "retain",
+        1,
+        2
+      ],
+      [
+        "idle",
+        0,
+        -2
+      ],
+      [
+        "conflict",
+        2,
+        16
+      ],
+      [
+        "write",
+        2,
+        7
+      ],
+      [
+        "gate_idle",
+        1,
+        -64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 3,
+    "seed": 20299426,
+    "proposal": 1,
+    "patch": [
+      [
+        "conflict",
+        2,
+        -2
+      ],
+      [
+        "rank",
+        3,
+        -2
+      ],
+      [
+        "gate_cost",
+        0,
+        16
+      ],
+      [
+        "legal",
+        2,
+        1
+      ],
+      [
+        "missing",
+        1,
+        -2
+      ],
+      [
+        "rank",
+        2,
+        7
+      ],
+      [
+        "retain",
+        2,
+        1
+      ],
+      [
+        "write",
+        2,
+        64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 3,
+    "seed": 20299427,
+    "proposal": 1,
+    "patch": [
+      [
+        "deficit",
+        1,
+        1
+      ],
+      [
+        "subtract",
+        2,
+        -7
+      ],
+      [
+        "complete",
+        0,
+        1
+      ],
+      [
+        "pick",
+        2,
+        16
+      ],
+      [
+        "missing",
+        0,
+        16
+      ],
+      [
+        "gate_idle",
+        1,
+        64
+      ],
+      [
+        "gate_idle",
+        0,
+        -1
+      ],
+      [
+        "gate_cost",
+        0,
+        -2
+      ],
+      [
+        "write",
+        2,
+        16
+      ],
+      [
+        "subtract",
+        1,
+        2
+      ],
+      [
+        "retain",
+        2,
+        -7
+      ],
+      [
+        "rank",
+        2,
+        -64
+      ],
+      [
+        "idle",
+        0,
+        7
+      ],
+      [
+        "conflict",
+        0,
+        16
+      ],
+      [
+        "subtract",
+        0,
+        2
+      ],
+      [
+        "conflict",
+        1,
+        -2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 4,
+    "seed": 20299518,
+    "proposal": 1,
+    "patch": [
+      [
+        "retain",
+        2,
+        -2
+      ],
+      [
+        "legal",
+        2,
+        -1
+      ],
+      [
+        "rank",
+        2,
+        -16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 4,
+    "seed": 20299519,
+    "proposal": 1,
+    "patch": [
+      [
+        "subtract",
+        1,
+        -16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 4,
+    "seed": 20299520,
+    "proposal": 1,
+    "patch": [
+      [
+        "write",
+        2,
+        -2
+      ],
+      [
+        "missing",
+        2,
+        2
+      ],
+      [
+        "pick",
+        0,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 4,
+    "seed": 20299521,
+    "proposal": 1,
+    "patch": [
+      [
+        "gate_cost",
+        1,
+        64
+      ],
+      [
+        "write",
+        1,
+        -1
+      ],
+      [
+        "idle",
+        1,
+        7
+      ],
+      [
+        "subtract",
+        2,
+        -16
+      ],
+      [
+        "idle",
+        0,
+        -16
+      ],
+      [
+        "retain",
+        1,
+        16
+      ],
+      [
+        "retain",
+        0,
+        64
+      ],
+      [
+        "rank",
+        2,
+        64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 4,
+    "seed": 20299522,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        4,
+        -7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 4,
+    "seed": 20299523,
+    "proposal": 1,
+    "patch": [
+      [
+        "conflict",
+        0,
+        2
+      ],
+      [
+        "conflict",
+        1,
+        -2
+      ],
+      [
+        "absorb",
+        0,
+        -1
+      ],
+      [
+        "complete",
+        1,
+        -2
+      ],
+      [
+        "gate_idle",
+        0,
+        -16
+      ],
+      [
+        "idle",
+        0,
+        64
+      ],
+      [
+        "subtract",
+        1,
+        64
+      ],
+      [
+        "deficit",
+        0,
+        -7
+      ],
+      [
+        "rank",
+        2,
+        2
+      ],
+      [
+        "gate_cost",
+        0,
+        -7
+      ],
+      [
+        "write",
+        1,
+        64
+      ],
+      [
+        "rank",
+        0,
+        16
+      ],
+      [
+        "conflict",
+        2,
+        -2
+      ],
+      [
+        "retain",
+        1,
+        1
+      ],
+      [
+        "pick",
+        2,
+        16
+      ],
+      [
+        "halt",
+        1,
+        2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 4,
+    "seed": 20299524,
+    "proposal": 1,
+    "patch": [
+      [
+        "idle",
+        1,
+        -2
+      ],
+      [
+        "conflict",
+        2,
+        -1
+      ],
+      [
+        "subtract",
+        1,
+        -64
+      ],
+      [
+        "write",
+        1,
+        64
+      ],
+      [
+        "deficit",
+        0,
+        7
+      ],
+      [
+        "missing",
+        1,
+        1
+      ],
+      [
+        "conflict",
+        1,
+        -16
+      ],
+      [
+        "rank",
+        3,
+        7
+      ],
+      [
+        "rank",
+        0,
+        -7
+      ],
+      [
+        "deficit",
+        1,
+        7
+      ],
+      [
+        "legal",
+        2,
+        -16
+      ],
+      [
+        "missing",
+        2,
+        16
+      ],
+      [
+        "subtract",
+        0,
+        1
+      ],
+      [
+        "halt",
+        1,
+        16
+      ],
+      [
+        "legal",
+        4,
+        -16
+      ],
+      [
+        "complete",
+        0,
+        64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 4,
+    "seed": 20299525,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        1,
+        -7
+      ],
+      [
+        "conflict",
+        0,
+        -7
+      ],
+      [
+        "deficit",
+        0,
+        -1
+      ],
+      [
+        "halt",
+        2,
+        7
+      ],
+      [
+        "deficit",
+        2,
+        7
+      ],
+      [
+        "gate_cost",
+        0,
+        2
+      ],
+      [
+        "complete",
+        1,
+        2
+      ],
+      [
+        "idle",
+        1,
+        -64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 4,
+    "seed": 20299526,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        1,
+        -16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 4,
+    "seed": 20299527,
+    "proposal": 1,
+    "patch": [
+      [
+        "retain",
+        0,
+        -2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 5,
+    "seed": 20299618,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        2,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 5,
+    "seed": 20299619,
+    "proposal": 1,
+    "patch": [
+      [
+        "missing",
+        2,
+        -1
+      ],
+      [
+        "rank",
+        0,
+        -64
+      ],
+      [
+        "pick",
+        1,
+        2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 5,
+    "seed": 20299620,
+    "proposal": 1,
+    "patch": [
+      [
+        "gate_cost",
+        0,
+        2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 5,
+    "seed": 20299621,
+    "proposal": 1,
+    "patch": [
+      [
+        "halt",
+        2,
+        -2
+      ],
+      [
+        "rank",
+        2,
+        64
+      ],
+      [
+        "deficit",
+        2,
+        2
+      ],
+      [
+        "gate_idle",
+        0,
+        64
+      ],
+      [
+        "retain",
+        0,
+        -16
+      ],
+      [
+        "complete",
+        1,
+        1
+      ],
+      [
+        "pick",
+        2,
+        2
+      ],
+      [
+        "subtract",
+        1,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 5,
+    "seed": 20299622,
+    "proposal": 1,
+    "patch": [
+      [
+        "deficit",
+        1,
+        16
+      ],
+      [
+        "legal",
+        2,
+        64
+      ],
+      [
+        "missing",
+        1,
+        -16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 5,
+    "seed": 20299623,
+    "proposal": 1,
+    "patch": [
+      [
+        "pick",
+        2,
+        64
+      ],
+      [
+        "deficit",
+        0,
+        1
+      ],
+      [
+        "write",
+        1,
+        -7
+      ],
+      [
+        "legal",
+        2,
+        -64
+      ],
+      [
+        "rank",
+        3,
+        64
+      ],
+      [
+        "subtract",
+        1,
+        -16
+      ],
+      [
+        "gate_cost",
+        1,
+        -1
+      ],
+      [
+        "pick",
+        0,
+        64
+      ],
+      [
+        "retain",
+        2,
+        -64
+      ],
+      [
+        "write",
+        0,
+        16
+      ],
+      [
+        "rank",
+        0,
+        -7
+      ],
+      [
+        "missing",
+        2,
+        -16
+      ],
+      [
+        "subtract",
+        2,
+        -1
+      ],
+      [
+        "gate_idle",
+        1,
+        1
+      ],
+      [
+        "conflict",
+        0,
+        2
+      ],
+      [
+        "complete",
+        1,
+        -64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 5,
+    "seed": 20299624,
+    "proposal": 1,
+    "patch": [
+      [
+        "missing",
+        2,
+        -7
+      ],
+      [
+        "legal",
+        0,
+        64
+      ],
+      [
+        "complete",
+        0,
+        2
+      ],
+      [
+        "gate_cost",
+        0,
+        -7
+      ],
+      [
+        "legal",
+        4,
+        16
+      ],
+      [
+        "subtract",
+        1,
+        -7
+      ],
+      [
+        "write",
+        1,
+        7
+      ],
+      [
+        "gate_idle",
+        1,
+        -7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 5,
+    "seed": 20299625,
+    "proposal": 1,
+    "patch": [
+      [
+        "rank",
+        1,
+        -64
+      ],
+      [
+        "write",
+        1,
+        -1
+      ],
+      [
+        "missing",
+        2,
+        1
+      ],
+      [
+        "gate_cost",
+        0,
+        64
+      ],
+      [
+        "deficit",
+        1,
+        -64
+      ],
+      [
+        "gate_cost",
+        1,
+        -64
+      ],
+      [
+        "gate_idle",
+        0,
+        -1
+      ],
+      [
+        "complete",
+        0,
+        -64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 5,
+    "seed": 20299626,
+    "proposal": 1,
+    "patch": [
+      [
+        "rank",
+        0,
+        -64
+      ],
+      [
+        "write",
+        1,
+        -7
+      ],
+      [
+        "gate_idle",
+        0,
+        2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4b",
+    "trial": 5,
+    "seed": 20299627,
+    "proposal": 1,
+    "patch": [
+      [
+        "missing",
+        0,
+        -7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 1,
+    "seed": 20300218,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        3,
+        2
+      ],
+      [
+        "pick",
+        1,
+        -2
+      ],
+      [
+        "deficit",
+        2,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 1,
+    "seed": 20300219,
+    "proposal": 1,
+    "patch": [
+      [
+        "rank",
+        0,
+        -16
+      ],
+      [
+        "legal",
+        4,
+        -64
+      ],
+      [
+        "pick",
+        0,
+        7
+      ],
+      [
+        "rank",
+        3,
+        16
+      ],
+      [
+        "write",
+        1,
+        -64
+      ],
+      [
+        "idle",
+        1,
+        -16
+      ],
+      [
+        "absorb",
+        0,
+        -2
+      ],
+      [
+        "missing",
+        2,
+        -64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 1,
+    "seed": 20300220,
+    "proposal": 1,
+    "patch": [
+      [
+        "pick",
+        0,
+        1
+      ],
+      [
+        "subtract",
+        0,
+        7
+      ],
+      [
+        "gate_cost",
+        0,
+        -2
+      ],
+      [
+        "write",
+        2,
+        64
+      ],
+      [
+        "pick",
+        1,
+        -16
+      ],
+      [
+        "gate_idle",
+        1,
+        -64
+      ],
+      [
+        "subtract",
+        1,
+        -64
+      ],
+      [
+        "complete",
+        0,
+        -2
+      ],
+      [
+        "conflict",
+        0,
+        2
+      ],
+      [
+        "halt",
+        2,
+        1
+      ],
+      [
+        "missing",
+        0,
+        7
+      ],
+      [
+        "retain",
+        0,
+        -2
+      ],
+      [
+        "legal",
+        4,
+        1
+      ],
+      [
+        "retain",
+        2,
+        1
+      ],
+      [
+        "rank",
+        2,
+        -64
+      ],
+      [
+        "subtract",
+        2,
+        -64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 1,
+    "seed": 20300221,
+    "proposal": 1,
+    "patch": [
+      [
+        "gate_idle",
+        1,
+        -16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 1,
+    "seed": 20300222,
+    "proposal": 1,
+    "patch": [
+      [
+        "retain",
+        1,
+        2
+      ],
+      [
+        "missing",
+        0,
+        -2
+      ],
+      [
+        "legal",
+        0,
+        1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 1,
+    "seed": 20300223,
+    "proposal": 1,
+    "patch": [
+      [
+        "rank",
+        3,
+        7
+      ],
+      [
+        "conflict",
+        2,
+        -7
+      ],
+      [
+        "subtract",
+        0,
+        -2
+      ],
+      [
+        "retain",
+        0,
+        -64
+      ],
+      [
+        "rank",
+        2,
+        7
+      ],
+      [
+        "missing",
+        2,
+        -16
+      ],
+      [
+        "deficit",
+        2,
+        16
+      ],
+      [
+        "halt",
+        1,
+        1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 1,
+    "seed": 20300224,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        3,
+        -2
+      ],
+      [
+        "gate_idle",
+        1,
+        16
+      ],
+      [
+        "halt",
+        1,
+        1
+      ],
+      [
+        "missing",
+        0,
+        -64
+      ],
+      [
+        "write",
+        1,
+        -1
+      ],
+      [
+        "deficit",
+        0,
+        1
+      ],
+      [
+        "legal",
+        2,
+        -16
+      ],
+      [
+        "subtract",
+        0,
+        16
+      ],
+      [
+        "gate_cost",
+        0,
+        2
+      ],
+      [
+        "retain",
+        2,
+        2
+      ],
+      [
+        "rank",
+        3,
+        64
+      ],
+      [
+        "subtract",
+        1,
+        1
+      ],
+      [
+        "rank",
+        0,
+        -2
+      ],
+      [
+        "rank",
+        2,
+        64
+      ],
+      [
+        "deficit",
+        2,
+        7
+      ],
+      [
+        "pick",
+        2,
+        1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 1,
+    "seed": 20300225,
+    "proposal": 1,
+    "patch": [
+      [
+        "rank",
+        3,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 1,
+    "seed": 20300226,
+    "proposal": 1,
+    "patch": [
+      [
+        "subtract",
+        0,
+        -16
+      ],
+      [
+        "halt",
+        0,
+        7
+      ],
+      [
+        "retain",
+        1,
+        -16
+      ],
+      [
+        "deficit",
+        2,
+        1
+      ],
+      [
+        "subtract",
+        2,
+        -2
+      ],
+      [
+        "write",
+        2,
+        -1
+      ],
+      [
+        "pick",
+        2,
+        -2
+      ],
+      [
+        "pick",
+        1,
+        -16
+      ],
+      [
+        "idle",
+        1,
+        7
+      ],
+      [
+        "rank",
+        2,
+        2
+      ],
+      [
+        "missing",
+        0,
+        7
+      ],
+      [
+        "deficit",
+        0,
+        64
+      ],
+      [
+        "legal",
+        1,
+        1
+      ],
+      [
+        "subtract",
+        1,
+        1
+      ],
+      [
+        "gate_idle",
+        1,
+        1
+      ],
+      [
+        "missing",
+        2,
+        -64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 1,
+    "seed": 20300227,
+    "proposal": 1,
+    "patch": [
+      [
+        "write",
+        1,
+        16
+      ],
+      [
+        "subtract",
+        1,
+        64
+      ],
+      [
+        "deficit",
+        0,
+        16
+      ],
+      [
+        "retain",
+        2,
+        -2
+      ],
+      [
+        "gate_cost",
+        0,
+        -16
+      ],
+      [
+        "write",
+        2,
+        16
+      ],
+      [
+        "idle",
+        1,
+        1
+      ],
+      [
+        "subtract",
+        0,
+        1
+      ],
+      [
+        "missing",
+        1,
+        7
+      ],
+      [
+        "deficit",
+        1,
+        7
+      ],
+      [
+        "rank",
+        0,
+        -2
+      ],
+      [
+        "rank",
+        1,
+        16
+      ],
+      [
+        "conflict",
+        1,
+        16
+      ],
+      [
+        "legal",
+        1,
+        -1
+      ],
+      [
+        "idle",
+        0,
+        64
+      ],
+      [
+        "missing",
+        0,
+        -16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 2,
+    "seed": 20300318,
+    "proposal": 1,
+    "patch": [
+      [
+        "complete",
+        1,
+        -16
+      ],
+      [
+        "pick",
+        2,
+        64
+      ],
+      [
+        "legal",
+        2,
+        64
+      ],
+      [
+        "write",
+        0,
+        2
+      ],
+      [
+        "conflict",
+        0,
+        -64
+      ],
+      [
+        "deficit",
+        0,
+        7
+      ],
+      [
+        "halt",
+        2,
+        -7
+      ],
+      [
+        "retain",
+        2,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 2,
+    "seed": 20300319,
+    "proposal": 1,
+    "patch": [
+      [
+        "pick",
+        2,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 2,
+    "seed": 20300320,
+    "proposal": 1,
+    "patch": [
+      [
+        "pick",
+        1,
+        64
+      ],
+      [
+        "pick",
+        0,
+        64
+      ],
+      [
+        "retain",
+        1,
+        -64
+      ],
+      [
+        "deficit",
+        0,
+        -7
+      ],
+      [
+        "deficit",
+        1,
+        1
+      ],
+      [
+        "subtract",
+        2,
+        7
+      ],
+      [
+        "rank",
+        0,
+        7
+      ],
+      [
+        "deficit",
+        2,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 2,
+    "seed": 20300321,
+    "proposal": 1,
+    "patch": [
+      [
+        "missing",
+        1,
+        -64
+      ],
+      [
+        "legal",
+        2,
+        -7
+      ],
+      [
+        "absorb",
+        0,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 2,
+    "seed": 20300322,
+    "proposal": 1,
+    "patch": [
+      [
+        "conflict",
+        1,
+        16
+      ],
+      [
+        "deficit",
+        0,
+        16
+      ],
+      [
+        "rank",
+        1,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 2,
+    "seed": 20300323,
+    "proposal": 1,
+    "patch": [
+      [
+        "missing",
+        1,
+        7
+      ],
+      [
+        "pick",
+        2,
+        1
+      ],
+      [
+        "gate_cost",
+        1,
+        -64
+      ],
+      [
+        "rank",
+        1,
+        1
+      ],
+      [
+        "complete",
+        0,
+        64
+      ],
+      [
+        "conflict",
+        0,
+        1
+      ],
+      [
+        "retain",
+        0,
+        -1
+      ],
+      [
+        "gate_idle",
+        0,
+        7
+      ],
+      [
+        "idle",
+        0,
+        7
+      ],
+      [
+        "pick",
+        1,
+        -16
+      ],
+      [
+        "legal",
+        3,
+        -16
+      ],
+      [
+        "missing",
+        2,
+        64
+      ],
+      [
+        "write",
+        1,
+        1
+      ],
+      [
+        "conflict",
+        1,
+        64
+      ],
+      [
+        "deficit",
+        2,
+        16
+      ],
+      [
+        "legal",
+        2,
+        -7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 2,
+    "seed": 20300324,
+    "proposal": 1,
+    "patch": [
+      [
+        "gate_idle",
+        0,
+        -64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 2,
+    "seed": 20300325,
+    "proposal": 1,
+    "patch": [
+      [
+        "complete",
+        1,
+        64
+      ],
+      [
+        "missing",
+        1,
+        -16
+      ],
+      [
+        "gate_cost",
+        1,
+        -7
+      ],
+      [
+        "idle",
+        1,
+        16
+      ],
+      [
+        "write",
+        2,
+        -1
+      ],
+      [
+        "rank",
+        0,
+        -7
+      ],
+      [
+        "subtract",
+        1,
+        -64
+      ],
+      [
+        "legal",
+        3,
+        -7
+      ],
+      [
+        "deficit",
+        2,
+        -64
+      ],
+      [
+        "legal",
+        0,
+        -2
+      ],
+      [
+        "subtract",
+        2,
+        -16
+      ],
+      [
+        "retain",
+        0,
+        -1
+      ],
+      [
+        "pick",
+        0,
+        -7
+      ],
+      [
+        "idle",
+        0,
+        -2
+      ],
+      [
+        "conflict",
+        0,
+        -7
+      ],
+      [
+        "legal",
+        4,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 2,
+    "seed": 20300326,
+    "proposal": 1,
+    "patch": [
+      [
+        "rank",
+        0,
+        -7
+      ],
+      [
+        "missing",
+        1,
+        2
+      ],
+      [
+        "rank",
+        2,
+        -7
+      ],
+      [
+        "missing",
+        0,
+        -16
+      ],
+      [
+        "gate_cost",
+        0,
+        -16
+      ],
+      [
+        "absorb",
+        0,
+        16
+      ],
+      [
+        "complete",
+        1,
+        -2
+      ],
+      [
+        "gate_idle",
+        1,
+        7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 2,
+    "seed": 20300327,
+    "proposal": 1,
+    "patch": [
+      [
+        "absorb",
+        0,
+        16
+      ],
+      [
+        "gate_idle",
+        1,
+        -64
+      ],
+      [
+        "legal",
+        1,
+        64
+      ],
+      [
+        "halt",
+        2,
+        -2
+      ],
+      [
+        "legal",
+        4,
+        64
+      ],
+      [
+        "retain",
+        2,
+        -64
+      ],
+      [
+        "complete",
+        1,
+        -16
+      ],
+      [
+        "rank",
+        3,
+        -2
+      ],
+      [
+        "retain",
+        1,
+        -2
+      ],
+      [
+        "conflict",
+        1,
+        2
+      ],
+      [
+        "halt",
+        0,
+        -2
+      ],
+      [
+        "legal",
+        2,
+        64
+      ],
+      [
+        "missing",
+        1,
+        2
+      ],
+      [
+        "pick",
+        1,
+        16
+      ],
+      [
+        "deficit",
+        2,
+        7
+      ],
+      [
+        "rank",
+        0,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 3,
+    "seed": 20300418,
+    "proposal": 1,
+    "patch": [
+      [
+        "halt",
+        2,
+        -1
+      ],
+      [
+        "rank",
+        2,
+        16
+      ],
+      [
+        "rank",
+        0,
+        -1
+      ],
+      [
+        "write",
+        0,
+        2
+      ],
+      [
+        "conflict",
+        2,
+        2
+      ],
+      [
+        "retain",
+        0,
+        2
+      ],
+      [
+        "retain",
+        1,
+        2
+      ],
+      [
+        "gate_cost",
+        0,
+        -64
+      ],
+      [
+        "halt",
+        1,
+        -16
+      ],
+      [
+        "legal",
+        0,
+        1
+      ],
+      [
+        "complete",
+        0,
+        -16
+      ],
+      [
+        "deficit",
+        2,
+        -64
+      ],
+      [
+        "complete",
+        1,
+        1
+      ],
+      [
+        "pick",
+        0,
+        -1
+      ],
+      [
+        "absorb",
+        0,
+        1
+      ],
+      [
+        "subtract",
+        0,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": true
+  },
+  {
+    "policy": "4c",
+    "trial": 3,
+    "seed": 20300418,
+    "proposal": 2,
+    "patch": [
+      [
+        "pick",
+        0,
+        64
+      ],
+      [
+        "legal",
+        2,
+        -2
+      ],
+      [
+        "retain",
+        0,
+        -7
+      ],
+      [
+        "missing",
+        0,
+        -2
+      ],
+      [
+        "gate_cost",
+        1,
+        1
+      ],
+      [
+        "rank",
+        2,
+        -7
+      ],
+      [
+        "pick",
+        2,
+        -1
+      ],
+      [
+        "subtract",
+        0,
+        7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 3,
+    "seed": 20300419,
+    "proposal": 1,
+    "patch": [
+      [
+        "retain",
+        0,
+        1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 3,
+    "seed": 20300419,
+    "proposal": 2,
+    "patch": [
+      [
+        "legal",
+        1,
+        64
+      ],
+      [
+        "pick",
+        1,
+        -16
+      ],
+      [
+        "pick",
+        0,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 3,
+    "seed": 20300420,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        1,
+        -1
+      ],
+      [
+        "absorb",
+        0,
+        1
+      ],
+      [
+        "deficit",
+        0,
+        -2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 3,
+    "seed": 20300420,
+    "proposal": 2,
+    "patch": [
+      [
+        "deficit",
+        1,
+        -2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 3,
+    "seed": 20300421,
+    "proposal": 1,
+    "patch": [
+      [
+        "idle",
+        0,
+        1
+      ],
+      [
+        "legal",
+        2,
+        7
+      ],
+      [
+        "legal",
+        3,
+        -2
+      ],
+      [
+        "conflict",
+        1,
+        -2
+      ],
+      [
+        "write",
+        1,
+        -7
+      ],
+      [
+        "deficit",
+        1,
+        -2
+      ],
+      [
+        "rank",
+        0,
+        2
+      ],
+      [
+        "gate_cost",
+        1,
+        2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 3,
+    "seed": 20300421,
+    "proposal": 2,
+    "patch": [
+      [
+        "pick",
+        1,
+        2
+      ],
+      [
+        "deficit",
+        1,
+        -2
+      ],
+      [
+        "legal",
+        1,
+        -2
+      ],
+      [
+        "rank",
+        1,
+        16
+      ],
+      [
+        "idle",
+        1,
+        64
+      ],
+      [
+        "retain",
+        0,
+        16
+      ],
+      [
+        "gate_cost",
+        0,
+        -1
+      ],
+      [
+        "write",
+        0,
+        64
+      ],
+      [
+        "gate_idle",
+        0,
+        16
+      ],
+      [
+        "gate_idle",
+        1,
+        -16
+      ],
+      [
+        "halt",
+        1,
+        -1
+      ],
+      [
+        "rank",
+        0,
+        -16
+      ],
+      [
+        "idle",
+        0,
+        -64
+      ],
+      [
+        "deficit",
+        2,
+        7
+      ],
+      [
+        "legal",
+        3,
+        -7
+      ],
+      [
+        "rank",
+        2,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 3,
+    "seed": 20300422,
+    "proposal": 1,
+    "patch": [
+      [
+        "gate_cost",
+        0,
+        2
+      ],
+      [
+        "legal",
+        0,
+        16
+      ],
+      [
+        "retain",
+        2,
+        2
+      ],
+      [
+        "legal",
+        3,
+        1
+      ],
+      [
+        "idle",
+        0,
+        1
+      ],
+      [
+        "legal",
+        4,
+        1
+      ],
+      [
+        "subtract",
+        1,
+        16
+      ],
+      [
+        "write",
+        0,
+        2
+      ],
+      [
+        "deficit",
+        2,
+        2
+      ],
+      [
+        "write",
+        1,
+        1
+      ],
+      [
+        "conflict",
+        1,
+        1
+      ],
+      [
+        "retain",
+        1,
+        -2
+      ],
+      [
+        "retain",
+        0,
+        2
+      ],
+      [
+        "conflict",
+        2,
+        -7
+      ],
+      [
+        "idle",
+        1,
+        -16
+      ],
+      [
+        "write",
+        2,
+        -64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 3,
+    "seed": 20300422,
+    "proposal": 2,
+    "patch": [
+      [
+        "deficit",
+        0,
+        7
+      ],
+      [
+        "pick",
+        1,
+        16
+      ],
+      [
+        "complete",
+        1,
+        -64
+      ],
+      [
+        "deficit",
+        1,
+        -16
+      ],
+      [
+        "legal",
+        1,
+        64
+      ],
+      [
+        "idle",
+        0,
+        -7
+      ],
+      [
+        "write",
+        2,
+        -2
+      ],
+      [
+        "legal",
+        2,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 3,
+    "seed": 20300423,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        4,
+        -2
+      ],
+      [
+        "absorb",
+        0,
+        -7
+      ],
+      [
+        "conflict",
+        2,
+        -7
+      ],
+      [
+        "conflict",
+        1,
+        -7
+      ],
+      [
+        "write",
+        0,
+        64
+      ],
+      [
+        "legal",
+        3,
+        -64
+      ],
+      [
+        "legal",
+        0,
+        16
+      ],
+      [
+        "write",
+        2,
+        64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 3,
+    "seed": 20300423,
+    "proposal": 2,
+    "patch": [
+      [
+        "retain",
+        0,
+        1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 3,
+    "seed": 20300424,
+    "proposal": 1,
+    "patch": [
+      [
+        "write",
+        1,
+        -16
+      ],
+      [
+        "halt",
+        0,
+        7
+      ],
+      [
+        "complete",
+        1,
+        -2
+      ],
+      [
+        "deficit",
+        0,
+        64
+      ],
+      [
+        "legal",
+        4,
+        -7
+      ],
+      [
+        "gate_idle",
+        0,
+        -64
+      ],
+      [
+        "retain",
+        0,
+        -16
+      ],
+      [
+        "pick",
+        0,
+        -16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 3,
+    "seed": 20300424,
+    "proposal": 2,
+    "patch": [
+      [
+        "subtract",
+        1,
+        -2
+      ],
+      [
+        "idle",
+        1,
+        -1
+      ],
+      [
+        "gate_idle",
+        0,
+        64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 3,
+    "seed": 20300425,
+    "proposal": 1,
+    "patch": [
+      [
+        "gate_cost",
+        0,
+        -1
+      ],
+      [
+        "gate_idle",
+        0,
+        -7
+      ],
+      [
+        "complete",
+        0,
+        2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 3,
+    "seed": 20300425,
+    "proposal": 2,
+    "patch": [
+      [
+        "halt",
+        0,
+        16
+      ],
+      [
+        "rank",
+        3,
+        1
+      ],
+      [
+        "absorb",
+        0,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 3,
+    "seed": 20300426,
+    "proposal": 1,
+    "patch": [
+      [
+        "gate_idle",
+        0,
+        64
+      ],
+      [
+        "retain",
+        2,
+        64
+      ],
+      [
+        "pick",
+        1,
+        -16
+      ],
+      [
+        "deficit",
+        2,
+        -2
+      ],
+      [
+        "rank",
+        0,
+        7
+      ],
+      [
+        "write",
+        2,
+        2
+      ],
+      [
+        "deficit",
+        1,
+        7
+      ],
+      [
+        "pick",
+        2,
+        64
+      ],
+      [
+        "retain",
+        0,
+        -7
+      ],
+      [
+        "halt",
+        2,
+        7
+      ],
+      [
+        "conflict",
+        1,
+        64
+      ],
+      [
+        "missing",
+        2,
+        -16
+      ],
+      [
+        "retain",
+        1,
+        -64
+      ],
+      [
+        "gate_cost",
+        1,
+        7
+      ],
+      [
+        "legal",
+        1,
+        -7
+      ],
+      [
+        "rank",
+        1,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 3,
+    "seed": 20300426,
+    "proposal": 2,
+    "patch": [
+      [
+        "missing",
+        0,
+        1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 3,
+    "seed": 20300427,
+    "proposal": 1,
+    "patch": [
+      [
+        "complete",
+        0,
+        7
+      ],
+      [
+        "rank",
+        3,
+        2
+      ],
+      [
+        "missing",
+        0,
+        -2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 3,
+    "seed": 20300427,
+    "proposal": 2,
+    "patch": [
+      [
+        "pick",
+        1,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 4,
+    "seed": 20300518,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        4,
+        -2
+      ],
+      [
+        "legal",
+        0,
+        64
+      ],
+      [
+        "rank",
+        2,
+        64
+      ],
+      [
+        "write",
+        0,
+        -64
+      ],
+      [
+        "legal",
+        3,
+        16
+      ],
+      [
+        "gate_idle",
+        1,
+        2
+      ],
+      [
+        "absorb",
+        0,
+        -2
+      ],
+      [
+        "halt",
+        0,
+        -7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 4,
+    "seed": 20300518,
+    "proposal": 2,
+    "patch": [
+      [
+        "idle",
+        0,
+        -7
+      ],
+      [
+        "rank",
+        2,
+        -16
+      ],
+      [
+        "deficit",
+        1,
+        16
+      ],
+      [
+        "deficit",
+        2,
+        -64
+      ],
+      [
+        "retain",
+        0,
+        -1
+      ],
+      [
+        "gate_idle",
+        0,
+        64
+      ],
+      [
+        "pick",
+        1,
+        -1
+      ],
+      [
+        "deficit",
+        0,
+        -64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 4,
+    "seed": 20300519,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        4,
+        2
+      ],
+      [
+        "write",
+        2,
+        2
+      ],
+      [
+        "subtract",
+        2,
+        -7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 4,
+    "seed": 20300519,
+    "proposal": 2,
+    "patch": [
+      [
+        "idle",
+        0,
+        -2
+      ],
+      [
+        "gate_cost",
+        0,
+        -64
+      ],
+      [
+        "legal",
+        0,
+        7
+      ],
+      [
+        "write",
+        0,
+        -2
+      ],
+      [
+        "missing",
+        1,
+        -1
+      ],
+      [
+        "gate_idle",
+        1,
+        -7
+      ],
+      [
+        "halt",
+        2,
+        -2
+      ],
+      [
+        "idle",
+        1,
+        16
+      ],
+      [
+        "legal",
+        2,
+        -7
+      ],
+      [
+        "absorb",
+        0,
+        1
+      ],
+      [
+        "conflict",
+        1,
+        64
+      ],
+      [
+        "retain",
+        0,
+        -1
+      ],
+      [
+        "rank",
+        3,
+        16
+      ],
+      [
+        "subtract",
+        2,
+        1
+      ],
+      [
+        "pick",
+        0,
+        -16
+      ],
+      [
+        "deficit",
+        2,
+        -64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 4,
+    "seed": 20300520,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        0,
+        64
+      ],
+      [
+        "gate_cost",
+        1,
+        64
+      ],
+      [
+        "rank",
+        2,
+        7
+      ],
+      [
+        "rank",
+        0,
+        -64
+      ],
+      [
+        "absorb",
+        0,
+        -1
+      ],
+      [
+        "pick",
+        0,
+        64
+      ],
+      [
+        "idle",
+        1,
+        -64
+      ],
+      [
+        "deficit",
+        2,
+        16
+      ],
+      [
+        "rank",
+        1,
+        16
+      ],
+      [
+        "conflict",
+        2,
+        -2
+      ],
+      [
+        "subtract",
+        0,
+        -64
+      ],
+      [
+        "retain",
+        2,
+        -64
+      ],
+      [
+        "missing",
+        1,
+        7
+      ],
+      [
+        "conflict",
+        0,
+        64
+      ],
+      [
+        "gate_idle",
+        1,
+        16
+      ],
+      [
+        "gate_cost",
+        0,
+        1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 4,
+    "seed": 20300520,
+    "proposal": 2,
+    "patch": [
+      [
+        "pick",
+        0,
+        7
+      ],
+      [
+        "halt",
+        1,
+        1
+      ],
+      [
+        "rank",
+        2,
+        7
+      ],
+      [
+        "conflict",
+        1,
+        64
+      ],
+      [
+        "subtract",
+        2,
+        64
+      ],
+      [
+        "missing",
+        1,
+        -1
+      ],
+      [
+        "retain",
+        0,
+        64
+      ],
+      [
+        "idle",
+        1,
+        7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 4,
+    "seed": 20300521,
+    "proposal": 1,
+    "patch": [
+      [
+        "subtract",
+        1,
+        7
+      ],
+      [
+        "retain",
+        2,
+        2
+      ],
+      [
+        "rank",
+        2,
+        2
+      ],
+      [
+        "write",
+        0,
+        1
+      ],
+      [
+        "complete",
+        1,
+        7
+      ],
+      [
+        "missing",
+        2,
+        7
+      ],
+      [
+        "pick",
+        1,
+        -7
+      ],
+      [
+        "deficit",
+        1,
+        2
+      ],
+      [
+        "missing",
+        1,
+        64
+      ],
+      [
+        "retain",
+        0,
+        -2
+      ],
+      [
+        "deficit",
+        0,
+        1
+      ],
+      [
+        "gate_cost",
+        1,
+        -1
+      ],
+      [
+        "conflict",
+        1,
+        -1
+      ],
+      [
+        "pick",
+        0,
+        -64
+      ],
+      [
+        "legal",
+        1,
+        64
+      ],
+      [
+        "deficit",
+        2,
+        -2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 4,
+    "seed": 20300521,
+    "proposal": 2,
+    "patch": [
+      [
+        "write",
+        1,
+        -64
+      ],
+      [
+        "write",
+        2,
+        7
+      ],
+      [
+        "subtract",
+        1,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 4,
+    "seed": 20300522,
+    "proposal": 1,
+    "patch": [
+      [
+        "subtract",
+        2,
+        1
+      ],
+      [
+        "retain",
+        0,
+        16
+      ],
+      [
+        "missing",
+        1,
+        7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 4,
+    "seed": 20300522,
+    "proposal": 2,
+    "patch": [
+      [
+        "legal",
+        2,
+        -1
+      ],
+      [
+        "gate_idle",
+        0,
+        -1
+      ],
+      [
+        "gate_cost",
+        1,
+        -16
+      ],
+      [
+        "deficit",
+        0,
+        2
+      ],
+      [
+        "deficit",
+        1,
+        -16
+      ],
+      [
+        "halt",
+        2,
+        2
+      ],
+      [
+        "subtract",
+        1,
+        16
+      ],
+      [
+        "rank",
+        3,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 4,
+    "seed": 20300523,
+    "proposal": 1,
+    "patch": [
+      [
+        "complete",
+        1,
+        1
+      ],
+      [
+        "conflict",
+        1,
+        1
+      ],
+      [
+        "legal",
+        2,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 4,
+    "seed": 20300523,
+    "proposal": 2,
+    "patch": [
+      [
+        "idle",
+        1,
+        2
+      ],
+      [
+        "gate_idle",
+        1,
+        -2
+      ],
+      [
+        "halt",
+        2,
+        -16
+      ],
+      [
+        "rank",
+        3,
+        7
+      ],
+      [
+        "complete",
+        1,
+        64
+      ],
+      [
+        "legal",
+        2,
+        2
+      ],
+      [
+        "absorb",
+        0,
+        -64
+      ],
+      [
+        "legal",
+        1,
+        -64
+      ],
+      [
+        "retain",
+        2,
+        -2
+      ],
+      [
+        "legal",
+        0,
+        7
+      ],
+      [
+        "write",
+        2,
+        -1
+      ],
+      [
+        "deficit",
+        2,
+        7
+      ],
+      [
+        "rank",
+        0,
+        64
+      ],
+      [
+        "gate_idle",
+        0,
+        7
+      ],
+      [
+        "write",
+        1,
+        -7
+      ],
+      [
+        "rank",
+        2,
+        64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 4,
+    "seed": 20300524,
+    "proposal": 1,
+    "patch": [
+      [
+        "pick",
+        2,
+        -64
+      ],
+      [
+        "subtract",
+        2,
+        -2
+      ],
+      [
+        "rank",
+        1,
+        -2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 4,
+    "seed": 20300524,
+    "proposal": 2,
+    "patch": [
+      [
+        "subtract",
+        2,
+        64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 4,
+    "seed": 20300525,
+    "proposal": 1,
+    "patch": [
+      [
+        "pick",
+        0,
+        1
+      ],
+      [
+        "complete",
+        1,
+        64
+      ],
+      [
+        "subtract",
+        0,
+        -64
+      ],
+      [
+        "write",
+        1,
+        -16
+      ],
+      [
+        "rank",
+        0,
+        -16
+      ],
+      [
+        "retain",
+        0,
+        16
+      ],
+      [
+        "write",
+        2,
+        -64
+      ],
+      [
+        "idle",
+        1,
+        -2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": true
+  },
+  {
+    "policy": "4c",
+    "trial": 4,
+    "seed": 20300525,
+    "proposal": 2,
+    "patch": [
+      [
+        "write",
+        1,
+        -16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 4,
+    "seed": 20300526,
+    "proposal": 1,
+    "patch": [
+      [
+        "retain",
+        1,
+        -64
+      ],
+      [
+        "deficit",
+        0,
+        -16
+      ],
+      [
+        "rank",
+        1,
+        -64
+      ],
+      [
+        "gate_idle",
+        1,
+        16
+      ],
+      [
+        "subtract",
+        0,
+        7
+      ],
+      [
+        "idle",
+        0,
+        -64
+      ],
+      [
+        "deficit",
+        2,
+        7
+      ],
+      [
+        "conflict",
+        1,
+        64
+      ],
+      [
+        "write",
+        1,
+        1
+      ],
+      [
+        "legal",
+        4,
+        -2
+      ],
+      [
+        "rank",
+        0,
+        -1
+      ],
+      [
+        "gate_cost",
+        0,
+        64
+      ],
+      [
+        "missing",
+        2,
+        7
+      ],
+      [
+        "pick",
+        0,
+        7
+      ],
+      [
+        "halt",
+        2,
+        7
+      ],
+      [
+        "legal",
+        2,
+        -7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 4,
+    "seed": 20300526,
+    "proposal": 2,
+    "patch": [
+      [
+        "idle",
+        0,
+        -16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 4,
+    "seed": 20300527,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        2,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 4,
+    "seed": 20300527,
+    "proposal": 2,
+    "patch": [
+      [
+        "legal",
+        3,
+        -2
+      ],
+      [
+        "halt",
+        1,
+        1
+      ],
+      [
+        "retain",
+        2,
+        1
+      ],
+      [
+        "missing",
+        0,
+        -1
+      ],
+      [
+        "conflict",
+        0,
+        7
+      ],
+      [
+        "rank",
+        0,
+        -16
+      ],
+      [
+        "retain",
+        1,
+        -64
+      ],
+      [
+        "conflict",
+        1,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 5,
+    "seed": 20300618,
+    "proposal": 1,
+    "patch": [
+      [
+        "idle",
+        0,
+        2
+      ],
+      [
+        "halt",
+        1,
+        7
+      ],
+      [
+        "pick",
+        1,
+        -7
+      ],
+      [
+        "gate_cost",
+        0,
+        64
+      ],
+      [
+        "deficit",
+        0,
+        1
+      ],
+      [
+        "conflict",
+        2,
+        64
+      ],
+      [
+        "subtract",
+        2,
+        1
+      ],
+      [
+        "legal",
+        2,
+        16
+      ],
+      [
+        "gate_idle",
+        1,
+        -16
+      ],
+      [
+        "conflict",
+        0,
+        7
+      ],
+      [
+        "retain",
+        2,
+        1
+      ],
+      [
+        "write",
+        2,
+        -1
+      ],
+      [
+        "write",
+        1,
+        2
+      ],
+      [
+        "subtract",
+        1,
+        -16
+      ],
+      [
+        "deficit",
+        1,
+        7
+      ],
+      [
+        "pick",
+        2,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": true
+  },
+  {
+    "policy": "4c",
+    "trial": 5,
+    "seed": 20300619,
+    "proposal": 1,
+    "patch": [
+      [
+        "subtract",
+        1,
+        -1
+      ],
+      [
+        "pick",
+        0,
+        64
+      ],
+      [
+        "subtract",
+        0,
+        2
+      ],
+      [
+        "gate_idle",
+        0,
+        -64
+      ],
+      [
+        "legal",
+        3,
+        16
+      ],
+      [
+        "rank",
+        0,
+        16
+      ],
+      [
+        "conflict",
+        2,
+        -7
+      ],
+      [
+        "conflict",
+        0,
+        16
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 5,
+    "seed": 20300620,
+    "proposal": 1,
+    "patch": [
+      [
+        "retain",
+        2,
+        1
+      ],
+      [
+        "subtract",
+        2,
+        -16
+      ],
+      [
+        "conflict",
+        2,
+        2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": true
+  },
+  {
+    "policy": "4c",
+    "trial": 5,
+    "seed": 20300621,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        2,
+        64
+      ],
+      [
+        "deficit",
+        1,
+        -2
+      ],
+      [
+        "missing",
+        2,
+        16
+      ],
+      [
+        "gate_cost",
+        1,
+        64
+      ],
+      [
+        "write",
+        1,
+        -2
+      ],
+      [
+        "conflict",
+        2,
+        -64
+      ],
+      [
+        "pick",
+        0,
+        1
+      ],
+      [
+        "retain",
+        0,
+        -16
+      ],
+      [
+        "subtract",
+        0,
+        -64
+      ],
+      [
+        "pick",
+        1,
+        -1
+      ],
+      [
+        "deficit",
+        2,
+        1
+      ],
+      [
+        "conflict",
+        0,
+        64
+      ],
+      [
+        "legal",
+        4,
+        -16
+      ],
+      [
+        "write",
+        2,
+        1
+      ],
+      [
+        "idle",
+        1,
+        7
+      ],
+      [
+        "legal",
+        1,
+        2
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 5,
+    "seed": 20300622,
+    "proposal": 1,
+    "patch": [
+      [
+        "subtract",
+        1,
+        -7
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      1.0
+    ],
+    "accepted": true
+  },
+  {
+    "policy": "4c",
+    "trial": 5,
+    "seed": 20300623,
+    "proposal": 1,
+    "patch": [
+      [
+        "halt",
+        2,
+        7
+      ],
+      [
+        "retain",
+        0,
+        -64
+      ],
+      [
+        "conflict",
+        0,
+        1
+      ],
+      [
+        "missing",
+        1,
+        2
+      ],
+      [
+        "legal",
+        1,
+        -64
+      ],
+      [
+        "legal",
+        0,
+        -64
+      ],
+      [
+        "idle",
+        0,
+        1
+      ],
+      [
+        "conflict",
+        2,
+        -64
+      ],
+      [
+        "gate_cost",
+        1,
+        -2
+      ],
+      [
+        "halt",
+        0,
+        64
+      ],
+      [
+        "write",
+        2,
+        16
+      ],
+      [
+        "legal",
+        3,
+        -16
+      ],
+      [
+        "gate_cost",
+        0,
+        64
+      ],
+      [
+        "rank",
+        2,
+        -64
+      ],
+      [
+        "legal",
+        2,
+        -16
+      ],
+      [
+        "retain",
+        2,
+        1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 5,
+    "seed": 20300624,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        2,
+        7
+      ],
+      [
+        "legal",
+        1,
+        -64
+      ],
+      [
+        "missing",
+        2,
+        -2
+      ],
+      [
+        "conflict",
+        2,
+        -1
+      ],
+      [
+        "absorb",
+        0,
+        -7
+      ],
+      [
+        "deficit",
+        1,
+        64
+      ],
+      [
+        "write",
+        0,
+        1
+      ],
+      [
+        "idle",
+        1,
+        1
+      ],
+      [
+        "legal",
+        3,
+        -7
+      ],
+      [
+        "complete",
+        0,
+        -2
+      ],
+      [
+        "rank",
+        0,
+        2
+      ],
+      [
+        "retain",
+        0,
+        -2
+      ],
+      [
+        "legal",
+        4,
+        -64
+      ],
+      [
+        "halt",
+        2,
+        64
+      ],
+      [
+        "deficit",
+        0,
+        16
+      ],
+      [
+        "write",
+        1,
+        64
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 5,
+    "seed": 20300625,
+    "proposal": 1,
+    "patch": [
+      [
+        "legal",
+        2,
+        -16
+      ],
+      [
+        "halt",
+        0,
+        -2
+      ],
+      [
+        "retain",
+        0,
+        -7
+      ],
+      [
+        "legal",
+        3,
+        -2
+      ],
+      [
+        "gate_cost",
+        0,
+        -16
+      ],
+      [
+        "complete",
+        1,
+        -7
+      ],
+      [
+        "missing",
+        2,
+        -64
+      ],
+      [
+        "gate_idle",
+        0,
+        64
+      ],
+      [
+        "write",
+        1,
+        2
+      ],
+      [
+        "write",
+        2,
+        -1
+      ],
+      [
+        "write",
+        0,
+        -64
+      ],
+      [
+        "missing",
+        0,
+        -2
+      ],
+      [
+        "deficit",
+        2,
+        7
+      ],
+      [
+        "halt",
+        2,
+        16
+      ],
+      [
+        "rank",
+        2,
+        -64
+      ],
+      [
+        "pick",
+        1,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 5,
+    "seed": 20300626,
+    "proposal": 1,
+    "patch": [
+      [
+        "write",
+        1,
+        -1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.3142857142857143
+    ],
+    "accepted": false
+  },
+  {
+    "policy": "4c",
+    "trial": 5,
+    "seed": 20300627,
+    "proposal": 1,
+    "patch": [
+      [
+        "rank",
+        1,
+        64
+      ],
+      [
+        "write",
+        2,
+        -7
+      ],
+      [
+        "halt",
+        2,
+        -7
+      ],
+      [
+        "legal",
+        3,
+        7
+      ],
+      [
+        "legal",
+        2,
+        64
+      ],
+      [
+        "retain",
+        1,
+        -2
+      ],
+      [
+        "subtract",
+        0,
+        -16
+      ],
+      [
+        "subtract",
+        2,
+        1
+      ]
+    ],
+    "rank": [
+      0,
+      0,
+      0.0
+    ],
+    "accepted": false
+  }
+]

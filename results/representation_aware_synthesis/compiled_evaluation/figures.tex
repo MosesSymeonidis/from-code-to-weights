@@ -1,0 +1,26 @@
+% Requires graphicx. Paths are relative to the study directory.
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{compiled_evaluation/resident-t4.pdf}
+  \caption{Synchronized resident latency on the Tesla T4 for 64 workloads,
+  64 hosts, and a batch of eight. Each run uses prepared inputs. A pools
+  both independent scenarios at each of four conflict densities. Direct
+  uses compact costs for structured C and dense costs for arbitrary C.}
+  \label{fig:compiled-resident}
+\end{figure}
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{compiled_evaluation/launches-t4.pdf}
+  \caption{Profiled CUDA kernel events for the 64-by-64 batch-eight
+  configuration. The frozen variants execute eight single instances in
+  sequence. The batched variants use one recurrence across the batch.}
+  \label{fig:compiled-launches}
+\end{figure}
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{compiled_evaluation/memory-t4.pdf}
+  \caption{Incremental allocator high-water during the entire request on
+  T4, including the newly uploaded input. Direct uses compact costs for
+  structured C and dense costs for arbitrary C.}
+  \label{fig:compiled-memory}
+\end{figure}

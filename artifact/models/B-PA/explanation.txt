@@ -1,0 +1,46 @@
+Quick status: torch isn't installed in my sandbox, so I read the exported graph (model.json inside the .pt2) directly. I've finished tracing it, and here is the explanation.
+
+What it is
+
+transition.pt2 is a small recurrent state-transition function. It has about 433 float32 parameters, 35 tiny linear layers, and 6 hard-attention lookups. model.py is only a replay harness. It loads the exported program, feeds in recorded inputs for each tick, and feeds the outputs back in as the next tick's state. It then checks every state tensor for bit-exact equality with torch.equal. verification.json, fixture_inputs.npz and expected_state_tensors.npz weren't uploaded, so I couldn't run it.
+
+Inputs and outputs (fixed shapes)
+Tensor	Shape	Role	Output
+arg0	8×10	group of 8 entities	updated, columns 3–4 only
+arg1	64×10	group of 64 entities	passed through unchanged
+arg2	8×10	second group of 8 entities	updated, columns 2–3 only
+arg3	1×10	a single global or "agent" entity	updated, columns 0–2 only
+
+The four outputs are the next state, and feedback_input_indices in model.py wires them back to the inputs. The model is entity-based. Each tensor holds one row per entity, with 10 features per row.
+
+Building blocks
+
+Linear layers. Each of the 35 weight tensors has shape [in+1, out], with the last row as the bias. The graph slices them as W = c[:-1] and b = c[-1]. All the MLPs are tiny, with widths of 1 to 4 and ReLU in between.
+
+Hard attention. Each lookup works the same way:
+
+Compute Q = Linear(query rows), K = Linear(key rows) and V = Linear(key rows).
+Compute the scores Q @ Kᵀ.
+Take argmax over the keys, with no softmax and no scaling.
+index_select the winning row of V.
+
+So every query row retrieves exactly one value row, like a learned pointer or "nearest match" lookup.
+
+Data flow, in order
+A. The 64 arg1 rows query arg3. There is only one key, so the argmax is always 0 and this just broadcasts a projection of arg3.
+B. The 64 arg1 rows query arg0, and each picks one of its 8 rows. The result is concatenated with arg1[:,0], arg1[:,2] and A, then goes through an MLP (5→2→1). This gives a per-row scalar for each of the 64 entities.
+C. The 8 arg2 rows query those 64 summarized rows, and each picks one. A small MLP turns the result into relu_3, a scalar per arg2 row.
+D. arg3 queries arg0 and picks one of its 8 rows. That row is combined with arg2[:,2:4] and relu_3 (MLPs 4→4, 5→2, 2→1) to give one scalar per arg2 row.
+E. arg3 queries the 8 arg2 rows, which are arg2[:,0:2] plus that scalar, and picks one. The result is combined with arg3[:,0:3] into relu_6 and relu_7.
+F. The 8 arg0 rows query a 1-row key set built from arg3 and relu_6. Again there is one key, so it is a broadcast. This feeds an MLP chain (2→2, 3→1, 5→4).
+State updates (residual, in place on clones)
+arg0[:, 3:5] += MLP_F(...)
+arg3[:, 0:3] += MLP(relu_6, relu_7)
+arg2[:, 2:4] -= relu(MLP(...))
+
+Every update reads from the old inputs and writes to clones, so all entities update synchronously. The arg2 update subtracts a non-negative ReLU output. That means arg2[:,2:4] can only decrease or stay the same, which would fit a countdown, a depleting resource or a timer. That is my inference.
+
+Caveats
+Which column means what (position, timer, flag and so on) isn't recoverable from the graph, so the interpretations above are my guesses from the wiring.
+Hard argmax makes the model non-differentiable through the selection. That fits an exported or compiled artifact and a bit-exact replay check, rather than something you would train with this graph.
+The weights are stored as constants (b__tensor_constant*), so this export is inference-only.

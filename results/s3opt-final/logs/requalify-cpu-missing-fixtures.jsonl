@@ -1,0 +1,1 @@
+{"event": "session", "device": "cpu", "backend": "eager", "torch": "2.5.1+cu124"}

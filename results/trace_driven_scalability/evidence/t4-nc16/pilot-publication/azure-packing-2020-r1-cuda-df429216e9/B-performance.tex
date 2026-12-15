@@ -1,0 +1,14 @@
+\begingroup\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrr@{}}
+Shape/batch & Engine & Latency (ms) & vs. C \\
+16x16/1 & python & \shortstack[r]{0.0938\\{[0.0253, 0.118]}} & 0.675 \\
+16x16/1 & c & \shortstack[r]{0.058\\{[0.0557, 0.0614]}} & 1 \\
+16x16/1 & torch & \shortstack[r]{4.26\\{[4.24, 4.39]}} & 0.0135 \\
+16x16/1 & B2-1 & \shortstack[r]{5.13\\{[5.09, 5.24]}} & 0.0111 \\
+16x16/1 & B3-1 & \shortstack[r]{5.44\\{[5.33, 5.55]}} & 0.0106 \\
+64x32/32 & python & \shortstack[r]{16\\{[15, 17.2]}} & 0.134 \\
+64x32/32 & c & \shortstack[r]{2.12\\{[2.1, 2.17]}} & 1 \\
+64x32/32 & torch & \shortstack[r]{17.3\\{[17.1, 17.8]}} & 0.122 \\
+64x32/32 & B2-1 & \shortstack[r]{20.7\\{[20.5, 21.1]}} & 0.102 \\
+64x32/32 & B3-1 & \shortstack[r]{23.2\\{[22.8, 23.6]}} & 0.091 \\
+\end{tabular}\endgroup

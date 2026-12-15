@@ -1,0 +1,16 @@
+bubblewrap 0.6.1
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+codex-cli 0.172.0
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+Mount canary exit: 1
+Local strace: /usr/bin/strace
+Mount canary passed: assigned packet visible, sibling and workspace hidden.
+Mount-only exit: 0
+unshare: unshare failed: Operation not permitted
+Network namespace exit: 1
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/usr/lib/python3.10/socket.py", line 232, in __init__
+    _socket.socket.__init__(self, family, type, proto, fileno)
+PermissionError: [Errno 1] Operation not permitted
+Network connection probe exit: 1

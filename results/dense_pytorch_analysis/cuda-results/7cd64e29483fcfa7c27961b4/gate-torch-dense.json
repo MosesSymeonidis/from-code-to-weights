@@ -1,0 +1,1 @@
+{"engine": "torch-dense", "planned_input_bytes": 8657764352, "budget_estimate_bytes": 9060417536, "budget_limit_bytes": 8589934592, "host_staging_needed_bytes": 8589934592, "host_staging_limit_bytes": 63562681548, "compile_first_tick_ns": null, "status": "memory_guard", "memory_target": "device_or_cpu"}

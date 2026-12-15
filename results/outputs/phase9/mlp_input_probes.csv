@@ -1,0 +1,19 @@
+case,n,m,category,arch,seed,status,reason
+32x32-unconstrained-900000,32,32,unconstrained,4a,900000,accepted,
+32x32-unconstrained-900000,32,32,unconstrained,4b,900000,accepted,
+32x32-unconstrained-900000,32,32,unconstrained,4c,900000,accepted,
+33x32-unconstrained-901000,33,32,unconstrained,4a,901000,rejected,invalid padded domain or order
+33x32-unconstrained-901000,33,32,unconstrained,4b,901000,rejected,invalid padded domain or order
+33x32-unconstrained-901000,33,32,unconstrained,4c,901000,rejected,invalid padded domain or order
+64x16-unconstrained-902000,64,16,unconstrained,4a,902000,rejected,invalid padded domain or order
+64x16-unconstrained-902000,64,16,unconstrained,4b,902000,rejected,invalid padded domain or order
+64x16-unconstrained-902000,64,16,unconstrained,4c,902000,rejected,invalid padded domain or order
+64x64-unconstrained-903000,64,64,unconstrained,4a,903000,rejected,invalid padded domain or order
+64x64-unconstrained-903000,64,64,unconstrained,4b,903000,rejected,invalid padded domain or order
+64x64-unconstrained-903000,64,64,unconstrained,4c,903000,rejected,invalid padded domain or order
+128x32-unconstrained-904000,128,32,unconstrained,4a,904000,rejected,invalid padded domain or order
+128x32-unconstrained-904000,128,32,unconstrained,4b,904000,rejected,invalid padded domain or order
+128x32-unconstrained-904000,128,32,unconstrained,4c,904000,rejected,invalid padded domain or order
+128x128-unconstrained-905000,128,128,unconstrained,4a,905000,rejected,invalid padded domain or order
+128x128-unconstrained-905000,128,128,unconstrained,4b,905000,rejected,invalid padded domain or order
+128x128-unconstrained-905000,128,128,unconstrained,4c,905000,rejected,invalid padded domain or order

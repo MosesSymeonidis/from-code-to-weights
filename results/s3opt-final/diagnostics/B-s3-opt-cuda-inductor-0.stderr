@@ -1,0 +1,39 @@
+/usr/local/lib/python3.10/dist-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0] Error in codegen for ComputedBuffer(name='buf12', layout=FixedLayout('cuda', torch.bool, size=[32], stride=[1]), data=Reduction(
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]   'cuda',
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]   torch.bool,
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]   def inner_fn(index, rindex):
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       i0 = index
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       r0 = rindex
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp0 = ops.load(buf1, r0 + 256 * i0)
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp1 = ops.constant(0, torch.int32)
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp2 = tmp0 + tmp1
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp3 = ops.to_dtype(tmp2, torch.int64, src_dtype=torch.int32)
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp4 = ops.load(buf3, r0 + 256 * i0)
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp5 = ops.constant(1, torch.int64)
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp6 = ops.minimum(tmp4, tmp5)
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp7 = ops.constant(-1, torch.int64)
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp8 = tmp6 * tmp7
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp9 = tmp3 + tmp8
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp10 = ops.constant(0, torch.int64)
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp11 = tmp9 + tmp10
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp12 = ops.constant(0, torch.int64)
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp13 = ops.maximum(tmp11, tmp12)
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp14 = ops.constant(1, torch.int64)
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp15 = tmp13 * tmp14
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp16 = ops.constant(0, torch.int64)
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp17 = tmp15 + tmp16
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp18 = ops.constant(0, torch.int64)
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp19 = tmp17 + tmp18
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp20 = ops.to_dtype(tmp19, torch.bool, src_dtype=torch.int64)
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp21 = ops.to_dtype(tmp20, torch.int64, src_dtype=torch.bool)
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       tmp22 = ops.to_dtype(tmp21, torch.bool, src_dtype=torch.int64)
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]       return tmp22
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]   ,
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]   ranges=[32],
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]   reduction_ranges=[256],
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]   reduction_type=any,
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]   origin_node=any_1,
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0]   origins=OrderedSet([add_20, convert_element_type_2, mul_14, a...
+C1208 12:03:20.239000 2740934 torch/_inductor/scheduler.py:991] [0/0] ))

@@ -1,0 +1,34 @@
+idle_between_experiments: "2m"
+experiments:
+  - experiment:
+      record_name: "mdb-IP3_js1"  # keep < 20 chars if that rule applies
+      repetition: 1
+      duration: "default"
+      workloads:
+        - name: "database"
+          duration: "20m"
+          cluster: ["jetson1"]
+          parameters:
+            db: "mongodb"
+            threads: 4
+
+        - name: "simple"
+          duration: "20m"
+          cluster: [ "manager" ] # workers' hostnames
+          orchestrator: "swarm"
+          parameters:
+            service: "iperf3"
+            options:
+              - "-s": ""
+              - "-p": "8083"
+            expose_ports:
+              - "8083": "8083"
+
+        - name: "simple"
+          duration: "20m"
+          cluster: [ "jetson1" ] # workers' hostnames
+          parameters:
+            service: "iperf3"
+            options:
+              - "-c": "10.16.27.23"
+              - "-p": "8083"

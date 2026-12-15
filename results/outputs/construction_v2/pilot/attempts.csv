@@ -1,0 +1,27 @@
+trial_id,stage,started_epoch,archived,interruption,candidate_error,exit_code,thread_id,agent_seconds,input_tokens,cached_input_tokens,output_tokens,reasoning_tokens,checkpoint
+pilot/4b_S2_1,architecture_review,1796042177.5204618,False,,unknown graph dependency,0,01a22c74-bdac-7d01-85ee-72185ff7d218,21.449,17762,13184,855,73,pilot/logs/4b_S2_1/architecture_review_record.json
+pilot/4a_S2_1,architecture_review,1796042177.5469174,False,,,0,01a22c74-bd8f-7413-8703-46b342be39fb,23.283,17765,3968,898,89,pilot/logs/4a_S2_1/architecture_review_record.json
+pilot/4c_PM_1,architecture_review,1796042178.844515,False,,,0,01a22c74-c2f4-7dd3-a51a-e8bffb017c62,37.528,17854,15232,1639,118,pilot/logs/4c_PM_1/architecture_review_record.json
+pilot/4c_S1_1,architecture_review,1796042178.884947,False,,unknown graph dependency,0,01a22c74-c357-7710-8f8e-d07b82fc685f,19.013,17855,13184,674,163,pilot/logs/4c_S1_1/architecture_review_record.json
+pilot/4c_S2_1,architecture_review,1796042179.2548134,False,,,0,01a22c74-c463-7bc3-8094-197839912360,30.445,17978,13184,1276,158,pilot/logs/4c_S2_1/architecture_review_record.json
+pilot/4c_S3_1,architecture_review,1796042179.3232448,False,,,0,01a22c74-c46d-70a3-97ce-a130dd16176a,47.296,17923,15232,2115,208,pilot/logs/4c_S3_1/architecture_review_record.json
+pilot/4c_PA_1,architecture_review,1796042179.3236578,False,,invalid output contract or graph size,0,01a22c74-c48a-70e3-95b8-a40554e14205,17.676,17855,6528,455,395,pilot/logs/4c_PA_1/architecture_review_record.json
+pilot/4c_PA_1,candidate_1,1796042197.0012176,False,,"matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 8 is different from 1)",0,01a22c75-0926-7241-8426-e4357abe3591,43.733,17900,15232,1923,516,pilot/logs/4c_PA_1/candidate_1_record.json
+pilot/4c_S1_1,candidate_1,1796042197.9011898,False,,,0,01a22c75-0ce0-7971-b96c-fdf4196f4238,44.697,18290,15232,1995,222,pilot/logs/4c_S1_1/candidate_1_record.json
+pilot/4b_S2_1,candidate_1,1796042198.9708655,False,,,0,01a22c75-10c9-7351-9e56-f56b7da143d9,21.322,18329,13184,829,0,pilot/logs/4b_S2_1/candidate_1_record.json
+pilot/4a_S2_1,candidate_1,1796042200.8454082,False,,,0,01a22c75-183c-7c11-ad9d-5150c9b0f693,18.98,18369,0,724,0,pilot/logs/4a_S2_1/candidate_1_record.json
+pilot/4c_S2_1,candidate_1,1796042209.7444277,False,,,0,01a22c75-3ad6-72d0-95de-4518ae37663d,6.222,18991,13184,96,48,pilot/logs/4c_S2_1/candidate_1_record.json
+pilot/4c_PM_1,candidate_1,1796042216.4463828,False,,,0,01a22c75-5501-7362-b44b-8250c9a83b23,35.302,19259,13184,1551,30,pilot/logs/4c_PM_1/candidate_1_record.json
+pilot/4c_S2_1,candidate_2,1796042217.5967624,False,,,0,01a22c75-5994-7df2-a568-03693e85d3c6,5.75,19055,15232,46,0,pilot/logs/4c_S2_1/candidate_2_record.json
+pilot/4a_S2_1,candidate_2,1796042221.030859,False,,,0,01a22c75-66e8-7c91-af56-0f13f277615a,4.524,18448,15232,11,0,pilot/logs/4a_S2_1/candidate_2_record.json
+pilot/4b_S2_1,candidate_2,1796042221.3346708,False,,,0,01a22c75-6811-7ff2-aaa6-5a77b9c581d4,5.214,18405,15232,17,0,pilot/logs/4b_S2_1/candidate_2_record.json
+pilot/4c_S3_1,candidate_1,1796042226.69697,True,Codex usage or rate limit,,1,01a22c75-7d00-7843-8bd3-39643dffe8d1,3.187,,,,,pilot/logs/4c_S3_1/interrupted_attempts/1796109468063991555/candidate_1_record.json
+pilot/4c_S3_1,candidate_2,1796042229.8844697,True,Codex usage or rate limit,,1,01a22c75-89b3-77a1-93b8-8a07ef6ea33a,3.209,,,,,pilot/logs/4c_S3_1/interrupted_attempts/1796109468064680215/candidate_2_record.json
+pilot/4c_PA_1,candidate_2,1796042240.7481806,True,Codex usage or rate limit,,1,01a22c75-b3c4-7433-94be-534b82ec922d,3.047,,,,,pilot/logs/4c_PA_1/interrupted_attempts/1796109468063693071/candidate_2_record.json
+pilot/4c_S1_1,candidate_2,1796042244.0991323,True,Codex usage or rate limit,,1,01a22c75-c0b8-73a1-82b9-2201bdcff6c0,3.47,,,,,pilot/logs/4c_S1_1/interrupted_attempts/1796109468063319488/candidate_2_record.json
+pilot/4c_PM_1,candidate_2,1796042253.4333315,True,Codex usage or rate limit,,1,01a22c75-e52c-7e73-ac3f-98a4cc08b8cd,3.279,,,,,pilot/logs/4c_PM_1/interrupted_attempts/1796109468062229586/candidate_2_record.json
+pilot/4c_PM_1,candidate_2,1796109469.1515737,False,,,0,01a23077-87f7-79a2-a03f-984084c0da38,35.67,19942,0,1537,0,pilot/logs/4c_PM_1/candidate_2_record.json
+pilot/4c_S1_1,candidate_2,1796109469.1901245,False,,,0,01a23077-87f6-7e73-89a3-cfaaac2210e3,5.719,19211,13184,29,0,pilot/logs/4c_S1_1/candidate_2_record.json
+pilot/4c_PA_1,candidate_2,1796109469.222066,False,,,0,01a23077-87f6-7231-9330-d0b966c57e66,32.606,19148,13184,1400,160,pilot/logs/4c_PA_1/candidate_2_record.json
+pilot/4c_S3_1,candidate_1,1796109469.2298782,False,,,0,01a23077-8814-7dd1-be52-a9110dda9f3c,6.594,19367,13184,62,29,pilot/logs/4c_S3_1/candidate_1_record.json
+pilot/4c_S3_1,candidate_2,1796109479.0881696,False,,,0,01a23077-ad9c-7e92-a7f9-d4469d3c5bd3,4.734,19418,13184,31,0,pilot/logs/4c_S3_1/candidate_2_record.json
